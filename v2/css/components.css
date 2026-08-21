@@ -1,0 +1,1960 @@
+/* ==========================================================================
+   Components — mobile-first. Each block is self-contained and reusable
+   across pages; page-specific composition lives in the page CSS.
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   Button
+   .button            solid primary (default)
+   .button--ghost     outlined, transparent
+   .button--on-dark   outlined white, for dark panels
+   ----------------------------------------------------------------------- */
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+  min-height: var(--button-min-height);
+  padding: var(--button-padding);
+  /* A hairline, not a 2px outline: the rim is meant to read as light on an
+     edge, not as a drawn border. box-sizing is border-box, so dropping from
+     2px changes no dimensions. */
+  border: 1px solid var(--button-rim);
+  border-radius: var(--button-radius);
+  /* Flat and even. Any vertical gradient here reads as a moulded surface. */
+  background-color: var(--primary);
+  color: #fff;
+  font-family: inherit;
+  font-size: var(--button-font-size);
+  font-weight: var(--button-font-weight);
+  text-transform: var(--button-text-transform);
+  letter-spacing: -0.005em;
+  text-align: center;
+  text-decoration: none;
+  /* A phone number must never break across lines. */
+  white-space: nowrap;
+  cursor: pointer;
+  box-shadow: var(--button-shadow);
+  transition: background-color var(--transition), color var(--transition),
+    border-color var(--transition), box-shadow var(--transition),
+    transform var(--transition);
+}
+
+.button:hover {
+  background-color: var(--primary-hover);
+  color: #fff;
+}
+
+/* Hover deepens the shadow without moving the button. A translate would put
+   the plastic back: glass under a finger does not pop up to meet it. */
+@media (hover: hover) {
+  .button:hover {
+    box-shadow: var(--button-shadow-hover);
+  }
+}
+
+/* The press is a scale, not a drop. Everything shrinks towards the centre
+   together, which is what direct manipulation feels like on a flat surface. */
+.button:active {
+  transform: scale(0.985);
+  box-shadow: var(--button-shadow-pressed);
+}
+
+.button svg,
+.button img,
+.button__icon {
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
+  fill: currentColor;
+  /* Optical centring — see note above; the line box is not the ink centre. */
+  transform: translateY(0.05em);
+}
+
+/* Masked icon (see the button macro): the shape comes from the SVG, the
+   colour from the button, so one file works on every variant. */
+.button__icon {
+  display: inline-block;
+  background-color: currentColor;
+  -webkit-mask-image: var(--button-icon);
+  mask-image: var(--button-icon);
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+  -webkit-mask-size: contain;
+  mask-size: contain;
+}
+
+/* Secondary, and the one place the material is literal: a pane of frosted
+   glass over whatever it covers. Translucent fill plus a blur, a rim tinted
+   with the brand blue instead of white, and a fraction of the primary's
+   shadow — so the pair reads as one button in front and one behind. */
+.button--ghost {
+  background-color: rgb(255 255 255 / 0.55);
+  border-color: rgb(44 102 177 / 0.3);
+  color: var(--primary);
+  box-shadow: var(--button-shadow-quiet);
+}
+
+@supports (backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px)) {
+  .button--ghost {
+    -webkit-backdrop-filter: var(--glass-blur);
+    backdrop-filter: var(--glass-blur);
+  }
+}
+
+/* Without a blur to sit behind, a half-transparent fill is just a washed-out
+   button — so it goes opaque instead. */
+@supports not ((backdrop-filter: blur(1px)) or
+  (-webkit-backdrop-filter: blur(1px))) {
+  .button--ghost {
+    background-color: var(--surface);
+  }
+}
+
+.button--ghost:hover {
+  background-color: rgb(255 255 255 / 0.75);
+  border-color: rgb(44 102 177 / 0.5);
+  color: var(--primary);
+}
+
+@media (hover: hover) {
+  .button--ghost:hover {
+    box-shadow: var(--button-shadow-quiet-hover);
+  }
+}
+
+.button--ghost:active {
+  box-shadow: var(--button-shadow-pressed);
+}
+
+/* On a dark panel the same material, tuned the other way: nearly opaque
+   white so the label keeps its contrast, a brighter rim because there is
+   more light to catch, and a near-black shadow — a navy-tinted one would
+   vanish into the panel it is cast on. */
+.button--on-dark {
+  background-color: rgb(255 255 255 / 0.92);
+  border-color: rgb(255 255 255 / 0.5);
+  color: var(--primary);
+  box-shadow: 0 1px 2px rgb(0 0 0 / 0.1),
+    0 12px 28px -14px rgb(0 0 0 / 0.65);
+}
+
+@supports (backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px)) {
+  .button--on-dark {
+    -webkit-backdrop-filter: var(--glass-blur);
+    backdrop-filter: var(--glass-blur);
+  }
+}
+
+.button--on-dark:hover {
+  background-color: #fff;
+  color: var(--primary);
+}
+
+@media (hover: hover) {
+  .button--on-dark:hover {
+    box-shadow: 0 1px 2px rgb(0 0 0 / 0.12),
+      0 18px 36px -16px rgb(0 0 0 / 0.7);
+  }
+}
+
+.button--on-dark:active {
+  box-shadow: 0 1px 2px rgb(0 0 0 / 0.14);
+}
+
+/* The press is a response to a touch, not decoration, so the scale stays —
+   it simply arrives instantly instead of easing in. */
+@media (prefers-reduced-motion: reduce) {
+  .button {
+    transition: background-color var(--transition), color var(--transition),
+      border-color var(--transition), box-shadow var(--transition);
+  }
+}
+
+/* Denser variant for tight contexts (the sticky action bar). */
+.button--compact {
+  min-height: var(--button-min-height-compact);
+  padding: 0.5rem 1rem;
+  font-size: 1.0625rem;
+  text-transform: none;
+  letter-spacing: 0.01em;
+  gap: 0.5rem;
+}
+
+.button--compact svg,
+.button--compact img,
+.button--compact .button__icon {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+/* A row of buttons that stacks on narrow screens. */
+.button-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+}
+
+/* A single action closing a section.
+
+   The margin is deliberately smaller than --section-gap: this button belongs
+   to the content above it, and once it sits in a gap the size of the one
+   separating whole sections it reads as floating between them. */
+.section-actions {
+  justify-content: center;
+  margin-top: 1.5rem;
+}
+
+/* An action closing a feature row's copy. Alignment is left to .button-group
+   — centred while the row is stacked, left-aligned once the copy is in its
+   own column — which is what the inline style this replaces did. */
+.feature__actions {
+  margin-top: 2rem;
+}
+
+@media only screen and (min-width: 62.5em) {
+  .button-group {
+    justify-content: flex-start;
+  }
+
+  /* Stays centred at every width, unlike .button-group. Declared after it,
+     and in the same query, because the two carry equal specificity and the
+     later one is the only reason this wins — the inline style it replaces
+     did the same job by outranking both. */
+  .section-actions {
+    justify-content: center;
+    margin-top: 2.5rem;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Section heading — centred topper + title + lede
+   ----------------------------------------------------------------------- */
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.section-heading__title {
+  font-size: var(--h3);
+  margin-bottom: 10px;
+}
+
+.section-heading__text {
+  max-width: var(--container-narrow);
+  margin-inline: auto;
+}
+
+/* --------------------------------------------------------------------------
+   Service card — the whole card is the link, so it carries no button.
+   Horizontal on small screens (icon beside the title) to save vertical
+   space; upright and centred once there is room for three across.
+   ----------------------------------------------------------------------- */
+
+.card-grid {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: 1fr;
+  list-style: none;
+}
+
+@media only screen and (min-width: 62.5em) {
+  .card-grid {
+    gap: 25px;
+  }
+
+  .card-grid--3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Tablet tier. Between the phone and the desktop the page had no layout of
+   its own — one column all the way to 999px — so a 900px window showed
+   phone furniture at double width. Two up is the honest middle.
+
+   Bounded at both ends on purpose: an unbounded min-width would sit after
+   the three-column rule above and win at every width, since the two carry
+   equal specificity. */
+@media only screen and (min-width: 43.125em) and (max-width: 62.4375em) {
+  .card-grid--3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  /* Three reviews in two columns orphans the third into a half-width row with
+     a hole beside it. That was tolerable while the quotes were one-liners and
+     the cards were ~120px tall; at real review length the gap is the size of a
+     card. The orphan spans the full row instead and reads as a pull quote.
+
+     Scoped to this breakpoint deliberately. The same selector at the desktop
+     tier would match the third of three and span it across all three columns,
+     which is the bug rather than the fix.
+
+     :last-child:nth-child(odd) generalises — with four reviews the last is
+     even and stays in its track, so adding a second row does not need this
+     revisited. */
+  .review-grid > .review:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+}
+
+.card {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 16px;
+  padding: 18px 16px;
+  border: 2px solid var(--surface-tint);
+  border-radius: var(--radius-panel);
+  background-color: var(--surface-tint);
+  text-align: left;
+  text-decoration: none;
+  color: inherit;
+  transition: background-color var(--transition), border-color var(--transition),
+    transform var(--transition);
+}
+
+.card:hover,
+.card:focus-visible {
+  background-color: var(--surface);
+  border-color: var(--primary);
+  color: inherit;
+}
+
+.card:active {
+  transform: scale(0.99);
+}
+
+.card__icon {
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  color: var(--color-1);
+}
+
+.card__icon img,
+.card__icon svg {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.card__body {
+  flex: 1;
+  min-width: 0;
+}
+
+.card__title {
+  display: block;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--heading);
+  margin: 0 0 2px;
+}
+
+.card__text {
+  display: block;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Shared "this row is tappable" affordance. Used by the service cards and by
+   the mobile nav rows, so a row that leads somewhere looks the same wherever
+   it appears. */
+.chev {
+  flex-shrink: 0;
+  /* &rsaquo; carries a lot of side bearing and draws small for its point
+     size, so it needs to be set larger than the text beside it to read as
+     the same weight of mark. */
+  font-size: 1.875rem;
+  line-height: 1;
+  color: var(--primary);
+  transition: transform var(--transition);
+}
+
+.card:hover .chev,
+.menu-row:hover .chev {
+  transform: translateX(3px);
+}
+
+/* On the smallest screens the description is the first thing to go — the
+   title plus the icon already say what the card is. */
+@media only screen and (max-width: 22.5em) {
+  .card__text {
+    display: none;
+  }
+}
+
+@media only screen and (min-width: 62.5em) {
+  .card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 0;
+    padding: 45px 35px;
+    background-color: transparent;
+  }
+
+  .card__icon {
+    width: 50px;
+    height: 50px;
+    margin-bottom: 30px;
+  }
+
+  .card__title {
+    font-size: var(--h4);
+    margin-bottom: 10px;
+  }
+
+  .card__text {
+    font-size: 1rem;
+  }
+
+  .card .chev {
+    display: none;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Feature row — image beside copy, alternating sides
+   ----------------------------------------------------------------------- */
+
+.feature {
+  display: grid;
+  gap: 2rem;
+  align-items: center;
+  grid-template-columns: 1fr;
+}
+
+.feature__media img,
+.feature__media picture {
+  width: 100%;
+  border-radius: var(--radius-panel);
+}
+
+.feature__title {
+  font-size: var(--h2);
+}
+
+/* Stacked, the image leads. It is the fastest thing on the row to read and
+   it establishes what the section is about before the heading names it —
+   below the copy it arrives as an afterthought, and pushes the next section
+   further out of reach. The side-by-side layouts below set their own order. */
+@media only screen and (max-width: 62.4375em) {
+  .feature__media {
+    order: -1;
+  }
+
+  /* Proximity: at the 2rem the row carries by default, the space above the
+     image (--section-gap, 50px) and the space below it were close enough
+     that the image read as floating between two sections rather than
+     belonging to the copy under it. Tightening its own gap to 20px makes
+     the separation from the section above 2.5x the separation from its own
+     heading, which is what assigns it to the right one. */
+  .feature {
+    gap: 1.25rem;
+  }
+}
+
+@media only screen and (min-width: 62.5em) {
+  .feature {
+    gap: 3.5rem;
+  }
+
+  /* Side by side, the image sets the row's height, so a portrait source
+     leaves the copy stranded in the middle of a very tall column — the gym
+     photo came in at 685px against 364px of copy. This holds every feature
+     image to a band and crops rather than letterboxes, so the shape of the
+     source stops deciding the layout. Landscape sources never reach it. */
+  .feature__media img {
+    max-height: 30rem;
+    object-fit: cover;
+  }
+
+  /* Copy narrow, media wide. */
+  .feature--media-wide {
+    grid-template-columns: 1fr 2fr;
+  }
+
+  /* Even split. */
+  .feature--even {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  /* Media first in the source order but second visually, or vice versa. */
+  .feature--reverse .feature__media {
+    order: -1;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Testimonial — video embed + quote + attribution
+   ----------------------------------------------------------------------- */
+
+/* --------------------------------------------------------------------------
+   Reviews — the logos, the rating, the count
+   The section leads with its evidence instead of a heading and a lede. The
+   logos come first: they are what a reader recognises without reading, and
+   they say where the reviews are. The stars and the count caption them.
+   ----------------------------------------------------------------------- */
+
+/* A fixed five-star mark. The SVG is masked rather than loaded as an image so
+   it takes currentColor — the file's own fill is an off-palette orange left
+   over from the starter kit, and this way one file serves any context.
+   Sized by height so it scales with the type around it. */
+.stars {
+  display: block;
+  flex-shrink: 0;
+  height: 1.125rem;
+  aspect-ratio: 91 / 15;
+  background-color: currentColor;
+  color: var(--accent-warm);
+  -webkit-mask-image: url("../assets/svgs/stars.svg");
+  mask-image: url("../assets/svgs/stars.svg");
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+  -webkit-mask-size: contain;
+  mask-size: contain;
+}
+
+.reviews-intro {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  /* Deliberately tighter than the gap to the section above: this block is
+     the reviews' header, not a thing in its own right. At 2.5rem it sat
+     64px clear of the first quote — its own margin plus the card's padding
+     — against 50px from the section above, and so read as belonging to the
+     section it follows. The card padding does most of the work here. */
+  margin-bottom: 0.5rem;
+  text-align: center;
+}
+
+/* The logos lead. Height-normalised: these are three very differently shaped
+   marks — two square glyphs and a wide wordmark — and a common height is
+   what makes them read as a row of equals rather than one big logo with two
+   small ones beside it. The wordmark ends up much wider, which is correct;
+   logo rows are normalised on height, never on width. */
+.sources__list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem 2rem;
+  list-style: none;
+}
+
+.sources__item img {
+  display: block;
+  width: auto;
+  height: 1.75rem;
+  object-fit: contain;
+}
+
+/* Until a wordmark file is dropped in, a platform renders as text. */
+.sources__name {
+  font-size: 1.0625rem;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  color: var(--color-4);
+}
+
+.sources__link {
+  display: block;
+  text-decoration: none;
+}
+
+.sources__link:hover .sources__name,
+.sources__link:focus-visible .sources__name {
+  color: var(--primary);
+}
+
+/* Caption to the logos: the rating, then the count. */
+.reviews-intro__stars {
+  height: 1.5rem;
+  color: var(--primary);
+}
+
+/* Subtext. A supporting figure, not a claim — at bold it competed with the
+   logos it exists to annotate. */
+.reviews-intro__count {
+  margin: 0;
+  font-size: 0.9375rem;
+  font-weight: 400;
+  color: var(--color-3);
+}
+
+/* The cards have visible edges at this width, so their padding no longer
+   reads as gap and the margin has to supply it. Declared after the base rule
+   because the two carry equal specificity and later wins. */
+@media only screen and (min-width: 62.5em) {
+  .reviews-intro {
+    margin-bottom: 1.75rem;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Review card
+   Laid out like the treatment cards: full-bleed stacked rows on a phone,
+   three upright cards once there is room. Content is written in home.js.
+   ----------------------------------------------------------------------- */
+
+.review {
+  display: flex;
+  flex-direction: column;
+  gap: 0.875rem;
+  padding: 1.5rem;
+  border: 2px solid var(--surface-tint);
+  border-radius: var(--radius-panel);
+  background-color: var(--surface-tint);
+}
+
+.review__quote {
+  /* The quote is the card, so it gets the size and sets the height. The
+     quotation marks are added here rather than typed into the content, so
+     the copy stays clean and every card is punctuated the same way. */
+  font-size: 1.0625rem;
+  line-height: 1.55;
+  color: var(--color-4);
+  /* Reviews vary wildly in length. Pushing the author down keeps the
+     attribution on one line across a row of uneven cards. */
+  margin: 0 0 auto;
+}
+
+.review__quote::before {
+  content: open-quote;
+}
+
+.review__quote::after {
+  content: close-quote;
+}
+
+.review__author {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  padding-top: 0.25rem;
+}
+
+.review__avatar {
+  width: 2.25rem;
+  height: 2.25rem;
+  flex-shrink: 0;
+  border-radius: 50%;
+  object-fit: cover;
+  background-color: var(--color-6);
+}
+
+.review__meta {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.review__name {
+  font-weight: 700;
+  color: var(--color-4);
+  line-height: 1.3;
+}
+
+.review__time {
+  font-size: 0.8125rem;
+  color: var(--color-3);
+}
+
+/* --------------------------------------------------------------------------
+   CTA panel — dark rounded band with copy and an illustration
+   ----------------------------------------------------------------------- */
+
+.cta {
+  display: grid;
+  gap: 2rem;
+  align-items: center;
+  grid-template-columns: 1fr;
+  padding: 40px 25px;
+  border-radius: var(--radius-panel);
+  background-color: var(--primary);
+  color: #fff;
+  text-align: center;
+}
+
+.cta__title,
+.cta__text {
+  color: #fff;
+}
+
+.cta__title {
+  margin-bottom: 0.75rem;
+}
+
+.cta__text {
+  /* The panel is the full width of the page here, and a line of text that
+     wide is unreadable. This holds it to a comfortable measure under the
+     heading rather than letting it run the whole panel. */
+  max-width: 34ch;
+  margin-inline: auto;
+}
+
+/* The actions followed the copy's alignment via `justify-content: inherit`,
+   which does not do that — `inherit` takes the grid parent's own value, which
+   is `normal`, so the button sat hard left under centred text at every width.
+   These are the two values it was meant to have. */
+.cta__actions {
+  justify-content: center;
+  margin-top: 1.75rem;
+}
+
+.cta__media img {
+  width: 100%;
+  max-width: 420px;
+  margin-inline: auto;
+}
+
+@media only screen and (min-width: 62.5em) {
+  .cta {
+    grid-template-columns: 1fr 1fr;
+    padding: 60px 70px;
+    text-align: left;
+  }
+
+  .cta__text {
+    margin-inline: 0;
+  }
+
+  .cta__actions {
+    justify-content: flex-start;
+  }
+
+  .cta__media img {
+    margin-inline: 0 auto;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Page title — used only where the h1 earns its space by introducing
+   something that isn't self-evident. Pages whose content speaks for itself
+   (the treatment tiles, the post grid) carry a visually-hidden h1 instead.
+   ----------------------------------------------------------------------- */
+
+.page-title {
+  font-size: var(--h2);
+  color: var(--color-4);
+  margin-bottom: 8px;
+}
+
+/* --------------------------------------------------------------------------
+   Tile — image with a caption, used for the treatments index
+   ----------------------------------------------------------------------- */
+
+.tile-grid {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(2, 1fr);
+  list-style: none;
+}
+
+@media only screen and (min-width: 43.125em) {
+  .tile-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+  }
+}
+
+@media only screen and (min-width: 62.5em) {
+  .tile-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.tile {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  border-radius: var(--radius-panel);
+  background-color: var(--surface-tint);
+  text-decoration: none;
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.tile:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgb(16 33 54 / 0.12);
+}
+
+.tile__media {
+  display: block;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+}
+
+.tile__media img,
+.tile__media picture {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.tile__label {
+  display: block;
+  flex: 1;
+  padding: 13px 14px;
+  margin: 0;
+  font-size: 0.875rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--heading);
+  text-align: center;
+}
+
+/* --------------------------------------------------------------------------
+   Spec list — credentials / qualifications, as a checked list
+   ----------------------------------------------------------------------- */
+
+.spec-list {
+  list-style: none;
+  display: grid;
+  gap: 12px;
+}
+
+.spec-list li {
+  position: relative;
+  padding-left: 30px;
+}
+
+.spec-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.55em;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: var(--primary);
+}
+
+/* --------------------------------------------------------------------------
+   Stat — a headline figure with a caption (patient rating)
+   ----------------------------------------------------------------------- */
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 25px;
+  border-radius: var(--radius-panel);
+  background-color: var(--surface-tint);
+  text-align: center;
+}
+
+.stat__value {
+  font-size: 2.25rem;
+  font-weight: 800;
+  line-height: 1.1;
+  color: var(--primary);
+}
+
+.stat__stars {
+  color: var(--accent-warm);
+  font-size: 1.25rem;
+  letter-spacing: 0.1em;
+}
+
+.stat__label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+/* Row of certification badges on a light background. */
+.badge-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  list-style: none;
+}
+
+.badge-row img,
+.badge-row picture {
+  height: 80px;
+  width: auto;
+}
+
+/* --------------------------------------------------------------------------
+   Form
+   ----------------------------------------------------------------------- */
+
+.form {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: 1fr;
+}
+
+@media only screen and (min-width: 43.125em) {
+  .form {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  /* Fields that should always take the full row. */
+  .field--wide {
+    grid-column: 1 / -1;
+  }
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--color-4);
+}
+
+.field input,
+.field textarea {
+  width: 100%;
+  min-height: var(--field-height);
+  padding: 12px 16px;
+  border: var(--field-border-width) solid var(--border);
+  border-radius: var(--field-radius);
+  background-color: var(--surface);
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 400;
+  color: var(--text);
+  transition: border-color var(--transition);
+}
+
+.field textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+
+.field input:focus,
+.field textarea:focus {
+  outline: none;
+  border-color: var(--color-1);
+}
+
+.field input::placeholder,
+.field textarea::placeholder {
+  color: #9aa8b8;
+}
+
+.form__actions {
+  grid-column: 1 / -1;
+}
+
+/* A disabled submit still needs to read as a message, not a dead control.
+   `white-space: normal` overrides the nowrap that .button carries for phone
+   numbers — this label is a sentence and must wrap, or it forces the whole
+   form wider than the screen. */
+.form__actions .button[disabled] {
+  white-space: normal;
+  background-color: var(--color-5);
+  color: var(--color-3);
+  cursor: not-allowed;
+  text-transform: none;
+  font-weight: 400;
+  line-height: 1.4;
+  padding: 15px 25px;
+  /* Flat on the page: elevation is what says a control can be pressed, and
+     this one cannot. */
+  border-color: transparent;
+  box-shadow: none;
+}
+
+/* --------------------------------------------------------------------------
+   Info list — labelled contact details
+   ----------------------------------------------------------------------- */
+
+.info-list {
+  display: grid;
+  gap: 22px;
+  list-style: none;
+}
+
+.info-list__label {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-3);
+  margin-bottom: 2px;
+}
+
+.info-list__value {
+  font-size: 1.0625rem;
+  font-weight: 700;
+  color: var(--heading);
+}
+
+/* --------------------------------------------------------------------------
+   Map embed
+   ----------------------------------------------------------------------- */
+
+.map-embed {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  border-radius: var(--radius-panel);
+  overflow: hidden;
+  background-color: var(--color-5);
+}
+
+.map-embed iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+@media only screen and (min-width: 62.5em) {
+  .map-embed {
+    aspect-ratio: 21 / 8;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Post card — blog listing entry
+   ----------------------------------------------------------------------- */
+
+.post-grid {
+  display: grid;
+  gap: 30px;
+  grid-template-columns: 1fr;
+  list-style: none;
+}
+
+@media only screen and (min-width: 43.125em) {
+  .post-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.post-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 2px solid var(--border);
+  border-radius: var(--radius-panel);
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.post-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgb(16 33 54 / 0.12);
+}
+
+.post-card__media {
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+}
+
+.post-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.post-card__body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 25px;
+}
+
+.post-card__meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.8125rem;
+  color: var(--color-3);
+  margin-bottom: 10px;
+}
+
+.post-card__meta img {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+}
+
+.post-card__dot {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background-color: currentColor;
+  opacity: 0.5;
+}
+
+.post-card__title {
+  font-size: var(--h4);
+  margin-bottom: 10px;
+}
+
+.post-card__link {
+  margin-top: auto;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.post-card__link::after {
+  content: " →";
+}
+
+/* --------------------------------------------------------------------------
+   Prose — long-form article body
+   ----------------------------------------------------------------------- */
+
+.prose {
+  max-width: var(--container-narrow);
+}
+
+.prose > * + * {
+  margin-top: var(--content-gap);
+}
+
+.prose h2 {
+  font-size: var(--h3);
+  margin-top: 1.8em;
+}
+
+.prose h3 {
+  font-size: var(--h4);
+  margin-top: 1.6em;
+}
+
+.prose img {
+  border-radius: var(--radius-panel);
+}
+
+.prose ul,
+.prose ol {
+  padding-left: 1.4em;
+}
+
+.prose li + li {
+  margin-top: 0.5em;
+}
+
+.prose blockquote {
+  margin: 0;
+  padding: 18px 25px;
+  border-left: 4px solid var(--primary);
+  border-radius: 0 var(--field-radius) var(--field-radius) 0;
+  background-color: var(--surface-tint);
+  font-style: italic;
+}
+
+/* --------------------------------------------------------------------------
+   Sidebar — featured posts beside an article or listing
+   ----------------------------------------------------------------------- */
+
+.with-sidebar {
+  display: grid;
+  gap: 50px;
+  grid-template-columns: 1fr;
+  align-items: start;
+}
+
+@media only screen and (min-width: 62.5em) {
+  .with-sidebar {
+    grid-template-columns: minmax(0, 1fr) 300px;
+    gap: 60px;
+  }
+}
+
+.sidebar__heading {
+  font-size: var(--h4);
+  padding-bottom: 12px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid var(--border);
+}
+
+.sidebar__list {
+  display: grid;
+  gap: 18px;
+  list-style: none;
+}
+
+.sidebar__item {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+
+.sidebar__item img {
+  width: 60px;
+  height: 60px;
+  border-radius: var(--field-radius);
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.sidebar__item-title {
+  display: block;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--heading);
+  margin: 0 0 4px;
+}
+
+.sidebar__item-date {
+  display: block;
+  font-size: 0.8125rem;
+  color: var(--color-3);
+}
+
+/* --------------------------------------------------------------------------
+   Full-bleed on small screens
+   Side margins that read as generous on desktop are just wasted width on a
+   phone. `.bleed-mobile` breaks an element out of its container up to the
+   full viewport and drops the rounding that only makes sense inset.
+   ----------------------------------------------------------------------- */
+
+/* Phone only — deliberately NOT the same bound as the sticky bar and the
+   burger nav, which run to 999px. Breaking content out to the full viewport
+   is right at 390px and wrong at 800px: the row lists stretch to a line
+   length nobody can read, and the chevron ends up marooned half a screen
+   from the label it belongs to. Above this the content returns to the
+   container and the cards go back to being cards. */
+@media only screen and (max-width: 43.0625em) {
+  .bleed-mobile {
+    width: 100vw;
+    margin-inline: calc(50% - 50vw);
+    border-radius: 0;
+  }
+
+  /* Cards go from separate rounded boxes to one full-bleed list — the
+     pattern phones already use for tappable rows. Cheapest possible
+     vertical cost.
+
+     Separated by their own padding, with no rules. This was a hairlined
+     list, but only the two rules closing it top and bottom ever painted:
+     the per-row border was cancelled by a `.card:last-child` reset that
+     matched every card, since each `.card` is the only child of its `<li>`.
+     So the rendered design was always two lines bracketing a plain list —
+     the top one landing directly under the section title, where it read as
+     a rule underlining the heading. Dropping all of it is what the list
+     looked like anyway, minus the brackets. */
+  .card-grid.bleed-mobile {
+    gap: 0;
+  }
+
+  .card-grid.bleed-mobile .card,
+  .card-grid.bleed-mobile .review {
+    border-radius: 0;
+    border: 0;
+    background-color: var(--surface);
+    padding-inline: 5vw;
+  }
+
+  /* Rows of the same list need something between them once the card edges
+     are gone. The quote cards are the one place on the page where that is
+     true — the treatment rows have an icon and a chevron to separate them. */
+  .card-grid.bleed-mobile .review + .review {
+    border-top: 1px solid var(--border);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Sticky action bar — mobile only
+
+   Order is actions -> hours -> address: most actionable nearest the thumb,
+   supporting detail below it. Sized in rem and with no fixed heights, so it
+   grows correctly when the reader has scaled their font up. Its real height
+   is published as --actionbar-h by actionbar.js and used to pad the page.
+
+   Translucent with a blur so page content stays visible behind it — that is
+   what signals there is more to scroll rather than the page ending here.
+   ----------------------------------------------------------------------- */
+
+.actionbar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  /* Above #navigation (10000) so the full-height menu sheet passes behind
+     the bar rather than over it. They never overlap the header visually. */
+  z-index: 10001;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 0.7rem 4vw calc(0.7rem + env(safe-area-inset-bottom, 0px));
+  background-color: rgb(255 255 255 / 0.88);
+  border-top: 1px solid var(--border);
+  box-shadow: 0 -4px 20px rgb(16 33 54 / 0.10);
+  transition: gap 0.25s ease, padding 0.25s ease;
+}
+
+@supports (backdrop-filter: blur(12px)) or (-webkit-backdrop-filter: blur(12px)) {
+  .actionbar {
+    -webkit-backdrop-filter: blur(12px) saturate(1.6);
+    backdrop-filter: blur(12px) saturate(1.6);
+  }
+}
+
+/* A short scrim above the bar so content fades under it instead of being
+   sliced off — the second half of the "there is more below" cue.
+
+   The stops are eased rather than linear. A straight ramp puts its steepest
+   change at the very top of the band, which the eye picks up as an edge —
+   that faint horizontal line was most of what made the effect obvious. This
+   curve keeps the opacity concentrated near the bar and lets the last third
+   trail off almost flat, so there is no point where the scrim visibly
+   begins. It ends at the bar's own 0.88 so the two read as one surface.
+
+   The one exception is the navy footer, where the bar is already the
+   footer's own edge and there is nothing left to fade. */
+.actionbar::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 100%;
+  height: 2.5rem;
+  pointer-events: none;
+  background: linear-gradient(
+    to top,
+    rgb(255 255 255 / 0.88) 0%,
+    rgb(255 255 255 / 0.82) 14%,
+    rgb(255 255 255 / 0.68) 30%,
+    rgb(255 255 255 / 0.5) 46%,
+    rgb(255 255 255 / 0.32) 62%,
+    rgb(255 255 255 / 0.17) 76%,
+    rgb(255 255 255 / 0.06) 89%,
+    rgb(255 255 255 / 0) 100%
+  );
+}
+
+.actionbar__actions {
+  display: flex;
+  align-items: stretch;
+  gap: 0.625rem;
+  /* Safety valve: at very large user font sizes the two buttons stop fitting
+     side by side. Wrapping stacks them full-width rather than clipping. */
+  flex-wrap: wrap;
+}
+
+/* Shared button shape. min-height in rem keeps the 44px touch target when
+   the base font grows, instead of pinning it to a px value. */
+/* Layout only — appearance comes from .button / .button--ghost, so the bar
+   uses the same component as the rest of the site rather than a lookalike. */
+.actionbar__go {
+  flex: 0 1 auto;
+  min-width: 0;
+  font-size: 0.875rem;
+  border-color: var(--border);
+  background-color: rgb(255 255 255 / 0.9);
+}
+
+.actionbar__go:hover,
+.actionbar__go:focus-visible {
+  border-color: var(--primary);
+  background-color: var(--surface-tint);
+}
+
+.actionbar__call {
+  flex: 1 1 10rem;
+  min-width: 0;
+}
+
+.actionbar__info {
+  text-align: center;
+  overflow: hidden;
+  transition: max-height 0.25s ease, opacity 0.2s ease;
+  max-height: 4rem;
+  opacity: 1;
+}
+
+.actionbar__hours {
+  margin: 0;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--color-4);
+}
+
+.actionbar__address {
+  margin: 0;
+  font-size: 0.8125rem;
+  font-weight: 400;
+  line-height: 1.35;
+  color: var(--color-3);
+}
+
+/* Narrow phones (<=360px): there is not room for both labels beside the
+   number, so Directions falls back to its arrow. The aria-label still names
+   it, and the label returns as soon as there is room. */
+@media only screen and (max-width: 22.5em) {
+  .actionbar__go span {
+    display: none;
+  }
+
+  .actionbar__go {
+    padding-inline: 0.9rem;
+  }
+}
+
+/* Collapsed while scrolling down: the detail folds away, both buttons stay. */
+.actionbar.is-compact {
+  gap: 0;
+}
+
+.actionbar.is-compact .actionbar__info {
+  max-height: 0;
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .actionbar,
+  .actionbar__info {
+    transition: none;
+  }
+}
+
+@media only screen and (min-width: 62.5em) {
+  .actionbar {
+    display: none;
+  }
+}
+
+/* Reserve exactly the bar's height, on the footer rather than on the body.
+   The fallback covers the first paint before the script has measured, and
+   any no-JS case.
+
+   Why the footer owns this: the strip is whatever the bar sits on top of, so
+   it has to be the same colour as the bar's blended state or any mismatch
+   between the two heights flashes. On the body it was page-white, and the
+   mismatch is not hypothetical — the bar animates between its compact and
+   full heights precisely when you reach the bottom, so arriving mid-flight
+   means the reserved strip and the painted bar disagree for a frame or two.
+   White for two frames is a visible glitch; navy for two frames is nothing.
+   The footer is the last element on every page, so the scroll room it buys
+   is identical. */
+@media only screen and (max-width: 62.4375em) {
+  #footer {
+    padding-bottom: var(--actionbar-h, 7.5rem);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Small-screen space savers
+   ----------------------------------------------------------------------- */
+
+@media only screen and (max-width: 62.4375em) {
+  /* Bled grids still need a hair of side padding so tiles aren't cut off. */
+  .tile-grid.bleed-mobile {
+    gap: 10px;
+    padding-inline: 10px;
+  }
+
+  /* Decorative art earns its space on desktop, not on a phone. */
+  .hide-mobile {
+    display: none;
+  }
+
+  .sources__list {
+    gap: 0.75rem 1.25rem;
+  }
+
+  .section-heading {
+    margin-bottom: 1.5rem;
+  }
+}
+
+/* Phone only, and tied to .bleed-mobile above rather than to the sticky bar:
+   both of these only make sense while the panel is running edge to edge. */
+@media only screen and (max-width: 43.0625em) {
+  /* The CTA runs edge-to-edge, so give the copy its own inset. */
+  .cta.bleed-mobile {
+    padding: 40px 5vw 44px;
+  }
+
+  /* Full width, the panel is a blue block and the footer a navy one, with
+     --section-gap of page background stranded between them — a white band
+     with nothing in it, which reads as a mistake rather than as breathing
+     room. Running them together makes the bottom of the page one continuous
+     coloured mass and gives the CTA a floor to sit on. The negative margin
+     cancels #footer's own margin-top by adjoining with it; both are
+     --section-gap, so they sum to zero. Once the panel is an inset card
+     again — tablet up — it wants air on all sides instead. */
+  .section--to-footer {
+    margin-bottom: calc(-1 * var(--section-gap));
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Header language toggle — mobile only
+   Switching language was buried two taps deep inside the burger. On a
+   bilingual clinic site that is the wrong depth for it, so it sits in the
+   header bar beside the menu button. On desktop the nav row already carries
+   the same link, so this is hidden and the in-menu item shows instead.
+   ----------------------------------------------------------------------- */
+
+@media only screen and (max-width: 62.4375em) {
+  #navigation .lang-toggle {
+    position: absolute;
+    /* Clear of the 3rem burger sitting at right: 0. */
+    right: 3.25rem;
+    top: 50%;
+    transform: translateY(-50%);
+    display: inline-flex;
+    align-items: center;
+    gap: 0.375rem;
+    min-height: 2.25rem;
+    padding: 0 0.7rem;
+    border: 1px solid var(--border);
+    /* Same shape language as every other control on this platform. */
+    border-radius: var(--button-radius);
+    background-color: var(--surface);
+    font-size: 0.8125rem;
+    font-weight: 700;
+    line-height: 1;
+    color: var(--primary);
+    text-decoration: none;
+    white-space: nowrap;
+    z-index: 100;
+  }
+
+  #navigation .lang-toggle img {
+    width: 1rem;
+    height: 1rem;
+    flex-shrink: 0;
+  }
+
+  #navigation .lang-toggle:active {
+    background-color: var(--surface-tint);
+  }
+
+  /* The header carries it on mobile — don't repeat it inside the menu. */
+  #navigation #navbar-menu .cs-lang-item {
+    display: none;
+  }
+}
+
+/* Very narrow phones: the flag alone, so it never crowds the logo. */
+@media only screen and (max-width: 22.5em) {
+  #navigation .lang-toggle span {
+    display: none;
+  }
+
+  #navigation .lang-toggle {
+    padding: 0 0.55rem;
+  }
+}
+
+@media only screen and (min-width: 62.5em) {
+  #navigation .lang-toggle {
+    display: none;
+  }
+}
+
+@media only screen and (max-width: 62.4375em) {
+  /* --------------------------------------------------------------------------
+     Menu row — mobile nav entry
+     Same row language as the service cards: left-aligned label, chevron on the
+     right, the whole row is the target. Separators rather than gaps, so the
+     list reads as one panel.
+     ----------------------------------------------------------------------- */
+
+  .menu-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    width: 100%;
+    padding: 0.95rem 5vw;
+    color: var(--color-4);
+    text-decoration: none;
+    transition: background-color var(--transition), color var(--transition);
+  }
+
+  .menu-row:hover,
+  .menu-row:focus-visible {
+    background-color: var(--surface-tint);
+    color: var(--color-4);
+  }
+
+  .menu-row:active {
+    background-color: var(--color-5);
+  }
+
+  .menu-row__label {
+    font-size: 1.0625rem;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+  }
+
+  /* Current page: tinted row plus a left accent, which is how a selected row in
+     a list is conventionally marked — the pill suited a centred list, not this. */
+  .menu-row.is-current {
+    background-color: var(--surface-tint);
+    color: var(--primary);
+    box-shadow: inset 3px 0 0 var(--primary);
+  }
+
+  .menu-row.is-current .menu-row__label {
+    color: var(--primary);
+  }
+}
+
+/* The chevron belongs to the mobile row layout. The desktop nav is a
+   horizontal bar of plain links, so it must not inherit the affordance. */
+@media only screen and (min-width: 62.5em) {
+  #navigation #navbar-menu .chev {
+    display: none;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Footer
+   Rebuilt: the old one was near-black (off-palette), spaced its sections with
+   <br> tags, and ran to an enormous single column on mobile. This is a grid
+   that goes two-up on small screens and four-up on desktop.
+   ----------------------------------------------------------------------- */
+
+#footer {
+  background-color: var(--color-4);
+  color: rgb(255 255 255 / 0.72);
+  margin-top: var(--section-gap);
+}
+
+.footer__inner {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2rem 1.5rem;
+  padding: 2.5rem 0 2rem;
+}
+
+/* The brand block spans the full width above the columns on small screens. */
+.footer__brand {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.25rem;
+}
+
+.footer__logo img {
+  width: auto;
+  height: 2.5rem;
+}
+
+.footer__affiliation img {
+  width: auto;
+  height: 2.25rem;
+  opacity: 0.85;
+  transition: opacity var(--transition);
+}
+
+.footer__affiliation:hover img {
+  opacity: 1;
+}
+
+/* The address is too long for a half-width track on a phone — it wrapped
+   mid-street. It takes the full row until there is room for four columns. */
+.footer__col--wide {
+  grid-column: 1 / -1;
+}
+
+.footer__heading {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #fff;
+  margin: 0 0 0.9rem;
+}
+
+.footer__list {
+  list-style: none;
+  display: grid;
+  gap: 0.7rem;
+  font-size: 0.9375rem;
+  line-height: 1.5;
+}
+
+.footer__list a {
+  color: rgb(255 255 255 / 0.72);
+  text-decoration: none;
+  transition: color var(--transition);
+}
+
+.footer__list a:hover,
+.footer__list a:focus-visible {
+  color: #fff;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.footer__muted {
+  color: rgb(255 255 255 / 0.55);
+}
+
+.footer__credit {
+  border-top: 1px solid rgb(255 255 255 / 0.12);
+}
+
+.footer__credit-inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.35rem 1.5rem;
+  padding: 1.1rem 0;
+  font-size: 0.8125rem;
+  color: rgb(255 255 255 / 0.55);
+}
+
+.footer__credit-inner a {
+  color: rgb(255 255 255 / 0.75);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.footer__credit-inner a:hover {
+  color: #fff;
+}
+
+@media only screen and (min-width: 62.5em) {
+  .footer__inner {
+    /* Brand takes the widest track, the three lists share the rest. */
+    grid-template-columns: 1.4fr repeat(3, minmax(0, 1fr));
+    gap: 3rem;
+    padding: 3.5rem 0 2.5rem;
+  }
+
+  .footer__brand,
+  .footer__col--wide {
+    grid-column: auto;
+  }
+
+  .footer__logo img {
+    height: 3rem;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Action bar: blended state over the static footer
+   The bar is an overlay on light page content for most of the scroll. Once
+   the dark footer arrives it becomes the footer's bottom edge, so it takes
+   those colours instead of sitting on top as a pale slab.
+
+   Gated on html:not(.nav-open) — nav.js sets .nav-open on <html> while the
+   burger sheet is out. The sheet covers the footer, so the bar is no longer
+   the footer's edge; it is the sheet's. Left dark it turned into a navy slab
+   under a white panel, which is exactly the mismatch the blend exists to
+   avoid, and it only appeared when the reader happened to open the menu at
+   the bottom of the page.
+   ----------------------------------------------------------------------- */
+
+.actionbar {
+  transition: gap 0.25s ease, padding 0.25s ease,
+    background-color 0.35s ease, border-color 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+/* Same reasoning as the header dropping its shadow: with the sheet out the
+   bar is that panel's bottom edge, not an overlay above page content. Both
+   the shadow and the hairline drew a line across what should read as one
+   continuous white surface. The border keeps its width so nothing shifts. */
+html.nav-open .actionbar {
+  box-shadow: none;
+  border-top-color: transparent;
+}
+
+html:not(.nav-open) .actionbar.is-on-footer {
+  /* Fully opaque: translucency plus the backdrop's saturate() lifted the bar
+     a shade above the footer, so the two never quite matched once the footer
+     filled the screen behind it.
+
+     The blur deliberately stays declared. It used to be switched off here as
+     well, which was redundant — nothing behind an opaque background is
+     visible — but not free: backdrop-filter cannot interpolate to `none`, so
+     it snapped off on frame one while the background took 350ms to cross
+     from white to navy. For that third of a second the bar was a
+     half-transparent grey pane with sharp footer text showing through it.
+     That is the choppiness; leaving the blur alone removes it. */
+  background-color: var(--color-4);
+  border-top-color: rgb(255 255 255 / 0.12);
+  box-shadow: none;
+}
+
+/* Scrolled to the end, the footer has nowhere left to travel and the bar is
+   simply where the page stops. The hairline that marks the bar's top edge
+   while footer content is still sliding under it becomes a thin light line
+   between two identical navy blocks — read as a rendering seam, not a
+   border. It goes; the border keeps its width so nothing shifts. */
+html:not(.nav-open) .actionbar.is-on-footer.is-at-bottom {
+  border-top-color: transparent;
+}
+
+html:not(.nav-open) .actionbar.is-on-footer::before {
+  /* The one place the scrim is wrong: over the flat navy footer it has
+     nothing to fade and only lays a pale stripe across it. Everywhere else,
+     including the blue sections, the eased ramp carries it. */
+  opacity: 0;
+}
+
+/* This list replaces .button's wholesale, so anything .button animates has to
+   be repeated here or it snaps. box-shadow was the omission: the Directions
+   button dropped its shadow instantly while its colours faded. transform
+   keeps the button's own short duration — a press is a response to a finger,
+   not a state change, and 0.35s on it feels broken. */
+.actionbar__hours,
+.actionbar__address,
+.actionbar__go,
+.actionbar__call {
+  transition: color 0.35s ease, background-color 0.35s ease,
+    border-color 0.35s ease, box-shadow 0.35s ease,
+    transform var(--transition);
+}
+
+html:not(.nav-open) .actionbar.is-on-footer .actionbar__hours {
+  color: #fff;
+}
+
+html:not(.nav-open) .actionbar.is-on-footer .actionbar__address {
+  color: rgb(255 255 255 / 0.7);
+}
+
+html:not(.nav-open) .actionbar.is-on-footer .actionbar__go {
+  background-color: transparent;
+  border-color: rgb(255 255 255 / 0.35);
+  color: #fff;
+  /* A shadow cast by a transparent button onto navy is only grime. */
+  box-shadow: none;
+}
+
+html:not(.nav-open) .actionbar.is-on-footer .actionbar__go:hover,
+html:not(.nav-open) .actionbar.is-on-footer .actionbar__go:focus-visible {
+  background-color: rgb(255 255 255 / 0.08);
+  border-color: rgb(255 255 255 / 0.6);
+  color: #fff;
+}
+
+/* The solid button keeps its colour — lightening it to separate from the navy
+   would cost label contrast. A hairline defines its edge instead. */
+html:not(.nav-open) .actionbar.is-on-footer .actionbar__call {
+  border-color: rgb(255 255 255 / 0.25);
+  /* A navy-tinted shadow is invisible on navy. This one is near-black, so
+     the button still separates from the footer it is sitting on. */
+  box-shadow: 0 1px 2px rgb(0 0 0 / 0.3), 0 10px 24px -14px rgb(0 0 0 / 0.9);
+}
+
+.actionbar::before {
+  transition: opacity 0.35s ease;
+}
+
+/* --------------------------------------------------------------------------
+   "Open now" dot
+   Shown only while the clinic is actually open in Eastern Time — see
+   actionbar.js. Hidden entirely otherwise, so its presence always means
+   something.
+   ----------------------------------------------------------------------- */
+
+.status-dot[hidden] {
+  display: none;
+}
+
+.status-dot {
+  /* Changes colour with the bar, so it has to travel with it. */
+  transition: background-color 0.35s ease;
+  position: relative;
+  display: inline-block;
+  width: 0.5rem;
+  height: 0.5rem;
+  margin-right: 0.45rem;
+  border-radius: 50%;
+  /* Readable on the light bar (3.30:1); becomes the brand mint on the dark
+     footer, where a deep green would disappear. */
+  background-color: #16a34a;
+  vertical-align: baseline;
+}
+
+.status-dot::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background-color: inherit;
+  animation: status-pulse 2s ease-out infinite;
+}
+
+html:not(.nav-open) .actionbar.is-on-footer .status-dot {
+  background-color: var(--accent-mint);
+}
+
+@keyframes status-pulse {
+  0% { transform: scale(1); opacity: 0.7; }
+  70% { transform: scale(2.6); opacity: 0; }
+  100% { transform: scale(2.6); opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .status-dot::after {
+    animation: none;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Perk chips — the practical answers to "should I call," as labels
+   ----------------------------------------------------------------------- */
+
+.perks {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  list-style: none;
+}
+
+.perk {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  /* Pill radius rather than --radius-panel: these are labels, not cards, and
+     40px on a 40px-tall box would render as a lozenge either way. Naming it
+     keeps them tracking the pill token if it moves. */
+  padding: 0.5rem 1.0625rem;
+  border: 2px solid var(--border);
+  border-radius: var(--radius-pill);
+  background-color: var(--surface-tint);
+  font-size: 0.9375rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--color-4);
+}
+
+.perk__check {
+  flex-shrink: 0;
+  color: var(--primary);
+}
+
+@media only screen and (max-width: 43.0625em) {
+  /* Chips wrap to three or four rows on a phone. Tightening the row gap keeps
+     the strip reading as one block instead of a stack of loose pills. */
+  .perks {
+    gap: 8px;
+  }
+
+  .perk {
+    padding: 0.4375rem 0.875rem;
+    font-size: 0.875rem;
+  }
+}

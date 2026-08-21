@@ -1,0 +1,211 @@
+/* ==========================================================================
+   Inner page composition — About, Treatments, Contact, Blog
+   Shared blocks live in components.css; this file only arranges them.
+   ========================================================================== */
+
+/* Small uppercase label that sits above a section heading. */
+.section-topper {
+  display: block;
+  margin-bottom: 8px;
+  font-size: var(--topper-font-size, 0.875rem);
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--primary);
+}
+
+/* --------------------------------------------------------------------------
+   Treatments — opening hours
+   ----------------------------------------------------------------------- */
+
+.hours-list {
+  list-style: none;
+  display: grid;
+  gap: 0;
+  margin-bottom: 1.5rem;
+}
+
+.hours-list li {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.hours-list li:first-child {
+  border-top: 1px solid var(--border);
+}
+
+.hours-list__day {
+  font-weight: 700;
+  color: var(--color-4);
+}
+
+.hours-note {
+  font-size: 0.9375rem;
+  font-style: italic;
+}
+
+/* --------------------------------------------------------------------------
+   Contact — form beside the details panel
+   ----------------------------------------------------------------------- */
+
+/* One blended panel. Two rounded boxes side by side read as two components
+   that happen to be adjacent; the photograph instead dissolves into the
+   panel's own surface colour, so the whole thing is a single object. */
+.contact-panel {
+  position: relative;
+  display: grid;
+  overflow: hidden;
+  border-radius: var(--radius-panel);
+  background-color: var(--surface-tint);
+}
+
+/* ---------------------------------------------------------------------------
+   The blend.
+
+   A mask rather than a gradient laid over the top: an overlay has to be told
+   the panel's colour and drifts the moment that token moves, while a mask
+   fades the image itself out and lets --surface-tint show through, so the two
+   can never disagree. It also cannot accidentally cover the subject.
+
+   The stops approximate smoothstep (3t² − 2t³) rather than ramping linearly.
+   CSS cannot ease interpolation between gradient stops, and a linear alpha
+   ramp reads as a hard shoulder where the fade begins and a mushy tail where
+   it ends — the eye tracks the rate of change, not the value. Nine stops is
+   enough to put the curve under banding threshold at these sizes.
+
+   Keep the two ramps mirror images if either is retuned: same curve, one
+   vertical and one horizontal.
+   ------------------------------------------------------------------------ */
+:root {
+  --contact-fade-v: linear-gradient(
+    to bottom,
+    #000 0,
+    #000 22%,
+    rgba(0, 0, 0, 0.957) 31.75%,
+    rgba(0, 0, 0, 0.844) 41.5%,
+    rgba(0, 0, 0, 0.684) 51.25%,
+    rgba(0, 0, 0, 0.5) 61%,
+    rgba(0, 0, 0, 0.316) 70.75%,
+    rgba(0, 0, 0, 0.156) 80.5%,
+    rgba(0, 0, 0, 0.043) 90.25%,
+    transparent 100%
+  );
+  --contact-fade-h: linear-gradient(
+    to right,
+    transparent 0,
+    rgba(0, 0, 0, 0.043) 7.75%,
+    rgba(0, 0, 0, 0.156) 15.5%,
+    rgba(0, 0, 0, 0.316) 23.25%,
+    rgba(0, 0, 0, 0.5) 31%,
+    rgba(0, 0, 0, 0.684) 38.75%,
+    rgba(0, 0, 0, 0.844) 46.5%,
+    rgba(0, 0, 0, 0.957) 54.25%,
+    #000 62%
+  );
+}
+
+.contact-panel__media {
+  display: block;
+  /* Wider than the image's own 1.7:1, which is what makes the crop vertical.
+     In a box narrower than that, `cover` fills by height and trims the sides
+     instead — the whole sky stays in frame and object-position has nothing to
+     move. This is the only way to take anything off the top. */
+  aspect-ratio: 2 / 1;
+  -webkit-mask-image: var(--contact-fade-v);
+  mask-image: var(--contact-fade-v);
+}
+
+.contact-panel__media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  /* Past centre, so the trim comes off the sky rather than off the asphalt.
+     The building keeps its full band. */
+  object-position: center 72%;
+}
+
+.contact-panel__body {
+  position: relative;
+  z-index: 1;
+  padding: 0 25px 30px;
+  /* Lifts the heading onto the faded foot of the photograph, where the mask
+     has all but resolved to the panel surface — so the title keeps the same
+     contrast it would have on the panel proper. */
+  margin-top: -3.5rem;
+}
+
+.contact-panel__title {
+  margin-bottom: 1.5rem;
+}
+
+@media only screen and (min-width: 62.5em) {
+  /* Copy sized by its content — five short rows — with the photograph taking
+     whatever is left, rather than the reverse. */
+  .contact-panel {
+    grid-template-columns: minmax(0, 25rem) minmax(0, 1fr);
+    align-items: stretch;
+  }
+
+  .contact-panel__media {
+    grid-column: 2;
+    grid-row: 1;
+    aspect-ratio: auto;
+    height: 100%;
+    /* Back to centre: the desktop column is tall enough that nothing needs
+       shifting, and off-centre here would tilt the building in frame. */
+    /* The fade turns horizontal, dissolving the photograph's leading edge
+       into the column the copy occupies. It starts on the column boundary,
+       so there is no seam to see. */
+    -webkit-mask-image: var(--contact-fade-h);
+    mask-image: var(--contact-fade-h);
+  }
+
+  .contact-panel__media img {
+    object-position: center;
+  }
+
+  .contact-panel__body {
+    grid-column: 1;
+    grid-row: 1;
+    align-self: center;
+    margin-top: 0;
+    padding: 40px 30px;
+  }
+}
+
+.contact-panel .info-list__value {
+  font-style: normal;
+  line-height: 1.5;
+}
+
+a.info-list__value:hover {
+  color: var(--color-1);
+  text-decoration: underline;
+}
+
+/* --------------------------------------------------------------------------
+   Blog post
+   ----------------------------------------------------------------------- */
+
+.post-header {
+  margin-bottom: 1.5rem;
+}
+
+.post-header__title {
+  font-size: var(--h2);
+  color: var(--color-4);
+  margin-bottom: 12px;
+}
+
+.post-hero {
+  width: 100%;
+  aspect-ratio: 2 / 1;
+  object-fit: cover;
+  border-radius: var(--radius-panel);
+  margin-bottom: 2.5rem;
+}

@@ -1,0 +1,157 @@
+/**
+ * Sticky action bar behaviour.
+ *
+ * 1. Publishes the bar's real height as `--actionbar-h` so the page can
+ *    reserve exactly the right amount of space. Measuring rather than
+ *    hard-coding is what keeps this correct when the user has bumped their
+ *    font size, when the address wraps to another line, or when the bar
+ *    collapses.
+ * 2. Collapses the bar to just its buttons while the reader is scrolling
+ *    down, and restores it when they scroll back up, reach the top, or reach
+ *    the bottom. The phone and directions buttons never go away.
+ */
+(function () {
+  var bar = document.getElementById('actionbar');
+  if (!bar) return;
+
+  var root = document.documentElement;
+
+  function publishHeight() {
+    // getBoundingClientRect, not offsetHeight: offsetHeight rounds to a whole
+    // pixel, and the bar's height is fractional and animated. Rounding up by
+    // half a pixel leaves the reserved strip taller than the bar itself.
+    root.style.setProperty(
+      '--actionbar-h',
+      bar.getBoundingClientRect().height + 'px'
+    );
+  }
+
+  if ('ResizeObserver' in window) {
+    new ResizeObserver(publishHeight).observe(bar);
+  } else {
+    window.addEventListener('resize', publishHeight);
+  }
+  publishHeight();
+
+  // Only collapse where the bar actually shows.
+  var mq = window.matchMedia('(max-width: 62.4375em)');
+
+  var lastY = window.scrollY;
+  var ticking = false;
+  // Enough travel to be a deliberate scroll, not a thumb wobble.
+  var THRESHOLD = 8;
+  var ENGAGE_AFTER = 140;
+
+  function update() {
+    ticking = false;
+    if (!mq.matches) {
+      bar.classList.remove('is-compact');
+      return;
+    }
+
+    var y = window.scrollY;
+    var atTop = y < ENGAGE_AFTER;
+    var atBottom =
+      window.innerHeight + y >= document.documentElement.scrollHeight - 4;
+    var delta = y - lastY;
+
+    // At the very bottom the bar stops being an overlay and becomes the
+    // page's own bottom edge, so its hairline reads as a seam between two
+    // navy blocks rather than as the footer's edge. See components.css.
+    bar.classList.toggle('is-at-bottom', atBottom);
+
+    if (atTop || atBottom) {
+      bar.classList.remove('is-compact');
+    } else if (delta > THRESHOLD) {
+      bar.classList.add('is-compact');
+    } else if (delta < -THRESHOLD) {
+      bar.classList.remove('is-compact');
+    }
+
+    if (Math.abs(delta) > THRESHOLD) lastY = y;
+  }
+
+  window.addEventListener(
+    'scroll',
+    function () {
+      if (!ticking) {
+        ticking = true;
+        window.requestAnimationFrame(update);
+      }
+    },
+    { passive: true }
+  );
+
+  mq.addEventListener
+    ? mq.addEventListener('change', update)
+    : mq.addListener(update);
+
+  /* ---------------------------------------------------------------------
+     Blend into the static footer
+     When the dark footer scrolls into view the bar stops being an overlay on
+     light page content, so it takes the footer's colours and reads as part of
+     it rather than a slab sitting on top.
+     ------------------------------------------------------------------- */
+  var siteFooter = document.getElementById('footer');
+  if (siteFooter && 'IntersectionObserver' in window) {
+    new IntersectionObserver(
+      function (entries) {
+        entries.forEach(function (e) {
+          bar.classList.toggle('is-on-footer', e.isIntersecting);
+        });
+      },
+      // Fire as the footer reaches the bar, not the bottom of the viewport.
+      { rootMargin: '0px 0px -' + Math.round(bar.offsetHeight) + 'px 0px' }
+    ).observe(siteFooter);
+  }
+
+  /* ---------------------------------------------------------------------
+     "Open now" indicator
+     Opening hours are Eastern Time, but the visitor's clock may be anywhere.
+     Intl with an explicit timeZone reads the current wall-clock time in New
+     York regardless of where the device is, and handles DST on its own — so
+     this needs no server.
+     ------------------------------------------------------------------- */
+  var dot = bar.querySelector('[data-open-dot]');
+
+  var OPEN_DAYS = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri'];
+  var OPEN_FROM = 9 * 60;          // 09:00
+  var OPEN_UNTIL = 17 * 60 + 30;   // 17:30
+
+  function isOpenInNewYork() {
+    var parts;
+    try {
+      parts = new Intl.DateTimeFormat('en-US', {
+        timeZone: 'America/New_York',
+        weekday: 'short',
+        hour: '2-digit',
+        minute: '2-digit',
+        hourCycle: 'h23'
+      }).formatToParts(new Date());
+    } catch (err) {
+      // No Intl time zone support: say nothing rather than guess wrong.
+      return null;
+    }
+    var find = function (type) {
+      for (var i = 0; i < parts.length; i++) {
+        if (parts[i].type === type) return parts[i].value;
+      }
+      return null;
+    };
+    var day = find('weekday');
+    var minutes = parseInt(find('hour'), 10) * 60 + parseInt(find('minute'), 10);
+    if (OPEN_DAYS.indexOf(day) === -1) return false;
+    return minutes >= OPEN_FROM && minutes < OPEN_UNTIL;
+  }
+
+  function refreshOpenState() {
+    if (!dot) return;
+    var open = isOpenInNewYork();
+    // null means we could not determine it — leave the dot hidden.
+    dot.hidden = open !== true;
+  }
+
+  refreshOpenState();
+  // Catch the transition across an opening or closing time on a page left open.
+  setInterval(refreshOpenState, 60000);
+})();
