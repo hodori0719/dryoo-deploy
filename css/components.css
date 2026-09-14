@@ -335,6 +335,18 @@
   margin-inline: auto;
 }
 
+/* A footnote marker on a section heading, in the caveat colour, pointing at
+   the note under that section's list. Amber rather than the heading's own
+   colour because the thing it points at is amber — the pill on the row that
+   links here wears it too, so all three read as one statement about money.
+
+   Hidden from screen readers at the markup, so this is decoration in the
+   strict sense: the note it refers to is a sentence in the page either way. */
+.section-heading__mark {
+  color: var(--accent-warm);
+  margin-inline-start: 0.1em;
+}
+
 /* --------------------------------------------------------------------------
    Service card — the whole card is the link, so it carries no button.
    Horizontal on small screens (icon beside the title) to save vertical
@@ -3321,11 +3333,19 @@ main [id] {
   white-space: nowrap;
 }
 
-/* Green, for a row the practice is making a claim FOR rather than a caveat
-   about — the therapy delivered by the clinics inside this building. Same
-   --accent-mint-deep as .callout--partner directly under the list, so the
-   pill and the callout read as one statement instead of two. */
-.treatment__tag--partner {
+/* Green, for a row carrying good news rather than a caveat — the therapy
+   delivered by the clinics inside this building, or the insurance that pays
+   for a visit. Same --accent-mint-deep as .callout--partner directly under
+   the therapy list, so that pill and that callout read as one statement
+   instead of two.
+
+   Two names for one rule, and both are load-bearing: `--partner` says which
+   clinic, `--positive` says only that the news is good. Before the second
+   name existed the accident row wore the amber pill, which meant the page
+   was using one colour to say "this costs you money" on one row and "this
+   one is paid for" on another. */
+.treatment__tag--partner,
+.treatment__tag--positive {
   border-color: var(--accent-mint-deep);
   color: var(--accent-mint-deep);
 }

@@ -61,6 +61,39 @@
   margin-bottom: 24px;
 }
 
+/* The other side of the same band. The banner used to carry --join-next,
+   which gives up its bottom margin entirely so that two full-bleed blocks
+   meet on a phone — it was written when the PRP panel sat directly below.
+   The panel has since moved down to the injections list it belongs to, and
+   what follows the banner now is a section heading: on a phone that heading
+   ended up touching the banner, and on a desktop it sat a full gap away as
+   if the band above it were a section of its own.
+
+   One value for both, a little tighter than the page's rhythm, because the
+   band is still orientation rather than content. Written as a negative so it
+   resolves against the next section's own --section-gap rather than losing
+   to it — a plain 32px here would simply collapse under the 60px below. */
+.section--to-content {
+  margin-bottom: calc(32px - var(--section-gap));
+}
+
+/* --------------------------------------------------------------------------
+   A panel that belongs to the list above it
+
+   The PRP and IV panels are arguments about the category they sit under, not
+   sections in their own right — so they close up against it rather than
+   floating between two lists at full --section-gap, which read as the page
+   having changed subject twice.
+
+   Adjacent margins collapse to the largest positive plus the smallest
+   negative, so both values resolve against the neighbouring section's own
+   --section-gap: about 24px above and 40px below, at every width.
+   ----------------------------------------------------------------------- */
+.section--panel {
+  margin-top: calc(24px - var(--section-gap));
+  margin-bottom: calc(40px - var(--section-gap));
+}
+
 /* --------------------------------------------------------------------------
    Detail pages — the way back to the index
 
