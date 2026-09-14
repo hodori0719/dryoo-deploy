@@ -757,12 +757,11 @@
 }
 
 /* --------------------------------------------------------------------------
-   CTA panel — dark rounded band with copy and an illustration
+   CTA panel — dark rounded band with the closing copy and the phone button
    ----------------------------------------------------------------------- */
 
 .cta {
   display: grid;
-  gap: 2rem;
   align-items: center;
   grid-template-columns: 1fr;
   padding: 40px 25px;
@@ -781,10 +780,11 @@
   margin-bottom: 0.75rem;
 }
 
+/* The panel is the full width of the page here, and a line of text that wide
+   is unreadable. This holds it to a comfortable measure under the heading
+   rather than letting it run the whole panel. Widened on desktop only — see
+   the media query below. */
 .cta__text {
-  /* The panel is the full width of the page here, and a line of text that
-     wide is unreadable. This holds it to a comfortable measure under the
-     heading rather than letting it run the whole panel. */
   max-width: 34ch;
   margin-inline: auto;
 }
@@ -798,29 +798,31 @@
   margin-top: 1.75rem;
 }
 
-.cta__media img {
-  width: 100%;
-  max-width: 420px;
-  margin-inline: auto;
-}
+/* Desktop only, and deliberately so: the phone layout is untouched.
 
+   One centred column. The panel used to be two — copy on the left, an
+   illustration on the right — and the illustration has been removed; a
+   half-empty grid is what the two-column rule would leave behind.
+
+   The rest of this block is the flattening that removal called for. Alone and
+   centred at 34ch the copy stacked five lines deep and left the band taller
+   than anything above it, so the measure widens, the padding comes in and the
+   two internal gaps tighten. All four values are the desktop ones only. */
 @media only screen and (min-width: 62.5em) {
   .cta {
-    grid-template-columns: 1fr 1fr;
-    padding: 60px 70px;
-    text-align: left;
+    padding: 40px 70px 44px;
+  }
+
+  .cta__title {
+    margin-bottom: 0.5rem;
   }
 
   .cta__text {
-    margin-inline: 0;
+    max-width: 56ch;
   }
 
   .cta__actions {
-    justify-content: flex-start;
-  }
-
-  .cta__media img {
-    margin-inline: 0 auto;
+    margin-top: 1.25rem;
   }
 }
 
@@ -3755,6 +3757,16 @@ main [id] {
   object-fit: cover;
 }
 
+/* `fit: 'full'` on the block — an infographic rather than a photograph. The
+   crop above is a photograph's crop: it holds a wide shot to a band and lets
+   the subject sit in the middle of it, which costs a photograph nothing and
+   costs a diagram the bottom third of what it says. These keep their own
+   proportions at every width. See lib/photos.js. */
+.figure-block--full img {
+  max-height: none;
+  object-fit: fill;
+}
+
 /* Caption, not body copy: a step down in size and colour, and held to a
    readable measure rather than running the full width of the photograph
    above it. */
@@ -3767,6 +3779,15 @@ main [id] {
 }
 
 @media only screen and (max-width: 43.0625em) {
+  /* The rounding comes off with the inset. `.bleed-mobile` zeroes the radius
+     on the <figure>, but what is actually rounded is the image inside it, so
+     the corners survived the break-out and curved away from the edge of the
+     screen they were now touching. */
+  .figure-block.bleed-mobile picture,
+  .figure-block.bleed-mobile img {
+    border-radius: 0;
+  }
+
   /* Full-bleed on a phone, so the caption needs the container's inset back or
      it sits against the edge of the screen. */
   .figure-block__caption {
