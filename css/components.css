@@ -3300,6 +3300,23 @@ main [id] {
   color: var(--color-4);
   margin-bottom: 0.25rem;
   transition: color var(--transition);
+  /* Not balanced, and this one is worth the paragraph.
+
+     base.css balances every heading, which is right for a headline that runs
+     to two or three lines: the browser evens the lines out instead of leaving
+     one word stranded. This heading is a row label with a pill after it, and
+     the balancer reads that pill as the second half of a two-part line — so
+     it "evens them out" by putting the label on one line and the pill on the
+     next, with three hundred pixels of empty space to the right of both.
+
+     It does not do that everywhere, which is what made it so hard to find.
+     Line balancing is measured at layout time, so the answer depends on which
+     font was loaded when the measurement happened — Pretendard on a warm cache
+     or the fallback on a cold one — and on the browser's own balancer, which
+     is recent and still changing between versions. The result was a bug that
+     appeared on the author's machine, came back every second refresh, and
+     could not be reproduced on any other. */
+  text-wrap: wrap;
 }
 
 /* Marks a row that is unlike its neighbours. Amber rather than the site blue,
