@@ -9,10 +9,18 @@ logo_url: https://d33wubrfki0l68.cloudfront.net/c89899bad974606ce0e0f5d5a95842dc
 media_folder: 'public/images/blog'
 public_folder: '/images/blog'
 
+# Two collections, one per language, because a post lives in the folder that
+# gives it its language: src/blog/en builds /blog/<slug>/ and src/blog/kr
+# builds /kr/blog/<slug>/. See src/_layouts/blog-post.html.
+#
+# To publish a post in both languages, write it in both collections with the
+# SAME Page-Name — that is what pairs them for the language switcher. A post
+# written in only one language is fine and is not an error; readers of the
+# other language simply do not see it.
 collections:
   - name: 'blog'
-    label: 'Blog'
-    folder: 'src/blog'
+    label: 'Blog (English)'
+    folder: 'src/blog/en'
     create: true
     slug: '{{pageName}}'
     fields:
@@ -21,6 +29,29 @@ collections:
       - { label: 'Title Tag', name: 'titleTag', widget: 'string' }
       - { label: 'Description', name: 'blogDescription', widget: 'string' }
       - { label: 'Author', name: 'author', widget: 'string' }
+      # Leave empty unless the post is by somebody other than Dr. Yoo — the
+      # default is set for every post in src/blog/blog.11tydata.js.
+      - { label: 'Author Photo', name: 'authorImage', widget: 'image', required: false }
+      - { label: 'Date', name: 'date', widget: 'datetime' }
+      - { label: 'Tags', name: 'tags', widget: 'list', default: ['post'] }
+      - { label: 'Featured Image', name: 'image', widget: 'image' }
+      - { label: 'Image Caption', name: 'imageAlt', widget: 'string' }
+      - { label: 'Body', name: 'body', widget: 'markdown' }
+
+  - name: 'blog-kr'
+    label: '블로그 (한국어)'
+    folder: 'src/blog/kr'
+    create: true
+    slug: '{{pageName}}'
+    fields:
+      - { label: 'Page-Name-with-dashes-only', name: 'pageName', widget: 'string' }
+      - { label: 'Blog Title', name: 'blogTitle', widget: 'string' }
+      - { label: 'Title Tag', name: 'titleTag', widget: 'string' }
+      - { label: 'Description', name: 'blogDescription', widget: 'string' }
+      - { label: 'Author', name: 'author', widget: 'string' }
+      # Leave empty unless the post is by somebody other than Dr. Yoo — the
+      # default is set for every post in src/blog/blog.11tydata.js.
+      - { label: 'Author Photo', name: 'authorImage', widget: 'image', required: false }
       - { label: 'Date', name: 'date', widget: 'datetime' }
       - { label: 'Tags', name: 'tags', widget: 'list', default: ['post'] }
       - { label: 'Featured Image', name: 'image', widget: 'image' }

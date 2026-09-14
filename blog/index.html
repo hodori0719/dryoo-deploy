@@ -7,17 +7,27 @@
 
         <!--Swap our for actual link-->
         <link rel="canonical" href="https://www.dryoopain.com/blog/">
+        <link rel="alternate" hreflang="en" href="https://www.dryoopain.com/blog/">
+        <link rel="alternate" hreflang="ko" href="https://www.dryoopain.com/kr/blog/">
 
-        <meta name="description" content="Blog">
+        <meta name="description" content="News and guidance from Dr. Yoo Rehab Clinic in Englewood, New Jersey.">
         <meta name="keywords" content="">
-
         <!--Social Media Display-->
+        <meta property="og:site_name" content="Dr. Yoo Rehab Clinic"/>
+        <meta property="og:locale" content="en_US"/>
         <meta property="og:title" content="Blog"/>
-        <meta property="og:description" content="Blog"/>
+        <meta property="og:description" content="News and guidance from Dr. Yoo Rehab Clinic in Englewood, New Jersey."/>
         <meta property="og:type" content="website"/>
         <meta property="og:url" content="https://www.dryoopain.com/blog/"/>
-        <meta property="og:image" content="/images/social.jpg"/>
-        <meta property="og:image:secure_url" content="/images/social.jpg"/>
+        <meta property="og:image" content="https://www.dryoopain.com/images/clinic-interior-1920w.jpeg"/>
+        <meta property="og:image:secure_url" content="https://www.dryoopain.com/images/clinic-interior-1920w.jpeg"/>
+        <meta property="og:image:width" content="1920"/>
+        <meta property="og:image:height" content="1050"/>
+        <meta property="og:image:alt" content="A treatment room at Dr. Yoo Rehab Clinic"/>
+        <meta name="twitter:card" content="summary_large_image"/>
+        <meta name="twitter:title" content="Blog"/>
+        <meta name="twitter:description" content="News and guidance from Dr. Yoo Rehab Clinic in Englewood, New Jersey."/>
+        <meta name="twitter:image" content="https://www.dryoopain.com/images/clinic-interior-1920w.jpeg"/>
 
         <!--Favicons-->
         <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicons/apple-touch-icon.png">
@@ -28,31 +38,34 @@
         <meta name="theme-color" content="#ffffff">
 
         <!-- Preload -->
-        <link rel="preload" as="image" href="/assets/logo-light.png">
-        <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/roboto-v29-latin-regular.woff2" crossorigin>
-        <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/roboto-v29-latin-700.woff2" crossorigin>
+        <link rel="preload" as="image" href="/assets/images/yblue.png">
+        
 
+        <!--
+            Cascade order matters:
+            tokens  -> design variables (shared with the WordPress build)
+            root    -> legacy styles still used by the inner pages
+            base    -> reset + typography, intentionally overrides root
+            components -> reusable UI blocks
+            page    -> per-page composition, via `preloadCSS` front matter
+        -->
+        <link rel="stylesheet" href="/css/tokens.css">
         <link rel="stylesheet" href="/css/root.css">
-        <link rel="stylesheet" href="/css/dark.css">
-
-        <link rel="preload" as="image" href="/images/cabinets2-1920w.webp"/>
-
-        <!-- Loading in page specific CSS sheets from css block -->
-        <link rel="stylesheet" href="/css/critical.css"/>
-        <link rel="stylesheet" href="/css/blog.css">
+        <link rel="stylesheet" href="/css/base.css">
+        <link rel="stylesheet" href="/css/components.css">
+        <link rel="stylesheet" href="/css/pages.css">
 
         <!--Put analytics tag here at the bottom to prevent it from render blocking-->
 
         <!-- For home page, use full title, including location for SEO. Other pages should just include the page name -->
         <title>
-            
                 Blog | Dr Yoo Rehab Clinic
             
         </title>
     </head>
     <body>
         <!--Screen reader skip main nav-->
-        <a class="skip" aria-label="skip to main content" href="#main">Click To Skip To Main Content</a>
+        <a class="skip" href="#main">Skip to main content</a>
 
         <!-- ============================================ -->
 <!--                 Navigation                   -->
@@ -60,323 +73,269 @@
 
 
 
-<div id="navigation">
-    <div aria-hidden="true" class="background-color-div">
-        <!--This div is used to overcome a z-index issue where the open
-            #navbar-menu is on top of the #navigation. This bar places itself
-            the #navbar-menu so that menu appears behind the #navigation
-        -->
-    </div>
-    <div class="container">
-        <!--Logo - Get SVGs if you can.  I use fiverr to get png's turned into SVGs. Highly recommend it, worth the $20 - get a light and dark version-->
-        
-        <a class="logo" aria-label="click to go to home page" href="/">
-        
-            <!--Light Colored Logo, remove .dark image tag and the .light class if you don't have a dark and light version -->
-            <img class="light" aria-hidden="true" src="/assets/images/ywhite.png" decoding="async" alt="logo" width="221" height="66">
 
-            <!--Dark Colored Logo-->
-            <img class="dark" aria-hidden="true" src="/assets/images/yblue.png" decoding="async" loading="lazy" alt="logo" width="221" height="66">
+  
+  
+  
+  
+  
+  
+  
+  
+  
+
+<div class="site-header" id="site-header">
+<div id="navigation">
+    <div aria-hidden="true" class="background-color-div"></div>
+    <div class="container">
+        <!--Logo-->
+        
+        <a class="logo" aria-label="Go to the home page" href="/">
+        
+            <img aria-hidden="true" src="/assets/images/yblue.png" decoding="async" alt="Dr. Yoo Rehab Clinic logo" width="221" height="66">
+        </a>
+
+        <!--Language toggle, lifted out of the menu on mobile so switching
+            language is one tap instead of two. Hidden on desktop, where the
+            same link sits in the nav row.-->
+        <a class="lang-toggle" href="/kr/blog/" hreflang="ko">
+            <img aria-hidden="true" src="/assets/svgs/kr.svg" decoding="async" alt="" width="16" height="16">
+            <span>한국어</span>
         </a>
 
         <!--Mobile Nav toggle-->
-        <button class="hamburger-menu" aria-expanded="false" aria-controls="navbar-menu">
-            <span class="visually-hidden"></span>
+        <button class="hamburger-menu" type="button" aria-expanded="false" aria-controls="navbar-menu">
+            <span class="visually-hidden">Menu</span>
             <span aria-hidden="true"></span>
         </button>
 
         <!--Main Nav-->
-        <nav id="navbar-menu" aria-label="main navigation">
+        <nav id="navbar-menu" aria-label="Main navigation">
             <ul>
                     <li>
-                        <a
-                        
-                        href="/"
-                    >
-                            Home
+                        <a class="menu-row"
+                           href="/"
+                           >
+                            <span class="menu-row__label">Home</span>
+                            <span class="chev" aria-hidden="true">&rsaquo;</span>
                         </a>
                     </li>
                     <li>
-                        <a
-                        
-                        href="/about/"
-                    >
-                            About
+                        <a class="menu-row"
+                           href="/about/"
+                           >
+                            <span class="menu-row__label">About</span>
+                            <span class="chev" aria-hidden="true">&rsaquo;</span>
                         </a>
                     </li>
                     <li>
-                        <a
-                        
-                        href="/treatments/"
-                    >
-                            Treatments
+                        <a class="menu-row"
+                           href="/treatments/"
+                           >
+                            <span class="menu-row__label">Treatments</span>
+                            <span class="chev" aria-hidden="true">&rsaquo;</span>
                         </a>
                     </li>
                     <li>
-                        <a
-                         class="active" 
-                        href="/blog/"
-                    >
-                            Blog
+                        <a class="menu-row is-current active"
+                           href="/blog/"
+                           aria-current="page">
+                            <span class="menu-row__label">Blog</span>
+                            <span class="chev" aria-hidden="true">&rsaquo;</span>
                         </a>
                     </li>
                     <li>
-                        <a
-                        
-                        href="/contact/"
-                    >
-                            Contact
+                        <a class="menu-row"
+                           href="/contact/"
+                           >
+                            <span class="menu-row__label">Contact</span>
+                            <span class="chev" aria-hidden="true">&rsaquo;</span>
                         </a>
                     </li>
+                <!-- Language toggle as nav item (desktop; on mobile the
+                     header carries it instead, so this is hidden there) -->
+                <li class="cs-lang-item">
+                    <a href="/kr/blog/" hreflang="ko">
+                        <img aria-hidden="true" src="/assets/svgs/kr.svg" decoding="async" alt="" width="16" height="16">
+                        한국어
+                    </a>
+                </li>
             </ul>
         </nav>
 
-        <!--Dark Mode toggle-->
-        <button id="dark-mode-toggle">
-            <!--Moon is an inline SVG so you can edit the color if needed-->
-            
-            <span class="langbutton">
-                <a
-                href="/kr/blog/">
-                    <img class="moon" aria-hidden="true" src="/assets/svgs/kr.svg" decoding="async" alt="moon" width="15" height="15">
-                    한국어
-                </a>
-            </span>
-            <!-- 
-            <span class="langbutton">
-                <a
-                href="/es/blog/">
-                    <img class="spain" aria-hidden="true" src="/assets/svgs/es.svg" decoding="async" alt="sun" width="15" height="15">
-                    Español
-                </a>
-            </span>-->
-            
-        </button>
+        <!--Phone CTA-->
+        <a class="cs-phone-cta" href="tel:2014085151" aria-label="Call us at (201) 408-5151">
+            <span class="cs-phone-number">+1 (201) 408-5151</span>
+            <span class="cs-phone-hours">M-F: 9AM-5:30PM</span>
+        </a>
     </div>
 </div>
-        <main id="main">
-<!-- Enter html code below -->
-<!-- ============================================ -->
-<!--                    LANDING                   -->
-<!-- ============================================ -->
-
-<section id="int-hero">
-    <h1 id="home-h">News & Blog</h1>
-    <picture class="">
-      <source type="image/webp" srcset="/images/landing3-200w.webp 200w, /images/landing3-400w.webp 400w, /images/landing3-850w.webp 850w, /images/landing3-1920w.webp 1920w, /images/landing3-2500w.webp 2500w" sizes="(max-width: 850px) 850px, 1920px">
-  <source type="image/jpeg" srcset="/images/landing3-200w.jpeg 200w, /images/landing3-400w.jpeg 400w, /images/landing3-850w.jpeg 850w, /images/landing3-1920w.jpeg 1920w, /images/landing3-2500w.jpeg 2500w" sizes="(max-width: 850px) 850px, 1920px">
-      <img
-        src="/images/landing3-200w.jpeg"
-        width="2500"
-        height="1534"
-        alt="cabinets"
-        loading="lazy"
-        decoding="async">
-    </picture>
-</section>
-
-<!-- ============================================ -->
-<!--              Main Blog Content               -->
-<!-- ============================================ -->
-
-<div class="blog-container main-content-wrapper">
-    <!--Main content -->
-    <div class="main-content">
-        <!-- ============================================ -->
-        <!--                 Blog Articles                -->
-        <!-- ============================================ -->
-
-        <article class="recent-articles">
-                <!--Main Article Image-->
-                <picture class="blog-mainImage">
-                    <img
-                        src="/assets/images/blog/englewood.jpg"
-                        alt="Mountains"
-                        width="795"
-                        height="400"
-                        decoding="async"
-/>
-                </picture>
-                <!--Article Info-->
-                <div class="article-group">
-                    <div class="blog-authorGroup">
-                        <!--Author Image-->
-                        <picture class="blog-author-img">
-                            <img
-              src="/assets/images/DrYoo_PFP.png"
-              alt="house"
-              width="32"
-              height="32"
-              decoding="async"
-/>
-                        </picture>
-                        <span class="blog-author">Dr. Jason Yoo</span>
-                        <span aria-hidden="true" class="blog-dot"></span>
-                        <!--Blog Date-->
-                        <span class="blog-date">Jun 3, 2024</span>
-                    </div>
-                    <h2 class="blog-h1">
-                        Dr. Yoo Rehab Clinic is Moving to Englewood Campus
-                    </h2>
-                    <p class="blog-desc">
-                        Learn more about our brand-new facility in Englewood equipped with state-of-the-art medical gear.
-                    </p>
-                    <a href="/blog/englewood-grand-opening/" class="blog-link">Continue Reading</a>
-                </div>
-            </article><article class="recent-articles">
-                <!--Main Article Image-->
-                <picture class="blog-mainImage">
-                    <img
-                        src="/assets/images/blog/car.jpeg"
-                        alt="Car Crash"
-                        width="795"
-                        height="400"
-                        decoding="async"
-/>
-                </picture>
-                <!--Article Info-->
-                <div class="article-group">
-                    <div class="blog-authorGroup">
-                        <!--Author Image-->
-                        <picture class="blog-author-img">
-                            <img
-              src="/assets/images/DrYoo_PFP.png"
-              alt="house"
-              width="32"
-              height="32"
-              decoding="async"
-/>
-                        </picture>
-                        <span class="blog-author">Dr. Jason Yoo</span>
-                        <span aria-hidden="true" class="blog-dot"></span>
-                        <!--Blog Date-->
-                        <span class="blog-date">Dec 16, 2023</span>
-                    </div>
-                    <h2 class="blog-h1">
-                        What Treatments Can I Get in New Jersey for Motor Vehicle Accidents?
-                    </h2>
-                    <p class="blog-desc">
-                        If you or a loved one has been involved in a motor vehicle accident in New Jersey, Dr. Yoo Rehab Clinic is here to support you every step of the way on your road to recovery.
-                    </p>
-                    <a href="/blog/motor-vehicle-accident-treatments/" class="blog-link">Continue Reading</a>
-                </div>
-            </article></div>
-
-    <!-- ============================================ -->
-    <!--                Featured Posts                -->
-    <!-- ============================================ -->
-
-    <div class="blog-sidebar">
-  <!--Featured-->
-  <div class="blog-featured-group">
-    <span class="blog-header">Featured Posts</span><a class="blog-feature" href="/blog/englewood-grand-opening/">
-      <picture class="blog-featureImage">
-        <img
-          src="/assets/images/blog/englewood.jpg"
-          alt="Mountains"
-          width="60"
-          height="60"
-          decoding="async"
-        />
-      </picture>
-      <div class="content-group">
-        <h3 class="feature-h3">Dr. Yoo Rehab Clinic is Moving to Englewood Campus</h3>
-        <span class="feature-date">Jun 3, 2024</span>
-      </div>
-    </a><a class="blog-feature" href="/blog/motor-vehicle-accident-treatments/">
-      <picture class="blog-featureImage">
-        <img
-          src="/assets/images/blog/car.jpeg"
-          alt="Car Crash"
-          width="60"
-          height="60"
-          decoding="async"
-        />
-      </picture>
-      <div class="content-group">
-        <h3 class="feature-h3">What Treatments Can I Get in New Jersey for Motor Vehicle Accidents?</h3>
-        <span class="feature-date">Dec 16, 2023</span>
-      </div>
-    </a></div>
-  <!--Add anything else in the sidebar below-->
 </div>
 
-</div></main>
+        <main id="main">
+
+
+
+
+
+<section class="section section--lead container">
+  <h1 class="visually-hidden">Blog</h1>
+
+  <div class="with-sidebar">
+    <div>
+      <ul class="post-grid">
+        <li class="post-card">
+          <div class="post-card__media">
+            <img src="/assets/images/blog-clinic.jpg" alt="The office building at 25 Rockwood Pl, Englewood, New Jersey" width="795" height="400" loading="lazy" decoding="async">
+          </div>
+          <div class="post-card__body">
+            <div class="post-card__meta">
+              <img src="/assets/images/author-dryoo.png" alt="" aria-hidden="true" width="28" height="28">
+              <span>Dr. Jason Yoo</span>
+              <span class="post-card__dot" aria-hidden="true"></span>
+              <time datetime="Mon Jun 03 2024 05:00:00 GMT-0700 (Pacific Daylight Time)">Jun 3, 2024</time>
+            </div>
+            <h2 class="post-card__title">Dr. Yoo Rehab Clinic is Moving to Englewood Campus</h2>
+            <p>Learn more about our brand-new facility in Englewood equipped with state-of-the-art medical gear.</p>
+            <a class="post-card__link" href="/blog/englewood-grand-opening/">Continue reading</a>
+          </div>
+        </li>
+        <li class="post-card">
+          <div class="post-card__media">
+            <img src="/assets/images/blog/car.jpeg" alt="A car parked at the kerb on a wet street" width="795" height="400" loading="lazy" decoding="async">
+          </div>
+          <div class="post-card__body">
+            <div class="post-card__meta">
+              <img src="/assets/images/author-dryoo.png" alt="" aria-hidden="true" width="28" height="28">
+              <span>Dr. Jason Yoo</span>
+              <span class="post-card__dot" aria-hidden="true"></span>
+              <time datetime="Sat Dec 16 2023 04:00:00 GMT-0800 (Pacific Standard Time)">Dec 16, 2023</time>
+            </div>
+            <h2 class="post-card__title">What Do I Do After a Car Accident in New Jersey?</h2>
+            <p>Two clocks start at the moment of impact — one on your recovery and one on your claim. Here is what to do in the first hours, the first days and the first two weeks, and why waiting costs more than it seems.</p>
+            <a class="post-card__link" href="/blog/motor-vehicle-accident-treatments/">Continue reading</a>
+          </div>
+        </li>
+      </ul>
+    </div>
+
+    
+<aside class="sidebar">
+  <h2 class="sidebar__heading">Featured posts</h2>
+  <ul class="sidebar__list">
+    <li>
+      <a class="sidebar__item" href="/blog/englewood-grand-opening/"><img src="/assets/images/blog-clinic.jpg" alt="The office building at 25 Rockwood Pl, Englewood, New Jersey" width="60" height="60" loading="lazy" decoding="async">
+        <span>
+          <span class="sidebar__item-title">Dr. Yoo Rehab Clinic is Moving to Englewood Campus</span>
+          <span class="sidebar__item-date">Jun 3, 2024</span>
+        </span>
+      </a>
+    </li>
+    <li>
+      <a class="sidebar__item" href="/blog/motor-vehicle-accident-treatments/"><img src="/assets/images/blog/car.jpeg" alt="A car parked at the kerb on a wet street" width="60" height="60" loading="lazy" decoding="async">
+        <span>
+          <span class="sidebar__item-title">What Do I Do After a Car Accident in New Jersey?</span>
+          <span class="sidebar__item-date">Dec 16, 2023</span>
+        </span>
+      </a>
+    </li>
+  </ul>
+</aside>
+
+  </div>
+</section>
+
+</main>
         <!-- ============================================ -->
 <!--                   Footer                     -->
 <!-- ============================================ -->
+  
 
 <footer id="footer">
-    <div class="container">
-        <div class="left-section">
-            <a class="logo" href="/"><img loading="lazy" decoding="async" src="/assets/images/ywhite.png" alt="logo" width="264" height="78"></a>
-            <br/>
-            <a class="logo2" href="https://ilovesaa.com"><img loading="lazy" decoding="async" src="/assets/images/SEVWHITE.png" alt="severance alumni" width="264" height="78"></a>
-            <!--<p>
-                A member of Hudson M.D. Group since 2023.
-            </p>-->
-            <br/>
-            <a href="https://g.co/kgs/DWuuExG" style="margin-right: 1rem"><img loading="lazy" decoding="async" src="/assets/images/google.png" alt="google" width="36" height="36"></a>
-            <a href="https://www.facebook.com/people/DrYoo-재활통증병원/61551817419987/" style="margin-right: 1rem"><img loading="lazy" decoding="async" src="/assets/images/facebook.png" alt="facebook" width="36" height="36"></a>
-            <a href="https://www.instagram.com/dryoorehab/"><img loading="lazy" decoding="async" src="/assets/images/instagram.png" alt="instagram" width="36" height="36"></a>
-        </div>
-        <div class="right-section">
-            <div class="lists">
-                
-                
-                <ul>
-                    <li>
-                        <h2>Navigation</h2>
-                    </li>
-                    <li>
-                        <a href="/">Home</a>
-                    </li>
-                    <li>
-                        <a href="/about">About</a>
-                    </li>
-                    <li>
-                        <a href="/treatments">Treatments</a>
-                    </li>
-                    <li>
-                        <a href="/contact">Contact</a>
-                    </li>
-                </ul>
-                <br/>
-                <br/>
-                
-                
-                <ul>
-                    <li>
-                        <h2>Contact</h2>
-                    </li>
-                    <li>
-                        <a href="tel:201-408-5151">Tel: (201) 408-5151</a>
-                    </li>
-                    <li>
-                        <a href="fax:201-408-5353">Fax: (201) 408-5353</a>
-                    </li>
-                    <li>
-                        <a href="mailto:dryoorehab@gmail.com">dryoorehab@gmail.com</a>
-                    </li>
-                    <li>
-                        Mon - Fri: 9 AM - 5 PM
-                    </li>
-                    <li>
-                        <a href="https://maps.app.goo.gl/zTvdfpWDn1qz3JSg6">25 Rockwood Pl Suite 220<br>Englewood, NJ 07631</a>
-                    </li>
-                </ul>
-            </div>
-        </div>
+  <div class="container footer__inner">
+
+    <div class="footer__brand">
+      <a class="footer__logo" href="/">
+        <img loading="lazy" decoding="async" src="/assets/images/ywhite.png"
+             alt="Dr. Yoo Rehab Clinic" width="264" height="78">
+      </a>
+      <a class="footer__affiliation" href="https://ilovesaa.com" target="_blank" rel="noopener">
+        <img loading="lazy" decoding="async" src="/assets/images/SEVWHITE.png"
+             alt="Severance Alumni Association" width="264" height="78">
+      </a>
     </div>
 
-    <div class="credit">
-        <span class="copyright">Copyright ⓒ 2024 Dr. Yoo Pain & Rehab Clinic. All Rights Reserved.</span>
-        <span class="copyright">Websites by <a href="https://juneyoo.dev" target="_blank" rel="noopener">June Yoo</a></span>
+    <nav class="footer__col" aria-label="Navigation">
+      <h2 class="footer__heading">Navigation</h2>
+      <ul class="footer__list">
+        <li><a href="/">Home</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/treatments/">Treatments</a></li>
+        <li><a href="/blog/">Blog</a></li>
+        <li><a href="/contact/">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="footer__col">
+      <h2 class="footer__heading">Contact</h2>
+      <ul class="footer__list">
+        <li><a href="tel:201-408-5151">(201) 408-5151</a></li>
+        <li><a href="mailto:dryoorehab@gmail.com">dryoorehab@gmail.com</a></li>
+        <li><span class="footer__muted">Fax (201) 408-5353</span></li>
+      </ul>
     </div>
+
+    <div class="footer__col footer__col--wide">
+      <h2 class="footer__heading">Visit</h2>
+      <ul class="footer__list">
+        <li>
+          <a href="https://maps.app.goo.gl/wuRER31yewgWgnAy8" target="_blank" rel="noopener">
+            25 Rockwood Pl Suite 220,<br>
+            Englewood, NJ 07631
+          </a>
+        </li>
+        <li><span class="footer__muted">Mon–Fri: 9:00 AM – 5:30 PM</span></li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="footer__credit">
+    <div class="container footer__credit-inner">
+      <span>&copy; 2026 Dr. Yoo Rehab Clinic.</span>
+      <span>Website by <a href="https://juneyoo.dev" target="_blank" rel="noopener">June Yoo</a></span>
+    </div>
+  </div>
 </footer>
 
+
+        <!-- Mobile-only sticky action bar. Actions first, then the hours,
+             then the address — most actionable at the top, where the thumb is.
+             Collapses to just the actions while scrolling down. -->
+        <div class="actionbar" id="actionbar">
+            <div class="actionbar__actions">
+                <a class="button button--ghost button--compact actionbar__go" href="https://maps.app.goo.gl/wuRER31yewgWgnAy8" target="_blank" rel="noopener" aria-label="Get directions in Google Maps">
+                    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2 4.5 20.29l.71.71L12 18l6.79 3 .71-.71z"/></svg>
+                    <span>Directions</span>
+                </a>
+                <a class="button button--compact actionbar__call" href="tel:201-408-5151" aria-label="Call (201) 408-5151">
+                    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56-.35-.12-.74-.03-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z"/></svg>
+                    <span>(201) 408-5151</span>
+                </a>
+            </div>
+            <div class="actionbar__info">
+                <p class="actionbar__hours">
+                    <span class="status-dot" data-open-dot hidden>
+                        <span class="visually-hidden">Open now</span>
+                    </span>Open M–F: 9AM–5:30PM
+                </p>
+                <p class="actionbar__address">25 Rockwood Pl #220, Englewood NJ</p>
+            </div>
+        </div>
+
         <script defer src="/assets/js/nav.js"></script>
-        <script defer src="/assets/js/dark.js"></script>
+        <script defer src="/assets/js/actionbar.js"></script>
+        <script defer src="/assets/js/notice.js"></script>
 
         <!--
         This script adds a class to the body after scrolling 100px
