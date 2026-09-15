@@ -163,7 +163,7 @@
         </nav>
 
         <!--Phone CTA-->
-        <a class="cs-phone-cta" href="tel:2014085151" aria-label="Call us at (201) 408-5151">
+        <a class="cs-phone-cta" href="tel:2014085151" aria-label="Call us at (201) 408-5151" data-pulse="lead.call" data-pulse-place="header">
             <span class="cs-phone-number">+1 (201) 408-5151</span>
             <span class="cs-phone-hours">M-F: 9AM-5:30PM</span>
         </a>
@@ -203,7 +203,7 @@
      a fax number to do it, and a reader who came for the address should not
      have to read a paragraph about booking to find it.
      ============================================================ -->
-<section class="section section--lead container">
+<section class="section section--lead container" data-pulse-section="lead">
   <div class="visit visit--single bleed-mobile">
     <div class="visit__col">
       <h1 class="page-title visit__title">Book an appointment</h1>
@@ -211,7 +211,7 @@
 
       <div class="button-group">
         
-<a href="tel:201-408-5151" class="button"><span class="button__icon" style="--button-icon: url('/assets/svgs/call.svg')" aria-hidden="true"></span>Call (201) 408-5151
+<a href="tel:201-408-5151" class="button" data-pulse="lead.call" data-pulse-place="contact-cta"><span class="button__icon" style="--button-icon: url('/assets/svgs/call.svg')" aria-hidden="true"></span>Call (201) 408-5151
 </a>
 
       </div>
@@ -242,7 +242,7 @@
      address. Four values, four labels. (git has the string if it is ever
      wanted somewhere it does not break the row.)
      ============================================================ -->
-<section class="section container" aria-labelledby="details-title">
+<section class="section container" aria-labelledby="details-title" data-pulse-section="details">
   <div class="section-heading section-heading--start">
     <h2 class="section-heading__title" id="details-title">Contact details</h2>
   </div>
@@ -250,12 +250,12 @@
   <ul class="info-list info-list--row">
     <li>
       <span class="info-list__label">Phone</span>
-      <a class="info-list__value" href="tel:201-408-5151">(201) 408-5151</a>
+      <a class="info-list__value" href="tel:201-408-5151" data-pulse="lead.call" data-pulse-place="contact">(201) 408-5151</a>
     </li>
 
     <li>
       <span class="info-list__label">Email</span>
-      <a class="info-list__value" href="mailto:dryoorehab@gmail.com">dryoorehab@gmail.com</a>
+      <a class="info-list__value" href="mailto:dryoorehab@gmail.com" data-pulse="lead.email" data-pulse-place="contact">dryoorehab@gmail.com</a>
     </li>
     <li>
       <span class="info-list__label">Fax</span>
@@ -264,7 +264,7 @@
 
     <li>
       <span class="info-list__label">Address</span>
-      <a class="info-list__value" href="https://maps.app.goo.gl/wuRER31yewgWgnAy8" target="_blank" rel="noopener">
+      <a class="info-list__value" href="https://maps.app.goo.gl/wuRER31yewgWgnAy8" target="_blank" rel="noopener" data-pulse="intent.map" data-pulse-place="contact">
         25 Rockwood Pl Suite 220,<br>
         Englewood, NJ 07631
       </a>
@@ -294,7 +294,7 @@
      block above now; what is left here is the three things that actually
      get somebody from the car park to the door.
      ============================================================ -->
-<section class="section section--to-map container">
+<section class="section section--to-map container" data-pulse-section="hours">
   <div class="contact-panel">
     <picture class="contact-panel__media">
       <source type="image/webp" srcset="/images/englewood-200w.webp 200w, /images/englewood-400w.webp 400w, /images/englewood-850w.webp 850w" sizes="(max-width: 62.5em) 100vw, 55vw">
@@ -333,7 +333,7 @@
      Map — deliberately close to the panel above rather than a full section
      gap away. The two are one idea: where the clinic is, and how to reach it.
      ============================================================ -->
-<section class="section section--flush-top container">
+<section class="section section--flush-top container" data-pulse-section="map">
   <div class="map-embed">
     <iframe
       src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6033.293708544705!2d-73.98564588753766!3d40.87962357124947!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c2f129e1c76e31%3A0x67ccc288ad0d0983!2s25%20Rockwood%20Pl%2C%20Englewood%2C%20NJ%2007631!5e0!3m2!1sen!2sus!4v1717508822142!5m2!1sen!2sus"
@@ -378,8 +378,8 @@
     <div class="footer__col">
       <h2 class="footer__heading">Contact</h2>
       <ul class="footer__list">
-        <li><a href="tel:201-408-5151">(201) 408-5151</a></li>
-        <li><a href="mailto:dryoorehab@gmail.com">dryoorehab@gmail.com</a></li>
+        <li><a href="tel:201-408-5151" data-pulse="lead.call" data-pulse-place="footer">(201) 408-5151</a></li>
+        <li><a href="mailto:dryoorehab@gmail.com" data-pulse="lead.email" data-pulse-place="footer">dryoorehab@gmail.com</a></li>
         <li><span class="footer__muted">Fax (201) 408-5353</span></li>
       </ul>
     </div>
@@ -388,7 +388,7 @@
       <h2 class="footer__heading">Visit</h2>
       <ul class="footer__list">
         <li>
-          <a href="https://maps.app.goo.gl/wuRER31yewgWgnAy8" target="_blank" rel="noopener">
+          <a href="https://maps.app.goo.gl/wuRER31yewgWgnAy8" target="_blank" rel="noopener" data-pulse="intent.map" data-pulse-place="footer">
             25 Rockwood Pl Suite 220,<br>
             Englewood, NJ 07631
           </a>
@@ -413,11 +413,11 @@
              Collapses to just the actions while scrolling down. -->
         <div class="actionbar" id="actionbar">
             <div class="actionbar__actions">
-                <a class="button button--ghost button--compact actionbar__go" href="https://maps.app.goo.gl/wuRER31yewgWgnAy8" target="_blank" rel="noopener" aria-label="Get directions in Google Maps">
+                <a class="button button--ghost button--compact actionbar__go" href="https://maps.app.goo.gl/wuRER31yewgWgnAy8" target="_blank" rel="noopener" aria-label="Get directions in Google Maps" data-pulse="intent.map" data-pulse-place="actionbar">
                     <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2 4.5 20.29l.71.71L12 18l6.79 3 .71-.71z"/></svg>
                     <span>Directions</span>
                 </a>
-                <a class="button button--compact actionbar__call" href="tel:201-408-5151" aria-label="Call (201) 408-5151">
+                <a class="button button--compact actionbar__call" href="tel:201-408-5151" aria-label="Call (201) 408-5151" data-pulse="lead.call" data-pulse-place="actionbar">
                     <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56-.35-.12-.74-.03-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z"/></svg>
                     <span>(201) 408-5151</span>
                 </a>
@@ -430,11 +430,10 @@
                 </p>
                 <p class="actionbar__address">25 Rockwood Pl #220, Englewood NJ</p>
             </div>
-        </div>
-
-        <script defer src="/assets/js/nav.js"></script>
-        <script defer src="/assets/js/actionbar.js"></script>
-        <script defer src="/assets/js/notice.js"></script>
+        </div><script defer src="/assets/js/pulse.js?v=51deca36"></script>
+        <script defer src="/assets/js/nav.js?v=c5a42078"></script>
+        <script defer src="/assets/js/actionbar.js?v=70eba73b"></script>
+        <script defer src="/assets/js/notice.js?v=d40556b1"></script>
 
         <!--
         This script adds a class to the body after scrolling 100px

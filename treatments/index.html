@@ -163,7 +163,7 @@
         </nav>
 
         <!--Phone CTA-->
-        <a class="cs-phone-cta" href="tel:2014085151" aria-label="Call us at (201) 408-5151">
+        <a class="cs-phone-cta" href="tel:2014085151" aria-label="Call us at (201) 408-5151" data-pulse="lead.call" data-pulse-place="header">
             <span class="cs-phone-number">+1 (201) 408-5151</span>
             <span class="cs-phone-hours">M-F: 9AM-5:30PM</span>
         </a>
@@ -207,7 +207,7 @@
      components.html if the claim ever needs showing rather than telling
      somewhere it is not competing with a nav.
      ============================================================ -->
-<section class="section section--lead section--to-banner container">
+<section class="section section--lead section--to-banner container" data-pulse-section="lead">
   <div class="page-lead">
     <p class="section-topper">Treatments</p>
     <h1 class="page-lead__title">From diagnosis to recovery, in one office</h1>
@@ -259,7 +259,7 @@
      edge and the gap between them is a bare white band — see
      .section--join-next in components.css.
      ============================================================ -->
-<section class="section section--flush-top section--to-content container">
+<section class="section section--flush-top section--to-content container" data-pulse-section="banner">
   
 <a class="banner bleed-mobile" href="/car-accident-injury/" aria-label="Care for patients injured in a motor vehicle accident" data-banner-sheen>
   <span class="banner__icon" style="--banner-icon: url('/assets/svgs/icon-injury-stroke.svg')" aria-hidden="true"></span>
@@ -276,7 +276,7 @@
 <!-- ============================================================
      Pain by body area — the four cards that replaced twelve tiles
      ============================================================ -->
-<section class="section container" id="areas" aria-labelledby="areas-title">
+<section class="section container" id="areas" aria-labelledby="areas-title" data-pulse-section="areas">
   <div class="section-heading section-heading--start">
     <h2 class="section-heading__title" id="areas-title">Find your pain</h2>
     <p class="section-heading__text">Start where it hurts. The same area can have very different causes, and finding yours is what the first appointment is for.</p>
@@ -388,7 +388,7 @@
      One loop over `groups`, so adding a category is a data change and the
      order of the four is a data decision rather than a markup one.
      ============================================================ -->
-<section class="section container" id="injections" aria-labelledby="injections-title">
+<section class="section container" id="injections" aria-labelledby="injections-title" data-pulse-section="group:injections">
 <div class="section-heading section-heading--start">
   <h2 class="section-heading__title" id="injections-title">Injections and procedures</h2><p class="section-heading__text">Every injection is placed under live imaging (fluoroscopy or ultrasound) and administered with minimal pain through expert technique. The medication is FDA-approved and made in America.</p>
 </div>
@@ -457,7 +457,7 @@
 </ul>
 
 </section>
-<section class="section section--panel container" id="prp" aria-labelledby="prp-title">
+<section class="section section--panel container" id="prp" aria-labelledby="prp-title" data-pulse-section="spotlight:injections">
   
 <div class="spotlight spotlight--offer bleed-mobile">
   <div class="spotlight__main">
@@ -507,10 +507,10 @@
     </ul>
     <p class="spotlight__note">PRP is a self-pay treatment. You get the full price before anything is scheduled.</p>
     <div class="button-group spotlight__actions">
-<a href="tel:201-408-5151" class="button"><span class="button__icon" style="--button-icon: url('/assets/svgs/call.svg')" aria-hidden="true"></span>Ask about PRP
+<a href="tel:201-408-5151" class="button" data-pulse-place="spotlight"><span class="button__icon" style="--button-icon: url('/assets/svgs/call.svg')" aria-hidden="true"></span>Ask about PRP
 </a>
 
-<a href="/treatments/prp/" class="button button--ghost">Full PRP details
+<a href="/treatments/prp/" class="button button--ghost" data-pulse-place="spotlight-alt">Full PRP details
 </a>
 
     </div>
@@ -519,7 +519,7 @@
 </div>
 
 </section>
-<section class="section container" id="diagnostics" aria-labelledby="diagnostics-title">
+<section class="section container" id="diagnostics" aria-labelledby="diagnostics-title" data-pulse-section="group:diagnostics">
 <div class="section-heading section-heading--start">
   <h2 class="section-heading__title" id="diagnostics-title">Testing and imaging</h2>
 </div>
@@ -558,7 +558,7 @@
 </ul>
 
 </section>
-<section class="section container" id="injury" aria-labelledby="injury-title">
+<section class="section container" id="injury" aria-labelledby="injury-title" data-pulse-section="group:injury">
 <div class="section-heading section-heading--start">
   <h2 class="section-heading__title" id="injury-title">Injury and accident care</h2>
 </div>
@@ -597,7 +597,7 @@
 </ul>
 
 </section>
-<section class="section container" id="rehab" aria-labelledby="rehab-title">
+<section class="section container" id="rehab" aria-labelledby="rehab-title" data-pulse-section="group:rehab">
 <div class="section-heading section-heading--start">
   <h2 class="section-heading__title" id="rehab-title">Rehabilitation and therapy</h2>
 </div>
@@ -663,7 +663,7 @@
 
 
 </section>
-<section class="section container" id="wellness" aria-labelledby="wellness-title">
+<section class="section container" id="wellness" aria-labelledby="wellness-title" data-pulse-section="group:wellness">
 <div class="section-heading section-heading--start">
   <h2 class="section-heading__title" id="wellness-title">Wellness treatments<span class="section-heading__mark" aria-hidden="true">*</span></h2>
 </div>
@@ -708,7 +708,7 @@
 
 
 </section>
-<section class="section section--panel container" id="iv-therapy" aria-labelledby="iv-therapy-title">
+<section class="section section--panel container" id="iv-therapy" aria-labelledby="iv-therapy-title" data-pulse-section="spotlight:wellness">
   
 <div class="spotlight spotlight--offer bleed-mobile">
   <div class="spotlight__main">
@@ -752,10 +752,10 @@
     </ul>
     <p class="spotlight__note">IV therapy is a self-pay treatment. You get the full price before anything is scheduled.</p>
     <div class="button-group spotlight__actions">
-<a href="tel:201-408-5151" class="button"><span class="button__icon" style="--button-icon: url('/assets/svgs/call.svg')" aria-hidden="true"></span>Ask about IV therapy
+<a href="tel:201-408-5151" class="button" data-pulse-place="spotlight"><span class="button__icon" style="--button-icon: url('/assets/svgs/call.svg')" aria-hidden="true"></span>Ask about IV therapy
 </a>
 
-<a href="/treatments/iv-therapy/" class="button button--ghost">See the formulas
+<a href="/treatments/iv-therapy/" class="button button--ghost" data-pulse-place="spotlight-alt">See the formulas
 </a>
 
     </div>
@@ -771,7 +771,7 @@
      after the ask would be putting them after the point at which that reader
      has already left.
      ============================================================ -->
-<section class="section container" id="faq" aria-labelledby="faq-title">
+<section class="section container" id="faq" aria-labelledby="faq-title" data-pulse-section="faq">
   <div class="section-heading">
     <h2 class="section-heading__title" id="faq-title">Insurance, cost, and getting started</h2>
     <p class="section-heading__text">The questions people call to ask, answered before you have to ask them.</p>
@@ -827,7 +827,7 @@
      header, the sticky bar, the footer and the contact page. Same facts, one
      band, no photograph, and moved down to where practical detail belongs.
      ============================================================ -->
-<section class="section container">
+<section class="section container" data-pulse-section="visit">
   <div class="visit bleed-mobile">
     <div class="visit__col">
       <h2 class="visit__title">Opening hours</h2>
@@ -855,7 +855,7 @@
       </p>
       <div class="button-group">
         
-<a href="https://maps.app.goo.gl/wuRER31yewgWgnAy8" class="button button--ghost">Get directions
+<a href="https://maps.app.goo.gl/wuRER31yewgWgnAy8" class="button button--ghost" data-pulse="intent.map" data-pulse-place="treatments-hours">Get directions
 </a>
 
       </div>
@@ -866,14 +866,14 @@
 <!-- ============================================================
      Closing call to action
      ============================================================ -->
-<section class="section section--to-footer container">
+<section class="section section--to-footer container" data-pulse-section="cta">
   <div class="cta bleed-mobile">
     <div class="cta__body">
       <h2 class="cta__title">Schedule an appointment</h2>
       <p class="cta__text">Dr. Yoo Rehab Clinic welcomes new patients from across Northern New Jersey and New York City, including Englewood, Teaneck, Fort Lee, Palisades Park and Ridgefield. Call today to learn more about insurance, scheduling, and how we can help.</p>
       <div class="button-group cta__actions">
         
-<a href="tel:201-408-5151" class="button button--on-dark"><span class="button__icon" style="--button-icon: url('/assets/svgs/call.svg')" aria-hidden="true"></span>Call now
+<a href="tel:201-408-5151" class="button button--on-dark" data-pulse="lead.call" data-pulse-place="treatments-cta"><span class="button__icon" style="--button-icon: url('/assets/svgs/call.svg')" aria-hidden="true"></span>Call now
 </a>
 
       </div>
@@ -915,8 +915,8 @@
     <div class="footer__col">
       <h2 class="footer__heading">Contact</h2>
       <ul class="footer__list">
-        <li><a href="tel:201-408-5151">(201) 408-5151</a></li>
-        <li><a href="mailto:dryoorehab@gmail.com">dryoorehab@gmail.com</a></li>
+        <li><a href="tel:201-408-5151" data-pulse="lead.call" data-pulse-place="footer">(201) 408-5151</a></li>
+        <li><a href="mailto:dryoorehab@gmail.com" data-pulse="lead.email" data-pulse-place="footer">dryoorehab@gmail.com</a></li>
         <li><span class="footer__muted">Fax (201) 408-5353</span></li>
       </ul>
     </div>
@@ -925,7 +925,7 @@
       <h2 class="footer__heading">Visit</h2>
       <ul class="footer__list">
         <li>
-          <a href="https://maps.app.goo.gl/wuRER31yewgWgnAy8" target="_blank" rel="noopener">
+          <a href="https://maps.app.goo.gl/wuRER31yewgWgnAy8" target="_blank" rel="noopener" data-pulse="intent.map" data-pulse-place="footer">
             25 Rockwood Pl Suite 220,<br>
             Englewood, NJ 07631
           </a>
@@ -950,11 +950,11 @@
              Collapses to just the actions while scrolling down. -->
         <div class="actionbar" id="actionbar">
             <div class="actionbar__actions">
-                <a class="button button--ghost button--compact actionbar__go" href="https://maps.app.goo.gl/wuRER31yewgWgnAy8" target="_blank" rel="noopener" aria-label="Get directions in Google Maps">
+                <a class="button button--ghost button--compact actionbar__go" href="https://maps.app.goo.gl/wuRER31yewgWgnAy8" target="_blank" rel="noopener" aria-label="Get directions in Google Maps" data-pulse="intent.map" data-pulse-place="actionbar">
                     <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2 4.5 20.29l.71.71L12 18l6.79 3 .71-.71z"/></svg>
                     <span>Directions</span>
                 </a>
-                <a class="button button--compact actionbar__call" href="tel:201-408-5151" aria-label="Call (201) 408-5151">
+                <a class="button button--compact actionbar__call" href="tel:201-408-5151" aria-label="Call (201) 408-5151" data-pulse="lead.call" data-pulse-place="actionbar">
                     <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56-.35-.12-.74-.03-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z"/></svg>
                     <span>(201) 408-5151</span>
                 </a>
@@ -967,11 +967,10 @@
                 </p>
                 <p class="actionbar__address">25 Rockwood Pl #220, Englewood NJ</p>
             </div>
-        </div>
-
-        <script defer src="/assets/js/nav.js"></script>
-        <script defer src="/assets/js/actionbar.js"></script>
-        <script defer src="/assets/js/notice.js"></script>
+        </div><script defer src="/assets/js/pulse.js?v=51deca36"></script>
+        <script defer src="/assets/js/nav.js?v=c5a42078"></script>
+        <script defer src="/assets/js/actionbar.js?v=70eba73b"></script>
+        <script defer src="/assets/js/notice.js?v=d40556b1"></script>
 
         <!--
         This script adds a class to the body after scrolling 100px
