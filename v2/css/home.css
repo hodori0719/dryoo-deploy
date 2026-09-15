@@ -21,6 +21,13 @@
   padding: 35px 20px 0;
 }
 
+/* No top gap on phones: the masthead bleeds full width there, so any margin
+   above it shows as a strip of white page between the header and the hero
+   panel — a seam, not breathing room. The gap used to be there to keep the
+   header's 0 8px 24px shadow off the headline; the header now draws a 1px
+   edge instead (see .site-header in components.css), so there is nothing left
+   to get out of the way of. Desktop still insets the card — see below. */
+
 .hero__inner {
   display: grid;
   grid-template-columns: 1fr;
@@ -59,9 +66,8 @@
 @supports ((-webkit-background-clip: text) or (background-clip: text)) {
   .hero__title mark {
     /* Named so the rotating accent can paint the identical ramp on itself —
-       see .rotator__word. An animated child gets its own compositing layer,
-       and a parent's clipped background does not reach into one, so the word
-       has to carry the gradient rather than inherit the clip. */
+       see .rotator__word, and the note below on why this element must then
+       stop painting one. */
     --accent-gradient: linear-gradient(
       96deg,
       var(--primary) 0%,
@@ -79,6 +85,30 @@
        sliced backgrounds on a fragmented inline are where engines differ. */
     -webkit-box-decoration-break: clone;
     box-decoration-break: clone;
+  }
+
+  /* ------------------------------------------------------------------------
+     THE ONE THAT BIT: a mark holding the rotator paints no background at all.
+
+     `background-clip: text` clips to the outline of every glyph inside the
+     element — and `opacity: 0` on a child does not take that child's glyphs
+     out of the mask. It only stops the child painting ITSELF. So while the
+     four rotating words sat stacked in one grid cell with three of them at
+     opacity 0, this element went on painting its gradient through the union
+     of all four outlines at once.
+
+     In Latin that would be a smudge. In Hangul, where a syllable block fills
+     its em box, four four-syllable words superimposed are a solid bar — and
+     since three of the four end in 치료, those two syllables coincided
+     exactly and stayed crisp while the first two turned to mush. That is
+     precisely what the headline looked like: 뉴저지 ██치료 전문.
+
+     The words each carry the identical ramp (see .rotator__word), so nothing
+     is lost by silencing it here — the visible word paints its own, and a
+     hidden one paints nothing.
+     --------------------------------------------------------------------- */
+  .hero__title mark:has(.rotator) {
+    background-image: none;
   }
 }
 
@@ -98,6 +128,10 @@
    headline can be short without the page losing a search term. CSS rather
    than JavaScript: it runs before hydration, survives JS being off, and the
    crawler sees finished markup either way.
+
+   It only ever runs on the Korean home page — the English headline has no
+   {rotate} slot — which is why the <mark> interaction documented above went
+   unnoticed until somebody looked at /kr/.
    ----------------------------------------------------------------------- */
 
 .rotator {
@@ -112,10 +146,9 @@
 .rotator__word {
   grid-area: 1 / 1;
   opacity: 0;
-  /* Paints the accent ramp on itself. The <mark> around it clips its own
-     background to its own text, but this element animates opacity, which
-     promotes it to a separate layer the parent's clipped background never
-     reaches — so without this the rotating word renders as a blank gap. */
+  /* Paints the accent ramp on itself rather than inheriting the <mark>'s,
+     which is what lets the mark stop painting one — see the note up there.
+     Without this the rotating word would render as a blank gap. */
   background-image: var(--accent-gradient);
   -webkit-background-clip: text;
   background-clip: text;
@@ -282,9 +315,40 @@
 
   .hero__content {
     text-align: left;
-    padding-bottom: 80px;
+
+    /* The row is align-items:end so the portrait stands on the credentials
+       bar. The copy must not inherit that. This column's height locks once
+       the headline stops rewrapping, while the portrait keeps growing with
+       the viewport at roughly 0.5px per px of width — so past a hero width of
+       about 1060 the portrait is the taller of the two, and bottom-aligning
+       dumped the whole difference above the h1: 113px at the 1290 cap, none
+       below the crossover. That is what read as zoom-dependent.
+
+       Top-aligned, not centred. Centring splits the slack evenly, which is
+       wrong here — the wanted shape is a small fixed gap over the headline
+       and the remainder below it. Aligning to the start makes the top gap
+       exactly padding-top at every width, and every pixel the portrait gains
+       as the viewport widens falls to the bottom instead. */
+    align-self: start;
+
+    /* Asymmetric, and both halves are doing a job.
+
+       padding-top IS the gap above the headline — it is the whole top number,
+       fixed at 48px from 900px of hero width to the cap.
+
+       padding-bottom is a floor, not a spacer. Below about 1060px of hero
+       width this column is the taller of the two and sets the panel height,
+       and with no bottom padding the call-to-action row sits flush on the
+       credentials bar at 900–960. Above the crossover it is joined by the
+       leftover slack, so the bottom grows to roughly 145px at full width. */
+    padding-top: 3rem;
+    padding-bottom: 2.5rem;
   }
 
+  /* Deliberately uncapped: the portrait fills its column. Capping it was
+     tried and reverted — the source is square (850x851), so capping the width
+     caps the height too, which shrinks the total slack in the row and takes
+     space off the BOTTOM as well as the top. The bottom space is wanted. */
   .hero__media img,
   .hero__media picture {
     max-width: 100%;
@@ -374,7 +438,7 @@
 
 
   .hero {
-    padding: 24px 5vw 0;
+    padding: 32px 5vw 0;
   }
 
   .hero__content {

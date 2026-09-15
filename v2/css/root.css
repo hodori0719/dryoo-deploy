@@ -104,10 +104,12 @@ html {
     color: var(--bodyTextColor);
     overflow-x: hidden;
   }
-  /* Korean font stack for Korean version */
-  html[lang="kr"],
-  html[lang="kr"] body {
-    font-family: -apple-system, BlinkMacSystemFont, "Noto Sans KR", "Noto Sans CJK KR", "NotoSansKR", "malgungothic", "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  /* Korean font stack for Korean version. Points at the token so this legacy
+     sheet cannot drift from tokens.css — it used to carry its own hard-coded
+     copy of the stack, which is how it missed Pretendard. */
+  html[lang="ko"],
+  html[lang="ko"] body {
+    font-family: var(--font-stack-kr);
   }
   *,
   *:before,
@@ -211,10 +213,12 @@ html {
 <--- -------------------------- -*/
 /* Mobile - Top Drop Down */
 @media only screen and (max-width: 62.4375em) {
+  /* Not fixed itself any more: .site-header is what is pinned to the
+     viewport, and the bar is the first row inside it. The z-index stays —
+     it is what makes #navigation a stacking context, which is how the menu
+     sheet (z-index: -1) passes behind the white bar rather than over it. */
   #navigation {
-    position: fixed;
-    top: 0;
-    left: 0;
+    position: relative;
     width: 100%;
     z-index: 10000;
     height: auto;
@@ -226,14 +230,6 @@ html {
     background-color: #fff;
     width: 100%;
     height: 100%;
-    box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
-    transition: box-shadow 0.2s ease;
-  }
-  /* With the sheet open the header is not floating above page content any
-     more — it is the top edge of one continuous surface, so the shadow just
-     smears a grey band across the menu. */
-  #navigation.menu-open .background-color-div {
-    box-shadow: none;
   }
   #navigation .container {
     padding: 0.8125rem 0;
@@ -245,6 +241,13 @@ html {
     display: inline-block;
     height: 1.875rem;
     width: auto;
+    /* Optical inset to match the burger. The burger is a 3rem tap target
+       pinned to right: 0 with a smaller icon centred inside it, so its INK
+       lands about 9px inside the container edge while the logo's ink sat
+       flush against it — the mark read as jammed into the corner while the
+       burger looked correctly inset. Padding the anchor moves the artwork
+       without shrinking the tap area. */
+    padding-left: 9px;
   }
   #navigation .logo img {
     width: auto;
@@ -336,9 +339,12 @@ html {
     z-index: -1;
     overflow: hidden;
     background-color: #fff;
-    /* Sits flush under the header. The height is measured by nav.js rather
-       than assumed, so there is no sliver of page showing between them. */
-    top: var(--header-h, 3.7rem);
+    /* Sits flush under the nav bar — --nav-h, not --header-h: the sheet opens
+       over anything attached below the bar rather than under it, so a header
+       notice is covered by the menu instead of being stranded above it. The
+       height is measured by nav.js rather than assumed, so there is no sliver
+       of page showing between them. */
+    top: var(--nav-h, var(--header-height));
     bottom: 0;
     left: 0;
     /* Full-height sheet. It runs under the sticky action bar, which paints
@@ -436,18 +442,17 @@ html {
     border-radius: 0.625em;
     background: var(--primary);
   }
+  /* See the mobile block: .site-header carries the fixed positioning and the
+     shadow for the whole stack, so the bar only has to be a row inside it. */
   #navigation {
     width: 100%;
     height: 5rem;
-    position: fixed;
-    top: 0;
-    left: 0;
+    position: relative;
     z-index: 200000;
     padding: 0;
     display: flex;
     align-items: center;
     background: #fff;
-    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
   }
   #navigation .background-color-div {
     display: none;

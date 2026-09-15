@@ -23,23 +23,28 @@ body {
   overflow-x: hidden;
 }
 
-/* Korean pages need a CJK-capable stack; Latin glyphs still resolve to the
-   system UI font because -apple-system leads both lists. */
-html[lang="kr"] body,
-html[lang="kr"] input,
-html[lang="kr"] button,
-html[lang="kr"] textarea {
-  font-family: var(--font-stack-kr);
-}
+/* The Korean font stack, tracking and leading moved to korean.css, which is
+   linked only on /kr/ pages so English readers do not download a Korean
+   webfont. What stays here is line BREAKING, which is cheap and must not
+   depend on that file having loaded. */
 
 /* Korean has no spaces inside a word, so the default break-anywhere behaviour
    splits words mid-syllable. keep-all forces breaks at spaces instead. */
-html[lang="kr"] h1,
-html[lang="kr"] h2,
-html[lang="kr"] h3,
-html[lang="kr"] h4,
-html[lang="kr"] p,
-html[lang="kr"] li {
+html[lang="ko"] h1,
+html[lang="ko"] h2,
+html[lang="ko"] h3,
+html[lang="ko"] h4,
+html[lang="ko"] p,
+html[lang="ko"] li,
+/* A FAQ question is a sentence set in an element this list would otherwise
+   miss. <summary> is not a heading and not a paragraph, so without naming it
+   here the questions are the only Korean sentences on the site that break
+   mid-word. */
+html[lang="ko"] summary,
+/* Not a <p>, but a two-line block of Korean on a phone — the same rule
+   applies, and it is the narrowest text on the site. Covers both placements
+   of the band: the strip under the header and the in-page block. */
+html[lang="ko"] .banner__body {
   word-break: keep-all;
 }
 
@@ -50,7 +55,7 @@ html[lang="kr"] li {
    successive drafts, and the guard should not have to be removed and restored
    each time. It does mean the accent must stay short: it cannot wrap, so a
    long one would overflow a narrow phone. */
-html[lang="kr"] .hero__title mark {
+html[lang="ko"] .hero__title mark {
   white-space: nowrap;
 }
 
@@ -148,6 +153,14 @@ strong {
    header that is actually 56px. */
 main {
   padding-top: var(--header-h, var(--header-height));
+}
+
+/* A page whose header carries a notice is taller than the token alone
+   describes, and for the frame before nav.js publishes the measurement the
+   fallback is all there is — without this the top of the page starts under
+   the strip. --header-h still wins the moment it exists. */
+body.has-notice main {
+  padding-top: var(--header-h, calc(var(--header-height) + var(--notice-height)));
 }
 
 /* Vertical rhythm between top-level sections. */

@@ -7,18 +7,28 @@
 
         <!--Swap our for actual link-->
         <link rel="canonical" href="https://www.dryoopain.com/">
+        <link rel="alternate" hreflang="en" href="https://www.dryoopain.com/">
+        <link rel="alternate" hreflang="ko" href="https://www.dryoopain.com/kr/">
         <meta name="robots" content="noindex, nofollow">
 
         <meta name="description" content="Visit Dr. Jason Jung Sun Yoo, M.D. at Dr. Yoo Rehab Clinic in Englewood, New Jersey. Explore our comprehensive pain therapy and rehabilitation treatments.">
         <meta name="keywords" content="">
-
         <!--Social Media Display-->
+        <meta property="og:site_name" content="Dr. Yoo Rehab Clinic">
+        <meta property="og:locale" content="en_US">
         <meta property="og:title" content="Dr. Yoo Rehab Clinic | Pain Rehab Center | Englewood, NJ">
         <meta property="og:description" content="Visit Dr. Jason Jung Sun Yoo, M.D. at Dr. Yoo Rehab Clinic in Englewood, New Jersey. Explore our comprehensive pain therapy and rehabilitation treatments.">
         <meta property="og:type" content="website">
         <meta property="og:url" content="https://www.dryoopain.com/">
-        <meta property="og:image" content="/v2/images/social.jpg">
-        <meta property="og:image:secure_url" content="/v2/images/social.jpg">
+        <meta property="og:image" content="https://www.dryoopain.com/images/clinic-interior-1920w.jpeg">
+        <meta property="og:image:secure_url" content="https://www.dryoopain.com/images/clinic-interior-1920w.jpeg">
+        <meta property="og:image:width" content="1920">
+        <meta property="og:image:height" content="1050">
+        <meta property="og:image:alt" content="A treatment room at Dr. Yoo Rehab Clinic">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="twitter:title" content="Dr. Yoo Rehab Clinic | Pain Rehab Center | Englewood, NJ">
+        <meta name="twitter:description" content="Visit Dr. Jason Jung Sun Yoo, M.D. at Dr. Yoo Rehab Clinic in Englewood, New Jersey. Explore our comprehensive pain therapy and rehabilitation treatments.">
+        <meta name="twitter:image" content="https://www.dryoopain.com/images/clinic-interior-1920w.jpeg">
 
         <!--Favicons-->
         <link rel="apple-touch-icon" sizes="180x180" href="/v2/assets/favicons/apple-touch-icon.png">
@@ -39,44 +49,48 @@
             base    -> reset + typography, intentionally overrides root
             components -> reusable UI blocks
             page    -> per-page composition, via `preloadCSS` front matter
-        -->
-        <link rel="stylesheet" href="/v2/css/tokens.css">
-        <link rel="stylesheet" href="/v2/css/root.css">
-        <link rel="stylesheet" href="/v2/css/base.css">
-        <link rel="stylesheet" href="/v2/css/components.css">
-        <link rel="stylesheet" href="/v2/css/home.css">
+        --><link rel="stylesheet" href="/v2/css/tokens.css?v=3fa5763a">
+        <link rel="stylesheet" href="/v2/css/root.css?v=fc512214">
+        <link rel="stylesheet" href="/v2/css/base.css?v=98603fb9">
+        <link rel="stylesheet" href="/v2/css/components.css?v=264ccbae">
+        <link rel="stylesheet" href="/v2/css/home.css?v=a7d04c7d">
 
         <!--Put analytics tag here at the bottom to prevent it from render blocking-->
 
         <!-- For home page, use full title, including location for SEO. Other pages should just include the page name -->
         <title>
-            
                 Dr Yoo Rehab Clinic | Pain Rehab Center | Englewood, NJ
             
         </title>
     </head>
-    <body>
+    <body class="has-notice">
         <!--Screen reader skip main nav-->
-        <a class="skip" aria-label="skip to main content" href="#main">Click To Skip To Main Content</a>
+        <a class="skip" href="#main">Skip to main content</a>
 
         <!-- ============================================ -->
 <!--                 Navigation                   -->
 <!-- ============================================ -->
 
 
+
+
+  
+  
+  
+  
   
   
   
   
   
 
-
+<div class="site-header" id="site-header">
 <div id="navigation">
     <div aria-hidden="true" class="background-color-div"></div>
     <div class="container">
         <!--Logo-->
         
-        <a class="logo" aria-label="click to go to home page" href="/v2/">
+        <a class="logo" aria-label="Go to the home page" href="/v2/">
         
             <img aria-hidden="true" src="/v2/assets/images/yblue.png" decoding="async" alt="Dr. Yoo Rehab Clinic logo" width="221" height="66">
         </a>
@@ -96,7 +110,7 @@
         </button>
 
         <!--Main Nav-->
-        <nav id="navbar-menu" aria-label="main navigation">
+        <nav id="navbar-menu" aria-label="Main navigation">
             <ul>
                     <li>
                         <a class="menu-row is-current active" href="/v2/" aria-current="page">
@@ -140,11 +154,38 @@
         </nav>
 
         <!--Phone CTA-->
-        <a class="cs-phone-cta" href="tel:2014085151" aria-label="Call us at (201) 408-5151">
+        <a class="cs-phone-cta" href="tel:2014085151" aria-label="Call us at (201) 408-5151" data-pulse="lead.call" data-pulse-place="header">
             <span class="cs-phone-number">+1 (201) 408-5151</span>
             <span class="cs-phone-hours">M-F: 9AM-5:30PM</span>
         </a>
     </div>
+</div>
+
+<aside class="notice" id="notice-auto-accident-2026-08" data-notice="auto-accident-2026-08" aria-label="Notice for patients injured in a motor vehicle accident">
+  <div class="notice__inner container">
+    <a class="notice__link" href="/v2/car-accident-injury/">
+      <span class="banner__icon" style="--banner-icon: url('/v2/assets/svgs/icon-injury-stroke.svg')" aria-hidden="true"></span>
+  <span class="banner__body">
+    <strong class="banner__lead">Car accident?</strong>
+    <span class="banner__text">Seeing a physician soon after a crash can help both your recovery and your insurance claim.</span>
+    <span class="banner__cta">Learn more &rsaquo;</span>
+  </span>
+
+    </a>
+    <button class="notice__close" type="button" data-notice-close="" aria-label="Dismiss this notice">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path fill="currentColor" d="M18.3 5.71 12 12.01l-6.3-6.3-1.41 1.41 6.3 6.3-6.3 6.3 1.41 1.41 6.3-6.3 6.3 6.3 1.41-1.41-6.3-6.3 6.3-6.3z"></path>
+      </svg>
+    </button>
+  </div>
+</aside>
+<script>
+  try {
+    if (localStorage.getItem('notice-dismissed:auto-accident-2026-08')) {
+      document.getElementById('notice-auto-accident-2026-08').remove();
+    }
+  } catch (e) {}
+</script>
 </div>
 
         <main id="main">
@@ -155,7 +196,7 @@
      Masthead: hero panel + credentials bar form one rounded card
      ============================================================ -->
 <div class="masthead container bleed-mobile">
-  <section class="hero">
+  <section class="hero" data-pulse-section="hero">
     <div class="hero__inner">
       <div class="hero__content">
         <h1 class="hero__title">Rediscover <mark>pain-free life</mark> with a new level of care</h1>
@@ -169,7 +210,7 @@
         <div class="hero__actions">
           <div class="button-group hero__cta">
             
-<a href="tel:201-408-5151" class="button"><span class="button__icon" style="--button-icon: url('/v2/assets/svgs/call.svg')" aria-hidden="true"></span>(201) 408-5151
+<a href="tel:201-408-5151" class="button" data-pulse="lead.call" data-pulse-place="hero"><span class="button__icon" style="--button-icon: url('/v2/assets/svgs/call.svg')" aria-hidden="true"></span>(201) 408-5151
 </a>
 
           </div>
@@ -181,17 +222,17 @@
       </div>
 
       <div class="hero__media">
+        
         <picture class="">
-      <source type="image/webp" srcset="/v2/images/hero-portrait-200w.webp 200w, /v2/images/hero-portrait-400w.webp 400w, /v2/images/hero-portrait-850w.webp 850w" sizes="(max-width: 64em) 100vw, 45vw">
-  <source type="image/jpeg" srcset="/v2/images/hero-portrait-200w.jpeg 200w, /v2/images/hero-portrait-400w.jpeg 400w, /v2/images/hero-portrait-850w.jpeg 850w" sizes="(max-width: 64em) 100vw, 45vw">
-      <img src="/v2/images/hero-portrait-200w.jpeg" width="850" height="851" alt="Dr. Jason J. Yoo, MD, physiatrist at Dr. Yoo Rehab Clinic" loading="eager" decoding="async">
+      <source type="image/webp" srcset="/v2/images/hero-portrait-en-200w.webp 200w, /v2/images/hero-portrait-en-400w.webp 400w, /v2/images/hero-portrait-en-850w.webp 850w" sizes="(max-width: 64em) 100vw, 45vw">
+  <source type="image/jpeg" srcset="/v2/images/hero-portrait-en-200w.jpeg 200w, /v2/images/hero-portrait-en-400w.jpeg 400w, /v2/images/hero-portrait-en-850w.jpeg 850w" sizes="(max-width: 64em) 100vw, 45vw">
+      <img src="/v2/images/hero-portrait-en-200w.jpeg" width="850" height="851" alt="Dr. Jason J. Yoo, MD, physiatrist at Dr. Yoo Rehab Clinic" loading="eager" decoding="async">
     </picture>
       </div>
     </div>
   </section>
 
-  
-<section class="credentials" aria-label="Dr. Yoo&#39;s credentials and board certifications">
+  <section class="credentials" aria-label="Dr. Yoo&#39;s credentials and board certifications">
   <ul class="credentials__list">
     <li class="credentials__item">
       <img src="/v2/assets/images/badge-patients-choice.webp" alt="Patients&#39; Top Choice Award, U.S. News &amp; World Report" loading="lazy" decoding="async" height="72">
@@ -219,7 +260,7 @@
 <!-- ============================================================
      Treatments
      ============================================================ -->
-<section class="section container">
+<section class="section container" data-pulse-section="treatments">
   
   <div class="section-heading">
     <h2 class="section-heading__title">Explore our treatment options</h2>
@@ -228,7 +269,7 @@
   <ul class="card-grid card-grid--3 bleed-mobile">
     
 <li>
-  <a class="card" href="/v2/treatments/" aria-label="Chronic Pain — Learn more">
+  <a class="card" href="/v2/treatments/#areas" aria-label="Chronic Pain — Learn more">
     <span class="card__icon">
       <img src="/v2/assets/svgs/icon-chronic-pain.svg" alt="" aria-hidden="true" width="50" height="50" loading="lazy">
     </span>
@@ -242,7 +283,7 @@
 
     
 <li>
-  <a class="card" href="/v2/treatments/" aria-label="Injury or Stroke — Learn more">
+  <a class="card" href="/v2/treatments/#injury" aria-label="Injury or Stroke — Learn more">
     <span class="card__icon">
       <img src="/v2/assets/svgs/icon-injury-stroke.svg" alt="" aria-hidden="true" width="50" height="50" loading="lazy">
     </span>
@@ -256,12 +297,12 @@
 
     
 <li>
-  <a class="card" href="/v2/treatments/" aria-label="Wellness — Learn more">
+  <a class="card" href="/v2/treatments/#rehab" aria-label="Therapy &amp; Wellness — Learn more">
     <span class="card__icon">
       <img src="/v2/assets/svgs/icon-wellness.svg" alt="" aria-hidden="true" width="50" height="50" loading="lazy">
     </span>
     <span class="card__body">
-      <span class="card__title">Wellness</span>
+      <span class="card__title">Therapy &amp; Wellness</span>
       <span class="card__text">Full-body and preventative treatments: physical, exercise, and massage therapy; PRP, Botox, and more.</span>
     </span>
     <span class="chev" aria-hidden="true">&rsaquo;</span>
@@ -272,7 +313,7 @@
 
   <div class="button-group section-actions">
     
-<a href="/v2/treatments/" class="button">View all treatments
+<a href="/v2/treatments/" class="button" data-pulse="nav.cta" data-pulse-place="home-services">View all treatments
 </a>
 
   </div>
@@ -281,12 +322,13 @@
 <!-- ============================================================
      Quality / expertise
      ============================================================ -->
-<section class="section container">
+<section class="section container" data-pulse-section="quality">
   <div class="feature feature--media-wide">
     <div class="feature__body">
       <h2 class="feature__title">Unparalleled care, quality, and expertise</h2>
       <p>Our top priority is the well-being of our patients. We only give our patients the <strong>highest quality</strong> care available, and never settle for less; every injection is FDA-approved and made in America.</p>
       <p>We use the <strong>latest medical technology</strong>, including C-arm fluoroscopy, to ensure accurate diagnosis and treatment. We work with every patient to find a plan that meets their unique pain management situation.</p>
+      <p>Back and neck pain, shoulder, hip and knee problems, nerve pain and nerve injury, recovery after a crash, a work injury or a stroke — we treat the <strong>full range of musculoskeletal and nerve conditions</strong> a hospital rehabilitation department manages, in an outpatient office.</p>
       
     </div>
     <div class="feature__media">
@@ -302,7 +344,7 @@
 <!-- ============================================================
      Meet the doctor
      ============================================================ -->
-<section class="section container">
+<section class="section container" data-pulse-section="doctor">
   <div class="feature feature--even feature--reverse">
     <div class="feature__body">
       <h2 class="feature__title">Meet the doctor</h2>
@@ -310,16 +352,16 @@
       <p>He is passionate about helping his patients with all of their pain and rehabilitation needs, and is board certified in physical medicine and rehabilitation, electrodiagnostic medicine, and brain injury medicine.</p>
       <div class="button-group feature__actions">
         
-<a href="/v2/about/" class="button">More about the clinic
+<a href="/v2/about/" class="button" data-pulse="nav.cta" data-pulse-place="home-doctor">More about the clinic
 </a>
 
       </div>
     </div>
     <div class="feature__media">
       <picture class="">
-      <source type="image/webp" srcset="/v2/images/walking-200w.webp 200w, /v2/images/walking-400w.webp 400w, /v2/images/walking-850w.webp 850w, /v2/images/walking-1920w.webp 1920w" sizes="(max-width: 64em) 100vw, 45vw">
-  <source type="image/jpeg" srcset="/v2/images/walking-200w.jpeg 200w, /v2/images/walking-400w.jpeg 400w, /v2/images/walking-850w.jpeg 850w, /v2/images/walking-1920w.jpeg 1920w" sizes="(max-width: 64em) 100vw, 45vw">
-      <img src="/v2/images/walking-200w.jpeg" width="1920" height="2399" alt="The rehabilitation gym at Dr. Yoo Rehab Clinic, with parallel bars and therapy equipment" loading="lazy" decoding="async">
+      <source type="image/webp" srcset="/v2/images/c-arm-suite-200w.webp 200w, /v2/images/c-arm-suite-400w.webp 400w, /v2/images/c-arm-suite-850w.webp 850w" sizes="(max-width: 64em) 100vw, 45vw">
+  <source type="image/jpeg" srcset="/v2/images/c-arm-suite-200w.jpeg 200w, /v2/images/c-arm-suite-400w.jpeg 400w, /v2/images/c-arm-suite-850w.jpeg 850w" sizes="(max-width: 64em) 100vw, 45vw">
+      <img src="/v2/images/c-arm-suite-200w.jpeg" width="850" height="534" alt="A C-arm fluoroscope positioned over a procedure table in the clinic, with imaging on the monitor" loading="lazy" decoding="async">
     </picture>
     </div>
   </div>
@@ -328,7 +370,7 @@
 <!-- ============================================================
      Reviews
      ============================================================ -->
-<section class="section container" aria-labelledby="reviews-heading"><h2 class="visually-hidden" id="reviews-heading">What people say about us</h2>
+<section class="section container" aria-labelledby="reviews-heading" data-pulse-section="reviews"><h2 class="visually-hidden" id="reviews-heading">What people say about us</h2>
 
   <div class="reviews-intro"><ul class="sources__list">
       <li class="sources__item sources__item--google"><a class="sources__link" href="https://share.google/cnLqt1oUGznhYuGI3" target="_blank" rel="noopener">
@@ -377,45 +419,57 @@
 <!-- ============================================================
      Perks — practical details, as chips
      ============================================================ -->
-<section class="section container" aria-labelledby="perks-heading"><div class="section-heading">
+<section class="section container" aria-labelledby="perks-heading" data-pulse-section="perks"><div class="section-heading">
     <h2 class="section-heading__title" id="perks-heading">Good to know</h2>
   </div>
   
 <ul class="perks">
   <li class="perk">
-    <svg class="perk__check" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false">
-      <path d="M2.5 8.5l3.8 3.8L13.5 4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
-    </svg>
+    
+<svg class="tick perk__check" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false">
+  <path d="M2.5 8.5l3.8 3.8L13.5 4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+
     <span>Free parking</span>
   </li>
   <li class="perk">
-    <svg class="perk__check" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false">
-      <path d="M2.5 8.5l3.8 3.8L13.5 4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
-    </svg>
+    
+<svg class="tick perk__check" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false">
+  <path d="M2.5 8.5l3.8 3.8L13.5 4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+
     <span>English/Korean</span>
   </li>
   <li class="perk">
-    <svg class="perk__check" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false">
-      <path d="M2.5 8.5l3.8 3.8L13.5 4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
-    </svg>
+    
+<svg class="tick perk__check" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false">
+  <path d="M2.5 8.5l3.8 3.8L13.5 4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+
     <span>No steps or stairs</span>
   </li>
   <li class="perk">
-    <svg class="perk__check" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false">
-      <path d="M2.5 8.5l3.8 3.8L13.5 4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
-    </svg>
+    
+<svg class="tick perk__check" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false">
+  <path d="M2.5 8.5l3.8 3.8L13.5 4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+
     <span>ADA-compliant entrance</span>
   </li>
   <li class="perk">
-    <svg class="perk__check" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false">
-      <path d="M2.5 8.5l3.8 3.8L13.5 4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
-    </svg>
+    
+<svg class="tick perk__check" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false">
+  <path d="M2.5 8.5l3.8 3.8L13.5 4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+
     <span>Accepts insurance</span>
   </li>
   <li class="perk">
-    <svg class="perk__check" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false">
-      <path d="M2.5 8.5l3.8 3.8L13.5 4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
-    </svg>
+    
+<svg class="tick perk__check" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false">
+  <path d="M2.5 8.5l3.8 3.8L13.5 4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+
     <span>Accepts credit cards / cash</span>
   </li>
 </ul>
@@ -425,24 +479,17 @@
 <!-- ============================================================
      Closing call to action
      ============================================================ -->
-<section class="section section--to-footer container">
+<section class="section section--to-footer container" data-pulse-section="cta">
   <div class="cta bleed-mobile">
     <div class="cta__body">
       <h2 class="cta__title">Schedule an appointment</h2>
       <p class="cta__text">Dr. Yoo Rehab Clinic welcomes new patients from across Northern New Jersey and New York City, including Englewood, Teaneck, Fort Lee, Palisades Park and Ridgefield. Call today to learn more about insurance, scheduling, and how we can help.</p>
       <div class="button-group cta__actions">
         
-<a href="tel:201-408-5151" class="button button--on-dark"><span class="button__icon" style="--button-icon: url('/v2/assets/svgs/call.svg')" aria-hidden="true"></span>Call now
+<a href="tel:201-408-5151" class="button button--on-dark" data-pulse="lead.call" data-pulse-place="home-cta"><span class="button__icon" style="--button-icon: url('/v2/assets/svgs/call.svg')" aria-hidden="true"></span>Call now
 </a>
 
       </div>
-    </div>
-    <div class="cta__media hide-mobile">
-      <picture class="">
-      <source type="image/webp" srcset="/v2/images/cta-vector-200w.webp 200w, /v2/images/cta-vector-400w.webp 400w, /v2/images/cta-vector-850w.webp 850w" sizes="(max-width: 64em) 100vw, 45vw">
-  <source type="image/jpeg" srcset="/v2/images/cta-vector-200w.jpeg 200w, /v2/images/cta-vector-400w.jpeg 400w, /v2/images/cta-vector-850w.jpeg 850w" sizes="(max-width: 64em) 100vw, 45vw">
-      <img src="/v2/images/cta-vector-200w.jpeg" width="850" height="566" alt="" loading="lazy" decoding="async">
-    </picture>
     </div>
   </div>
 </section>
@@ -479,8 +526,8 @@
     <div class="footer__col">
       <h2 class="footer__heading">Contact</h2>
       <ul class="footer__list">
-        <li><a href="tel:201-408-5151">(201) 408-5151</a></li>
-        <li><a href="mailto:dryoorehab@gmail.com">dryoorehab@gmail.com</a></li>
+        <li><a href="tel:201-408-5151" data-pulse="lead.call" data-pulse-place="footer">(201) 408-5151</a></li>
+        <li><a href="mailto:dryoorehab@gmail.com" data-pulse="lead.email" data-pulse-place="footer">dryoorehab@gmail.com</a></li>
         <li><span class="footer__muted">Fax (201) 408-5353</span></li>
       </ul>
     </div>
@@ -489,7 +536,7 @@
       <h2 class="footer__heading">Visit</h2>
       <ul class="footer__list">
         <li>
-          <a href="https://maps.app.goo.gl/wuRER31yewgWgnAy8" target="_blank" rel="noopener">
+          <a href="https://maps.app.goo.gl/wuRER31yewgWgnAy8" target="_blank" rel="noopener" data-pulse="intent.map" data-pulse-place="footer">
             25 Rockwood Pl Suite 220,<br>
             Englewood, NJ 07631
           </a>
@@ -514,11 +561,11 @@
              Collapses to just the actions while scrolling down. -->
         <div class="actionbar" id="actionbar">
             <div class="actionbar__actions">
-                <a class="button button--ghost button--compact actionbar__go" href="https://maps.app.goo.gl/wuRER31yewgWgnAy8" target="_blank" rel="noopener" aria-label="Get directions in Google Maps">
+                <a class="button button--ghost button--compact actionbar__go" href="https://maps.app.goo.gl/wuRER31yewgWgnAy8" target="_blank" rel="noopener" aria-label="Get directions in Google Maps" data-pulse="intent.map" data-pulse-place="actionbar">
                     <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2 4.5 20.29l.71.71L12 18l6.79 3 .71-.71z"></path></svg>
                     <span>Directions</span>
                 </a>
-                <a class="button button--compact actionbar__call" href="tel:201-408-5151" aria-label="Call (201) 408-5151">
+                <a class="button button--compact actionbar__call" href="tel:201-408-5151" aria-label="Call (201) 408-5151" data-pulse="lead.call" data-pulse-place="actionbar">
                     <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56-.35-.12-.74-.03-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z"></path></svg>
                     <span>(201) 408-5151</span>
                 </a>
@@ -531,10 +578,10 @@
                 </p>
                 <p class="actionbar__address">25 Rockwood Pl #220, Englewood NJ</p>
             </div>
-        </div>
-
-        <script defer="" src="/v2/assets/js/nav.js"></script>
-        <script defer="" src="/v2/assets/js/actionbar.js"></script>
+        </div><script defer="" src="/v2/assets/js/pulse.js?v=51deca36"></script>
+        <script defer="" src="/v2/assets/js/nav.js?v=c5a42078"></script>
+        <script defer="" src="/v2/assets/js/actionbar.js?v=70eba73b"></script>
+        <script defer="" src="/v2/assets/js/notice.js?v=d40556b1"></script>
 
         <!--
         This script adds a class to the body after scrolling 100px

@@ -7,18 +7,28 @@
 
         <!--Swap our for actual link-->
         <link rel="canonical" href="https://www.dryoopain.com/treatments/">
+        <link rel="alternate" hreflang="en" href="https://www.dryoopain.com/treatments/">
+        <link rel="alternate" hreflang="ko" href="https://www.dryoopain.com/kr/treatments/">
         <meta name="robots" content="noindex, nofollow">
 
-        <meta name="description" content="Our comprehensive treatments cover pain of the back, neck, arm and leg areas; motor vehicle, sports, work/occupational injuries; and traumatic brain injury.">
+        <meta name="description" content="Physician-led treatment for neck, back, shoulder and knee pain, car accident and work injuries. EMG nerve testing, ultrasound- and fluoroscopy-guided injections, PRP and rehabilitation in Englewood, NJ.">
         <meta name="keywords" content="">
-
         <!--Social Media Display-->
-        <meta property="og:title" content="Treatment Options">
-        <meta property="og:description" content="Our comprehensive treatments cover pain of the back, neck, arm and leg areas; motor vehicle, sports, work/occupational injuries; and traumatic brain injury.">
+        <meta property="og:site_name" content="Dr. Yoo Rehab Clinic">
+        <meta property="og:locale" content="en_US">
+        <meta property="og:title" content="Treatments &amp; Conditions">
+        <meta property="og:description" content="Physician-led treatment for neck, back, shoulder and knee pain, car accident and work injuries. EMG nerve testing, ultrasound- and fluoroscopy-guided injections, PRP and rehabilitation in Englewood, NJ.">
         <meta property="og:type" content="website">
         <meta property="og:url" content="https://www.dryoopain.com/treatments/">
-        <meta property="og:image" content="/v2/images/social.jpg">
-        <meta property="og:image:secure_url" content="/v2/images/social.jpg">
+        <meta property="og:image" content="https://www.dryoopain.com/images/clinic-interior-1920w.jpeg">
+        <meta property="og:image:secure_url" content="https://www.dryoopain.com/images/clinic-interior-1920w.jpeg">
+        <meta property="og:image:width" content="1920">
+        <meta property="og:image:height" content="1050">
+        <meta property="og:image:alt" content="A treatment room at Dr. Yoo Rehab Clinic">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="twitter:title" content="Treatments &amp; Conditions">
+        <meta name="twitter:description" content="Physician-led treatment for neck, back, shoulder and knee pain, car accident and work injuries. EMG nerve testing, ultrasound- and fluoroscopy-guided injections, PRP and rehabilitation in Englewood, NJ.">
+        <meta name="twitter:image" content="https://www.dryoopain.com/images/clinic-interior-1920w.jpeg">
 
         <!--Favicons-->
         <link rel="apple-touch-icon" sizes="180x180" href="/v2/assets/favicons/apple-touch-icon.png">
@@ -39,44 +49,48 @@
             base    -> reset + typography, intentionally overrides root
             components -> reusable UI blocks
             page    -> per-page composition, via `preloadCSS` front matter
-        -->
-        <link rel="stylesheet" href="/v2/css/tokens.css">
-        <link rel="stylesheet" href="/v2/css/root.css">
-        <link rel="stylesheet" href="/v2/css/base.css">
-        <link rel="stylesheet" href="/v2/css/components.css">
-        <link rel="stylesheet" href="/v2/css/pages.css">
+        --><link rel="stylesheet" href="/v2/css/tokens.css?v=3fa5763a">
+        <link rel="stylesheet" href="/v2/css/root.css?v=fc512214">
+        <link rel="stylesheet" href="/v2/css/base.css?v=98603fb9">
+        <link rel="stylesheet" href="/v2/css/components.css?v=264ccbae">
+        <link rel="stylesheet" href="/v2/css/pages.css?v=d08e4baa">
 
         <!--Put analytics tag here at the bottom to prevent it from render blocking-->
 
         <!-- For home page, use full title, including location for SEO. Other pages should just include the page name -->
         <title>
-            
                 Treatments | Dr Yoo Rehab Clinic
             
         </title>
     </head>
     <body>
         <!--Screen reader skip main nav-->
-        <a class="skip" aria-label="skip to main content" href="#main">Click To Skip To Main Content</a>
+        <a class="skip" href="#main">Skip to main content</a>
 
         <!-- ============================================ -->
 <!--                 Navigation                   -->
 <!-- ============================================ -->
 
 
+
+
+  
+  
+  
+  
   
   
   
   
   
 
-
+<div class="site-header" id="site-header">
 <div id="navigation">
     <div aria-hidden="true" class="background-color-div"></div>
     <div class="container">
         <!--Logo-->
         
-        <a class="logo" aria-label="click to go to home page" href="/v2/">
+        <a class="logo" aria-label="Go to the home page" href="/v2/">
         
             <img aria-hidden="true" src="/v2/assets/images/yblue.png" decoding="async" alt="Dr. Yoo Rehab Clinic logo" width="221" height="66">
         </a>
@@ -96,7 +110,7 @@
         </button>
 
         <!--Main Nav-->
-        <nav id="navbar-menu" aria-label="main navigation">
+        <nav id="navbar-menu" aria-label="Main navigation">
             <ul>
                     <li>
                         <a class="menu-row" href="/v2/">
@@ -140,11 +154,12 @@
         </nav>
 
         <!--Phone CTA-->
-        <a class="cs-phone-cta" href="tel:2014085151" aria-label="Call us at (201) 408-5151">
+        <a class="cs-phone-cta" href="tel:2014085151" aria-label="Call us at (201) 408-5151" data-pulse="lead.call" data-pulse-place="header">
             <span class="cs-phone-number">+1 (201) 408-5151</span>
             <span class="cs-phone-hours">M-F: 9AM-5:30PM</span>
         </a>
     </div>
+</div>
 </div>
 
         <main id="main">
@@ -152,169 +167,618 @@
 
 
 
-<!-- ============================================================
-     Treatment index — the tiles are the content and label themselves,
-     so the h1 stays for screen readers and search engines only; the nav
-     and the tab title already name this page for sighted visitors.
-     ============================================================ -->
-<section class="section section--lead container">
-  <h1 class="visually-hidden">Treatment options</h1>
 
-  <ul class="tile-grid bleed-mobile">
+
+
+<!-- ============================================================
+     Lead
+
+     Three things: what the page is, the one claim this page can make that
+     the home page cannot, and a way past all of it.
+
+     The credentials strip that used to sit here — years, rating, board
+     count, languages — has gone to the detail pages. Every figure in it was
+     already on the home page the reader just came from, so it was spending a
+     screen to repeat somebody else's argument. See pages.js.
+
+     There was a fourth thing here — the `cycle` strip, the four stages of
+     care set on one line with chevrons between them. It has gone, for two
+     reasons that compound. It was the third statement of a single claim
+     inside 285 pixels: the headline says "from diagnosis to recovery, in
+     one office", the paragraph says "one physician and one building, start
+     to finish", and then four verbs said it again. And a bold,
+     chevron-separated row of words sitting directly on top of the page's
+     only navigation is a breadcrumb as far as any reader is concerned — so
+     the inert strip was out-signalling the real one, which was styled as a
+     row of pale passive labels. The two signals were exactly inverted.
+
+     Removing it takes 39px off the phone lede and leaves the jump nav as
+     the only strip under the paragraph, which is most of what makes it
+     legible as navigation. The macro and its styles are still in
+     components.html if the claim ever needs showing rather than telling
+     somewhere it is not competing with a nav.
+     ============================================================ -->
+<section class="section section--lead section--to-banner container" data-pulse-section="lead">
+  <div class="page-lead">
+    <p class="section-topper">Treatments</p>
+    <h1 class="page-lead__title">From diagnosis to recovery, in one office</h1>
+    <p class="page-lead__text">Pain care is usually split across three practices — one to diagnose, one to inject, one to rehabilitate — with nobody holding the thread. Here it is one physician and one building, start to finish.</p>
+  </div>
+
+  
+<nav class="jump-nav" aria-labelledby="jump-nav-label">
+  <p class="jump-nav__label" id="jump-nav-label">Jump to</p>
+  <ul class="jump-nav__list">
     <li>
-      <a class="tile" href="/v2/contact/">
-        <span class="tile__media">
-          <picture class="">
-      <source type="image/webp" srcset="/v2/images/neck2-200w.webp 200w, /v2/images/neck2-400w.webp 400w, /v2/images/neck2-850w.webp 850w, /v2/images/neck2-1920w.webp 1920w" sizes="(max-width: 43.125em) 50vw, (max-width: 62.5em) 33vw, 25vw">
-  <source type="image/jpeg" srcset="/v2/images/neck2-200w.jpeg 200w, /v2/images/neck2-400w.jpeg 400w, /v2/images/neck2-850w.jpeg 850w, /v2/images/neck2-1920w.jpeg 1920w" sizes="(max-width: 43.125em) 50vw, (max-width: 62.5em) 33vw, 25vw">
-      <img src="/v2/images/neck2-200w.jpeg" width="1920" height="1282" alt="" loading="lazy" decoding="async">
-    </picture>
-        </span>
-        <span class="tile__label">Neck</span>
+      <a class="jump" href="#areas">
+        <span class="jump__label">Find your pain<span class="jump__arrow" aria-hidden="true"></span></span><span class="jump__hint">Neck, back, shoulder, knee</span>
       </a>
     </li>
     <li>
-      <a class="tile" href="/v2/contact/">
-        <span class="tile__media">
-          <picture class="">
-      <source type="image/webp" srcset="/v2/images/spine-200w.webp 200w, /v2/images/spine-400w.webp 400w, /v2/images/spine-850w.webp 850w, /v2/images/spine-1920w.webp 1920w, /v2/images/spine-2500w.webp 2500w" sizes="(max-width: 43.125em) 50vw, (max-width: 62.5em) 33vw, 25vw">
-  <source type="image/jpeg" srcset="/v2/images/spine-200w.jpeg 200w, /v2/images/spine-400w.jpeg 400w, /v2/images/spine-850w.jpeg 850w, /v2/images/spine-1920w.jpeg 1920w, /v2/images/spine-2500w.jpeg 2500w" sizes="(max-width: 43.125em) 50vw, (max-width: 62.5em) 33vw, 25vw">
-      <img src="/v2/images/spine-200w.jpeg" width="2500" height="2394" alt="" loading="lazy" decoding="async">
-    </picture>
-        </span>
-        <span class="tile__label">Back</span>
+      <a class="jump" href="#injections">
+        <span class="jump__label">Injections<span class="jump__arrow" aria-hidden="true"></span></span><span class="jump__hint">Epidural, nerve block, EMG, ultrasound</span>
       </a>
     </li>
     <li>
-      <a class="tile" href="/v2/contact/">
-        <span class="tile__media">
-          <picture class="">
-      <source type="image/webp" srcset="/v2/images/writing-200w.webp 200w, /v2/images/writing-400w.webp 400w, /v2/images/writing-850w.webp 850w, /v2/images/writing-1920w.webp 1920w, /v2/images/writing-2500w.webp 2500w" sizes="(max-width: 43.125em) 50vw, (max-width: 62.5em) 33vw, 25vw">
-  <source type="image/jpeg" srcset="/v2/images/writing-200w.jpeg 200w, /v2/images/writing-400w.jpeg 400w, /v2/images/writing-850w.jpeg 850w, /v2/images/writing-1920w.jpeg 1920w, /v2/images/writing-2500w.jpeg 2500w" sizes="(max-width: 43.125em) 50vw, (max-width: 62.5em) 33vw, 25vw">
-      <img src="/v2/images/writing-200w.jpeg" width="2500" height="1666" alt="" loading="lazy" decoding="async">
-    </picture>
-        </span>
-        <span class="tile__label">Shoulder, Elbow, Wrist &amp; Hand</span>
+      <a class="jump" href="#rehab">
+        <span class="jump__label">Rehab &amp; therapy<span class="jump__arrow" aria-hidden="true"></span></span><span class="jump__hint">Therapy, acupuncture, shockwave</span>
       </a>
     </li>
     <li>
-      <a class="tile" href="/v2/contact/">
-        <span class="tile__media">
-          <picture class="">
-      <source type="image/webp" srcset="/v2/images/crutch-200w.webp 200w, /v2/images/crutch-400w.webp 400w, /v2/images/crutch-850w.webp 850w, /v2/images/crutch-1920w.webp 1920w, /v2/images/crutch-2500w.webp 2500w" sizes="(max-width: 43.125em) 50vw, (max-width: 62.5em) 33vw, 25vw">
-  <source type="image/jpeg" srcset="/v2/images/crutch-200w.jpeg 200w, /v2/images/crutch-400w.jpeg 400w, /v2/images/crutch-850w.jpeg 850w, /v2/images/crutch-1920w.jpeg 1920w, /v2/images/crutch-2500w.jpeg 2500w" sizes="(max-width: 43.125em) 50vw, (max-width: 62.5em) 33vw, 25vw">
-      <img src="/v2/images/crutch-200w.jpeg" width="2500" height="2824" alt="" loading="lazy" decoding="async">
-    </picture>
-        </span>
-        <span class="tile__label">Hip, Knee, Ankle &amp; Foot</span>
-      </a>
-    </li>
-    <li>
-      <a class="tile" href="/v2/contact/">
-        <span class="tile__media">
-          <picture class="">
-      <source type="image/webp" srcset="/v2/images/emg-200w.webp 200w, /v2/images/emg-400w.webp 400w, /v2/images/emg-850w.webp 850w, /v2/images/emg-1920w.webp 1920w, /v2/images/emg-2500w.webp 2500w" sizes="(max-width: 43.125em) 50vw, (max-width: 62.5em) 33vw, 25vw">
-  <source type="image/jpeg" srcset="/v2/images/emg-200w.jpeg 200w, /v2/images/emg-400w.jpeg 400w, /v2/images/emg-850w.jpeg 850w, /v2/images/emg-1920w.jpeg 1920w, /v2/images/emg-2500w.jpeg 2500w" sizes="(max-width: 43.125em) 50vw, (max-width: 62.5em) 33vw, 25vw">
-      <img src="/v2/images/emg-200w.jpeg" width="2500" height="1875" alt="" loading="lazy" decoding="async">
-    </picture>
-        </span>
-        <span class="tile__label">Electromyography (EMG)</span>
-      </a>
-    </li>
-    <li>
-      <a class="tile" href="/v2/contact/">
-        <span class="tile__media">
-          <picture class="">
-      <source type="image/webp" srcset="/v2/images/ct-200w.webp 200w, /v2/images/ct-400w.webp 400w, /v2/images/ct-850w.webp 850w, /v2/images/ct-1920w.webp 1920w, /v2/images/ct-2500w.webp 2500w" sizes="(max-width: 43.125em) 50vw, (max-width: 62.5em) 33vw, 25vw">
-  <source type="image/jpeg" srcset="/v2/images/ct-200w.jpeg 200w, /v2/images/ct-400w.jpeg 400w, /v2/images/ct-850w.jpeg 850w, /v2/images/ct-1920w.jpeg 1920w, /v2/images/ct-2500w.jpeg 2500w" sizes="(max-width: 43.125em) 50vw, (max-width: 62.5em) 33vw, 25vw">
-      <img src="/v2/images/ct-200w.jpeg" width="2500" height="1666" alt="" loading="lazy" decoding="async">
-    </picture>
-        </span>
-        <span class="tile__label">Brain Injury, Stroke &amp; Spasticity</span>
-      </a>
-    </li>
-    <li>
-      <a class="tile" href="/v2/contact/">
-        <span class="tile__media">
-          <picture class="">
-      <source type="image/webp" srcset="/v2/images/wheel-200w.webp 200w, /v2/images/wheel-400w.webp 400w, /v2/images/wheel-850w.webp 850w, /v2/images/wheel-1920w.webp 1920w, /v2/images/wheel-2500w.webp 2500w" sizes="(max-width: 43.125em) 50vw, (max-width: 62.5em) 33vw, 25vw">
-  <source type="image/jpeg" srcset="/v2/images/wheel-200w.jpeg 200w, /v2/images/wheel-400w.jpeg 400w, /v2/images/wheel-850w.jpeg 850w, /v2/images/wheel-1920w.jpeg 1920w, /v2/images/wheel-2500w.jpeg 2500w" sizes="(max-width: 43.125em) 50vw, (max-width: 62.5em) 33vw, 25vw">
-      <img src="/v2/images/wheel-200w.jpeg" width="2500" height="1875" alt="" loading="lazy" decoding="async">
-    </picture>
-        </span>
-        <span class="tile__label">Musculoskeletal Ultrasound</span>
-      </a>
-    </li>
-    <li>
-      <a class="tile" href="/v2/contact/">
-        <span class="tile__media">
-          <picture class="">
-      <source type="image/webp" srcset="/v2/images/needle-200w.webp 200w, /v2/images/needle-400w.webp 400w, /v2/images/needle-850w.webp 850w, /v2/images/needle-1920w.webp 1920w, /v2/images/needle-2500w.webp 2500w" sizes="(max-width: 43.125em) 50vw, (max-width: 62.5em) 33vw, 25vw">
-  <source type="image/jpeg" srcset="/v2/images/needle-200w.jpeg 200w, /v2/images/needle-400w.jpeg 400w, /v2/images/needle-850w.jpeg 850w, /v2/images/needle-1920w.jpeg 1920w, /v2/images/needle-2500w.jpeg 2500w" sizes="(max-width: 43.125em) 50vw, (max-width: 62.5em) 33vw, 25vw">
-      <img src="/v2/images/needle-200w.jpeg" width="2500" height="1666" alt="" loading="lazy" decoding="async">
-    </picture>
-        </span>
-        <span class="tile__label">Botox Treatment</span>
-      </a>
-    </li>
-    <li>
-      <a class="tile" href="/v2/contact/">
-        <span class="tile__media">
-          <picture class="">
-      <source type="image/webp" srcset="/v2/images/car-200w.webp 200w, /v2/images/car-400w.webp 400w, /v2/images/car-850w.webp 850w" sizes="(max-width: 43.125em) 50vw, (max-width: 62.5em) 33vw, 25vw">
-  <source type="image/jpeg" srcset="/v2/images/car-200w.jpeg 200w, /v2/images/car-400w.jpeg 400w, /v2/images/car-850w.jpeg 850w" sizes="(max-width: 43.125em) 50vw, (max-width: 62.5em) 33vw, 25vw">
-      <img src="/v2/images/car-200w.jpeg" width="850" height="1062" alt="" loading="lazy" decoding="async">
-    </picture>
-        </span>
-        <span class="tile__label">Motor Vehicle Accidents</span>
-      </a>
-    </li>
-    <li>
-      <a class="tile" href="/v2/contact/">
-        <span class="tile__media">
-          <picture class="">
-      <source type="image/webp" srcset="/v2/images/golf-200w.webp 200w, /v2/images/golf-400w.webp 400w, /v2/images/golf-850w.webp 850w, /v2/images/golf-1920w.webp 1920w" sizes="(max-width: 43.125em) 50vw, (max-width: 62.5em) 33vw, 25vw">
-  <source type="image/jpeg" srcset="/v2/images/golf-200w.jpeg 200w, /v2/images/golf-400w.jpeg 400w, /v2/images/golf-850w.jpeg 850w, /v2/images/golf-1920w.jpeg 1920w" sizes="(max-width: 43.125em) 50vw, (max-width: 62.5em) 33vw, 25vw">
-      <img src="/v2/images/golf-200w.jpeg" width="1920" height="1279" alt="" loading="lazy" decoding="async">
-    </picture>
-        </span>
-        <span class="tile__label">Sports Injuries</span>
-      </a>
-    </li>
-    <li>
-      <a class="tile" href="/v2/contact/">
-        <span class="tile__media">
-          <picture class="">
-      <source type="image/webp" srcset="/v2/images/office-200w.webp 200w, /v2/images/office-400w.webp 400w, /v2/images/office-850w.webp 850w, /v2/images/office-1920w.webp 1920w, /v2/images/office-2500w.webp 2500w" sizes="(max-width: 43.125em) 50vw, (max-width: 62.5em) 33vw, 25vw">
-  <source type="image/jpeg" srcset="/v2/images/office-200w.jpeg 200w, /v2/images/office-400w.jpeg 400w, /v2/images/office-850w.jpeg 850w, /v2/images/office-1920w.jpeg 1920w, /v2/images/office-2500w.jpeg 2500w" sizes="(max-width: 43.125em) 50vw, (max-width: 62.5em) 33vw, 25vw">
-      <img src="/v2/images/office-200w.jpeg" width="2500" height="1875" alt="" loading="lazy" decoding="async">
-    </picture>
-        </span>
-        <span class="tile__label">Work &amp; Occupational Injuries</span>
-      </a>
-    </li>
-    <li>
-      <a class="tile" href="/v2/contact/">
-        <span class="tile__media">
-          <picture class="">
-      <source type="image/webp" srcset="/v2/images/us-200w.webp 200w, /v2/images/us-400w.webp 400w, /v2/images/us-850w.webp 850w, /v2/images/us-1920w.webp 1920w, /v2/images/us-2500w.webp 2500w" sizes="(max-width: 43.125em) 50vw, (max-width: 62.5em) 33vw, 25vw">
-  <source type="image/jpeg" srcset="/v2/images/us-200w.jpeg 200w, /v2/images/us-400w.jpeg 400w, /v2/images/us-850w.jpeg 850w, /v2/images/us-1920w.jpeg 1920w, /v2/images/us-2500w.jpeg 2500w" sizes="(max-width: 43.125em) 50vw, (max-width: 62.5em) 33vw, 25vw">
-      <img src="/v2/images/us-200w.jpeg" width="2500" height="1875" alt="" loading="lazy" decoding="async">
-    </picture>
-        </span>
-        <span class="tile__label">Physical Rehabilitation</span>
+      <a class="jump" href="#wellness">
+        <span class="jump__label">Wellness<span class="jump__arrow" aria-hidden="true"></span></span><span class="jump__hint">PRP, IV therapy, cosmetic Botox</span>
       </a>
     </li>
   </ul>
+</nav>
+
 </section>
 
 <!-- ============================================================
-     Opening hours
+     Car accidents
+
+     A band, not a panel. The full argument lives at /car-accident-injury/,
+     which is a landing page rather than a library page — a car accident is
+     neither a treatment nor a condition, see accident.js. This is a line
+     pointing at it,
+     placed high enough that an accident patient meets it immediately and
+     small enough that everybody else scrolls past it in one movement.
+
+     Flush to the lead above rather than a section gap away: it belongs with
+     the orientation at the top of the page, not as the first content section.
+     On a phone it also adjoins the panel below it, where both run edge to
+     edge and the gap between them is a bare white band — see
+     .section--join-next in components.css.
      ============================================================ -->
-<section class="section container">
-  <div class="feature feature--even">
-    <div class="feature__body">
-      <h2 class="feature__title">Opening hours</h2>
+<section class="section section--flush-top section--to-content container" data-pulse-section="banner">
+  
+<a class="banner bleed-mobile" href="/v2/car-accident-injury/" aria-label="Care for patients injured in a motor vehicle accident" data-banner-sheen="">
+  <span class="banner__icon" style="--banner-icon: url('/v2/assets/svgs/icon-injury-stroke.svg')" aria-hidden="true"></span>
+  <span class="banner__body">
+    <strong class="banner__lead">Car accident?</strong>
+    <span class="banner__text">Seeing a physician soon after a crash can help both your recovery and your insurance claim.</span>
+    <span class="banner__cta">Accident care &rsaquo;</span>
+  </span>
+
+</a>
+
+</section>
+
+<!-- ============================================================
+     Pain by body area — the four cards that replaced twelve tiles
+     ============================================================ -->
+<section class="section container" id="areas" aria-labelledby="areas-title" data-pulse-section="areas">
+  <div class="section-heading section-heading--start">
+    <h2 class="section-heading__title" id="areas-title">Find your pain</h2>
+    <p class="section-heading__text">Start where it hurts. The same area can have very different causes, and finding yours is what the first appointment is for.</p>
+  </div>
+<ul class="area-grid">
+  <li class="area">
+    <span class="area__media">
+      <picture class="">
+      <source type="image/webp" srcset="/v2/images/neck2-200w.webp 200w, /v2/images/neck2-400w.webp 400w, /v2/images/neck2-850w.webp 850w, /v2/images/neck2-1920w.webp 1920w" sizes="(max-width: 43.0625em) 40vw, (max-width: 62.4375em) 50vw, 25vw">
+  <source type="image/jpeg" srcset="/v2/images/neck2-200w.jpeg 200w, /v2/images/neck2-400w.jpeg 400w, /v2/images/neck2-850w.jpeg 850w, /v2/images/neck2-1920w.jpeg 1920w" sizes="(max-width: 43.0625em) 40vw, (max-width: 62.4375em) 50vw, 25vw">
+      <img src="/v2/images/neck2-200w.jpeg" width="1920" height="1282" alt="A woman holding the back of her neck with both hands" loading="lazy" decoding="async">
+    </picture>
+    </span>
+    <div class="area__body">
+      <h3 class="area__title">Neck</h3>
+      <ul class="area__list">
+        <li><a class="area__link" href="/v2/conditions/herniated-disc/">Herniated or bulging disc</a></li>
+        <li><a class="area__link" href="/v2/conditions/pinched-nerve/">Pinched nerve (radiculopathy)</a></li>
+        <li><a class="area__link" href="/v2/conditions/whiplash/">Whiplash after a collision</a></li>
+        <li><a class="area__link" href="/v2/conditions/myofascial-pain/">Muscle spasm and myofascial pain</a></li>
+      </ul>
+    </div>
+  </li>
+  <li class="area">
+    <span class="area__media">
+      <picture class="">
+      <source type="image/webp" srcset="/v2/images/spine-200w.webp 200w, /v2/images/spine-400w.webp 400w, /v2/images/spine-850w.webp 850w, /v2/images/spine-1920w.webp 1920w, /v2/images/spine-2500w.webp 2500w" sizes="(max-width: 43.0625em) 40vw, (max-width: 62.4375em) 50vw, 25vw">
+  <source type="image/jpeg" srcset="/v2/images/spine-200w.jpeg 200w, /v2/images/spine-400w.jpeg 400w, /v2/images/spine-850w.jpeg 850w, /v2/images/spine-1920w.jpeg 1920w, /v2/images/spine-2500w.jpeg 2500w" sizes="(max-width: 43.0625em) 40vw, (max-width: 62.4375em) 50vw, 25vw">
+      <img src="/v2/images/spine-200w.jpeg" width="2500" height="2394" alt="An anatomical model of the spine and spinal nerves" loading="lazy" decoding="async">
+    </picture>
+    </span>
+    <div class="area__body">
+      <h3 class="area__title">Back</h3>
+      <ul class="area__list">
+        <li><a class="area__link" href="/v2/conditions/low-back-pain/">Low back pain</a></li>
+        <li><a class="area__link" href="/v2/conditions/sciatica/">Sciatica</a></li>
+        <li><a class="area__link" href="/v2/conditions/spinal-stenosis/">Spinal stenosis</a></li>
+        <li><a class="area__link" href="/v2/conditions/facet-joint-pain/">Facet joint pain</a></li>
+      </ul>
+    </div>
+  </li>
+  <li class="area">
+    <span class="area__media">
+      <picture class="">
+      <source type="image/webp" srcset="/v2/images/writing-200w.webp 200w, /v2/images/writing-400w.webp 400w, /v2/images/writing-850w.webp 850w, /v2/images/writing-1920w.webp 1920w, /v2/images/writing-2500w.webp 2500w" sizes="(max-width: 43.0625em) 40vw, (max-width: 62.4375em) 50vw, 25vw">
+  <source type="image/jpeg" srcset="/v2/images/writing-200w.jpeg 200w, /v2/images/writing-400w.jpeg 400w, /v2/images/writing-850w.jpeg 850w, /v2/images/writing-1920w.jpeg 1920w, /v2/images/writing-2500w.jpeg 2500w" sizes="(max-width: 43.0625em) 40vw, (max-width: 62.4375em) 50vw, 25vw">
+      <img src="/v2/images/writing-200w.jpeg" width="2500" height="1666" alt="A hand holding a pen, writing in a notebook" loading="lazy" decoding="async">
+    </picture>
+    </span>
+    <div class="area__body">
+      <h3 class="area__title">Shoulder, elbow, wrist &amp; hand</h3>
+      <ul class="area__list">
+        <li><a class="area__link" href="/v2/conditions/rotator-cuff-injury/">Rotator cuff injury</a></li>
+        <li><a class="area__link" href="/v2/conditions/frozen-shoulder/">Frozen shoulder</a></li>
+        <li><a class="area__link" href="/v2/conditions/tennis-and-golfers-elbow/">Tennis and golfer’s elbow</a></li>
+        <li><a class="area__link" href="/v2/conditions/carpal-tunnel-syndrome/">Carpal tunnel syndrome</a></li>
+      </ul>
+    </div>
+  </li>
+  <li class="area">
+    <span class="area__media">
+      <picture class="">
+      <source type="image/webp" srcset="/v2/images/crutch-200w.webp 200w, /v2/images/crutch-400w.webp 400w, /v2/images/crutch-850w.webp 850w, /v2/images/crutch-1920w.webp 1920w, /v2/images/crutch-2500w.webp 2500w" sizes="(max-width: 43.0625em) 40vw, (max-width: 62.4375em) 50vw, 25vw">
+  <source type="image/jpeg" srcset="/v2/images/crutch-200w.jpeg 200w, /v2/images/crutch-400w.jpeg 400w, /v2/images/crutch-850w.jpeg 850w, /v2/images/crutch-1920w.jpeg 1920w, /v2/images/crutch-2500w.jpeg 2500w" sizes="(max-width: 43.0625em) 40vw, (max-width: 62.4375em) 50vw, 25vw">
+      <img src="/v2/images/crutch-200w.jpeg" width="2500" height="2824" alt="A man walking outdoors with a forearm crutch" loading="lazy" decoding="async">
+    </picture>
+    </span>
+    <div class="area__body">
+      <h3 class="area__title">Hip, knee, ankle &amp; foot</h3>
+      <ul class="area__list">
+        <li><a class="area__link" href="/v2/conditions/osteoarthritis/">Osteoarthritis</a></li>
+        <li><a class="area__link" href="/v2/conditions/bursitis-and-tendonitis/">Bursitis and tendonitis</a></li>
+        <li><a class="area__link" href="/v2/conditions/meniscus-and-ligament-injury/">Meniscus and ligament injury</a></li>
+        <li><a class="area__link" href="/v2/conditions/plantar-fasciitis/">Plantar fasciitis</a></li>
+      </ul>
+    </div>
+  </li>
+</ul>
+
+</section>
+
+<!-- ============================================================
+     The remaining categories, as rows
+
+     One loop over `groups`, so adding a category is a data change and the
+     order of the four is a data decision rather than a markup one.
+     ============================================================ -->
+<section class="section container" id="injections" aria-labelledby="injections-title" data-pulse-section="group:injections">
+<div class="section-heading section-heading--start">
+  <h2 class="section-heading__title" id="injections-title">Injections and procedures</h2><p class="section-heading__text">Every injection is placed under live imaging (fluoroscopy or ultrasound) and administered with minimal pain through expert technique. The medication is FDA-approved and made in America.</p>
+</div>
+
+<ul class="treatment-list">
+  <li class="treatment">
+    <a class="treatment__row treatment__row--link" href="/v2/treatments/epidural-steroid-injection/">
+      <span class="treatment__main">
+        <h3 class="treatment__title">
+          Epidural steroid injection</h3>
+        <p class="treatment__text">For nerve pain running down an arm or a leg from a disc or from stenosis. Placed under C-arm fluoroscopy, at the level that is actually generating the pain.</p>
+      </span>
+      <span class="chev" aria-hidden="true">&rsaquo;</span>
+    </a>
+  </li>
+  <li class="treatment">
+    <a class="treatment__row treatment__row--link" href="/v2/treatments/nerve-block/">
+      <span class="treatment__main">
+        <h3 class="treatment__title">
+          Nerve block</h3>
+        <p class="treatment__text">Anaesthetic placed around a specific nerve under live imaging — both to establish that the nerve is the one generating your pain, and to interrupt it once it is.</p>
+      </span>
+      <span class="chev" aria-hidden="true">&rsaquo;</span>
+    </a>
+  </li>
+  <li class="treatment">
+    <a class="treatment__row treatment__row--link" href="/v2/treatments/joint-injection/">
+      <span class="treatment__main">
+        <h3 class="treatment__title">
+          Joint injection</h3>
+        <p class="treatment__text">Shoulder, knee, hip and the smaller joints, guided by ultrasound so the medication reaches the joint space rather than the tissue around it.</p>
+      </span>
+      <span class="chev" aria-hidden="true">&rsaquo;</span>
+    </a>
+  </li>
+  <li class="treatment">
+    <a class="treatment__row treatment__row--link" href="/v2/treatments/trigger-point-injection/">
+      <span class="treatment__main">
+        <h3 class="treatment__title">
+          Trigger point injection</h3>
+        <p class="treatment__text">For the tight, tender bands of muscle that go on hurting long after the injury that started them has healed.</p>
+      </span>
+      <span class="chev" aria-hidden="true">&rsaquo;</span>
+    </a>
+  </li>
+  <li class="treatment">
+    <a class="treatment__row treatment__row--link" href="/v2/treatments/botox-for-spasticity/">
+      <span class="treatment__main">
+        <h3 class="treatment__title">
+          Botox injection for spasticity</h3>
+        <p class="treatment__text">For muscle spasticity after a stroke or a brain injury, and for chronic muscle tightness that has not responded to therapy.</p>
+      </span>
+      <span class="chev" aria-hidden="true">&rsaquo;</span>
+    </a>
+  </li>
+  <li class="treatment">
+    <a class="treatment__row treatment__row--link" href="#wellness">
+      <span class="treatment__main">
+        <h3 class="treatment__title">
+          PRP, IV therapy, cosmetic Botox and more <span class="treatment__tag">Self-pay</span></h3>
+        <p class="treatment__text">From tendon and joint repair through to cosmetic work, at Dr. Yoo Rehab Clinic.</p>
+      </span>
+      <span class="chev" aria-hidden="true">&rsaquo;</span>
+    </a>
+  </li>
+</ul>
+
+</section>
+<section class="section section--panel container" id="prp" aria-labelledby="prp-title" data-pulse-section="spotlight:injections">
+  
+<div class="spotlight spotlight--offer bleed-mobile">
+  <div class="spotlight__main">
+  <div class="spotlight__media">
+    <picture class="">
+      <source type="image/webp" srcset="/v2/images/needle-200w.webp 200w, /v2/images/needle-400w.webp 400w, /v2/images/needle-850w.webp 850w, /v2/images/needle-1920w.webp 1920w, /v2/images/needle-2500w.webp 2500w" sizes="(max-width: 62.4375em) 100vw, 40vw">
+  <source type="image/jpeg" srcset="/v2/images/needle-200w.jpeg 200w, /v2/images/needle-400w.jpeg 400w, /v2/images/needle-850w.jpeg 850w, /v2/images/needle-1920w.jpeg 1920w, /v2/images/needle-2500w.jpeg 2500w" sizes="(max-width: 62.4375em) 100vw, 40vw">
+      <img src="/v2/images/needle-200w.jpeg" width="2500" height="1666" alt="A prepared syringe resting against a row of sealed medication vials" loading="lazy" decoding="async">
+    </picture>
+  </div>
+
+  <div class="spotlight__body">
+    <p class="spotlight__eyebrow">Regenerative injections</p>
+    <h2 class="spotlight__title" id="prp-title">PRP, put exactly where it needs to go</h2>
+    <p class="spotlight__text">Platelet-rich plasma concentrates the repair factors already in your own blood and delivers them into a worn tendon, ligament or joint. The growth factors those platelets carry are what start the repair response off again.</p>
+    <ul class="spotlight__points">
+      <li>
+<svg class="tick spotlight__tick" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false">
+  <path d="M2.5 8.5l3.8 3.8L13.5 4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+<span>Aims to restart a repair that stalled, rather than mask the pain</span></li>
+      <li>
+<svg class="tick spotlight__tick" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false">
+  <path d="M2.5 8.5l3.8 3.8L13.5 4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+<span>Ultrasound-guided placement, not a landmark guess</span></li>
+      <li>
+<svg class="tick spotlight__tick" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false">
+  <path d="M2.5 8.5l3.8 3.8L13.5 4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+<span>Drawn from your own blood — no donor material, no steroid</span></li>
+      <li>
+<svg class="tick spotlight__tick" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false">
+  <path d="M2.5 8.5l3.8 3.8L13.5 4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+<span>For tendon, ligament and joint wear that has not settled with therapy</span></li>
+    </ul>
+    <p class="spotlight__note">PRP is a self-pay treatment. You get the full price before anything is scheduled.</p>
+    <div class="button-group spotlight__actions">
+<a href="tel:201-408-5151" class="button" data-pulse-place="spotlight"><span class="button__icon" style="--button-icon: url('/v2/assets/svgs/call.svg')" aria-hidden="true"></span>Ask about PRP
+</a>
+
+<a href="/v2/treatments/prp/" class="button button--ghost" data-pulse-place="spotlight-alt">Full PRP details
+</a>
+
+    </div>
+  </div>
+  </div>
+</div>
+
+</section>
+<section class="section container" id="diagnostics" aria-labelledby="diagnostics-title" data-pulse-section="group:diagnostics">
+<div class="section-heading section-heading--start">
+  <h2 class="section-heading__title" id="diagnostics-title">Testing and imaging</h2>
+</div>
+
+<ul class="treatment-list">
+  <li class="treatment">
+    <a class="treatment__row treatment__row--link" href="/v2/treatments/emg-nerve-conduction-study/">
+      <span class="treatment__main">
+        <h3 class="treatment__title">
+          Electromyography (EMG) and nerve conduction study</h3>
+        <p class="treatment__text">Measures what the nerves and muscles are actually doing. It is how a pinched nerve, carpal tunnel, or nerve injury after a crash gets proved rather than guessed at. Dr. Yoo is board certified in electrodiagnostic medicine.</p>
+      </span>
+      <span class="chev" aria-hidden="true">&rsaquo;</span>
+    </a>
+  </li>
+  <li class="treatment">
+    <a class="treatment__row treatment__row--link" href="/v2/treatments/musculoskeletal-ultrasound/">
+      <span class="treatment__main">
+        <h3 class="treatment__title">
+          Musculoskeletal ultrasound</h3>
+        <p class="treatment__text">Live imaging of tendons, ligaments and joints in the room with you, with no radiation — used both to find the problem and to steer the needle.</p>
+      </span>
+      <span class="chev" aria-hidden="true">&rsaquo;</span>
+    </a>
+  </li>
+  <li class="treatment">
+    <a class="treatment__row treatment__row--link" href="/v2/treatments/fluoroscopy/">
+      <span class="treatment__main">
+        <h3 class="treatment__title">
+          C-arm fluoroscopy</h3>
+        <p class="treatment__text">Real-time X-ray guidance for spinal injections, so the medication lands at the exact level causing the pain instead of near it.</p>
+      </span>
+      <span class="chev" aria-hidden="true">&rsaquo;</span>
+    </a>
+  </li>
+</ul>
+
+</section>
+<section class="section container" id="injury" aria-labelledby="injury-title" data-pulse-section="group:injury">
+<div class="section-heading section-heading--start">
+  <h2 class="section-heading__title" id="injury-title">Injury and accident care</h2>
+</div>
+
+<ul class="treatment-list">
+  <li class="treatment">
+    <a class="treatment__row treatment__row--link" href="/v2/car-accident-injury/">
+      <span class="treatment__main">
+        <h3 class="treatment__title">
+          Motor vehicle accidents <span class="treatment__tag treatment__tag--positive">PIP insurance</span></h3>
+        <p class="treatment__text">Whiplash, disc injury and nerve pain after a collision, evaluated and treated by a physician.</p>
+      </span>
+      <span class="chev" aria-hidden="true">&rsaquo;</span>
+    </a>
+  </li>
+  <li class="treatment">
+    <a class="treatment__row treatment__row--link" href="/v2/conditions/work-injuries/">
+      <span class="treatment__main">
+        <h3 class="treatment__title">
+          Work and occupational injuries</h3>
+        <p class="treatment__text">Lifting injuries, repetitive strain and falls at work, with the examination and testing a claim needs put on the record.</p>
+      </span>
+      <span class="chev" aria-hidden="true">&rsaquo;</span>
+    </a>
+  </li>
+  <li class="treatment">
+    <a class="treatment__row treatment__row--link" href="/v2/conditions/sports-injuries/">
+      <span class="treatment__main">
+        <h3 class="treatment__title">
+          Sports injuries</h3>
+        <p class="treatment__text">Sprains, tendon and ligament injuries, and overuse pain — treated with getting back to the sport as the goal, not just the absence of pain.</p>
+      </span>
+      <span class="chev" aria-hidden="true">&rsaquo;</span>
+    </a>
+  </li>
+</ul>
+
+</section>
+<section class="section container" id="rehab" aria-labelledby="rehab-title" data-pulse-section="group:rehab">
+<div class="section-heading section-heading--start">
+  <h2 class="section-heading__title" id="rehab-title">Rehabilitation and therapy</h2>
+</div>
+
+<ul class="treatment-list">
+  <li class="treatment">
+    <a class="treatment__row treatment__row--link" href="/v2/treatments/physical-therapy/">
+      <span class="treatment__main">
+        <h3 class="treatment__title">
+          Physical and exercise therapy <span class="treatment__tag treatment__tag--partner">Partner</span></h3>
+        <p class="treatment__text">Supervised programmes to rebuild strength, range and function in the muscles, joints and soft tissue that were injured.</p>
+      </span>
+      <span class="chev" aria-hidden="true">&rsaquo;</span>
+    </a>
+  </li>
+  <li class="treatment">
+    <a class="treatment__row treatment__row--link" href="/v2/treatments/stroke-brain-injury-rehabilitation/">
+      <span class="treatment__main">
+        <h3 class="treatment__title">
+          Stroke, brain injury and spasticity rehabilitation</h3>
+        <p class="treatment__text">Recovery of movement, balance and function after a stroke or a traumatic brain injury, including Botox for spasticity. Dr. Yoo is board-certified in brain injury medicine.</p>
+      </span>
+      <span class="chev" aria-hidden="true">&rsaquo;</span>
+    </a>
+  </li>
+  <li class="treatment">
+    <a class="treatment__row treatment__row--link" href="/v2/treatments/shockwave-therapy/">
+      <span class="treatment__main">
+        <h3 class="treatment__title">
+          Shockwave therapy</h3>
+        <p class="treatment__text">Focused acoustic pulses for stubborn tendon problems — plantar fasciitis, tennis elbow, calcific tendonitis.</p>
+      </span>
+      <span class="chev" aria-hidden="true">&rsaquo;</span>
+    </a>
+  </li>
+  <li class="treatment">
+    <a class="treatment__row treatment__row--link" href="/v2/treatments/massage-therapy/">
+      <span class="treatment__main">
+        <h3 class="treatment__title">
+          Massage therapy <span class="treatment__tag treatment__tag--partner">Partner</span></h3>
+        <p class="treatment__text">Hands-on treatment for the muscle tightness and guarding that builds up around a painful joint or an injured segment.</p>
+      </span>
+      <span class="chev" aria-hidden="true">&rsaquo;</span>
+    </a>
+  </li>
+  <li class="treatment">
+    <a class="treatment__row treatment__row--link" href="/v2/treatments/acupuncture/">
+      <span class="treatment__main">
+        <h3 class="treatment__title">
+          Acupuncture <span class="treatment__tag treatment__tag--partner">Partner</span></h3>
+        <p class="treatment__text">An elective treatment involving insertion of thin needles at strategic points on your body for pain or stress relief.</p>
+      </span>
+      <span class="chev" aria-hidden="true">&rsaquo;</span>
+    </a>
+  </li>
+</ul>
+<aside class="callout callout--partner">
+  <span class="callout__icon" style="--callout-icon: url('/v2/assets/svgs/place.svg')" aria-hidden="true"></span>
+  <div class="callout__body"><p class="callout__title">Our in-house partners</p>
+    <p class="callout__text">Dr. Yoo Rehab Clinic is proud to partner with JC Physical Therapy and Restore Mi Acupuncture to provide all the care you deserve in one place.</p>
+  </div>
+</aside>
+
+
+</section>
+<section class="section container" id="wellness" aria-labelledby="wellness-title" data-pulse-section="group:wellness">
+<div class="section-heading section-heading--start">
+  <h2 class="section-heading__title" id="wellness-title">Wellness treatments<span class="section-heading__mark" aria-hidden="true">*</span></h2>
+</div>
+
+<ul class="treatment-list">
+  <li class="treatment">
+    <a class="treatment__row treatment__row--link" href="/v2/treatments/prp/">
+      <span class="treatment__main">
+        <h3 class="treatment__title">
+          PRP (platelet-rich plasma)</h3>
+        <p class="treatment__text">Your own concentrated platelets, placed into a worn tendon, ligament or joint under ultrasound guidance.</p>
+      </span>
+      <span class="chev" aria-hidden="true">&rsaquo;</span>
+    </a>
+  </li>
+  <li class="treatment">
+    <a class="treatment__row treatment__row--link" href="/v2/treatments/iv-therapy/">
+      <span class="treatment__main">
+        <h3 class="treatment__title">
+          IV therapy</h3>
+        <p class="treatment__text">Non-invasive vitamin and hydration infusions to deliver essential nutrients directly to your bloodstream.</p>
+      </span>
+      <span class="chev" aria-hidden="true">&rsaquo;</span>
+    </a>
+  </li>
+  <li class="treatment">
+    <a class="treatment__row treatment__row--link" href="/v2/treatments/cosmetic-botox/">
+      <span class="treatment__main">
+        <h3 class="treatment__title">
+          Cosmetic Botox</h3>
+        <p class="treatment__text">Offered upon request, Dr. Yoo is certified for and experienced in the cosmetic and/or facial administration of Botox.</p>
+      </span>
+      <span class="chev" aria-hidden="true">&rsaquo;</span>
+    </a>
+  </li>
+</ul>
+<aside class="callout callout--caution">
+  <div class="callout__body">
+    <p class="callout__text">Elective treatments are offered upon request and may or may not be eligible for insurance coverage. Dr. Yoo will review your history to see if the treatment is medically appropriate, and reserves the final right to decide whether to administer the treatment. You will get the full price before anything is scheduled. Call now to learn more.</p>
+  </div>
+</aside>
+
+
+</section>
+<section class="section section--panel container" id="iv-therapy" aria-labelledby="iv-therapy-title" data-pulse-section="spotlight:wellness">
+  
+<div class="spotlight spotlight--offer bleed-mobile">
+  <div class="spotlight__main">
+  <div class="spotlight__media">
+    <picture class="">
+      <source type="image/webp" srcset="/v2/images/iv_therapy-200w.webp 200w, /v2/images/iv_therapy-400w.webp 400w, /v2/images/iv_therapy-850w.webp 850w, /v2/images/iv_therapy-1920w.webp 1920w, /v2/images/iv_therapy-2500w.webp 2500w" sizes="(max-width: 62.4375em) 100vw, 40vw">
+  <source type="image/jpeg" srcset="/v2/images/iv_therapy-200w.jpeg 200w, /v2/images/iv_therapy-400w.jpeg 400w, /v2/images/iv_therapy-850w.jpeg 850w, /v2/images/iv_therapy-1920w.jpeg 1920w, /v2/images/iv_therapy-2500w.jpeg 2500w" sizes="(max-width: 62.4375em) 100vw, 40vw">
+      <img src="/v2/images/iv_therapy-200w.jpeg" width="2500" height="1667" alt="A patient receiving an intravenous infusion in the clinic" loading="lazy" decoding="async">
+    </picture>
+  </div>
+
+  <div class="spotlight__body">
+    <p class="spotlight__eyebrow">Elective care</p>
+    <h2 class="spotlight__title" id="iv-therapy-title">Premium IV therapy</h2>
+    <p class="spotlight__text">Fluid, vitamins, minerals and amino acids delivered straight into a vein. Nothing has to survive the gut first, so it is absorbed faster and more completely than anything swallowed.</p>
+    <ul class="spotlight__points">
+      <li>
+<svg class="tick spotlight__tick" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false">
+  <path d="M2.5 8.5l3.8 3.8L13.5 4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+<span>Quality ingredients, compounded sterile for each infusion</span></li>
+      <li>
+<svg class="tick spotlight__tick" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false">
+  <path d="M2.5 8.5l3.8 3.8L13.5 4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+<span>Administered with minimal discomfort through expert technique</span></li>
+      <li>
+<svg class="tick spotlight__tick" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false">
+  <path d="M2.5 8.5l3.8 3.8L13.5 4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+<span>From hydration and recovery through to antioxidant support</span></li>
+    </ul>
+    <p class="spotlight__note">IV therapy is a self-pay treatment. You get the full price before anything is scheduled.</p>
+    <div class="button-group spotlight__actions">
+<a href="tel:201-408-5151" class="button" data-pulse-place="spotlight"><span class="button__icon" style="--button-icon: url('/v2/assets/svgs/call.svg')" aria-hidden="true"></span>Ask about IV therapy
+</a>
+
+<a href="/v2/treatments/iv-therapy/" class="button button--ghost" data-pulse-place="spotlight-alt">See the formulas
+</a>
+
+    </div>
+  </div>
+  </div>
+</div>
+
+</section><!-- ============================================================
+     Insurance, cost, and getting started
+
+     Deliberately ahead of the closing call to action. These are the answers
+     a hesitating reader needs *before* being asked to ring, and putting them
+     after the ask would be putting them after the point at which that reader
+     has already left.
+     ============================================================ -->
+<section class="section container" id="faq" aria-labelledby="faq-title" data-pulse-section="faq">
+  <div class="section-heading">
+    <h2 class="section-heading__title" id="faq-title">Insurance, cost, and getting started</h2>
+    <p class="section-heading__text">The questions people call to ask, answered before you have to ask them.</p>
+  </div>
+
+  
+<div class="faq">
+  <details class="faq__item">
+    <summary class="faq__q">
+      <span>Do you take my insurance?</span>
+      <span class="faq__marker" aria-hidden="true"></span>
+    </summary>
+    <div class="faq__a"><p>We accept most major plans. Call with your card in front of you and we will check your coverage before you come in, so nothing has to be worked out at the front desk.</p></div>
+  </details>
+  <details class="faq__item">
+    <summary class="faq__q">
+      <span>I was in a car accident. What will this cost me?</span>
+      <span class="faq__marker" aria-hidden="true"></span>
+    </summary>
+    <div class="faq__a"><p>New Jersey auto policies include personal injury protection (PIP), which pays for medical treatment after a crash regardless of who caused it. Call with your policy details and we will go through your coverage with you.</p></div>
+  </details>
+  <details class="faq__item">
+    <summary class="faq__q">
+      <span>Is PRP covered by insurance?</span>
+      <span class="faq__marker" aria-hidden="true"></span>
+    </summary>
+    <div class="faq__a"><p>Usually not — on almost every plan PRP is a self-pay treatment. We quote the full price before anything is scheduled.</p></div>
+  </details>
+  <details class="faq__item">
+    <summary class="faq__q">
+      <span>Do you speak Korean?</span>
+      <span class="faq__marker" aria-hidden="true"></span>
+    </summary>
+    <div class="faq__a"><p>Yes. Dr. Yoo trained and practised in Seoul, and the office runs in Korean and English every day.</p></div>
+  </details>
+  <details class="faq__item">
+    <summary class="faq__q">
+      <span>Where is the office, and where do I park?</span>
+      <span class="faq__marker" aria-hidden="true"></span>
+    </summary>
+    <div class="faq__a"><p>25 Rockwood Pl, Suite 220, Englewood. Parking is free, and there are no steps or stairs between the lot and the office.</p></div>
+  </details>
+</div>
+
+</section>
+
+<!-- ============================================================
+     Opening hours and where to find us
+
+     Was a full feature row with a photograph of the waiting area, sitting
+     mid-page directly above the closing call to action — about a screen and
+     a half of the best space on the page, spent on four facts already in the
+     header, the sticky bar, the footer and the contact page. Same facts, one
+     band, no photograph, and moved down to where practical detail belongs.
+     ============================================================ -->
+<section class="section container" data-pulse-section="visit">
+  <div class="visit bleed-mobile">
+    <div class="visit__col">
+      <h2 class="visit__title">Opening hours</h2>
       <ul class="hours-list">
         <li>
           <span class="hours-list__day">Monday – Friday</span>
@@ -331,12 +795,18 @@
       </ul>
       <p class="hours-note">Please call in advance to confirm your appointment.</p>
     </div>
-    <div class="feature__media">
-      <picture class="">
-      <source type="image/webp" srcset="/v2/images/clinic-interior-200w.webp 200w, /v2/images/clinic-interior-400w.webp 400w, /v2/images/clinic-interior-850w.webp 850w, /v2/images/clinic-interior-1920w.webp 1920w, /v2/images/clinic-interior-2500w.webp 2500w" sizes="(max-width: 62.5em) 100vw, 45vw">
-  <source type="image/jpeg" srcset="/v2/images/clinic-interior-200w.jpeg 200w, /v2/images/clinic-interior-400w.jpeg 400w, /v2/images/clinic-interior-850w.jpeg 850w, /v2/images/clinic-interior-1920w.jpeg 1920w, /v2/images/clinic-interior-2500w.jpeg 2500w" sizes="(max-width: 62.5em) 100vw, 45vw">
-      <img src="/v2/images/clinic-interior-200w.jpeg" width="2500" height="1367" alt="" loading="lazy" decoding="async">
-    </picture>
+
+    <div class="visit__col visit__col--where">
+      <p class="visit__address">
+        <span>25 Rockwood Pl Suite 220</span>
+        <span>Englewood, NJ 07631</span>
+      </p>
+      <div class="button-group">
+        
+<a href="https://maps.app.goo.gl/wuRER31yewgWgnAy8" class="button button--ghost" data-pulse="intent.map" data-pulse-place="treatments-hours">Get directions
+</a>
+
+      </div>
     </div>
   </div>
 </section>
@@ -344,24 +814,17 @@
 <!-- ============================================================
      Closing call to action
      ============================================================ -->
-<section class="section section--to-footer container">
+<section class="section section--to-footer container" data-pulse-section="cta">
   <div class="cta bleed-mobile">
     <div class="cta__body">
       <h2 class="cta__title">Schedule an appointment</h2>
       <p class="cta__text">Dr. Yoo Rehab Clinic welcomes new patients from across Northern New Jersey and New York City, including Englewood, Teaneck, Fort Lee, Palisades Park and Ridgefield. Call today to learn more about insurance, scheduling, and how we can help.</p>
       <div class="button-group cta__actions">
         
-<a href="tel:201-408-5151" class="button button--on-dark"><span class="button__icon" style="--button-icon: url('/v2/assets/svgs/call.svg')" aria-hidden="true"></span>Call now
+<a href="tel:201-408-5151" class="button button--on-dark" data-pulse="lead.call" data-pulse-place="treatments-cta"><span class="button__icon" style="--button-icon: url('/v2/assets/svgs/call.svg')" aria-hidden="true"></span>Call now
 </a>
 
       </div>
-    </div>
-    <div class="cta__media hide-mobile">
-      <picture class="">
-      <source type="image/webp" srcset="/v2/images/cta-vector-200w.webp 200w, /v2/images/cta-vector-400w.webp 400w, /v2/images/cta-vector-850w.webp 850w" sizes="(max-width: 62.5em) 100vw, 45vw">
-  <source type="image/jpeg" srcset="/v2/images/cta-vector-200w.jpeg 200w, /v2/images/cta-vector-400w.jpeg 400w, /v2/images/cta-vector-850w.jpeg 850w" sizes="(max-width: 62.5em) 100vw, 45vw">
-      <img src="/v2/images/cta-vector-200w.jpeg" width="850" height="566" alt="" loading="lazy" decoding="async">
-    </picture>
     </div>
   </div>
 </section>
@@ -398,8 +861,8 @@
     <div class="footer__col">
       <h2 class="footer__heading">Contact</h2>
       <ul class="footer__list">
-        <li><a href="tel:201-408-5151">(201) 408-5151</a></li>
-        <li><a href="mailto:dryoorehab@gmail.com">dryoorehab@gmail.com</a></li>
+        <li><a href="tel:201-408-5151" data-pulse="lead.call" data-pulse-place="footer">(201) 408-5151</a></li>
+        <li><a href="mailto:dryoorehab@gmail.com" data-pulse="lead.email" data-pulse-place="footer">dryoorehab@gmail.com</a></li>
         <li><span class="footer__muted">Fax (201) 408-5353</span></li>
       </ul>
     </div>
@@ -408,7 +871,7 @@
       <h2 class="footer__heading">Visit</h2>
       <ul class="footer__list">
         <li>
-          <a href="https://maps.app.goo.gl/wuRER31yewgWgnAy8" target="_blank" rel="noopener">
+          <a href="https://maps.app.goo.gl/wuRER31yewgWgnAy8" target="_blank" rel="noopener" data-pulse="intent.map" data-pulse-place="footer">
             25 Rockwood Pl Suite 220,<br>
             Englewood, NJ 07631
           </a>
@@ -433,11 +896,11 @@
              Collapses to just the actions while scrolling down. -->
         <div class="actionbar" id="actionbar">
             <div class="actionbar__actions">
-                <a class="button button--ghost button--compact actionbar__go" href="https://maps.app.goo.gl/wuRER31yewgWgnAy8" target="_blank" rel="noopener" aria-label="Get directions in Google Maps">
+                <a class="button button--ghost button--compact actionbar__go" href="https://maps.app.goo.gl/wuRER31yewgWgnAy8" target="_blank" rel="noopener" aria-label="Get directions in Google Maps" data-pulse="intent.map" data-pulse-place="actionbar">
                     <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2 4.5 20.29l.71.71L12 18l6.79 3 .71-.71z"></path></svg>
                     <span>Directions</span>
                 </a>
-                <a class="button button--compact actionbar__call" href="tel:201-408-5151" aria-label="Call (201) 408-5151">
+                <a class="button button--compact actionbar__call" href="tel:201-408-5151" aria-label="Call (201) 408-5151" data-pulse="lead.call" data-pulse-place="actionbar">
                     <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56-.35-.12-.74-.03-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z"></path></svg>
                     <span>(201) 408-5151</span>
                 </a>
@@ -450,10 +913,10 @@
                 </p>
                 <p class="actionbar__address">25 Rockwood Pl #220, Englewood NJ</p>
             </div>
-        </div>
-
-        <script defer="" src="/v2/assets/js/nav.js"></script>
-        <script defer="" src="/v2/assets/js/actionbar.js"></script>
+        </div><script defer="" src="/v2/assets/js/pulse.js?v=51deca36"></script>
+        <script defer="" src="/v2/assets/js/nav.js?v=c5a42078"></script>
+        <script defer="" src="/v2/assets/js/actionbar.js?v=70eba73b"></script>
+        <script defer="" src="/v2/assets/js/notice.js?v=d40556b1"></script>
 
         <!--
         This script adds a class to the body after scrolling 100px

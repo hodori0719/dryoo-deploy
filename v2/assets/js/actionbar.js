@@ -42,8 +42,13 @@
   var THRESHOLD = 8;
   var ENGAGE_AFTER = 140;
 
+  // Held compact for as long as the burger sheet is out, whatever the scroll
+  // is doing. See the nav:toggle listener below.
+  var navOpen = false;
+
   function update() {
     ticking = false;
+    if (navOpen) return;
     if (!mq.matches) {
       bar.classList.remove('is-compact');
       return;
@@ -85,6 +90,33 @@
   mq.addEventListener
     ? mq.addEventListener('change', update)
     : mq.addListener(update);
+
+  /* ---------------------------------------------------------------------
+     Collapse while the burger sheet is open
+     The sheet covers the page but not this bar, and expanded it eats the
+     bottom of the menu — the sheet already reserves --actionbar-h for it, so
+     the taller the bar the fewer rows are reachable. It goes compact the
+     moment the menu opens, from whatever state it was in, and returns to
+     exactly that state on close rather than to whatever the scroll position
+     would imply: the reader did not scroll, they opened a menu, so nothing
+     about the bar should have changed by the time they close it again.
+     ------------------------------------------------------------------- */
+  var wasCompact = false;
+
+  document.addEventListener('nav:toggle', function (e) {
+    var open = e.detail && e.detail.open;
+    if (open) {
+      wasCompact = bar.classList.contains('is-compact');
+      navOpen = true;
+      bar.classList.add('is-compact');
+    } else {
+      navOpen = false;
+      bar.classList.toggle('is-compact', wasCompact);
+      // The page may have moved under the sheet. Re-baseline so the next
+      // scroll is measured from here and not read as one huge delta.
+      lastY = window.scrollY;
+    }
+  });
 
   /* ---------------------------------------------------------------------
      Blend into the static footer

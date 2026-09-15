@@ -46,10 +46,14 @@
   --font-stack: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
     Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji",
     "Segoe UI Symbol";
-  /* Korean pages swap this in via [lang="kr"] (see base.css). */
-  --font-stack-kr: -apple-system, BlinkMacSystemFont, "Noto Sans KR",
-    "Noto Sans CJK KR", "NotoSansKR", "malgungothic", "Helvetica Neue", Arial,
-    sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol",
+  /* Korean pages swap this in via [lang="ko"] (see korean.css, which also
+     ships the Pretendard webfont). Pretendard leads; the system faces behind
+     it are what renders during the swap and if the font fails to load, in
+     descending order of how much they look like Pretendard. */
+  --font-stack-kr: "Pretendard", -apple-system, BlinkMacSystemFont,
+    "Apple SD Gothic Neo", "Noto Sans KR", "Noto Sans CJK KR", "NotoSansKR",
+    "Malgun Gothic", "malgungothic", "Helvetica Neue", Arial, sans-serif,
+    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol",
     "Noto Color Emoji";
 
   --font-size: 1rem;
@@ -120,6 +124,12 @@
   /* Height of the fixed site header; sections that sit at the top of a page
      offset by this so they aren't covered. */
   --header-height: 63px;
+  /* Rough height of the header notice strip, added to the above on pages that
+     carry one. Both are first-paint fallbacks only — nav.js measures the real
+     stack and publishes it as --header-h. Erring high by a few pixels is the
+     safe direction: it opens a brief gap rather than putting the top of the
+     page under the bar. */
+  --notice-height: 3rem;
 
   /* --- Shape ---------------------------------------------------------- */
   --radius-panel: 40px; /* hero panel, cards, feature rows */
@@ -153,6 +163,8 @@
 @media only screen and (min-width: 1000px) {
   :root {
     --header-height: 100px;
+    /* One line instead of two at this width. */
+    --notice-height: 2.75rem;
     --button-radius: 150px;
   }
 }
