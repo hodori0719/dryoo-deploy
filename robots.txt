@@ -1,5 +1,4 @@
 User-agent: *
-Disallow: /admin/
 Allow: /
 
-Sitemap: https://www.dryoopain.com/sitemap.xml
+Sitemap: https://dryoopain.com/sitemap.xml
