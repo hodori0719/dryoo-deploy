@@ -1,4 +1,4 @@
-/* pulse tag — property: dryoo — built 2026-09-16T07:07:59.257Z */
+/* pulse tag — property: dryoo — built 2026-09-16T07:31:15.698Z */
 window.__PULSE_CONFIG__ = {
   "property": "dryoo",
   "endpoint": "https://pulse-collector.hodori2003.workers.dev",
@@ -202,6 +202,31 @@ window.__PULSE_CONFIG__ = {
   })();
 
   /**
+   * Traffic that knows it is not a patient says so.
+   *
+   * Anybody with the debug panel open is developing, not booking an
+   * appointment, and `?_pulse=test` marks a session deliberately without
+   * opening the panel. Both set a flag that rides on every event for the life
+   * of the tab.
+   *
+   * This replaces reconstructing the same fact afterwards from geography and
+   * memory, which worked once, on one machine, for as long as the memory
+   * lasted. Declared at the moment it is certain, it needs no per-machine
+   * state and is correct on a fresh checkout.
+   */
+  var syntheticOn = (function () {
+    try {
+      if (/[?&]_pulse=(debug|test)/.test(window.location.search)) {
+        sessionStorage.setItem('pulse.synthetic', '1');
+        return true;
+      }
+      return Boolean(sessionStorage.getItem('pulse.synthetic'));
+    } catch (e) {
+      return debugOn;
+    }
+  })();
+
+  /**
    * The navigation chain: which view preceded this one, within this tab.
    *
    * Sessions are otherwise reconstructed on the server from timestamp gaps,
@@ -321,6 +346,7 @@ window.__PULSE_CONFIG__ = {
       l: S.lang,
       u: window.location.pathname,
       q: S.params,
+      syn: syntheticOn ? 1 : 0,
       r: document.referrer || null,
       e: events,
     });
