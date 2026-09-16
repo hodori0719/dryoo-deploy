@@ -426,16 +426,40 @@ a.info-list__value:hover {
   flex-wrap: wrap;
   gap: 0.5rem 0.625rem;
   margin-bottom: 1.5rem;
+
+  /* Named here so the mark and the numeral are positioned from the same two
+     numbers rather than from two guesses. --rating-mark-height must match the
+     height on .stars in components.css. */
+  --rating-mark-height: 1.125rem;
+  --rating-value-size: 1.25rem;
+  /* Latin cap height as a fraction of font size, measured in this face. The
+     value is digits, so cap height is the right metric — unlike the Hangul
+     run in .feature__title-suffix, which rises well above it. */
+  --rating-cap: 0.707;
 }
 
-/* The mark is a mask sized by height, so it needs its own baseline nudge to
-   sit with type rather than on it. */
+/* The mark is a mask sized by height, not a glyph, so it has no baseline of
+   its own and has to be placed.
+
+   It was `align-self: center`, which centres it on the FLEX LINE — and the
+   line box is taller than the numeral, because the meta text beside it sets a
+   1.72 line-height and its descender pushes the bottom down. So the stars sat
+   2.07px below the numeral's optical centre and about 3.9px below the text
+   baseline, reading as a mark that had slipped off the line.
+
+   Baseline first, then lowered by half the difference between the mark's
+   height and the numeral's cap height — which puts the two centres together.
+   Both terms are tokens above, so changing either size keeps the alignment. */
 .rating-line__stars {
-  align-self: center;
+  align-self: baseline;
+  position: relative;
+  top: calc(
+    (var(--rating-mark-height) - var(--rating-value-size) * var(--rating-cap)) / 2
+  );
 }
 
 .rating-line__value {
-  font-size: 1.25rem;
+  font-size: var(--rating-value-size);
   font-weight: 800;
   color: var(--color-4);
   line-height: 1;

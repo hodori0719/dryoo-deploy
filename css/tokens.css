@@ -83,6 +83,23 @@
      desktop, where content is inset. One token drives every button. */
   --button-radius: 12px;
 
+  /* The light control surface, shared.
+     Every pale control on this site is the same material: a mostly-opaque
+     white pane with a neutral hairline at its edge. It was written out twice
+     — once in .button--ghost and once, differently, in .jump, which used a
+     2px tinted border and its own radius and so read as a different family
+     of thing sitting next to the buttons.
+
+     The rim is ink rather than the brand blue on purpose. A tinted edge on a
+     white pane reads as a drawn stroke; a neutral one reads as an edge. And
+     the fill has to be opaque enough to define the shape by itself — at 55%
+     over page grey it was not, which left the border doing that job and
+     looking twice its width. */
+  --control-fill: rgb(255 255 255 / 0.72);
+  --control-rim: rgb(16 33 54 / 0.09);
+  --control-rim-hover: rgb(16 33 54 / 0.16);
+  --control-fill-hover: rgb(255 255 255 / 0.92);
+
   /* Glass, not plastic.
      A top-to-bottom sheen with a lit top edge models a domed, moulded
      surface — the aqua-button look. Glass is the opposite: the face is flat
