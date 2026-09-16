@@ -1,4 +1,4 @@
-/* pulse tag — property: dryoo — built 2026-09-15T11:05:04.843Z */
+/* pulse tag — property: dryoo — built 2026-09-16T07:07:59.257Z */
 window.__PULSE_CONFIG__ = {
   "property": "dryoo",
   "endpoint": "https://pulse-collector.hodori2003.workers.dev",
@@ -474,11 +474,38 @@ window.__PULSE_CONFIG__ = {
     S.lastTick = now;
   }
 
+  /**
+   * Visibility changes are a FLUSH TRIGGER, not an event.
+   *
+   * They used to be both, and the first real day of production data showed
+   * what that costs: 961 page.hide and 904 page.show rows against 61
+   * pageviews. Browsers fire visibilitychange far more than a person changes
+   * their mind — every tab switch, every app switch on a phone, every window
+   * occlusion — and each one was writing two rows and forcing an immediate
+   * flush, which is one HTTP request and one archive object apiece. The
+   * archive ended up holding about two events per object.
+   *
+   * None of it was worth keeping. Engaged time already rides on every event
+   * as `atMs` and is reported in full by page.leave; the hide/show pair added
+   * no fact that was not already recorded.
+   *
+   * The flush stays, because a page going away is exactly when the queue must
+   * drain — but throttled, so a window flapping in and out of focus cannot
+   * turn one visit into fifty requests.
+   */
+  var lastHideFlush = 0;
+  var HIDE_FLUSH_MIN_MS = 10000;
+
   document.addEventListener('visibilitychange', function () {
     tick();
     S.visible = document.visibilityState === 'visible';
-    if (!S.visible) { track('page.hide', { engagedMs: S.engagedMs }); flush(); }
-    else track('page.show', null);
+    if (S.visible) return;
+
+    var now = Date.now();
+    if (now - lastHideFlush >= HIDE_FLUSH_MIN_MS) {
+      lastHideFlush = now;
+      flush();
+    }
   });
 
   window.addEventListener('pagehide', function () {
