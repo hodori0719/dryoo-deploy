@@ -996,8 +996,8 @@ a.info-list__value:hover {
   }
   body {
     background: #fff !important;
-    color: #102136 !important;
-    font-size: 11pt !important;
+    color: #000 !important;
+    font-size: 10.5pt !important;
   }
   main {
     padding-top: 0 !important;
@@ -1006,14 +1006,20 @@ a.info-list__value:hover {
     display: flex;
     justify-content: space-between;
     align-items: baseline;
-    border-bottom: 2px solid #2c66b1;
-    padding-bottom: 8pt;
-    margin-bottom: 14pt;
-    font-size: 9.5pt;
-    color: #355575;
+    border-bottom: 1.8pt solid #000;
+    padding-bottom: 7pt;
+    margin-bottom: 12pt;
+    font-size: 9pt;
+    color: #000;
   }
   .section {
-    margin-block: 12pt !important;
+    margin-block: 10pt !important;
+  }
+  .visit {
+    background: #fff !important;
+    border: 1pt solid #000 !important;
+    padding: 10pt 12pt !important;
+    border-radius: 6pt !important;
   }
   .prep-grid {
     grid-template-columns: 1fr 1fr !important;
@@ -1021,9 +1027,122 @@ a.info-list__value:hover {
   }
   .prep-card, .refer-facts__item {
     break-inside: avoid;
-    border: 1px solid #cbd5e1 !important;
-    padding: 10pt !important;
-    border-radius: 8pt !important;
+    background: #fff !important;
+    border: 1pt solid #000 !important;
+    padding: 9pt 10pt !important;
+    border-radius: 6pt !important;
+  }
+  .prep-card__heading, .refer-facts__label, .refer-facts__value, .visit__title {
+    color: #000 !important;
+    border-color: #444 !important;
   }
 }
+
+/* --------------------------------------------------------------------------
+   About — compact mobile top profile header, classic 2-column desktop split
+   ----------------------------------------------------------------------- */
+.about-profile {
+  display: grid;
+  grid-template-columns: 108px minmax(0, 1fr);
+  grid-template-areas:
+    "media head"
+    "bio bio";
+  gap: 1.25rem 1rem;
+  align-items: center;
+}
+
+.about-profile__media {
+  grid-area: media;
+}
+
+.about-profile__media picture,
+.about-profile__media img {
+  display: block;
+  width: 108px;
+  height: 122px;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 18px;
+}
+
+.about-profile__head {
+  grid-area: head;
+  min-width: 0;
+}
+
+.about-profile__head .section-topper {
+  margin-bottom: 4px;
+  font-size: 0.75rem;
+}
+
+.about-profile__title {
+  margin-bottom: 0.35rem;
+  font-size: clamp(1.5rem, 4.5vw, 2.5rem);
+  line-height: 1.15;
+}
+
+.about-profile__rating {
+  margin-bottom: 0;
+  gap: 0.3rem 0.5rem;
+}
+
+.about-profile__rating .rating-line__meta {
+  font-size: 0.875rem;
+}
+
+.about-profile__bio {
+  grid-area: bio;
+  padding-top: 0.25rem;
+}
+
+.about-profile__bio p:last-child {
+  margin-bottom: 0;
+}
+
+@media only screen and (max-width: 62.49em) {
+  .section--about-lead {
+    margin-top: 16px;
+  }
+}
+
+@media only screen and (min-width: 62.5em) {
+  .about-profile {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto 1fr;
+    grid-template-areas:
+      "media head"
+      "media bio";
+    gap: 0 3.5rem;
+    align-items: start;
+  }
+
+  .about-profile__media {
+    align-self: center;
+  }
+
+  .about-profile__media picture,
+  .about-profile__media img {
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius-panel);
+  }
+
+  .about-profile__head {
+    padding-top: 0.5rem;
+  }
+
+  .about-profile__head .section-topper {
+    margin-bottom: 8px;
+    font-size: var(--topper-font-size, 0.875rem);
+  }
+
+  .about-profile__title {
+    margin-bottom: 0.5rem;
+  }
+
+  .about-profile__rating {
+    margin-bottom: 1.5rem;
+  }
+}
+
 
