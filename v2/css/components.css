@@ -134,9 +134,22 @@
    glass over whatever it covers. Translucent fill plus a blur, a rim tinted
    with the brand blue instead of white, and a fraction of the primary's
    shadow — so the pair reads as one button in front and one behind. */
+/* The rim was a blue at 30% and the fill only 55% white. On the blue CTA panel
+   that is fine — there is enough contrast behind it that the shape reads on
+   its own. On page grey it was not: a 55% white fill over #f4f6f8 is barely
+   distinguishable from the page, so the border became the only thing defining
+   the button, and a border doing that job reads as a drawn outline no matter
+   how thin it is. It was described as thick, and it is 1px.
+
+   So the fill does the work now and the rim recedes to a neutral hairline.
+   Raising the fill to 72% is what actually fixed it; dropping the rim alpha
+   alone just made a faint outline around a shape that still was not there.
+   The rim is ink rather than blue for the same reason the actionbar's
+   override has always looked right — a tinted edge on a white pane reads as
+   a stroke, a neutral one reads as an edge. */
 .button--ghost {
-  background-color: rgb(255 255 255 / 0.55);
-  border-color: rgb(44 102 177 / 0.3);
+  background-color: var(--control-fill);
+  border-color: var(--control-rim);
   color: var(--primary);
   box-shadow: var(--button-shadow-quiet);
   /* Near-white fill: a hue split of its own would go grey. It picks up the
@@ -152,11 +165,13 @@
 /* No backdrop-filter, on purpose — it used to carry var(--glass-blur) and it
    was doing nothing.
    
-   The only place this variant renders is .actionbar__go, inside a bar that
-   already blurs its own backdrop AND fills at 88% white, and which overrides
-   this fill to 90%. Page content reaching the button is 0.10 x 0.12 — about
-   1% of the final pixel, already blurred once by the bar. A second, nested
-   blur re-filters that 1%.
+   This variant renders in .actionbar__go and in the spotlight panels, the
+   treatments hours row and the detail-page hero. In the bar — which already
+   blurs its own backdrop AND fills at 88% white, overriding this fill to 90%
+   — page content reaching the button is 0.10 x 0.12, about 1% of the final
+   pixel and already blurred once. A second, nested blur re-filters that 1%.
+   Elsewhere the fill now sits at 72% over flat panel colours, where blurring
+   a flat colour returns the same flat colour.
    
    That is also the worst place to spend it: the bar is fixed, so its backdrop
    re-evaluates on every scrolled frame, and the nested pass rides along.
@@ -166,8 +181,8 @@
    the hero panel, not over another frosted surface. */
 
 .button--ghost:hover {
-  background-color: rgb(255 255 255 / 0.75);
-  border-color: rgb(44 102 177 / 0.5);
+  background-color: var(--control-fill-hover);
+  border-color: var(--control-rim-hover);
   color: var(--primary);
 }
 
@@ -189,13 +204,24 @@
   background-color: rgb(255 255 255 / 0.92);
   border-color: rgb(255 255 255 / 0.5);
   color: var(--primary);
-  /* Stronger than --ghost's: this one sits directly on the blue CTA panel, so
-     there is more colour for it to be picking up. */
+  /* Roughly a third of what this was. The argument for a stronger gradient —
+     it sits on the blue panel, so there is more colour to pick up — was right
+     about the physics and wrong about the result: at 7% and 12% on a 92%
+     white fill the two corners are far enough apart in tone that the eye
+     stops reading refraction and starts reading a gradient, which is the
+     plastic look the whole treatment exists to avoid.
+
+     A refraction you can point at has failed. These stops are visible if you
+     look for them and invisible if you do not, which is the entire brief.
+
+     Stepped down twice. The first cut to a third still left a lean the eye
+     caught on a quiet page; this is the next step below that and the last one
+     before flat, which would drop the effect rather than soften it. */
   --button-refraction: linear-gradient(
     118deg,
-    rgb(44 102 177 / 0.07) 0%,
-    rgb(44 102 177 / 0) 46%,
-    rgb(44 102 177 / 0.12) 100%
+    rgb(44 102 177 / 0.018) 0%,
+    rgb(44 102 177 / 0) 48%,
+    rgb(44 102 177 / 0.032) 100%
   );
   box-shadow: 0 1px 2px rgb(0 0 0 / 0.1),
     0 12px 28px -14px rgb(0 0 0 / 0.65);
@@ -537,6 +563,76 @@
 
 .feature__title {
   font-size: var(--h2);
+}
+
+/* A post-nominal on a name heading — 원장 after 유중선, and the same shape
+   would fit "M.D." after a name in English.
+
+   Raised and smaller, but NOT <sup> and not 0.5em. A true superscript sets
+   this at a third of the size and lifts it clear of the cap height, which is
+   right for a footnote marker and wrong for a word somebody is meant to read:
+   원장 is two syllables of real information, not a reference mark. At 0.58em
+   it stays legible at a glance while reading unmistakably as subordinate to
+   the name.
+
+   The lift is in em so it tracks the heading through its clamp() rather than
+   drifting at one end of the range. `vertical-align` rather than `position:
+   relative` so it never overlaps the line above when the heading wraps.
+
+   Weight drops with the size. Left at the heading's own weight it competes:
+   a smaller bold word beside a larger bold word reads as emphasis rather than
+   as a title. */
+.feature__title-suffix {
+  /* The two numbers are locked together rather than both eyeballed.
+     A raise picked by eye drifts the moment the size changes, and the first
+     pass proved it: at 0.58em the glyphs needed lifting 8.78px and were only
+     lifted 6.36px, which showed up as a band of dead space over 원장 that
+     nothing else on the line had.
+
+     Derivation: both runs are the same face, so ink rises the same fraction
+     of the font size above the baseline — measured at 0.798 in Pretendard for
+     Hangul, and close enough for Latin post-nominals. To sit the small run's
+     ink top level with the large one, raise it by that fraction of the size
+     DIFFERENCE, expressed in the small run's own em:
+
+         ascent x (1 - scale) / scale
+
+     Change --suffix-scale alone and the alignment follows.
+
+     WHY THIS HOLDS EVERYWHERE. The relationship is pure em, so it is
+     scale-invariant by construction rather than by tuning: measured across
+     heading sizes from 25px to 80px — more than the clamp() will ever
+     produce — the applied raise tracks the required one to within 0.1px, and
+     the residual is proportional rather than growing. Device pixel ratio does
+     not enter: there is no absolute length anywhere in the rule, and
+     sub-pixel placement is the browser's job.
+
+     The one real exposure is the FONT, since the constant belongs to
+     Pretendard. That is bounded and small: the fallbacks this stack can reach
+     measure 0.812 (Apple SD Gothic Neo) and 0.847 (Malgun Gothic, serif),
+     which at the real heading size drifts the title by at most 0.46px — under
+     one CSS pixel, and only while a preloaded font fails to arrive. */
+  --suffix-scale: 0.64;
+  /* Pretendard's Hangul ink ascent, measured. NOT the `cap` unit, which was
+     the obvious idea and is wrong here: cap resolves to the LATIN cap height,
+     0.707 of the size in this face, while Hangul rises to 0.798 — well above
+     it. Aligning on cap would under-raise the title by about 11%. There is no
+     CSS unit for the Hangul ink top, so the number is measured and named. */
+  --suffix-ascent: 0.798;
+
+  font-size: calc(var(--suffix-scale) * 1em);
+  vertical-align: calc(
+    var(--suffix-ascent) * (1 - var(--suffix-scale)) / var(--suffix-scale) * 1em
+  );
+  /* Size and weight carry the subordination; the colour does not. A title in
+     a different ink from the name beside it reads as a separate element that
+     happens to be adjacent, rather than as part of the same heading. */
+  color: inherit;
+  font-weight: 600;
+  margin-inline-start: 0.06em;
+  /* Korean sets wider than Latin; default tracking on a raised, smaller run
+     looks loose against the name it belongs to. */
+  letter-spacing: -0.01em;
 }
 
 /* Stacked, the image leads. It is the fastest thing on the row to read and
@@ -1072,7 +1168,15 @@
   display: flex;
   flex-direction: column;
   overflow: hidden;
-  border: 2px solid var(--border);
+  /* One pixel, like every other drawn line on the site. It was the last 2px
+     border that actually rendered as a line — .card and .review still carry
+     2px, but theirs is the same colour as their own fill, so it reads as
+     padding rather than a frame.
+
+     The radius stays --radius-panel. Unlike the perk chips, which were labels
+     wearing a panel's shape, this genuinely is a panel: it frames a 16:9
+     image clipped to the corner. */
+  border: 1px solid var(--border);
   border-radius: var(--radius-panel);
   transition: transform var(--transition), box-shadow var(--transition);
 }
@@ -2205,6 +2309,46 @@ html.nav-open .site-header {
   color: rgb(255 255 255 / 0.55);
 }
 
+.footer__areas {
+  border-top: 1px solid rgb(255 255 255 / 0.12);
+}
+
+.footer__areas-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.45rem 1.25rem;
+  padding: 0.95rem 0;
+  font-size: 0.8125rem;
+}
+
+.footer__areas-label {
+  color: rgb(255 255 255 / 0.52);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  flex-shrink: 0;
+}
+
+.footer__areas-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.15rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.footer__areas-list a {
+  color: rgb(255 255 255 / 0.78);
+  text-decoration: none;
+}
+
+.footer__areas-list a:hover {
+  color: #fff;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
 .footer__credit {
   border-top: 1px solid rgb(255 255 255 / 0.12);
 }
@@ -2426,12 +2570,22 @@ html:not(.nav-open) .actionbar.is-on-footer .status-dot {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  /* Pill radius rather than --radius-panel: these are labels, not cards, and
-     40px on a 40px-tall box would render as a lozenge either way. Naming it
-     keeps them tracking the pill token if it moves. */
+  /* Follows --button-radius, which means squared on mobile and a pill from
+     1000px up. That is the site's own rule — see the token, which says a pill
+     reads as out of place on a phone where cards and panels run flush to the
+     edge — and these were the one thing exempt from it. On a phone the strip
+     sat beside four squared controls as the only fully-round shape on screen;
+     on desktop nothing changes, because 60px and 150px are both past the
+     half-height of a 36px box and render identically.
+
+     One pixel, not two. --border stays the colour: these are labels rather
+     than controls, and --border is the hairline this site draws between
+     things that are not controls. The weight was the problem, not the hue —
+     2px beside the 1px rim on every button and jump pill read as a heavier
+     class of object than a label should be. */
   padding: 0.5rem 1.0625rem;
-  border: 2px solid var(--border);
-  border-radius: var(--radius-pill);
+  border: 1px solid var(--border);
+  border-radius: var(--button-radius);
   background-color: var(--surface-tint);
   font-size: 0.9375rem;
   font-weight: 700;
@@ -2659,11 +2813,24 @@ main [id] {
      of whom are reading it one-handed with something that hurts. */
   min-height: 2.375rem;
   padding: 0.375rem 0.6875rem 0.4375rem;
-  /* A primary tint rather than --border. These are controls, and --border is
-     the hairline this site draws between things that are not. */
-  border: 2px solid rgba(44, 102, 177, 0.22);
+  /* The same surface as the pale buttons, from the same tokens.
+     It used to be a 2px border tinted with the brand blue over --surface-tint
+     — the only 2px border in the stylesheet — so it read as a different
+     family of control while sitting in the same rows as the buttons. It is
+     not a different family: it is the same pale pane doing a navigation job
+     instead of an action one.
+
+     The RADIUS deliberately does not follow --button-radius. Above 43.125em
+     these stop being pills and become two-line cards with a hint under the
+     label (see the media queries below), and --button-radius is 150px from
+     1000px up — a pill on a two-line card. Matching at this size and
+     diverging above is the correct answer, not an oversight.
+
+     Layout, the arrow and the hover fill stay its own; only the surface is
+     shared. */
+  border: 1px solid var(--control-rim);
   border-radius: 12px;
-  background-color: var(--surface-tint);
+  background-color: var(--control-fill);
   transition: background-color var(--transition), border-color var(--transition),
     color var(--transition);
 }
