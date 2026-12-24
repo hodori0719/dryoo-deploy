@@ -3,554 +3,2452 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
    <url>
       <loc>https://dryoopain.com/</loc>
-      <lastmod>2026-09-14</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/"/>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/about/</loc>
-      <lastmod>2026-09-14</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/about/"/>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/about/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/about/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/blog/</loc>
-      <lastmod>2026-09-14</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/blog/"/>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/blog/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/blog/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/blog/englewood-grand-opening/</loc>
       <lastmod>2024-06-03</lastmod>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/blog/englewood-grand-opening/"/>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/blog/englewood-grand-opening/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/blog/englewood-grand-opening/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/blog/motor-vehicle-accident-treatments/</loc>
       <lastmod>2023-12-16</lastmod>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/blog/motor-vehicle-accident-treatments/"/>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/blog/motor-vehicle-accident-treatments/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/blog/motor-vehicle-accident-treatments/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/car-accident-injury/</loc>
-      <lastmod>2026-09-14</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/car-accident-injury/"/>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/car-accident-injury/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/car-accident-injury/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/conditions/achilles-tendinopathy/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/achilles-tendinopathy/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/achilles-tendinopathy/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/achilles-tendinopathy/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/conditions/ankle-sprain-and-pain/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/ankle-sprain-and-pain/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/ankle-sprain-and-pain/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/ankle-sprain-and-pain/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/conditions/baker-cyst-behind-knee/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/baker-cyst-behind-knee/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/baker-cyst-behind-knee/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/baker-cyst-behind-knee/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/conditions/bell-palsy-and-facial-nerve/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/bell-palsy-and-facial-nerve/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/bell-palsy-and-facial-nerve/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/bell-palsy-and-facial-nerve/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/conditions/biceps-tendonitis/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/biceps-tendonitis/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/biceps-tendonitis/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/biceps-tendonitis/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/conditions/bursitis-and-tendonitis/</loc>
-      <lastmod>2026-09-16</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/bursitis-and-tendonitis/"/>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/bursitis-and-tendonitis/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/bursitis-and-tendonitis/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/conditions/calcific-tendonitis-shoulder/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/calcific-tendonitis-shoulder/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/calcific-tendonitis-shoulder/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/calcific-tendonitis-shoulder/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/conditions/carpal-tunnel-syndrome/</loc>
-      <lastmod>2026-09-16</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/carpal-tunnel-syndrome/"/>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/carpal-tunnel-syndrome/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/carpal-tunnel-syndrome/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/conditions/cervical-radiculopathy/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/cervical-radiculopathy/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/cervical-radiculopathy/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/cervical-radiculopathy/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/conditions/cervical-spinal-stenosis/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/cervical-spinal-stenosis/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/cervical-spinal-stenosis/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/cervical-spinal-stenosis/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/conditions/cervical-spondylosis/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/cervical-spondylosis/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/cervical-spondylosis/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/cervical-spondylosis/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/conditions/cervicogenic-headache/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/cervicogenic-headache/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/cervicogenic-headache/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/cervicogenic-headache/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/conditions/complex-regional-pain-syndrome/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/complex-regional-pain-syndrome/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/complex-regional-pain-syndrome/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/complex-regional-pain-syndrome/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/conditions/compression-fracture-spine/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/compression-fracture-spine/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/compression-fracture-spine/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/compression-fracture-spine/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/conditions/concussion/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/concussion/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/concussion/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/concussion/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/conditions/cubital-tunnel-syndrome/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/cubital-tunnel-syndrome/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/cubital-tunnel-syndrome/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/cubital-tunnel-syndrome/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/conditions/degenerative-disc-disease/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/degenerative-disc-disease/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/degenerative-disc-disease/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/degenerative-disc-disease/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/conditions/facet-joint-pain/</loc>
-      <lastmod>2026-09-16</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/facet-joint-pain/"/>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/facet-joint-pain/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/facet-joint-pain/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/conditions/frozen-shoulder/</loc>
-      <lastmod>2026-09-16</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/frozen-shoulder/"/>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/frozen-shoulder/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/frozen-shoulder/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/conditions/herniated-disc/</loc>
-      <lastmod>2026-09-16</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/herniated-disc/"/>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/herniated-disc/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/herniated-disc/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/conditions/hip-bursitis/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/hip-bursitis/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/hip-bursitis/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/hip-bursitis/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/conditions/hip-labral-tear-and-impingement/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/hip-labral-tear-and-impingement/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/hip-labral-tear-and-impingement/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/hip-labral-tear-and-impingement/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/conditions/hip-pain/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/hip-pain/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/hip-pain/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/hip-pain/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/conditions/it-band-syndrome/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/it-band-syndrome/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/it-band-syndrome/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/it-band-syndrome/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/conditions/knee-pain/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/knee-pain/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/knee-pain/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/knee-pain/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/conditions/labral-tear-shoulder/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/labral-tear-shoulder/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/labral-tear-shoulder/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/labral-tear-shoulder/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/conditions/low-back-pain/</loc>
-      <lastmod>2026-09-16</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/low-back-pain/"/>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/low-back-pain/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/low-back-pain/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/conditions/lumbar-radiculopathy/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/lumbar-radiculopathy/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/lumbar-radiculopathy/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/lumbar-radiculopathy/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/conditions/lumbar-strain-and-sprain/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/lumbar-strain-and-sprain/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/lumbar-strain-and-sprain/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/lumbar-strain-and-sprain/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/conditions/meniscus-and-ligament-injury/</loc>
-      <lastmod>2026-09-16</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/meniscus-and-ligament-injury/"/>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/meniscus-and-ligament-injury/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/meniscus-and-ligament-injury/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/conditions/meralgia-paresthetica/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/meralgia-paresthetica/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/meralgia-paresthetica/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/meralgia-paresthetica/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/conditions/morton-neuroma/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/morton-neuroma/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/morton-neuroma/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/morton-neuroma/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/conditions/myofascial-pain/</loc>
-      <lastmod>2026-09-16</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/myofascial-pain/"/>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/myofascial-pain/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/myofascial-pain/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/conditions/neck-pain/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/neck-pain/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/neck-pain/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/neck-pain/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/conditions/occipital-neuralgia/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/occipital-neuralgia/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/occipital-neuralgia/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/occipital-neuralgia/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/conditions/osteoarthritis/</loc>
-      <lastmod>2026-09-16</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/osteoarthritis/"/>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/osteoarthritis/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/osteoarthritis/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/conditions/patellar-tendonitis/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/patellar-tendonitis/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/patellar-tendonitis/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/patellar-tendonitis/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/conditions/patellofemoral-pain-syndrome/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/patellofemoral-pain-syndrome/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/patellofemoral-pain-syndrome/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/patellofemoral-pain-syndrome/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/conditions/peripheral-neuropathy/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/peripheral-neuropathy/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/peripheral-neuropathy/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/peripheral-neuropathy/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/conditions/pinched-nerve/</loc>
-      <lastmod>2026-09-16</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/pinched-nerve/"/>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/pinched-nerve/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/pinched-nerve/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/conditions/piriformis-syndrome/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/piriformis-syndrome/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/piriformis-syndrome/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/piriformis-syndrome/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/conditions/plantar-fasciitis/</loc>
-      <lastmod>2026-09-16</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/plantar-fasciitis/"/>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/plantar-fasciitis/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/plantar-fasciitis/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/conditions/post-stroke-rehabilitation/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/post-stroke-rehabilitation/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/post-stroke-rehabilitation/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/post-stroke-rehabilitation/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/conditions/rib-and-chest-wall-pain/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/rib-and-chest-wall-pain/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/rib-and-chest-wall-pain/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/rib-and-chest-wall-pain/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/conditions/rotator-cuff-injury/</loc>
-      <lastmod>2026-09-16</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/rotator-cuff-injury/"/>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/rotator-cuff-injury/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/rotator-cuff-injury/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/conditions/sacroiliac-joint-pain/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/sacroiliac-joint-pain/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/sacroiliac-joint-pain/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/sacroiliac-joint-pain/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/conditions/sciatica/</loc>
-      <lastmod>2026-09-14</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/sciatica/"/>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/sciatica/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/sciatica/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/conditions/shin-splints-and-calf-strain/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/shin-splints-and-calf-strain/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/shin-splints-and-calf-strain/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/shin-splints-and-calf-strain/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/conditions/shoulder-arthritis/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/shoulder-arthritis/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/shoulder-arthritis/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/shoulder-arthritis/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/conditions/shoulder-impingement/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/shoulder-impingement/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/shoulder-impingement/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/shoulder-impingement/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/conditions/shoulder-pain/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/shoulder-pain/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/shoulder-pain/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/shoulder-pain/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/conditions/spasticity/</loc>
-      <lastmod>2026-09-16</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/spasticity/"/>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/spasticity/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/spasticity/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/conditions/spinal-stenosis/</loc>
-      <lastmod>2026-09-16</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/spinal-stenosis/"/>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/spinal-stenosis/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/spinal-stenosis/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/conditions/spondylolisthesis/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/spondylolisthesis/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/spondylolisthesis/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/spondylolisthesis/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/conditions/sports-injuries/</loc>
-      <lastmod>2026-09-16</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/sports-injuries/"/>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/sports-injuries/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/sports-injuries/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/conditions/tailbone-pain/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/tailbone-pain/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/tailbone-pain/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/tailbone-pain/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/conditions/tarsal-tunnel-syndrome/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/tarsal-tunnel-syndrome/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/tarsal-tunnel-syndrome/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/tarsal-tunnel-syndrome/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/conditions/tennis-and-golfers-elbow/</loc>
-      <lastmod>2026-09-16</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/tennis-and-golfers-elbow/"/>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/tennis-and-golfers-elbow/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/tennis-and-golfers-elbow/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/conditions/text-neck-and-posture-pain/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/text-neck-and-posture-pain/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/text-neck-and-posture-pain/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/text-neck-and-posture-pain/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/conditions/thoracic-outlet-syndrome/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/thoracic-outlet-syndrome/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/thoracic-outlet-syndrome/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/thoracic-outlet-syndrome/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/conditions/thumb-arthritis/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/thumb-arthritis/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/thumb-arthritis/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/thumb-arthritis/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/conditions/trigger-finger/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/trigger-finger/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/trigger-finger/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/trigger-finger/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/conditions/ulnar-nerve-entrapment-wrist/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/ulnar-nerve-entrapment-wrist/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/ulnar-nerve-entrapment-wrist/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/ulnar-nerve-entrapment-wrist/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/conditions/upper-back-pain/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/upper-back-pain/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/upper-back-pain/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/upper-back-pain/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/conditions/whiplash/</loc>
-      <lastmod>2026-09-16</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/whiplash/"/>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/whiplash/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/whiplash/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/conditions/work-injuries/</loc>
-      <lastmod>2026-09-16</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/work-injuries/"/>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/work-injuries/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/work-injuries/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/conditions/wrist-tendonitis/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/wrist-tendonitis/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/wrist-tendonitis/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/wrist-tendonitis/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/contact/</loc>
-      <lastmod>2026-09-14</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/contact/"/>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/contact/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/contact/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/airbag-and-seatbelt-chest-rib-pain/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/airbag-and-seatbelt-chest-rib-pain/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/airbag-and-seatbelt-chest-rib-pain/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/airbag-and-seatbelt-chest-rib-pain/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/back-pain-worse-in-the-morning/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/back-pain-worse-in-the-morning/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/back-pain-worse-in-the-morning/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/back-pain-worse-in-the-morning/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/botox-for-tight-muscles-after-stroke/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/botox-for-tight-muscles-after-stroke/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/botox-for-tight-muscles-after-stroke/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/botox-for-tight-muscles-after-stroke/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/bulging-disc-mri-do-i-need-surgery/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/bulging-disc-mri-do-i-need-surgery/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/bulging-disc-mri-do-i-need-surgery/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/bulging-disc-mri-do-i-need-surgery/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/car-accident-arm-or-leg-numbness/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/car-accident-arm-or-leg-numbness/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/car-accident-arm-or-leg-numbness/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/car-accident-arm-or-leg-numbness/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/car-accident-when-to-get-mri/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/car-accident-when-to-get-mri/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/car-accident-when-to-get-mri/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/car-accident-when-to-get-mri/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/car-accident-when-to-see-specialist-vs-urgent-care/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/car-accident-when-to-see-specialist-vs-urgent-care/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/car-accident-when-to-see-specialist-vs-urgent-care/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/car-accident-when-to-see-specialist-vs-urgent-care/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/chiropractor-vs-physiatrist-nj-accident/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/chiropractor-vs-physiatrist-nj-accident/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/chiropractor-vs-physiatrist-nj-accident/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/chiropractor-vs-physiatrist-nj-accident/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/clicking-or-catching-finger-treatment/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/clicking-or-catching-finger-treatment/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/clicking-or-catching-finger-treatment/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/clicking-or-catching-finger-treatment/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/cold-vs-heat-for-back-neck-and-joint-pain/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/cold-vs-heat-for-back-neck-and-joint-pain/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/cold-vs-heat-for-back-neck-and-joint-pain/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/cold-vs-heat-for-back-neck-and-joint-pain/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/delayed-headache-after-car-accident/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/delayed-headache-after-car-accident/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/delayed-headache-after-car-accident/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/delayed-headache-after-car-accident/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/do-i-need-a-referral-or-mri-first/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/do-i-need-a-referral-or-mri-first/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/do-i-need-a-referral-or-mri-first/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/do-i-need-a-referral-or-mri-first/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/emg-vs-mri-pinched-nerve/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/emg-vs-mri-pinched-nerve/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/emg-vs-mri-pinched-nerve/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/emg-vs-mri-pinched-nerve/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/epidural-injection-vs-physical-therapy/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/epidural-injection-vs-physical-therapy/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/epidural-injection-vs-physical-therapy/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/epidural-injection-vs-physical-therapy/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/foot-tingling-diabetes-vs-back/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/foot-tingling-diabetes-vs-back/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/foot-tingling-diabetes-vs-back/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/foot-tingling-diabetes-vs-back/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/frozen-shoulder-stages-recovery/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/frozen-shoulder-stages-recovery/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/frozen-shoulder-stages-recovery/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/frozen-shoulder-stages-recovery/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/golf-and-pickleball-shoulder-elbow-injuries/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/golf-and-pickleball-shoulder-elbow-injuries/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/golf-and-pickleball-shoulder-elbow-injuries/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/golf-and-pickleball-shoulder-elbow-injuries/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/hand-numbness-at-night-carpal-tunnel-vs-neck/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/hand-numbness-at-night-carpal-tunnel-vs-neck/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/hand-numbness-at-night-carpal-tunnel-vs-neck/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/hand-numbness-at-night-carpal-tunnel-vs-neck/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/hand-weakness-dropping-objects-causes/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/hand-weakness-dropping-objects-causes/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/hand-weakness-dropping-objects-causes/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/hand-weakness-dropping-objects-causes/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/hip-pain-sleeping-on-your-side/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/hip-pain-sleeping-on-your-side/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/hip-pain-sleeping-on-your-side/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/hip-pain-sleeping-on-your-side/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/how-long-after-car-accident-to-see-doctor/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/how-long-after-car-accident-to-see-doctor/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/how-long-after-car-accident-to-see-doctor/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/how-long-after-car-accident-to-see-doctor/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/how-long-does-epidural-steroid-injection-last/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/how-long-does-epidural-steroid-injection-last/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/how-long-does-epidural-steroid-injection-last/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/how-long-does-epidural-steroid-injection-last/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/how-long-should-whiplash-last/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/how-long-should-whiplash-last/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/how-long-should-whiplash-last/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/how-long-should-whiplash-last/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/how-many-steroid-injections-are-safe/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/how-many-steroid-injections-are-safe/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/how-many-steroid-injections-are-safe/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/how-many-steroid-injections-are-safe/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/iv-vitamin-therapy-medical-clinic-vs-drip-bar/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/iv-vitamin-therapy-medical-clinic-vs-drip-bar/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/iv-vitamin-therapy-medical-clinic-vs-drip-bar/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/iv-vitamin-therapy-medical-clinic-vs-drip-bar/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/knee-hit-dashboard-car-accident/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/knee-hit-dashboard-car-accident/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/knee-hit-dashboard-car-accident/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/knee-hit-dashboard-car-accident/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/knee-injections-cortisone-gel-prp/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/knee-injections-cortisone-gel-prp/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/knee-injections-cortisone-gel-prp/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/knee-injections-cortisone-gel-prp/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/knee-pain-going-up-or-down-stairs/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/knee-pain-going-up-or-down-stairs/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/knee-pain-going-up-or-down-stairs/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/knee-pain-going-up-or-down-stairs/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/lower-back-pain-after-car-accident/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/lower-back-pain-after-car-accident/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/lower-back-pain-after-car-accident/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/lower-back-pain-after-car-accident/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/morning-heel-pain-plantar-fasciitis-vs-nerve/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/morning-heel-pain-plantar-fasciitis-vs-nerve/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/morning-heel-pain-plantar-fasciitis-vs-nerve/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/morning-heel-pain-plantar-fasciitis-vs-nerve/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/mri-words-explained-in-plain-english/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/mri-words-explained-in-plain-english/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/mri-words-explained-in-plain-english/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/mri-words-explained-in-plain-english/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/neck-pain-causing-dizziness-or-headache/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/neck-pain-causing-dizziness-or-headache/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/neck-pain-causing-dizziness-or-headache/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/neck-pain-causing-dizziness-or-headache/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/nerve-block-for-chronic-headache-or-back/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/nerve-block-for-chronic-headache-or-back/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/nerve-block-for-chronic-headache-or-back/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/nerve-block-for-chronic-headache-or-back/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/normal-er-xray-after-car-accident/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/normal-er-xray-after-car-accident/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/normal-er-xray-after-car-accident/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/normal-er-xray-after-car-accident/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/numbness-in-pinky-and-ring-finger/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/numbness-in-pinky-and-ring-finger/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/numbness-in-pinky-and-ring-finger/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/numbness-in-pinky-and-ring-finger/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/osteoporosis-back-pain-and-safe-exercise/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/osteoporosis-back-pain-and-safe-exercise/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/osteoporosis-back-pain-and-safe-exercise/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/osteoporosis-back-pain-and-safe-exercise/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/preparing-for-first-pain-specialist-visit/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/preparing-for-first-pain-specialist-visit/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/preparing-for-first-pain-specialist-visit/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/preparing-for-first-pain-specialist-visit/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/prp-for-tennis-elbow-and-tendons/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/prp-for-tennis-elbow-and-tendons/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/prp-for-tennis-elbow-and-tendons/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/prp-for-tennis-elbow-and-tendons/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/prp-injection-recovery-timeline-and-prep/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/prp-injection-recovery-timeline-and-prep/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/prp-injection-recovery-timeline-and-prep/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/prp-injection-recovery-timeline-and-prep/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/rear-end-collision-injury-checklist/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/rear-end-collision-injury-checklist/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/rear-end-collision-injury-checklist/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/rear-end-collision-injury-checklist/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/returning-to-work-and-driving-after-concussion/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/returning-to-work-and-driving-after-concussion/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/returning-to-work-and-driving-after-concussion/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/returning-to-work-and-driving-after-concussion/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/rotator-cuff-partial-vs-full-tear/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/rotator-cuff-partial-vs-full-tear/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/rotator-cuff-partial-vs-full-tear/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/rotator-cuff-partial-vs-full-tear/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/running-and-walking-knee-shin-pain/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/running-and-walking-knee-shin-pain/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/running-and-walking-knee-shin-pain/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/running-and-walking-knee-shin-pain/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/sciatica-flare-up-first-week-guide/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/sciatica-flare-up-first-week-guide/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/sciatica-flare-up-first-week-guide/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/sciatica-flare-up-first-week-guide/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/sciatica-vs-hip-arthritis/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/sciatica-vs-hip-arthritis/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/sciatica-vs-hip-arthritis/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/sciatica-vs-hip-arthritis/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/shoulder-pain-at-night-cant-sleep/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/shoulder-pain-at-night-cant-sleep/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/shoulder-pain-at-night-cant-sleep/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/shoulder-pain-at-night-cant-sleep/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/shoulder-pain-from-seatbelt-car-accident/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/shoulder-pain-from-seatbelt-car-accident/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/shoulder-pain-from-seatbelt-car-accident/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/shoulder-pain-from-seatbelt-car-accident/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/sitting-all-day-neck-and-back-pain/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/sitting-all-day-neck-and-back-pain/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/sitting-all-day-neck-and-back-pain/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/sitting-all-day-neck-and-back-pain/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/spinal-stenosis-walking-without-surgery/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/spinal-stenosis-walking-without-surgery/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/spinal-stenosis-walking-without-surgery/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/spinal-stenosis-walking-without-surgery/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/spine-rehab-doctor-vs-orthopedic-surgeon-vs-physical-therapy/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/spine-rehab-doctor-vs-orthopedic-surgeon-vs-physical-therapy/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/spine-rehab-doctor-vs-orthopedic-surgeon-vs-physical-therapy/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/spine-rehab-doctor-vs-orthopedic-surgeon-vs-physical-therapy/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/sudden-lower-back-spasm-what-to-do/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/sudden-lower-back-spasm-what-to-do/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/sudden-lower-back-spasm-what-to-do/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/sudden-lower-back-spasm-what-to-do/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/swelling-behind-the-knee-bakers-cyst/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/swelling-behind-the-knee-bakers-cyst/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/swelling-behind-the-knee-bakers-cyst/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/swelling-behind-the-knee-bakers-cyst/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/switching-from-chiropractor-or-urgent-care-after-accident/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/switching-from-chiropractor-or-urgent-care-after-accident/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/switching-from-chiropractor-or-urgent-care-after-accident/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/switching-from-chiropractor-or-urgent-care-after-accident/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/thigh-burning-numbness-not-sciatica/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/thigh-burning-numbness-not-sciatica/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/thigh-burning-numbness-not-sciatica/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/thigh-burning-numbness-not-sciatica/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/trigger-point-injection-for-muscle-knots/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/trigger-point-injection-for-muscle-knots/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/trigger-point-injection-for-muscle-knots/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/trigger-point-injection-for-muscle-knots/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/ultrasound-vs-blind-joint-injection/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/ultrasound-vs-blind-joint-injection/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/ultrasound-vs-blind-joint-injection/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/ultrasound-vs-blind-joint-injection/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/what-happens-during-spinal-injection/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/what-happens-during-spinal-injection/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/what-happens-during-spinal-injection/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/what-happens-during-spinal-injection/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/what-to-expect-at-emg-nerve-test/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/what-to-expect-at-emg-nerve-test/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/what-to-expect-at-emg-nerve-test/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/what-to-expect-at-emg-nerve-test/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/when-to-start-physical-therapy-after-injury/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/when-to-start-physical-therapy-after-injury/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/when-to-start-physical-therapy-after-injury/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/when-to-start-physical-therapy-after-injury/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/work-injury-back-and-neck-care-nj/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/work-injury-back-and-neck-care-nj/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/work-injury-back-and-neck-care-nj/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/work-injury-back-and-neck-care-nj/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/guides/wrist-pain-new-parents-and-desk-work/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/wrist-pain-new-parents-and-desk-work/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/wrist-pain-new-parents-and-desk-work/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/wrist-pain-new-parents-and-desk-work/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/kr/</loc>
-      <lastmod>2026-09-14</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/"/>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/kr/about/</loc>
-      <lastmod>2026-09-14</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/about/"/>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/about/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/about/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/kr/blog/</loc>
-      <lastmod>2026-09-14</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/blog/"/>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/blog/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/blog/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/kr/blog/englewood-grand-opening/</loc>
       <lastmod>2024-06-03</lastmod>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/blog/englewood-grand-opening/"/>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/blog/englewood-grand-opening/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/blog/englewood-grand-opening/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/kr/blog/motor-vehicle-accident-treatments/</loc>
       <lastmod>2023-12-16</lastmod>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/blog/motor-vehicle-accident-treatments/"/>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/blog/motor-vehicle-accident-treatments/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/blog/motor-vehicle-accident-treatments/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/kr/car-accident-injury/</loc>
-      <lastmod>2026-09-14</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/car-accident-injury/"/>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/car-accident-injury/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/car-accident-injury/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/conditions/achilles-tendinopathy/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/achilles-tendinopathy/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/achilles-tendinopathy/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/achilles-tendinopathy/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/conditions/ankle-sprain-and-pain/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/ankle-sprain-and-pain/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/ankle-sprain-and-pain/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/ankle-sprain-and-pain/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/conditions/baker-cyst-behind-knee/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/baker-cyst-behind-knee/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/baker-cyst-behind-knee/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/baker-cyst-behind-knee/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/conditions/bell-palsy-and-facial-nerve/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/bell-palsy-and-facial-nerve/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/bell-palsy-and-facial-nerve/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/bell-palsy-and-facial-nerve/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/conditions/biceps-tendonitis/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/biceps-tendonitis/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/biceps-tendonitis/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/biceps-tendonitis/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/kr/conditions/bursitis-and-tendonitis/</loc>
-      <lastmod>2026-09-16</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/bursitis-and-tendonitis/"/>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/bursitis-and-tendonitis/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/bursitis-and-tendonitis/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/conditions/calcific-tendonitis-shoulder/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/calcific-tendonitis-shoulder/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/calcific-tendonitis-shoulder/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/calcific-tendonitis-shoulder/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/kr/conditions/carpal-tunnel-syndrome/</loc>
-      <lastmod>2026-09-16</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/carpal-tunnel-syndrome/"/>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/carpal-tunnel-syndrome/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/carpal-tunnel-syndrome/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/conditions/cervical-radiculopathy/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/cervical-radiculopathy/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/cervical-radiculopathy/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/cervical-radiculopathy/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/conditions/cervical-spinal-stenosis/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/cervical-spinal-stenosis/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/cervical-spinal-stenosis/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/cervical-spinal-stenosis/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/conditions/cervical-spondylosis/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/cervical-spondylosis/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/cervical-spondylosis/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/cervical-spondylosis/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/conditions/cervicogenic-headache/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/cervicogenic-headache/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/cervicogenic-headache/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/cervicogenic-headache/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/conditions/complex-regional-pain-syndrome/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/complex-regional-pain-syndrome/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/complex-regional-pain-syndrome/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/complex-regional-pain-syndrome/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/conditions/compression-fracture-spine/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/compression-fracture-spine/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/compression-fracture-spine/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/compression-fracture-spine/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/conditions/concussion/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/concussion/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/concussion/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/concussion/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/conditions/cubital-tunnel-syndrome/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/cubital-tunnel-syndrome/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/cubital-tunnel-syndrome/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/cubital-tunnel-syndrome/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/conditions/degenerative-disc-disease/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/degenerative-disc-disease/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/degenerative-disc-disease/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/degenerative-disc-disease/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/kr/conditions/facet-joint-pain/</loc>
-      <lastmod>2026-09-16</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/facet-joint-pain/"/>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/facet-joint-pain/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/facet-joint-pain/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/kr/conditions/frozen-shoulder/</loc>
-      <lastmod>2026-09-16</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/frozen-shoulder/"/>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/frozen-shoulder/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/frozen-shoulder/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/kr/conditions/herniated-disc/</loc>
-      <lastmod>2026-09-16</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/herniated-disc/"/>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/herniated-disc/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/herniated-disc/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/conditions/hip-bursitis/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/hip-bursitis/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/hip-bursitis/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/hip-bursitis/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/conditions/hip-labral-tear-and-impingement/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/hip-labral-tear-and-impingement/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/hip-labral-tear-and-impingement/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/hip-labral-tear-and-impingement/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/conditions/hip-pain/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/hip-pain/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/hip-pain/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/hip-pain/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/conditions/it-band-syndrome/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/it-band-syndrome/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/it-band-syndrome/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/it-band-syndrome/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/conditions/knee-pain/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/knee-pain/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/knee-pain/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/knee-pain/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/conditions/labral-tear-shoulder/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/labral-tear-shoulder/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/labral-tear-shoulder/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/labral-tear-shoulder/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/kr/conditions/low-back-pain/</loc>
-      <lastmod>2026-09-16</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/low-back-pain/"/>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/low-back-pain/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/low-back-pain/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/conditions/lumbar-radiculopathy/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/lumbar-radiculopathy/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/lumbar-radiculopathy/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/lumbar-radiculopathy/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/conditions/lumbar-strain-and-sprain/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/lumbar-strain-and-sprain/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/lumbar-strain-and-sprain/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/lumbar-strain-and-sprain/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/kr/conditions/meniscus-and-ligament-injury/</loc>
-      <lastmod>2026-09-16</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/meniscus-and-ligament-injury/"/>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/meniscus-and-ligament-injury/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/meniscus-and-ligament-injury/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/conditions/meralgia-paresthetica/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/meralgia-paresthetica/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/meralgia-paresthetica/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/meralgia-paresthetica/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/conditions/morton-neuroma/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/morton-neuroma/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/morton-neuroma/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/morton-neuroma/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/kr/conditions/myofascial-pain/</loc>
-      <lastmod>2026-09-16</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/myofascial-pain/"/>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/myofascial-pain/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/myofascial-pain/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/conditions/neck-pain/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/neck-pain/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/neck-pain/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/neck-pain/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/conditions/occipital-neuralgia/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/occipital-neuralgia/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/occipital-neuralgia/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/occipital-neuralgia/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/kr/conditions/osteoarthritis/</loc>
-      <lastmod>2026-09-16</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/osteoarthritis/"/>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/osteoarthritis/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/osteoarthritis/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/conditions/patellar-tendonitis/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/patellar-tendonitis/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/patellar-tendonitis/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/patellar-tendonitis/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/conditions/patellofemoral-pain-syndrome/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/patellofemoral-pain-syndrome/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/patellofemoral-pain-syndrome/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/patellofemoral-pain-syndrome/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/conditions/peripheral-neuropathy/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/peripheral-neuropathy/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/peripheral-neuropathy/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/peripheral-neuropathy/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/kr/conditions/pinched-nerve/</loc>
-      <lastmod>2026-09-16</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/pinched-nerve/"/>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/pinched-nerve/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/pinched-nerve/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/conditions/piriformis-syndrome/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/piriformis-syndrome/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/piriformis-syndrome/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/piriformis-syndrome/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/kr/conditions/plantar-fasciitis/</loc>
-      <lastmod>2026-09-16</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/plantar-fasciitis/"/>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/plantar-fasciitis/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/plantar-fasciitis/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/conditions/post-stroke-rehabilitation/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/post-stroke-rehabilitation/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/post-stroke-rehabilitation/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/post-stroke-rehabilitation/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/conditions/rib-and-chest-wall-pain/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/rib-and-chest-wall-pain/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/rib-and-chest-wall-pain/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/rib-and-chest-wall-pain/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/kr/conditions/rotator-cuff-injury/</loc>
-      <lastmod>2026-09-16</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/rotator-cuff-injury/"/>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/rotator-cuff-injury/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/rotator-cuff-injury/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/conditions/sacroiliac-joint-pain/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/sacroiliac-joint-pain/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/sacroiliac-joint-pain/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/sacroiliac-joint-pain/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/kr/conditions/sciatica/</loc>
-      <lastmod>2026-09-14</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/sciatica/"/>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/sciatica/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/sciatica/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/conditions/shin-splints-and-calf-strain/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/shin-splints-and-calf-strain/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/shin-splints-and-calf-strain/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/shin-splints-and-calf-strain/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/conditions/shoulder-arthritis/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/shoulder-arthritis/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/shoulder-arthritis/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/shoulder-arthritis/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/conditions/shoulder-impingement/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/shoulder-impingement/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/shoulder-impingement/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/shoulder-impingement/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/conditions/shoulder-pain/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/shoulder-pain/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/shoulder-pain/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/shoulder-pain/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/kr/conditions/spasticity/</loc>
-      <lastmod>2026-09-16</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/spasticity/"/>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/spasticity/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/spasticity/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/kr/conditions/spinal-stenosis/</loc>
-      <lastmod>2026-09-16</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/spinal-stenosis/"/>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/spinal-stenosis/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/spinal-stenosis/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/conditions/spondylolisthesis/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/spondylolisthesis/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/spondylolisthesis/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/spondylolisthesis/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/kr/conditions/sports-injuries/</loc>
-      <lastmod>2026-09-16</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/sports-injuries/"/>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/sports-injuries/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/sports-injuries/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/conditions/tailbone-pain/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/tailbone-pain/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/tailbone-pain/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/tailbone-pain/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/conditions/tarsal-tunnel-syndrome/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/tarsal-tunnel-syndrome/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/tarsal-tunnel-syndrome/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/tarsal-tunnel-syndrome/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/kr/conditions/tennis-and-golfers-elbow/</loc>
-      <lastmod>2026-09-16</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/tennis-and-golfers-elbow/"/>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/tennis-and-golfers-elbow/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/tennis-and-golfers-elbow/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/conditions/text-neck-and-posture-pain/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/text-neck-and-posture-pain/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/text-neck-and-posture-pain/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/text-neck-and-posture-pain/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/conditions/thoracic-outlet-syndrome/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/thoracic-outlet-syndrome/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/thoracic-outlet-syndrome/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/thoracic-outlet-syndrome/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/conditions/thumb-arthritis/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/thumb-arthritis/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/thumb-arthritis/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/thumb-arthritis/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/conditions/trigger-finger/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/trigger-finger/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/trigger-finger/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/trigger-finger/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/conditions/ulnar-nerve-entrapment-wrist/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/ulnar-nerve-entrapment-wrist/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/ulnar-nerve-entrapment-wrist/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/ulnar-nerve-entrapment-wrist/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/conditions/upper-back-pain/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/upper-back-pain/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/upper-back-pain/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/upper-back-pain/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/kr/conditions/whiplash/</loc>
-      <lastmod>2026-09-16</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/whiplash/"/>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/whiplash/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/whiplash/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/kr/conditions/work-injuries/</loc>
-      <lastmod>2026-09-16</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/work-injuries/"/>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/work-injuries/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/work-injuries/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/conditions/wrist-tendonitis/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/conditions/wrist-tendonitis/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/conditions/wrist-tendonitis/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/conditions/wrist-tendonitis/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/kr/contact/</loc>
-      <lastmod>2026-09-14</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/contact/"/>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/contact/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/contact/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/airbag-and-seatbelt-chest-rib-pain/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/airbag-and-seatbelt-chest-rib-pain/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/airbag-and-seatbelt-chest-rib-pain/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/airbag-and-seatbelt-chest-rib-pain/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/back-pain-worse-in-the-morning/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/back-pain-worse-in-the-morning/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/back-pain-worse-in-the-morning/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/back-pain-worse-in-the-morning/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/botox-for-tight-muscles-after-stroke/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/botox-for-tight-muscles-after-stroke/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/botox-for-tight-muscles-after-stroke/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/botox-for-tight-muscles-after-stroke/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/bulging-disc-mri-do-i-need-surgery/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/bulging-disc-mri-do-i-need-surgery/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/bulging-disc-mri-do-i-need-surgery/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/bulging-disc-mri-do-i-need-surgery/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/car-accident-arm-or-leg-numbness/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/car-accident-arm-or-leg-numbness/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/car-accident-arm-or-leg-numbness/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/car-accident-arm-or-leg-numbness/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/car-accident-when-to-get-mri/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/car-accident-when-to-get-mri/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/car-accident-when-to-get-mri/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/car-accident-when-to-get-mri/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/car-accident-when-to-see-specialist-vs-urgent-care/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/car-accident-when-to-see-specialist-vs-urgent-care/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/car-accident-when-to-see-specialist-vs-urgent-care/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/car-accident-when-to-see-specialist-vs-urgent-care/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/chiropractor-vs-physiatrist-nj-accident/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/chiropractor-vs-physiatrist-nj-accident/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/chiropractor-vs-physiatrist-nj-accident/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/chiropractor-vs-physiatrist-nj-accident/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/clicking-or-catching-finger-treatment/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/clicking-or-catching-finger-treatment/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/clicking-or-catching-finger-treatment/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/clicking-or-catching-finger-treatment/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/cold-vs-heat-for-back-neck-and-joint-pain/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/cold-vs-heat-for-back-neck-and-joint-pain/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/cold-vs-heat-for-back-neck-and-joint-pain/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/cold-vs-heat-for-back-neck-and-joint-pain/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/delayed-headache-after-car-accident/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/delayed-headache-after-car-accident/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/delayed-headache-after-car-accident/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/delayed-headache-after-car-accident/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/do-i-need-a-referral-or-mri-first/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/do-i-need-a-referral-or-mri-first/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/do-i-need-a-referral-or-mri-first/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/do-i-need-a-referral-or-mri-first/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/emg-vs-mri-pinched-nerve/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/emg-vs-mri-pinched-nerve/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/emg-vs-mri-pinched-nerve/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/emg-vs-mri-pinched-nerve/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/epidural-injection-vs-physical-therapy/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/epidural-injection-vs-physical-therapy/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/epidural-injection-vs-physical-therapy/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/epidural-injection-vs-physical-therapy/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/foot-tingling-diabetes-vs-back/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/foot-tingling-diabetes-vs-back/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/foot-tingling-diabetes-vs-back/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/foot-tingling-diabetes-vs-back/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/frozen-shoulder-stages-recovery/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/frozen-shoulder-stages-recovery/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/frozen-shoulder-stages-recovery/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/frozen-shoulder-stages-recovery/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/golf-and-pickleball-shoulder-elbow-injuries/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/golf-and-pickleball-shoulder-elbow-injuries/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/golf-and-pickleball-shoulder-elbow-injuries/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/golf-and-pickleball-shoulder-elbow-injuries/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/hand-numbness-at-night-carpal-tunnel-vs-neck/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/hand-numbness-at-night-carpal-tunnel-vs-neck/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/hand-numbness-at-night-carpal-tunnel-vs-neck/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/hand-numbness-at-night-carpal-tunnel-vs-neck/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/hand-weakness-dropping-objects-causes/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/hand-weakness-dropping-objects-causes/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/hand-weakness-dropping-objects-causes/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/hand-weakness-dropping-objects-causes/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/hip-pain-sleeping-on-your-side/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/hip-pain-sleeping-on-your-side/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/hip-pain-sleeping-on-your-side/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/hip-pain-sleeping-on-your-side/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/how-long-after-car-accident-to-see-doctor/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/how-long-after-car-accident-to-see-doctor/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/how-long-after-car-accident-to-see-doctor/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/how-long-after-car-accident-to-see-doctor/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/how-long-does-epidural-steroid-injection-last/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/how-long-does-epidural-steroid-injection-last/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/how-long-does-epidural-steroid-injection-last/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/how-long-does-epidural-steroid-injection-last/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/how-long-should-whiplash-last/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/how-long-should-whiplash-last/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/how-long-should-whiplash-last/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/how-long-should-whiplash-last/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/how-many-steroid-injections-are-safe/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/how-many-steroid-injections-are-safe/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/how-many-steroid-injections-are-safe/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/how-many-steroid-injections-are-safe/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/iv-vitamin-therapy-medical-clinic-vs-drip-bar/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/iv-vitamin-therapy-medical-clinic-vs-drip-bar/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/iv-vitamin-therapy-medical-clinic-vs-drip-bar/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/iv-vitamin-therapy-medical-clinic-vs-drip-bar/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/knee-hit-dashboard-car-accident/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/knee-hit-dashboard-car-accident/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/knee-hit-dashboard-car-accident/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/knee-hit-dashboard-car-accident/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/knee-injections-cortisone-gel-prp/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/knee-injections-cortisone-gel-prp/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/knee-injections-cortisone-gel-prp/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/knee-injections-cortisone-gel-prp/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/knee-pain-going-up-or-down-stairs/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/knee-pain-going-up-or-down-stairs/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/knee-pain-going-up-or-down-stairs/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/knee-pain-going-up-or-down-stairs/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/lower-back-pain-after-car-accident/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/lower-back-pain-after-car-accident/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/lower-back-pain-after-car-accident/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/lower-back-pain-after-car-accident/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/morning-heel-pain-plantar-fasciitis-vs-nerve/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/morning-heel-pain-plantar-fasciitis-vs-nerve/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/morning-heel-pain-plantar-fasciitis-vs-nerve/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/morning-heel-pain-plantar-fasciitis-vs-nerve/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/mri-words-explained-in-plain-english/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/mri-words-explained-in-plain-english/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/mri-words-explained-in-plain-english/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/mri-words-explained-in-plain-english/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/neck-pain-causing-dizziness-or-headache/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/neck-pain-causing-dizziness-or-headache/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/neck-pain-causing-dizziness-or-headache/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/neck-pain-causing-dizziness-or-headache/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/nerve-block-for-chronic-headache-or-back/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/nerve-block-for-chronic-headache-or-back/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/nerve-block-for-chronic-headache-or-back/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/nerve-block-for-chronic-headache-or-back/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/normal-er-xray-after-car-accident/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/normal-er-xray-after-car-accident/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/normal-er-xray-after-car-accident/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/normal-er-xray-after-car-accident/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/numbness-in-pinky-and-ring-finger/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/numbness-in-pinky-and-ring-finger/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/numbness-in-pinky-and-ring-finger/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/numbness-in-pinky-and-ring-finger/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/osteoporosis-back-pain-and-safe-exercise/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/osteoporosis-back-pain-and-safe-exercise/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/osteoporosis-back-pain-and-safe-exercise/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/osteoporosis-back-pain-and-safe-exercise/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/preparing-for-first-pain-specialist-visit/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/preparing-for-first-pain-specialist-visit/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/preparing-for-first-pain-specialist-visit/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/preparing-for-first-pain-specialist-visit/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/prp-for-tennis-elbow-and-tendons/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/prp-for-tennis-elbow-and-tendons/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/prp-for-tennis-elbow-and-tendons/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/prp-for-tennis-elbow-and-tendons/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/prp-injection-recovery-timeline-and-prep/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/prp-injection-recovery-timeline-and-prep/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/prp-injection-recovery-timeline-and-prep/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/prp-injection-recovery-timeline-and-prep/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/rear-end-collision-injury-checklist/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/rear-end-collision-injury-checklist/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/rear-end-collision-injury-checklist/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/rear-end-collision-injury-checklist/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/returning-to-work-and-driving-after-concussion/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/returning-to-work-and-driving-after-concussion/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/returning-to-work-and-driving-after-concussion/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/returning-to-work-and-driving-after-concussion/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/rotator-cuff-partial-vs-full-tear/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/rotator-cuff-partial-vs-full-tear/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/rotator-cuff-partial-vs-full-tear/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/rotator-cuff-partial-vs-full-tear/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/running-and-walking-knee-shin-pain/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/running-and-walking-knee-shin-pain/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/running-and-walking-knee-shin-pain/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/running-and-walking-knee-shin-pain/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/sciatica-flare-up-first-week-guide/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/sciatica-flare-up-first-week-guide/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/sciatica-flare-up-first-week-guide/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/sciatica-flare-up-first-week-guide/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/sciatica-vs-hip-arthritis/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/sciatica-vs-hip-arthritis/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/sciatica-vs-hip-arthritis/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/sciatica-vs-hip-arthritis/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/shoulder-pain-at-night-cant-sleep/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/shoulder-pain-at-night-cant-sleep/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/shoulder-pain-at-night-cant-sleep/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/shoulder-pain-at-night-cant-sleep/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/shoulder-pain-from-seatbelt-car-accident/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/shoulder-pain-from-seatbelt-car-accident/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/shoulder-pain-from-seatbelt-car-accident/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/shoulder-pain-from-seatbelt-car-accident/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/sitting-all-day-neck-and-back-pain/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/sitting-all-day-neck-and-back-pain/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/sitting-all-day-neck-and-back-pain/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/sitting-all-day-neck-and-back-pain/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/spinal-stenosis-walking-without-surgery/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/spinal-stenosis-walking-without-surgery/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/spinal-stenosis-walking-without-surgery/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/spinal-stenosis-walking-without-surgery/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/spine-rehab-doctor-vs-orthopedic-surgeon-vs-physical-therapy/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/spine-rehab-doctor-vs-orthopedic-surgeon-vs-physical-therapy/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/spine-rehab-doctor-vs-orthopedic-surgeon-vs-physical-therapy/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/spine-rehab-doctor-vs-orthopedic-surgeon-vs-physical-therapy/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/sudden-lower-back-spasm-what-to-do/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/sudden-lower-back-spasm-what-to-do/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/sudden-lower-back-spasm-what-to-do/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/sudden-lower-back-spasm-what-to-do/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/swelling-behind-the-knee-bakers-cyst/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/swelling-behind-the-knee-bakers-cyst/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/swelling-behind-the-knee-bakers-cyst/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/swelling-behind-the-knee-bakers-cyst/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/switching-from-chiropractor-or-urgent-care-after-accident/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/switching-from-chiropractor-or-urgent-care-after-accident/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/switching-from-chiropractor-or-urgent-care-after-accident/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/switching-from-chiropractor-or-urgent-care-after-accident/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/thigh-burning-numbness-not-sciatica/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/thigh-burning-numbness-not-sciatica/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/thigh-burning-numbness-not-sciatica/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/thigh-burning-numbness-not-sciatica/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/trigger-point-injection-for-muscle-knots/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/trigger-point-injection-for-muscle-knots/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/trigger-point-injection-for-muscle-knots/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/trigger-point-injection-for-muscle-knots/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/ultrasound-vs-blind-joint-injection/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/ultrasound-vs-blind-joint-injection/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/ultrasound-vs-blind-joint-injection/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/ultrasound-vs-blind-joint-injection/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/what-happens-during-spinal-injection/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/what-happens-during-spinal-injection/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/what-happens-during-spinal-injection/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/what-happens-during-spinal-injection/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/what-to-expect-at-emg-nerve-test/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/what-to-expect-at-emg-nerve-test/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/what-to-expect-at-emg-nerve-test/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/what-to-expect-at-emg-nerve-test/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/when-to-start-physical-therapy-after-injury/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/when-to-start-physical-therapy-after-injury/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/when-to-start-physical-therapy-after-injury/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/when-to-start-physical-therapy-after-injury/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/work-injury-back-and-neck-care-nj/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/work-injury-back-and-neck-care-nj/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/work-injury-back-and-neck-care-nj/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/work-injury-back-and-neck-care-nj/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/guides/wrist-pain-new-parents-and-desk-work/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/wrist-pain-new-parents-and-desk-work/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/wrist-pain-new-parents-and-desk-work/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/wrist-pain-new-parents-and-desk-work/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/locations/bergen-county/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/locations/bergen-county/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/locations/bergen-county/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/locations/bergen-county/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/locations/closter-demarest-norwood-old-tappan/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/locations/closter-demarest-norwood-old-tappan/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/locations/closter-demarest-norwood-old-tappan/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/locations/closter-demarest-norwood-old-tappan/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/locations/englewood-cliffs-tenafly/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/locations/englewood-cliffs-tenafly/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/locations/englewood-cliffs-tenafly/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/locations/englewood-cliffs-tenafly/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/locations/fort-lee/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/locations/fort-lee/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/locations/fort-lee/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/locations/fort-lee/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/locations/hudson-waterfront/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/locations/hudson-waterfront/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/locations/hudson-waterfront/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/locations/hudson-waterfront/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/locations/jersey-city-union-city-weehawken/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/locations/jersey-city-union-city-weehawken/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/locations/jersey-city-union-city-weehawken/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/locations/jersey-city-union-city-weehawken/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/locations/montvale-park-ridge-westwood-hillsdale/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/locations/montvale-park-ridge-westwood-hillsdale/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/locations/montvale-park-ridge-westwood-hillsdale/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/locations/montvale-park-ridge-westwood-hillsdale/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/locations/northern-valley/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/locations/northern-valley/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/locations/northern-valley/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/locations/northern-valley/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/locations/ny-commuters/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/locations/ny-commuters/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/locations/ny-commuters/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/locations/ny-commuters/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/locations/oradell-emerson-haworth-dumont/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/locations/oradell-emerson-haworth-dumont/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/locations/oradell-emerson-haworth-dumont/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/locations/oradell-emerson-haworth-dumont/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/locations/palisades-park/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/locations/palisades-park/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/locations/palisades-park/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/locations/palisades-park/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/locations/paramus-hackensack/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/locations/paramus-hackensack/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/locations/paramus-hackensack/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/locations/paramus-hackensack/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/locations/paramus-maywood-rochelle-park-lodi/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/locations/paramus-maywood-rochelle-park-lodi/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/locations/paramus-maywood-rochelle-park-lodi/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/locations/paramus-maywood-rochelle-park-lodi/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/locations/ramsey-mahwah-allendale-upper-saddle-river/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/locations/ramsey-mahwah-allendale-upper-saddle-river/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/locations/ramsey-mahwah-allendale-upper-saddle-river/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/locations/ramsey-mahwah-allendale-upper-saddle-river/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/locations/ridgefield-cliffside-park-fairview/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/locations/ridgefield-cliffside-park-fairview/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/locations/ridgefield-cliffside-park-fairview/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/locations/ridgefield-cliffside-park-fairview/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/locations/river-edge-new-milford-bergenfield/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/locations/river-edge-new-milford-bergenfield/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/locations/river-edge-new-milford-bergenfield/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/locations/river-edge-new-milford-bergenfield/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/locations/saddle-brook-elmwood-park-garfield/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/locations/saddle-brook-elmwood-park-garfield/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/locations/saddle-brook-elmwood-park-garfield/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/locations/saddle-brook-elmwood-park-garfield/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/locations/secaucus-rutherford-lyndhurst/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/locations/secaucus-rutherford-lyndhurst/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/locations/secaucus-rutherford-lyndhurst/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/locations/secaucus-rutherford-lyndhurst/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/locations/teaneck-bogota/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/locations/teaneck-bogota/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/locations/teaneck-bogota/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/locations/teaneck-bogota/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/locations/west-bergen-passaic/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/locations/west-bergen-passaic/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/locations/west-bergen-passaic/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/locations/west-bergen-passaic/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/kr/nj-car-accident-pip-guide/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/nj-car-accident-pip-guide/"/>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/nj-car-accident-pip-guide/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/nj-car-accident-pip-guide/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/kr/treatments/</loc>
-      <lastmod>2026-09-14</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/treatments/"/>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/treatments/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/treatments/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/kr/treatments/botox-for-spasticity/</loc>
-      <lastmod>2026-09-16</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/treatments/botox-for-spasticity/"/>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/treatments/botox-for-spasticity/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/treatments/botox-for-spasticity/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/kr/treatments/cosmetic-botox/</loc>
-      <lastmod>2026-09-16</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/treatments/cosmetic-botox/"/>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/treatments/cosmetic-botox/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/treatments/cosmetic-botox/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/kr/treatments/emg-nerve-conduction-study/</loc>
-      <lastmod>2026-09-16</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/treatments/emg-nerve-conduction-study/"/>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/treatments/emg-nerve-conduction-study/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/treatments/emg-nerve-conduction-study/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/kr/treatments/epidural-steroid-injection/</loc>
-      <lastmod>2026-09-16</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/treatments/epidural-steroid-injection/"/>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/treatments/epidural-steroid-injection/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/treatments/epidural-steroid-injection/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/kr/treatments/fluoroscopy/</loc>
-      <lastmod>2026-09-16</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/treatments/fluoroscopy/"/>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/treatments/fluoroscopy/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/treatments/fluoroscopy/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/kr/treatments/iv-therapy/</loc>
-      <lastmod>2026-09-14</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/treatments/iv-therapy/"/>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/treatments/iv-therapy/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/treatments/iv-therapy/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/kr/treatments/iv-therapy/brain-storm/</loc>
-      <lastmod>2026-09-15</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/treatments/iv-therapy/brain-storm/"/>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/treatments/iv-therapy/brain-storm/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/treatments/iv-therapy/brain-storm/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/kr/treatments/iv-therapy/glutathione/</loc>
-      <lastmod>2026-09-15</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/treatments/iv-therapy/glutathione/"/>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/treatments/iv-therapy/glutathione/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/treatments/iv-therapy/glutathione/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/kr/treatments/iv-therapy/myers-cocktail/</loc>
-      <lastmod>2026-09-14</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/treatments/iv-therapy/myers-cocktail/"/>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/treatments/iv-therapy/myers-cocktail/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/treatments/iv-therapy/myers-cocktail/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/kr/treatments/iv-therapy/nad/</loc>
-      <lastmod>2026-09-15</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/treatments/iv-therapy/nad/"/>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/treatments/iv-therapy/nad/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/treatments/iv-therapy/nad/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/kr/treatments/joint-injection/</loc>
-      <lastmod>2026-09-16</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/treatments/joint-injection/"/>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/treatments/joint-injection/"/>
-   </url>
-   <url>
-      <loc>https://dryoopain.com/kr/treatments/massage-therapy/</loc>
-      <lastmod>2026-09-16</lastmod>
-      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/treatments/massage-therapy/"/>
-      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/treatments/massage-therapy/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/treatments/joint-injection/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/kr/treatments/musculoskeletal-ultrasound/</loc>
-      <lastmod>2026-09-16</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/treatments/musculoskeletal-ultrasound/"/>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/treatments/musculoskeletal-ultrasound/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/treatments/musculoskeletal-ultrasound/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/kr/treatments/nerve-block/</loc>
-      <lastmod>2026-09-16</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/treatments/nerve-block/"/>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/treatments/nerve-block/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/treatments/nerve-block/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/kr/treatments/physical-therapy/</loc>
-      <lastmod>2026-09-16</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/treatments/physical-therapy/"/>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/treatments/physical-therapy/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/treatments/physical-therapy/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/kr/treatments/prp/</loc>
-      <lastmod>2026-09-14</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/treatments/prp/"/>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/treatments/prp/"/>
-   </url>
-   <url>
-      <loc>https://dryoopain.com/kr/treatments/shockwave-therapy/</loc>
-      <lastmod>2026-09-16</lastmod>
-      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/treatments/shockwave-therapy/"/>
-      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/treatments/shockwave-therapy/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/treatments/prp/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/kr/treatments/stroke-brain-injury-rehabilitation/</loc>
-      <lastmod>2026-09-16</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/treatments/stroke-brain-injury-rehabilitation/"/>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/treatments/stroke-brain-injury-rehabilitation/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/treatments/stroke-brain-injury-rehabilitation/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/kr/treatments/trigger-point-injection/</loc>
-      <lastmod>2026-09-16</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/treatments/trigger-point-injection/"/>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/treatments/trigger-point-injection/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/treatments/trigger-point-injection/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/locations/bergen-county/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/locations/bergen-county/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/locations/bergen-county/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/locations/bergen-county/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/locations/closter-demarest-norwood-old-tappan/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/locations/closter-demarest-norwood-old-tappan/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/locations/closter-demarest-norwood-old-tappan/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/locations/closter-demarest-norwood-old-tappan/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/locations/englewood-cliffs-tenafly/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/locations/englewood-cliffs-tenafly/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/locations/englewood-cliffs-tenafly/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/locations/englewood-cliffs-tenafly/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/locations/fort-lee/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/locations/fort-lee/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/locations/fort-lee/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/locations/fort-lee/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/locations/hudson-waterfront/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/locations/hudson-waterfront/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/locations/hudson-waterfront/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/locations/hudson-waterfront/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/locations/jersey-city-union-city-weehawken/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/locations/jersey-city-union-city-weehawken/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/locations/jersey-city-union-city-weehawken/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/locations/jersey-city-union-city-weehawken/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/locations/montvale-park-ridge-westwood-hillsdale/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/locations/montvale-park-ridge-westwood-hillsdale/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/locations/montvale-park-ridge-westwood-hillsdale/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/locations/montvale-park-ridge-westwood-hillsdale/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/locations/northern-valley/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/locations/northern-valley/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/locations/northern-valley/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/locations/northern-valley/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/locations/ny-commuters/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/locations/ny-commuters/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/locations/ny-commuters/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/locations/ny-commuters/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/locations/oradell-emerson-haworth-dumont/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/locations/oradell-emerson-haworth-dumont/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/locations/oradell-emerson-haworth-dumont/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/locations/oradell-emerson-haworth-dumont/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/locations/palisades-park/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/locations/palisades-park/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/locations/palisades-park/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/locations/palisades-park/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/locations/paramus-hackensack/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/locations/paramus-hackensack/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/locations/paramus-hackensack/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/locations/paramus-hackensack/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/locations/paramus-maywood-rochelle-park-lodi/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/locations/paramus-maywood-rochelle-park-lodi/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/locations/paramus-maywood-rochelle-park-lodi/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/locations/paramus-maywood-rochelle-park-lodi/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/locations/ramsey-mahwah-allendale-upper-saddle-river/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/locations/ramsey-mahwah-allendale-upper-saddle-river/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/locations/ramsey-mahwah-allendale-upper-saddle-river/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/locations/ramsey-mahwah-allendale-upper-saddle-river/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/locations/ridgefield-cliffside-park-fairview/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/locations/ridgefield-cliffside-park-fairview/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/locations/ridgefield-cliffside-park-fairview/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/locations/ridgefield-cliffside-park-fairview/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/locations/river-edge-new-milford-bergenfield/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/locations/river-edge-new-milford-bergenfield/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/locations/river-edge-new-milford-bergenfield/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/locations/river-edge-new-milford-bergenfield/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/locations/saddle-brook-elmwood-park-garfield/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/locations/saddle-brook-elmwood-park-garfield/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/locations/saddle-brook-elmwood-park-garfield/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/locations/saddle-brook-elmwood-park-garfield/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/locations/secaucus-rutherford-lyndhurst/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/locations/secaucus-rutherford-lyndhurst/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/locations/secaucus-rutherford-lyndhurst/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/locations/secaucus-rutherford-lyndhurst/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/locations/teaneck-bogota/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/locations/teaneck-bogota/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/locations/teaneck-bogota/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/locations/teaneck-bogota/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/locations/west-bergen-passaic/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/locations/west-bergen-passaic/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/locations/west-bergen-passaic/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/locations/west-bergen-passaic/"/>
+   </url>
+   <url>
+      <loc>https://dryoopain.com/nj-car-accident-pip-guide/</loc>
+      <lastmod>2026-12-24</lastmod>
+      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/nj-car-accident-pip-guide/"/>
+      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/nj-car-accident-pip-guide/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/nj-car-accident-pip-guide/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/treatments/</loc>
-      <lastmod>2026-09-14</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/treatments/"/>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/treatments/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/treatments/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/treatments/botox-for-spasticity/</loc>
-      <lastmod>2026-09-16</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/treatments/botox-for-spasticity/"/>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/treatments/botox-for-spasticity/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/treatments/botox-for-spasticity/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/treatments/cosmetic-botox/</loc>
-      <lastmod>2026-09-16</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/treatments/cosmetic-botox/"/>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/treatments/cosmetic-botox/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/treatments/cosmetic-botox/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/treatments/emg-nerve-conduction-study/</loc>
-      <lastmod>2026-09-16</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/treatments/emg-nerve-conduction-study/"/>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/treatments/emg-nerve-conduction-study/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/treatments/emg-nerve-conduction-study/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/treatments/epidural-steroid-injection/</loc>
-      <lastmod>2026-09-16</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/treatments/epidural-steroid-injection/"/>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/treatments/epidural-steroid-injection/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/treatments/epidural-steroid-injection/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/treatments/fluoroscopy/</loc>
-      <lastmod>2026-09-16</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/treatments/fluoroscopy/"/>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/treatments/fluoroscopy/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/treatments/fluoroscopy/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/treatments/iv-therapy/</loc>
-      <lastmod>2026-09-14</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/treatments/iv-therapy/"/>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/treatments/iv-therapy/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/treatments/iv-therapy/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/treatments/iv-therapy/brain-storm/</loc>
-      <lastmod>2026-09-15</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/treatments/iv-therapy/brain-storm/"/>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/treatments/iv-therapy/brain-storm/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/treatments/iv-therapy/brain-storm/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/treatments/iv-therapy/glutathione/</loc>
-      <lastmod>2026-09-15</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/treatments/iv-therapy/glutathione/"/>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/treatments/iv-therapy/glutathione/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/treatments/iv-therapy/glutathione/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/treatments/iv-therapy/myers-cocktail/</loc>
-      <lastmod>2026-09-14</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/treatments/iv-therapy/myers-cocktail/"/>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/treatments/iv-therapy/myers-cocktail/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/treatments/iv-therapy/myers-cocktail/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/treatments/iv-therapy/nad/</loc>
-      <lastmod>2026-09-15</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/treatments/iv-therapy/nad/"/>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/treatments/iv-therapy/nad/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/treatments/iv-therapy/nad/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/treatments/joint-injection/</loc>
-      <lastmod>2026-09-16</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/treatments/joint-injection/"/>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/treatments/joint-injection/"/>
-   </url>
-   <url>
-      <loc>https://dryoopain.com/treatments/massage-therapy/</loc>
-      <lastmod>2026-09-16</lastmod>
-      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/treatments/massage-therapy/"/>
-      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/treatments/massage-therapy/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/treatments/joint-injection/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/treatments/musculoskeletal-ultrasound/</loc>
-      <lastmod>2026-09-16</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/treatments/musculoskeletal-ultrasound/"/>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/treatments/musculoskeletal-ultrasound/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/treatments/musculoskeletal-ultrasound/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/treatments/nerve-block/</loc>
-      <lastmod>2026-09-16</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/treatments/nerve-block/"/>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/treatments/nerve-block/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/treatments/nerve-block/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/treatments/physical-therapy/</loc>
-      <lastmod>2026-09-16</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/treatments/physical-therapy/"/>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/treatments/physical-therapy/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/treatments/physical-therapy/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/treatments/prp/</loc>
-      <lastmod>2026-09-14</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/treatments/prp/"/>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/treatments/prp/"/>
-   </url>
-   <url>
-      <loc>https://dryoopain.com/treatments/shockwave-therapy/</loc>
-      <lastmod>2026-09-16</lastmod>
-      <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/treatments/shockwave-therapy/"/>
-      <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/treatments/shockwave-therapy/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/treatments/prp/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/treatments/stroke-brain-injury-rehabilitation/</loc>
-      <lastmod>2026-09-16</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/treatments/stroke-brain-injury-rehabilitation/"/>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/treatments/stroke-brain-injury-rehabilitation/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/treatments/stroke-brain-injury-rehabilitation/"/>
    </url>
    <url>
       <loc>https://dryoopain.com/treatments/trigger-point-injection/</loc>
-      <lastmod>2026-09-16</lastmod>
+      <lastmod>2026-12-24</lastmod>
       <xhtml:link rel="alternate" hreflang="en" href="https://dryoopain.com/treatments/trigger-point-injection/"/>
       <xhtml:link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/treatments/trigger-point-injection/"/>
+      <xhtml:link rel="alternate" hreflang="x-default" href="https://dryoopain.com/treatments/trigger-point-injection/"/>
    </url>
 </urlset>

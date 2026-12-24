@@ -1,0 +1,972 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!--Swap our for actual link-->
+        <link rel="canonical" href="https://dryoopain.com/guides/">
+        <link rel="alternate" hreflang="en" href="https://dryoopain.com/guides/">
+        <link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/guides/">
+        <link rel="alternate" hreflang="x-default" href="https://dryoopain.com/guides/">
+
+        <meta name="description" content="Plain-English answers to common questions about back and neck pain, nerve tests, bulging disc MRIs, knee and shoulder pain, and car accident injuries.">
+        <!--Social Media Display-->
+        <meta property="og:site_name" content="Dr Yoo Rehab Clinic"/>
+        <meta property="og:locale" content="en_US"/>
+        <meta property="og:locale:alternate" content="ko_KR"/>
+        <meta property="og:title" content="Patient Guides — Plain-English Answers on Spine, Nerve, Joint &amp; Accident Care"/>
+        <meta property="og:description" content="Plain-English answers to common questions about back and neck pain, nerve tests, bulging disc MRIs, knee and shoulder pain, and car accident injuries."/>
+        <meta property="og:type" content="website"/>
+        <meta property="og:url" content="https://dryoopain.com/guides/"/>
+        <meta property="og:image" content="https://dryoopain.com/images/clinic-interior-1920w.jpeg"/>
+        <meta property="og:image:secure_url" content="https://dryoopain.com/images/clinic-interior-1920w.jpeg"/>
+        <meta property="og:image:width" content="1920"/>
+        <meta property="og:image:height" content="1050"/>
+        <meta property="og:image:alt" content="A treatment room at Dr. Yoo Rehab Clinic"/>
+        <meta name="twitter:card" content="summary_large_image"/>
+        <meta name="twitter:title" content="Patient Guides — Plain-English Answers on Spine, Nerve, Joint &amp; Accident Care"/>
+        <meta name="twitter:description" content="Plain-English answers to common questions about back and neck pain, nerve tests, bulging disc MRIs, knee and shoulder pain, and car accident injuries."/>
+        <meta name="twitter:image" content="https://dryoopain.com/images/clinic-interior-1920w.jpeg"/>
+
+        <!--Favicons-->
+        <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicons/apple-touch-icon.png">
+        <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicons/favicon-32x32.png?v1">
+        <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicons/favicon-16x16.png">
+        <link rel="manifest" href="/assets/favicons/site.webmanifest">
+        <meta name="msapplication-TileColor" content="#da532c">
+        <meta name="theme-color" content="#ffffff">
+
+        <!--Preload-->
+        <link rel="preload" as="image" href="/assets/images/yblue.png">
+        
+
+        <!--
+            Cascade order matters:
+            tokens  -> design variables (shared with the WordPress build)
+            root    -> legacy styles still used by the inner pages
+            base    -> reset + typography, intentionally overrides root
+            components -> reusable UI blocks
+            page    -> per-page composition, via `preloadCSS` front matter
+        --><link rel="stylesheet" href="/css/tokens.css?v=3da6abc9">
+        <link rel="stylesheet" href="/css/root.css?v=fc512214">
+        <link rel="stylesheet" href="/css/base.css?v=98603fb9">
+        <link rel="stylesheet" href="/css/components.css?v=74ac71a2">
+        <link rel="stylesheet" href="/css/pages.css?v=61528488"><script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "MedicalClinic",
+              "@id": "https://dryoopain.com/#clinic",
+              "name": "Dr. Yoo Rehab Clinic",
+              "alternateName": "닥터유 재활통증병원",
+              "url": "https://dryoopain.com/",
+              "image": "https://dryoopain.com/images/clinic-interior-1920w.jpeg",
+              "telephone": "+1-201-408-5151",
+              "faxNumber": "+1-201-408-5353",
+              "priceRange": "$$",
+              "medicalSpecialty": [
+                "PhysicalMedicine",
+                "PainManagement",
+                "ElectrodiagnosticMedicine",
+                "BrainInjuryMedicine"
+              ],
+              "availableLanguage": [
+                { "@type": "Language", "name": "English" },
+                { "@type": "Language", "name": "Korean" }
+              ],
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "25 Rockwood Pl Suite 220",
+                "addressLocality": "Englewood",
+                "addressRegion": "NJ",
+                "postalCode": "07631",
+                "addressCountry": "US"
+              },
+              "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 40.8926,
+                "longitude": -73.9726
+              },
+              "hasMap": "https://maps.app.goo.gl/wuRER31yewgWgnAy8",
+              "openingHoursSpecification": [
+                {
+                  "@type": "OpeningHoursSpecification",
+                  "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+                  "opens": "09:00",
+                  "closes": "17:30"
+                }
+              ],
+              "areaServed": [
+                { "@type": "AdministrativeArea", "name": "Northern New Jersey" },
+                { "@type": "AdministrativeArea", "name": "Bergen County, NJ" },
+                { "@type": "AdministrativeArea", "name": "Hudson County, NJ" },
+                { "@type": "AdministrativeArea", "name": "Passaic County, NJ" },
+                { "@type": "City", "name": "Englewood, NJ" },
+                { "@type": "City", "name": "Fort Lee, NJ" },
+                { "@type": "City", "name": "Palisades Park, NJ" },
+                { "@type": "City", "name": "Englewood Cliffs, NJ" },
+                { "@type": "City", "name": "Edgewater, NJ" },
+                { "@type": "City", "name": "Teaneck, NJ" },
+                { "@type": "City", "name": "Tenafly, NJ" },
+                { "@type": "City", "name": "Hackensack, NJ" },
+                { "@type": "City", "name": "Paramus, NJ" },
+                { "@type": "City", "name": "Ridgefield, NJ" },
+                { "@type": "City", "name": "Closter, NJ" },
+                { "@type": "City", "name": "North Bergen, NJ" },
+                { "@type": "City", "name": "Ridgewood, NJ" },
+                { "@type": "City", "name": "Wayne, NJ" }
+              ],
+              "physician": { "@id": "https://dryoopain.com/#physician" }
+            },
+            {
+              "@type": "Physician",
+              "@id": "https://dryoopain.com/#physician",
+              "name": "Dr. Jason Jung Sun Yoo, MD",
+              "alternateName": "유중선 원장",
+              "url": "https://dryoopain.com/about/",
+              "worksFor": { "@id": "https://dryoopain.com/#clinic" },
+              "medicalSpecialty": [
+                "PhysicalMedicine",
+                "ElectrodiagnosticMedicine",
+                "BrainInjuryMedicine"
+              ],
+              "knowsLanguage": ["en", "ko"],
+              "alumniOf": [
+                { "@type": "CollegeOrUniversity", "name": "Yonsei University College of Medicine" },
+                { "@type": "CollegeOrUniversity", "name": "Albert Einstein College of Medicine / Montefiore Medical Center" }
+              ],
+              "hasCredential": [
+                {
+                  "@type": "EducationalOccupationalCredential",
+                  "credentialCategory": "Board Certification",
+                  "name": "Physical Medicine & Rehabilitation (ABPMR)"
+                },
+                {
+                  "@type": "EducationalOccupationalCredential",
+                  "credentialCategory": "Board Certification",
+                  "name": "Electrodiagnostic Medicine (ABEM)"
+                },
+                {
+                  "@type": "EducationalOccupationalCredential",
+                  "credentialCategory": "Board Certification",
+                  "name": "Brain Injury Medicine (ABPMR)"
+                }
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://dryoopain.com/#website",
+              "url": "https://dryoopain.com/",
+              "name": "Dr. Yoo Rehab Clinic",
+              "alternateName": "닥터유 재활통증병원",
+              "inLanguage": ["en-US", "ko-KR"],
+              "publisher": { "@id": "https://dryoopain.com/#clinic" }
+            }
+          ]
+        }
+        </script>
+
+        <!-- For home page, use full title with Englewood, NJ / 뉴저지 잉글우드. Inner pages carry Bergen County, NJ (EN) or 뉴저지 (KR) regional reach unless already present in tagTitle or overridden by seoTitle. -->
+        <title>Patient Guides — Bergen County, NJ | Dr. Yoo Rehab</title>
+    </head>
+    <body>
+        <!--Screen reader skip main nav-->
+        <a class="skip" href="#main">Skip to main content</a>
+
+        <!-- ============================================ -->
+<!--                 Navigation                   -->
+<!-- ============================================ -->
+
+
+
+
+  
+  
+  
+  
+  
+  
+  
+  
+  
+
+<div class="site-header" id="site-header">
+<div id="navigation">
+    <div aria-hidden="true" class="background-color-div"></div>
+    <div class="container">
+        <!--Logo-->
+        
+        <a class="logo" aria-label="Go to the home page" href="/">
+        
+            <img aria-hidden="true" src="/assets/images/yblue.png" decoding="async" alt="Dr. Yoo Rehab Clinic logo" width="221" height="66">
+        </a>
+
+        <!--Language toggle, lifted out of the menu on mobile so switching
+            language is one tap instead of two. Hidden on desktop, where the
+            same link sits in the nav row.-->
+        <a class="lang-toggle" href="/kr/guides/" hreflang="ko">
+            <img aria-hidden="true" src="/assets/svgs/kr.svg" decoding="async" alt="" width="16" height="16">
+            <span>한국어</span>
+        </a>
+
+        <!--Mobile Nav toggle-->
+        <button class="hamburger-menu" type="button" aria-expanded="false" aria-controls="navbar-menu">
+            <span class="visually-hidden">Menu</span>
+            <span aria-hidden="true"></span>
+        </button>
+
+        <!--Main Nav-->
+        <nav id="navbar-menu" aria-label="Main navigation">
+            <ul>
+                    <li>
+                        <a class="menu-row"
+                           href="/"
+                           >
+                            <span class="menu-row__label">Home</span>
+                            <span class="chev" aria-hidden="true">&rsaquo;</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="menu-row"
+                           href="/about/"
+                           >
+                            <span class="menu-row__label">About</span>
+                            <span class="chev" aria-hidden="true">&rsaquo;</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="menu-row"
+                           href="/treatments/"
+                           >
+                            <span class="menu-row__label">Treatments</span>
+                            <span class="chev" aria-hidden="true">&rsaquo;</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="menu-row"
+                           href="/blog/"
+                           >
+                            <span class="menu-row__label">Blog</span>
+                            <span class="chev" aria-hidden="true">&rsaquo;</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="menu-row"
+                           href="/contact/"
+                           >
+                            <span class="menu-row__label">Contact</span>
+                            <span class="chev" aria-hidden="true">&rsaquo;</span>
+                        </a>
+                    </li>
+                <!-- Language toggle as nav item (desktop; on mobile the
+                     header carries it instead, so this is hidden there) -->
+                <li class="cs-lang-item">
+                    <a href="/kr/guides/" hreflang="ko">
+                        <img aria-hidden="true" src="/assets/svgs/kr.svg" decoding="async" alt="" width="16" height="16">
+                        한국어
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+        <!--Phone CTA-->
+        <a class="cs-phone-cta" href="tel:2014085151" aria-label="Call us at (201) 408-5151" data-pulse="lead.call" data-pulse-place="header">
+            <span class="cs-phone-number">+1 (201) 408-5151</span>
+            <span class="cs-phone-hours">M-F: 9AM-5:30PM</span>
+        </a>
+    </div>
+</div>
+</div>
+
+        <main id="main">
+
+
+
+
+
+
+<!-- ============================================================
+     Hero — flagship masthead, editorial split lead, or spotlight
+     ============================================================ -->
+<section class="editorial-hero" aria-labelledby="guides-index-title" data-pulse-section="lead">
+  <div class="container editorial-hero__inner editorial-hero__inner--split">
+    <div class="editorial-hero__copy">
+      <nav class="editorial-crumb" aria-label="Breadcrumb"><a href="/">Home</a>
+      </nav>
+
+      <h1 class="editorial-hero__title" id="guides-index-title">Plain-English answers to common pain and injury questions.</h1>
+      <p class="editorial-hero__text">Confused by an MRI report, wondering why your neck still hurts after a normal ER X-ray, or deciding between physical therapy and an injection? Each guide explains what is happening and what to do next in plain language.</p>
+      <div class="editorial-hero__actions">
+        <span class="editorial-hero__call-btn">
+<a href="tel:201-408-5151" class="button" data-pulse="lead.call" data-pulse-place="detail-hero"><span class="button__icon" style="--button-icon: url('/assets/svgs/call.svg')" aria-hidden="true"></span>Call (201) 408-5151
+</a>
+</span>
+<a href="/treatments/" class="button button--ghost" data-pulse-place="detail-hero-alt">All Treatments
+</a>
+
+      </div>
+    </div>
+    <figure class="editorial-hero__art">
+      <div class="editorial-hero__art-frame">
+        <picture class="editorial-hero__img">
+      <source type="image/webp" srcset="/images/guides-editorial-scene-200w.webp 200w, /images/guides-editorial-scene-400w.webp 400w, /images/guides-editorial-scene-850w.webp 850w" sizes="(max-width: 62.4375em) 100vw, 44vw">
+  <source type="image/jpeg" srcset="/images/guides-editorial-scene-200w.jpeg 200w, /images/guides-editorial-scene-400w.jpeg 400w, /images/guides-editorial-scene-850w.jpeg 850w" sizes="(max-width: 62.4375em) 100vw, 44vw">
+      <img
+        src="/images/guides-editorial-scene-200w.jpeg"
+        width="850"
+        height="478"
+        alt="Illustration of Dr. Yoo Rehab Clinic in Englewood, NJ"
+        loading="eager"
+        decoding="async">
+    </picture>
+      </div>
+      <figcaption class="editorial-hero__caption">Written by Dr. Jason J. Yoo, a spine, nerve, joint, and injury medical doctor in Englewood, NJ.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============================================================
+     The body, in the order the entry asked for
+
+     One loop. Every section of every library page comes through here, so the
+     shape of a page is a content decision made in treatments.js or
+     conditions.js rather than a template decision made once for all of them.
+     See `contentBlock` in components.html for what each type renders.
+     ============================================================ -->
+<section class="section container"
+  data-pulse-section="body:guide-finder" id="guide-finder">
+  
+
+<div class="guide-finder" data-guide-finder data-count-tpl="Showing {n} of {total}" data-empty-msg="No guides match that search. Try a simpler word, or call (201) 408-5151 to ask our office directly.">
+  <div class="guide-finder__bar">
+    <label class="guide-finder__sr" for="guide-finder-input">Search patient guides</label>
+    <input
+      id="guide-finder-input"
+      class="guide-finder__input"
+      type="search"
+      placeholder="Search by symptom, body part, or test (e.g. MRI, sciatica, knee, car accident)..."
+      autocomplete="off"
+      data-guide-input
+    >
+    <span class="guide-finder__count" data-guide-count aria-live="polite">61 guides</span>
+  </div>
+  <div class="guide-finder__topics" role="group" aria-label="Filter by topic">
+    <button type="button" class="guide-finder__chip is-active" data-guide-topic="all" aria-pressed="true">All (61)</button>
+    <button type="button" class="guide-finder__chip" data-guide-topic="cat-1" aria-pressed="false">Car Accidents (15)</button>
+    <button type="button" class="guide-finder__chip" data-guide-topic="cat-2" aria-pressed="false">Nerve Pain &amp; Testing (12)</button>
+    <button type="button" class="guide-finder__chip" data-guide-topic="cat-3" aria-pressed="false">Back &amp; Neck Pain (17)</button>
+    <button type="button" class="guide-finder__chip" data-guide-topic="cat-4" aria-pressed="false">Knees, Shoulders &amp; Joints (17)</button>
+  </div>
+  <p class="guide-finder__empty" data-guide-empty hidden></p>
+</div>
+
+
+</section>
+<section class="section container"
+  data-pulse-section="body:cat-1" id="cat-1" aria-labelledby="cat-1-title">
+  
+
+<div class="section-heading section-heading--start">
+  <h2 class="section-heading__title" id="cat-1-title">Car Accidents</h2>
+</div>
+<div class="bento-grid bento-grid--3" data-guide-group="cat-1">
+  <article class="bento-card" data-guide-card="cat-1">
+    <h3 class="bento-card__title">My ER X-ray was normal, so why do I still hurt?</h3>
+    <p class="bento-card__text">ER X-rays check for broken bones, not slipped discs, pinched nerves, torn tendons, or concussions.</p>
+    <a class="bento-card__link" href="/guides/normal-er-xray-after-car-accident/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-1">
+    <h3 class="bento-card__title">Headache days after a car accident: concussion or neck strain?</h3>
+    <p class="bento-card__text">Why headaches often show up days after a crash — even if you never hit your head — and how a doctor tells a concussion apart from neck strain.</p>
+    <a class="bento-card__link" href="/guides/delayed-headache-after-car-accident/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-1">
+    <h3 class="bento-card__title">Should I see a medical doctor or a chiropractor after a car accident?</h3>
+    <p class="bento-card__text">A calm look at how a medical doctor and a chiropractor differ — including MRI orders, nerve testing, prescriptions, and guided injections.</p>
+    <a class="bento-card__link" href="/guides/chiropractor-vs-physiatrist-nj-accident/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-1">
+    <h3 class="bento-card__title">Lower back pain after a car accident: muscle strain, disc, or SI joint?</h3>
+    <p class="bento-card__text">Lower back pain after a crash can come from strained muscles, a slipped disc, or the joint where your spine meets your pelvis. Knowing which one changes how you heal.</p>
+    <a class="bento-card__link" href="/guides/lower-back-pain-after-car-accident/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-1">
+    <h3 class="bento-card__title">Seatbelt shoulder pain after a crash: simple bruise or torn tendon?</h3>
+    <p class="bento-card__text">A shoulder strap saves your life in a crash, but the sudden lock across your collarbone and shoulder can bruise, strain, or tear deep tendons that an ER X-ray cannot see.</p>
+    <a class="bento-card__link" href="/guides/shoulder-pain-from-seatbelt-car-accident/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-1">
+    <h3 class="bento-card__title">Hit your knee on the dashboard? What to check even if nothing is broken</h3>
+    <p class="bento-card__text">Banging your knee into the dashboard can bruise deep cartilage, stretch the back knee ligament (PCL), or tear a meniscus cushion even when your ER X-ray shows no broken bone.</p>
+    <a class="bento-card__link" href="/guides/knee-hit-dashboard-car-accident/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-1">
+    <h3 class="bento-card__title">How long does whiplash last — and when should you get checked again?</h3>
+    <p class="bento-card__text">Mild neck strain often settles in 2 to 4 weeks. When stiffness, headaches, or arm tingling linger past a month, deeper neck joints, discs, or nerves usually need a closer look.</p>
+    <a class="bento-card__link" href="/guides/how-long-should-whiplash-last/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-1">
+    <h3 class="bento-card__title">When do you actually need an MRI after a car accident?</h3>
+    <p class="bento-card__text">Emergency rooms use X-rays and CT scans to rule out broken bones and bleeding. An MRI checks discs, nerves, and soft tissue when your exam or lingering symptoms point there.</p>
+    <a class="bento-card__link" href="/guides/car-accident-when-to-get-mri/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-1">
+    <h3 class="bento-card__title">Arm or leg numbness after a car accident: why nerve testing matters</h3>
+    <p class="bento-card__text">Tingling, pins-and-needles, or weakness in an arm or leg after a crash means a nerve may be pinched or stretched. An exam, MRI, and EMG nerve test work together to locate it.</p>
+    <a class="bento-card__link" href="/guides/car-accident-arm-or-leg-numbness/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-1">
+    <h3 class="bento-card__title">Going back to work, screens, and driving after a concussion</h3>
+    <p class="bento-card__text">Sitting in a dark room for weeks can actually slow concussion recovery. Step-by-step pacing helps your brain, eyes, and neck rebuild tolerance safely.</p>
+    <a class="bento-card__link" href="/guides/returning-to-work-and-driving-after-concussion/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-1">
+    <h3 class="bento-card__title">Hit from behind? A two-week rear-end collision injury checklist</h3>
+    <p class="bento-card__text">Adrenaline can mask neck, back, shoulder, and head injuries on day one. Follow a clear two-week checklist for spotting delayed symptoms, knowing when to call a doctor vs. the ER, and keeping clean notes.</p>
+    <a class="bento-card__link" href="/guides/rear-end-collision-injury-checklist/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-1">
+    <h3 class="bento-card__title">Chest, rib, and collarbone pain from a seatbelt or airbag</h3>
+    <p class="bento-card__text">Seatbelts and airbags save lives, yet they often leave bruising across the chest, ribs, and collarbone. Learn urgent heart and lung ER warning signs vs. typical rib-joint and muscle soreness.</p>
+    <a class="bento-card__link" href="/guides/airbag-and-seatbelt-chest-rib-pain/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-1">
+    <h3 class="bento-card__title">ER, urgent care, or a spine and injury doctor after a car accident?</h3>
+    <p class="bento-card__text">Not every crash needs the emergency room, and urgent care cannot manage weeks of spine or nerve recovery. Compare what each setting checks, treats, and documents.</p>
+    <a class="bento-card__link" href="/guides/car-accident-when-to-see-specialist-vs-urgent-care/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-1">
+    <h3 class="bento-card__title">How long after a car accident can you wait to see a doctor in NJ?</h3>
+    <p class="bento-card__text">Adrenaline can hide neck, back, and head injuries for 24 to 72 hours. Learn the safest window to get examined in New Jersey, what to do if weeks have already passed, and urgent ER warning signs.</p>
+    <a class="bento-card__link" href="/guides/how-long-after-car-accident-to-see-doctor/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-1">
+    <h3 class="bento-card__title">Can I switch from urgent care or a chiropractor to a spine and injury doctor?</h3>
+    <p class="bento-card__text">Urgent care handles day-one checks and chiropractors focus on manual care, but neither orders MRIs, runs EMG nerve tests, or gives guided injections. See when to add or switch to a medical injury doctor in NJ.</p>
+    <a class="bento-card__link" href="/guides/switching-from-chiropractor-or-urgent-care-after-accident/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+</div>
+
+
+</section>
+<section class="section container"
+  data-pulse-section="body:cat-2" id="cat-2" aria-labelledby="cat-2-title">
+  
+
+<div class="section-heading section-heading--start">
+  <h2 class="section-heading__title" id="cat-2-title">Nerve Pain &amp; Testing</h2>
+</div>
+<div class="bento-grid bento-grid--3" data-guide-group="cat-2">
+  <article class="bento-card" data-guide-card="cat-2">
+    <h3 class="bento-card__title">EMG vs. MRI: which test finds a pinched nerve?</h3>
+    <p class="bento-card__text">An MRI takes a picture of your spine; an EMG tests how the nerve is actually working. Here is how each one helps.</p>
+    <a class="bento-card__link" href="/guides/emg-vs-mri-pinched-nerve/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-2">
+    <h3 class="bento-card__title">Why your hand goes numb at night: wrist, elbow, or neck?</h3>
+    <p class="bento-card__text">Waking up shaking your hand out? Which fingers tingle gives the first clue — and a nerve test (EMG) finds the exact spot in one visit.</p>
+    <a class="bento-card__link" href="/guides/hand-numbness-at-night-carpal-tunnel-vs-neck/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-2">
+    <h3 class="bento-card__title">What happens during an EMG nerve test (and does it hurt)?</h3>
+    <p class="bento-card__text">A step-by-step look at what an EMG nerve test actually feels like, how long it takes, how to prepare, and why Dr. Yoo shares your results right away.</p>
+    <a class="bento-card__link" href="/guides/what-to-expect-at-emg-nerve-test/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-2">
+    <h3 class="bento-card__title">Tingling or burning in your feet: nerve problem or your lower back?</h3>
+    <p class="bento-card__text">Pins-and-needles or burning feet can come from small foot nerves (such as diabetes-related neuropathy), a pinched nerve in your lower back, or a tight nerve tunnel at the inner ankle.</p>
+    <a class="bento-card__link" href="/guides/foot-tingling-diabetes-vs-back/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-2">
+    <h3 class="bento-card__title">How a targeted nerve block both finds and calms stubborn pain</h3>
+    <p class="bento-card__text">When scans show several possible trouble spots, a targeted nerve block quietly tests the exact pain pathway while giving welcome relief.</p>
+    <a class="bento-card__link" href="/guides/nerve-block-for-chronic-headache-or-back/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-2">
+    <h3 class="bento-card__title">Can neck pain cause dizziness, balance trouble, or headaches?</h3>
+    <p class="bento-card__text">Upper neck joints and tight muscles near the skull can trigger headaches and lightheaded unsteadiness—yet inner-ear trouble, migraines, and concussions feel similar.</p>
+    <a class="bento-card__link" href="/guides/neck-pain-causing-dizziness-or-headache/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-2">
+    <h3 class="bento-card__title">Dropping mugs or losing grip strength? Nerve causes worth checking early</h3>
+    <p class="bento-card__text">Struggling with buttons, dropping coffee mugs, or losing pinch strength can signal nerve pressure at the wrist, elbow, or neck—deserving an earlier check than mild tingling.</p>
+    <a class="bento-card__link" href="/guides/hand-weakness-dropping-objects-causes/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-2">
+    <h3 class="bento-card__title">How targeted medical Botox helps tight muscles after a stroke or brain injury</h3>
+    <p class="bento-card__text">How ultrasound and EMG-guided medical Botox relaxes tight, stiff arm or leg muscles (spasticity) after stroke or brain injury so daily care and walking get easier.</p>
+    <a class="bento-card__link" href="/guides/botox-for-tight-muscles-after-stroke/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-2">
+    <h3 class="bento-card__title">Numbness in your pinky and ring finger: elbow, wrist, or neck?</h3>
+    <p class="bento-card__text">When your pinky and half of your ring finger go numb, the nerve may be pinched at the inside of the elbow, the pinky side of the wrist, or the lower neck. Learn how to tell them apart and how EMG testing pins it down.</p>
+    <a class="bento-card__link" href="/guides/numbness-in-pinky-and-ring-finger/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-2">
+    <h3 class="bento-card__title">Burning or numbness on your outer thigh only? Why it may not be sciatica</h3>
+    <p class="bento-card__text">Stinging, burning, or numb skin on the outer thigh—with no pain below the knee or leg weakness—is often a pinched surface sensory nerve near the front hip crease rather than a lower-back disc or sciatica.</p>
+    <a class="bento-card__link" href="/guides/thigh-burning-numbness-not-sciatica/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-2">
+    <h3 class="bento-card__title">How to prepare for your first spine, nerve, or joint visit</h3>
+    <p class="bento-card__text">What to bring (imaging CDs, medication list, loose clothes, 3-bullet timeline, insurance card) and what happens step by step at Dr. Yoo Rehab Clinic.</p>
+    <a class="bento-card__link" href="/guides/preparing-for-first-pain-specialist-visit/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-2">
+    <h3 class="bento-card__title">Do I need a referral or an MRI before seeing a spine, nerve, or joint doctor?</h3>
+    <p class="bento-card__text">Most PPO and Medicare plans let you book directly, while HMO plans often need a primary-care referral. Learn why you do not need an MRI beforehand—and how our staff checks your plan for you.</p>
+    <a class="bento-card__link" href="/guides/do-i-need-a-referral-or-mri-first/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+</div>
+
+
+</section>
+<section class="section container"
+  data-pulse-section="body:cat-3" id="cat-3" aria-labelledby="cat-3-title">
+  
+
+<div class="section-heading section-heading--start">
+  <h2 class="section-heading__title" id="cat-3-title">Back &amp; Neck Pain</h2>
+</div>
+<div class="bento-grid bento-grid--3" data-guide-group="cat-3">
+  <article class="bento-card" data-guide-card="cat-3">
+    <h3 class="bento-card__title">My MRI says I have a bulging disc — do I need surgery?</h3>
+    <p class="bento-card__text">Why MRI report words sound scarier than they are, how most disc problems calm down without surgery, and the few times surgery truly makes sense.</p>
+    <a class="bento-card__link" href="/guides/bulging-disc-mri-do-i-need-surgery/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-3">
+    <h3 class="bento-card__title">Back injection vs. physical therapy: which should I try first?</h3>
+    <p class="bento-card__text">They are not rivals — see when physical therapy alone is enough and when a spine injection helps calm severe pain so rehab can work.</p>
+    <a class="bento-card__link" href="/guides/epidural-injection-vs-physical-therapy/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-3">
+    <h3 class="bento-card__title">Spinal stenosis: how to walk farther without back surgery</h3>
+    <p class="bento-card__text">Why leaning on a shopping cart feels better right away — and how targeted physical therapy and X-ray-guided spine shots help you walk farther.</p>
+    <a class="bento-card__link" href="/guides/spinal-stenosis-walking-without-surgery/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-3">
+    <h3 class="bento-card__title">Is that leg pain coming from your back (sciatica) or your hip?</h3>
+    <p class="bento-card__text">Back nerves, the deep hip joint, and tendons on the outside of your hip all cause hip and leg pain — where you feel it first gives the biggest clue.</p>
+    <a class="bento-card__link" href="/guides/sciatica-vs-hip-arthritis/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-3">
+    <h3 class="bento-card__title">What to expect during an X-ray-guided back or neck injection</h3>
+    <p class="bento-card__text">Nervous about a spine shot? A plain, step-by-step walk through check-in, skin numbing, live X-ray guidance, and heading home the same day.</p>
+    <a class="bento-card__link" href="/guides/what-happens-during-spinal-injection/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-3">
+    <h3 class="bento-card__title">When muscle knots will not release: how trigger point injections help</h3>
+    <p class="bento-card__text">Why some tight bands in your neck, shoulders, or upper back stay locked despite heat and stretching — and how a quick office injection helps them finally let go.</p>
+    <a class="bento-card__link" href="/guides/trigger-point-injection-for-muscle-knots/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-3">
+    <h3 class="bento-card__title">Hurt your back or neck at work in New Jersey? What to do next</h3>
+    <p class="bento-card__text">A plain-English guide to reporting a lifting or fall injury, getting the right medical exam, documenting how it happened, and planning a safe return to work in NJ.</p>
+    <a class="bento-card__link" href="/guides/work-injury-back-and-neck-care-nj/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-3">
+    <h3 class="bento-card__title">Sitting all day: why stretching stops working for desk neck and back pain</h3>
+    <p class="bento-card__text">Tight shoulders, text neck, and aching low backs rarely stay better from stretching alone. Fixing screen setup, weak support muscles, and sitting habits changes the cycle.</p>
+    <a class="bento-card__link" href="/guides/sitting-all-day-neck-and-back-pain/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-3">
+    <h3 class="bento-card__title">What to do during the first week of a sciatica flare-up</h3>
+    <p class="bento-card__text">Gentle short walks, smart sleeping positions, and avoiding prolonged sitting help most sciatica flares calm down faster than staying in bed.</p>
+    <a class="bento-card__link" href="/guides/sciatica-flare-up-first-week-guide/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-3">
+    <h3 class="bento-card__title">How many steroid injections are safe in a year?</h3>
+    <p class="bento-card__text">Plain-language guidelines on spacing cortisone and spine epidural injections, blood sugar checks, tendon protection, and steroid-free alternatives.</p>
+    <a class="bento-card__link" href="/guides/how-many-steroid-injections-are-safe/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-3">
+    <h3 class="bento-card__title">Reading your back or neck MRI report in plain English</h3>
+    <p class="bento-card__text">What “disc bulge,” “herniation,” “stenosis,” “facet wear,” and “nerve contact” actually mean — and why normal aging shows up on almost everyone’s scan.</p>
+    <a class="bento-card__link" href="/guides/mri-words-explained-in-plain-english/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-3">
+    <h3 class="bento-card__title">Threw out your lower back? Safe steps for the first 48 hours</h3>
+    <p class="bento-card__text">A sudden lower-back spasm can lock you up mid-step, yet strict bed rest often makes it stiffer. Follow calm, safe steps for the first 48 hours and know when to get examined.</p>
+    <a class="bento-card__link" href="/guides/sudden-lower-back-spasm-what-to-do/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-3">
+    <h3 class="bento-card__title">Why your lower back feels stiffest first thing in the morning</h3>
+    <p class="bento-card__text">Waking up with a stiff, aching lower back that eases after a hot shower? Learn why overnight disc swelling, stiff spine joints, and sleep posture trigger morning pain—and when to check for inflammatory arthritis.</p>
+    <a class="bento-card__link" href="/guides/back-pain-worse-in-the-morning/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-3">
+    <h3 class="bento-card__title">Sudden back pain with osteoporosis: checking early and exercising safely</h3>
+    <p class="bento-card__text">Why sudden mid- or lower-back pain when you have thin bones deserves a prompt fracture check, plus posture-safe physical therapy to protect your spine.</p>
+    <a class="bento-card__link" href="/guides/osteoporosis-back-pain-and-safe-exercise/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-3">
+    <h3 class="bento-card__title">Ice or heat? Simple rules for back, neck, and joint pain</h3>
+    <p class="bento-card__text">When cold packs calm swelling best, when warmth eases stiff muscles, and key skin-safety tips if you have diabetes or numbness.</p>
+    <a class="bento-card__link" href="/guides/cold-vs-heat-for-back-neck-and-joint-pain/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-3">
+    <h3 class="bento-card__title">Spine &amp; rehab doctor vs. orthopedic surgeon vs. physical therapist: who to see first?</h3>
+    <p class="bento-card__text">Back, neck, or joint pain leaves many people unsure where to start. Compare a non-surgical physical medicine and rehabilitation doctor, an orthopedic surgeon, and a physical therapist calmly.</p>
+    <a class="bento-card__link" href="/guides/spine-rehab-doctor-vs-orthopedic-surgeon-vs-physical-therapy/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-3">
+    <h3 class="bento-card__title">How long does an epidural steroid injection take to work—and how long does it last?</h3>
+    <p class="bento-card__text">Set realistic expectations for an epidural steroid injection: day-1 numbing wears off quickly, steroid calming starts over days 2 to 7, and using that calmer window for physical therapy helps relief last longer.</p>
+    <a class="bento-card__link" href="/guides/how-long-does-epidural-steroid-injection-last/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+</div>
+
+
+</section>
+<section class="section container"
+  data-pulse-section="body:cat-4" id="cat-4" aria-labelledby="cat-4-title">
+  
+
+<div class="section-heading section-heading--start">
+  <h2 class="section-heading__title" id="cat-4-title">Knees, Shoulders &amp; Joints</h2>
+</div>
+<div class="bento-grid bento-grid--3" data-guide-group="cat-4">
+  <article class="bento-card" data-guide-card="cat-4">
+    <h3 class="bento-card__title">Knee injections: cortisone, gel shots, and PRP explained</h3>
+    <p class="bento-card__text">How the three main knee shots differ — how fast they work, how long relief lasts, what insurance covers, and which one fits your knee.</p>
+    <a class="bento-card__link" href="/guides/knee-injections-cortisone-gel-prp/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-4">
+    <h3 class="bento-card__title">Torn rotator cuff: when can it heal without surgery?</h3>
+    <p class="bento-card__text">Hearing “torn rotator cuff” does not automatically mean surgery. How tear type, arm strength, and live ultrasound guide your plan.</p>
+    <a class="bento-card__link" href="/guides/rotator-cuff-partial-vs-full-tear/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-4">
+    <h3 class="bento-card__title">The three stages of frozen shoulder — and what helps at each step</h3>
+    <p class="bento-card__text">Why pushing through hard stretches too early makes frozen shoulder worse, and how timing your shot and physical therapy speeds recovery.</p>
+    <a class="bento-card__link" href="/guides/frozen-shoulder-stages-recovery/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-4">
+    <h3 class="bento-card__title">Why ultrasound-guided joint injections work better than standard shots</h3>
+    <p class="bento-card__text">Why a shot placed by feel alone often misses the joint — and how seeing the needle on a live screen makes joint and tendon care safer and more reliable.</p>
+    <a class="bento-card__link" href="/guides/ultrasound-vs-blind-joint-injection/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-4">
+    <h3 class="bento-card__title">Does PRP help stubborn tennis elbow, Achilles, or shoulder tendon pain?</h3>
+    <p class="bento-card__text">Why nagging tendon pain often stalls out after rest and cortisone shots — and how ultrasound-guided PRP supports natural tendon repair (self-pay).</p>
+    <a class="bento-card__link" href="/guides/prp-for-tennis-elbow-and-tendons/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-4">
+    <h3 class="bento-card__title">When to start physical therapy after an injury or flare-up</h3>
+    <p class="bento-card__text">Resting too long stiffens joints and weakens muscles, while pushing too hard too soon sparks flares. A clear timeline for starting rehab safely.</p>
+    <a class="bento-card__link" href="/guides/when-to-start-physical-therapy-after-injury/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-4">
+    <h3 class="bento-card__title">Medical-office IV vitamin therapy: what to know before booking</h3>
+    <p class="bento-card__text">Thinking about an IV vitamin drip? How a physician-supervised medical office differs from a walk-in lounge, who should check first, and honest expectations.</p>
+    <a class="bento-card__link" href="/guides/iv-vitamin-therapy-medical-clinic-vs-drip-bar/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-4">
+    <h3 class="bento-card__title">Golf, tennis, and pickleball pain: protecting your shoulder, elbow, wrist, and back</h3>
+    <p class="bento-card__text">Why racket and golf swings overload tendons in the elbow, shoulder, wrist, and lower back — and non-surgical ways to stay on the court or course.</p>
+    <a class="bento-card__link" href="/guides/golf-and-pickleball-shoulder-elbow-injuries/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-4">
+    <h3 class="bento-card__title">Why your knee hurts going up or down stairs</h3>
+    <p class="bento-card__text">What stair pain says about kneecap tracking, meniscus wear, early knee arthritis, or front tendon strain — and non-surgical ways to calm it.</p>
+    <a class="bento-card__link" href="/guides/knee-pain-going-up-or-down-stairs/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-4">
+    <h3 class="bento-card__title">Outer hip pain when sleeping on your side</h3>
+    <p class="bento-card__text">Telling outer-hip tendon strain and bursitis apart from hip joint arthritis or lower-back nerve pain — plus simple pillow fixes for tonight.</p>
+    <a class="bento-card__link" href="/guides/hip-pain-sleeping-on-your-side/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-4">
+    <h3 class="bento-card__title">Sharp heel pain on your first morning steps: plantar fasciitis vs. pinched nerve</h3>
+    <p class="bento-card__text">Why your heel stabs first thing out of bed — telling plantar fasciitis apart from a pinched ankle nerve (tarsal tunnel) or Achilles strain.</p>
+    <a class="bento-card__link" href="/guides/morning-heel-pain-plantar-fasciitis-vs-nerve/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-4">
+    <h3 class="bento-card__title">Why shoulder pain flares at night when you try to sleep</h3>
+    <p class="bento-card__text">Why rotator cuff tears, frozen shoulder, calcium buildup, and swollen bursae throb worse at night — plus practical pillow setups and targeted relief.</p>
+    <a class="bento-card__link" href="/guides/shoulder-pain-at-night-cant-sleep/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-4">
+    <h3 class="bento-card__title">Tightness or a lump behind your knee: understanding a Baker’s cyst</h3>
+    <p class="bento-card__text">Why fluid collects behind the knee, how treating knee arthritis or meniscus wear keeps a Baker’s cyst from returning, and when calf swelling needs urgent care.</p>
+    <a class="bento-card__link" href="/guides/swelling-behind-the-knee-bakers-cyst/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-4">
+    <h3 class="bento-card__title">Knee, shin, and foot pain from running or power walking</h3>
+    <p class="bento-card__text">How to pinpoint which tendon or shin area is overloaded by miles on pavement and recover steadily without giving up exercise for good.</p>
+    <a class="bento-card__link" href="/guides/running-and-walking-knee-shin-pain/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-4">
+    <h3 class="bento-card__title">Finger clicking, snapping, or locking in the morning (trigger finger)</h3>
+    <p class="bento-card__text">What causes trigger finger to catch at the base of the palm, when a simple night splint helps, and how ultrasound-guided injections compare with minor surgery.</p>
+    <a class="bento-card__link" href="/guides/clicking-or-catching-finger-treatment/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-4">
+    <h3 class="bento-card__title">Thumb-side wrist pain from lifting a baby, cooking, or desk work</h3>
+    <p class="bento-card__text">Practical grip swaps, thumb splints, and gentle ultrasound-guided care for thumb-side wrist tendonitis (De Quervain’s) in parents, cooks, and office workers.</p>
+    <a class="bento-card__link" href="/guides/wrist-pain-new-parents-and-desk-work/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-4">
+    <h3 class="bento-card__title">PRP injection prep and recovery timeline: what to avoid before and after</h3>
+    <p class="bento-card__text">Preparing for an ultrasound-guided PRP injection means pausing anti-inflammatory pills beforehand, expecting a brief 2-to-5-day ache, and building steadily over weeks 2 to 6. Clear self-pay pricing note included.</p>
+    <a class="bento-card__link" href="/guides/prp-injection-recovery-timeline-and-prep/">Read guide <span aria-hidden="true">→</span></a>
+  </article>
+</div>
+
+
+</section>
+<section class="section container"
+  data-pulse-section="body:featured-hubs" id="featured-hubs" aria-labelledby="featured-hubs-title">
+  
+<div class="section-heading section-heading--start">
+  <h2 class="section-heading__title" id="featured-hubs-title">More helpful pages</h2>
+</div>
+
+<ul class="link-grid"><li class="link-card">
+    <a class="link-card__inner" href="/car-accident-injury/">
+      <span class="link-card__body">
+        <h3 class="link-card__title">Car accident injury care</h3><p class="link-card__text">Medical exam, nerve testing, live imaging, and clear records in one Englewood office.</p>
+      </span>
+      <span class="chev" aria-hidden="true">&rsaquo;</span>
+    </a>
+  </li><li class="link-card">
+    <a class="link-card__inner" href="/nj-car-accident-pip-guide/">
+      <span class="link-card__body">
+        <h3 class="link-card__title">NJ Car Accident Insurance (PIP) &amp; NY Drivers</h3><p class="link-card__text">Plain-English guide to NJ no-fault auto medical coverage and NY commuter policies.</p>
+      </span>
+      <span class="chev" aria-hidden="true">&rsaquo;</span>
+    </a>
+  </li><li class="link-card">
+    <a class="link-card__inner" href="/locations/bergen-county/">
+      <span class="link-card__body">
+        <h3 class="link-card__title">Directions &amp; Bergen County service area</h3><p class="link-card__text">How to reach our Englewood office from Bergen, Hudson, Passaic, and across the GWB.</p>
+      </span>
+      <span class="chev" aria-hidden="true">&rsaquo;</span>
+    </a>
+  </li>
+</ul>
+
+
+</section>
+
+<!-- ============================================================
+     The standing note
+
+     Above the related block, which is where the page stops describing its
+     subject and starts describing this practice — so it qualifies the
+     reference material it sits under rather than the links below it.
+
+     On library pages only. `d.type` is set by lib/graph.js and is absent on
+     the hand-written landing pages that share this template, where "general
+     reference information" would not be true.
+     ============================================================ -->
+
+<!-- ============================================================
+     Related pages — the crossing
+
+     The block that makes this a library rather than a pile of pages. On a
+     treatment page it is the conditions that treatment is used for; on a
+     condition page it is the treatments for that condition. Nothing about it
+     is written here or in the content file for this page: both sides come
+     from one array of slugs, and lib/graph.js supplies the reverse direction.
+
+     Placed after the FAQ and before the closing ask, for the same reason the
+     FAQ is: a reader who has read this far and is still not ready to ring is
+     usually one page away from the one they actually needed. Sending them
+     there is worth more than asking again.
+     ============================================================ -->
+
+<!-- ============================================================
+     Back to the index
+
+     A detail page is a landing page: most of its traffic arrives from a
+     search engine rather than from the site, so it cannot assume the reader
+     has ever seen the index it belongs to. This is the way back in.
+
+     The BreadcrumbList beside it says the same thing to a crawler, which is
+     what puts "Home › Conditions › Sciatica" under the result instead of a
+     bare URL. Both come from the same trail on the entry, so the visible
+     link and the structured data cannot disagree.
+     ============================================================ -->
+<section class="section section--back container" data-pulse-section="back">
+  <a class="back-link" href="/treatments/">
+    <span class="back-link__arrow" aria-hidden="true">&lsaquo;</span>All treatments
+  </a>
+</section>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://dryoopain.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Patient Guides",
+      "item": "https://dryoopain.com/guides/"
+    }
+  ]
+}
+</script>
+
+<!-- ============================================================
+     Closing call to action
+     ============================================================ -->
+<section class="section section--to-footer container" data-pulse-section="cta">
+  <div class="cta bleed-mobile">
+    <div class="cta__body">
+      <h2 class="cta__title">Schedule an appointment</h2>
+      <p class="cta__text">Dr. Yoo Rehab Clinic welcomes new patients from across Northern New Jersey and New York City, including Englewood, Teaneck, Fort Lee, Palisades Park and Ridgefield. Call today to learn more about insurance, scheduling, and how we can help.</p>
+      <div class="button-group cta__actions">
+        
+<a href="tel:201-408-5151" class="button button--on-dark" data-pulse="lead.call" data-pulse-place="detail-cta"><span class="button__icon" style="--button-icon: url('/assets/svgs/call.svg')" aria-hidden="true"></span>Call now
+</a>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+        <!-- ============================================ -->
+<!--                   Footer                     -->
+<!-- ============================================ -->
+  
+
+<footer id="footer">
+  <div class="container footer__inner">
+
+    <div class="footer__brand">
+      <a class="footer__logo" href="/">
+        <img loading="lazy" decoding="async" src="/assets/images/ywhite.png"
+             alt="Dr. Yoo Rehab Clinic" width="264" height="78">
+      </a>
+      <a class="footer__affiliation" href="https://ilovesaa.com" target="_blank" rel="noopener">
+        <img loading="lazy" decoding="async" src="/assets/images/SEVWHITE.png"
+             alt="Severance Alumni Association" width="264" height="78">
+      </a>
+    </div>
+
+    <nav class="footer__col" aria-label="Navigation">
+      <h2 class="footer__heading">Navigation</h2>
+      <ul class="footer__list">
+        <li><a href="/">Home</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/treatments/">Treatments</a></li>
+        <li><a href="/blog/">Blog</a></li>
+        <li><a href="/contact/">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="footer__col">
+      <h2 class="footer__heading">Contact</h2>
+      <ul class="footer__list">
+        <li><a href="tel:201-408-5151" data-pulse="lead.call" data-pulse-place="footer">(201) 408-5151</a></li>
+        <li><a href="mailto:dryoorehab@gmail.com" data-pulse="lead.email" data-pulse-place="footer">dryoorehab@gmail.com</a></li>
+        <li><span class="footer__muted">Fax (201) 408-5353</span></li>
+      </ul>
+    </div>
+
+    <div class="footer__col footer__col--wide">
+      <h2 class="footer__heading">Visit</h2>
+      <ul class="footer__list">
+        <li>
+          <a href="https://maps.app.goo.gl/wuRER31yewgWgnAy8" target="_blank" rel="noopener" data-pulse="intent.map" data-pulse-place="footer">
+            25 Rockwood Pl Suite 220,<br>
+            Englewood, NJ 07631
+          </a>
+        </li>
+        <li><span class="footer__muted">Mon–Fri: 9:00 AM – 5:30 PM</span></li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="footer__areas">
+    <nav class="container footer__areas-inner" aria-label="Areas we serve and guides">
+      <span class="footer__areas-label">Areas we serve &amp; guides</span>
+      <ul class="footer__areas-list">
+        <li><a href="/locations/bergen-county/">Bergen County &amp; North Jersey</a></li>
+        <li><a href="/locations/fort-lee/">Fort Lee</a></li>
+        <li><a href="/locations/palisades-park/">Palisades Park &amp; Ridgefield</a></li>
+        <li><a href="/locations/paramus-hackensack/">Paramus, Hackensack &amp; Teaneck</a></li>
+        <li><a href="/locations/northern-valley/">Tenafly, Closter &amp; Northern Valley</a></li>
+        <li><a href="/locations/hudson-waterfront/">Edgewater, Hoboken &amp; North Bergen</a></li>
+        <li><a href="/locations/west-bergen-passaic/">Ridgewood, Fair Lawn &amp; Wayne</a></li>
+        <li><a href="/locations/ny-commuters/">NYC, Bronx &amp; Rockland</a></li>
+        <li><a href="/guides/">Patient Guides</a></li>
+        <li><a href="/car-accident-injury/">Car Accident Care</a></li>
+        <li><a href="/nj-car-accident-pip-guide/">Car Accident Insurance Guide</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <div class="footer__credit">
+    <div class="container footer__credit-inner">
+      <span>&copy; 2026 Dr. Yoo Rehab Clinic.</span>
+      <span>Website by <a href="https://juneyoo.dev" target="_blank" rel="noopener">June Yoo</a></span>
+    </div>
+  </div>
+</footer>
+
+
+        <!-- Mobile-only sticky action bar. Actions first, then the hours,
+             then the address — most actionable at the top, where the thumb is.
+             Collapses to just the actions while scrolling down. -->
+        <div class="actionbar" id="actionbar">
+            <div class="actionbar__actions">
+                <a class="button button--ghost button--compact actionbar__go" href="https://maps.app.goo.gl/wuRER31yewgWgnAy8" target="_blank" rel="noopener" aria-label="Get directions in Google Maps" data-pulse="intent.map" data-pulse-place="actionbar">
+                    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2 4.5 20.29l.71.71L12 18l6.79 3 .71-.71z"/></svg>
+                    <span>Directions</span>
+                </a>
+                <a class="button button--compact actionbar__call" href="tel:201-408-5151" aria-label="Call (201) 408-5151" data-pulse="lead.call" data-pulse-place="actionbar">
+                    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56-.35-.12-.74-.03-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z"/></svg>
+                    <span>(201) 408-5151</span>
+                </a>
+            </div>
+            <div class="actionbar__info">
+                <p class="actionbar__hours">
+                    <span class="status-dot" data-open-dot hidden>
+                        <span class="visually-hidden">Open now</span>
+                    </span>Open M–F: 9AM–5:30PM
+                </p>
+                <p class="actionbar__address">25 Rockwood Pl #220, Englewood NJ</p>
+            </div>
+        </div><script defer src="/assets/js/pulse.js?v=789f2e9c"></script>
+        <script defer src="/assets/js/nav.js?v=c5a42078"></script>
+        <script defer src="/assets/js/actionbar.js?v=70eba73b"></script>
+        <script defer src="/assets/js/notice.js?v=d40556b1"></script>
+        <script defer src="/assets/js/interactive.js?v=5312d8d2"></script>
+
+        <!--
+        This script adds a class to the body after scrolling 100px
+        and we used these body.scroll styles to create some on scroll
+        animations with the navbar
+    -->
+        <script defer>
+            document.addEventListener('scroll', (e) => {
+                const scroll = document.documentElement.scrollTop;
+                if (scroll >= 100) {
+                    document
+                        .querySelector('body')
+                        .classList
+                        .add('scroll')
+                } else {
+                    document
+                        .querySelector('body')
+                        .classList
+                        .remove('scroll')
+                }
+            });
+        </script>
+
+    </body>
+</html>
