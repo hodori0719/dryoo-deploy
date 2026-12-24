@@ -842,3 +842,188 @@ a.info-list__value:hover {
 .lead-actions {
   margin-top: 1.75rem;
 }
+
+/* --------------------------------------------------------------------------
+   Dual map links (Google Maps + Apple Maps) on Contact page
+   ----------------------------------------------------------------------- */
+.map-links {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.45rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.map-links a {
+  color: var(--primary);
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.map-links a:hover {
+  color: var(--primary-hover);
+}
+
+.contact-panel__maps {
+  margin-top: 1.5rem;
+}
+
+/* --------------------------------------------------------------------------
+   Referring Providers (/refer/) & Printable Visit Prep Sheets (/prep/*)
+   ----------------------------------------------------------------------- */
+.refer-facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 1rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.refer-facts__item {
+  background: var(--surface-tint);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 1.15rem 1.25rem;
+}
+
+.refer-facts__label {
+  display: block;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 0.25rem;
+}
+
+.refer-facts__value {
+  display: block;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--color-4);
+  line-height: 1.45;
+}
+
+.refer-steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.25rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.refer-steps__item {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 1.35rem 1.4rem;
+}
+
+.refer-steps__num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 999px;
+  background: var(--surface-tint);
+  color: var(--primary);
+  font-weight: 700;
+  font-size: 0.9375rem;
+  margin-bottom: 0.75rem;
+}
+
+.refer-steps__title {
+  font-size: 1.125rem;
+  color: var(--color-4);
+  margin: 0 0 0.45rem;
+}
+
+.refer-steps__text {
+  margin: 0;
+  font-size: 0.9375rem;
+  line-height: 1.6;
+}
+
+.prep-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+@media only screen and (min-width: 48em) {
+  .prep-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .prep-grid--3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.prep-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 1.35rem 1.5rem;
+}
+
+.prep-card__heading {
+  font-size: 1.125rem;
+  color: var(--color-4);
+  margin: 0 0 0.75rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--surface-tint);
+}
+
+.prep-card__list {
+  margin: 0;
+  padding-left: 1.2rem;
+  display: grid;
+  gap: 0.55rem;
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+
+.prep-print-header {
+  display: none;
+}
+
+@media print {
+  header, #footer, #actionbar, .no-print, .section--back, .button-group {
+    display: none !important;
+  }
+  body {
+    background: #fff !important;
+    color: #102136 !important;
+    font-size: 11pt !important;
+  }
+  main {
+    padding-top: 0 !important;
+  }
+  .prep-print-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    border-bottom: 2px solid #2c66b1;
+    padding-bottom: 8pt;
+    margin-bottom: 14pt;
+    font-size: 9.5pt;
+    color: #355575;
+  }
+  .section {
+    margin-block: 12pt !important;
+  }
+  .prep-grid {
+    grid-template-columns: 1fr 1fr !important;
+    gap: 10pt !important;
+  }
+  .prep-card, .refer-facts__item {
+    break-inside: avoid;
+    border: 1px solid #cbd5e1 !important;
+    padding: 10pt !important;
+    border-radius: 8pt !important;
+  }
+}
+
