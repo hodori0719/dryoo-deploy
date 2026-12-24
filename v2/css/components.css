@@ -5116,4 +5116,126 @@ main [id] {
   text-underline-offset: 3px;
 }
 
+/* --- Instant Guide Finder (on /guides/ and /kr/guides/) --- */
+.guide-finder {
+  background: linear-gradient(180deg, #f8fbff 0%, #f3f9f7 100%);
+  border: 1px solid color-mix(in srgb, var(--primary) 16%, var(--border));
+  border-radius: 18px;
+  padding: clamp(1rem, 2.2vw, 1.45rem);
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.guide-finder__sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.guide-finder__bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.guide-finder__input {
+  flex: 1 1 16rem;
+  min-width: 0;
+  min-height: 2.85rem;
+  padding: 0.6rem 1rem;
+  font-family: inherit;
+  font-size: 0.95rem;
+  color: var(--color-4);
+  background: var(--surface);
+  border: 1px solid color-mix(in srgb, var(--primary) 22%, var(--border));
+  border-radius: 12px;
+  transition: border-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.guide-finder__input::placeholder {
+  color: var(--color-2);
+}
+
+.guide-finder__input:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--primary) 14%, transparent);
+}
+
+.guide-finder__count {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-3);
+  white-space: nowrap;
+}
+
+.guide-finder__topics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.guide-finder__chip {
+  appearance: none;
+  border: 1px solid color-mix(in srgb, var(--primary) 18%, var(--border));
+  background: var(--surface);
+  color: var(--color-3);
+  font-family: inherit;
+  font-size: 0.84rem;
+  font-weight: 600;
+  line-height: 1.25;
+  padding: 0.5rem 0.9rem;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+}
+
+.guide-finder__chip:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.guide-finder__chip.is-active {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #ffffff;
+}
+
+.guide-finder__empty {
+  margin: 0.25rem 0 0;
+  font-size: 0.92rem;
+  color: var(--color-3);
+}
+
+@media only screen and (max-width: 43em) {
+  .guide-finder__topics {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 0.15rem;
+    scrollbar-width: none;
+  }
+  .guide-finder__topics::-webkit-scrollbar {
+    display: none;
+  }
+  .guide-finder__chip {
+    flex: 0 0 auto;
+    white-space: nowrap;
+  }
+}
+
+.bento-card[hidden],
+.section[hidden] {
+  display: none !important;
+}
+
+
 

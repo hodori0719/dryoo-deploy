@@ -53,7 +53,7 @@
         --><link rel="stylesheet" href="/v2/css/tokens.css?v=3da6abc9">
         <link rel="stylesheet" href="/v2/css/root.css?v=fc512214">
         <link rel="stylesheet" href="/v2/css/base.css?v=98603fb9">
-        <link rel="stylesheet" href="/v2/css/components.css?v=40fbcc02">
+        <link rel="stylesheet" href="/v2/css/components.css?v=74ac71a2">
         <link rel="preload" as="font" type="font/woff2" href="/v2/assets/fonts/pretendard-ko-core.woff2" crossorigin="">
         <link rel="stylesheet" href="/v2/css/korean.css?v=2b51d48b">
         <link rel="stylesheet" href="/v2/css/pages.css?v=61528488"><script type="application/ld+json">
@@ -312,18 +312,6 @@
       <figcaption class="editorial-hero__caption">잉글우드 닥터유 재활통증병원 유중선 원장이 환자분 눈높이에 맞춰 작성한 안내입니다.</figcaption>
     </figure>
   </div>
-  <div class="container editorial-hero__foot">
-    <nav class="section-pills" aria-label="이 페이지 목차">
-      <span class="section-pills__label">바로가기</span>
-      <ul class="section-pills__list">
-        <li><a class="section-pills__link" href="#cat-1">교통사고 후유증</a></li>
-        <li><a class="section-pills__link" href="#cat-2">신경 · 저림 검사</a></li>
-        <li><a class="section-pills__link" href="#cat-3">허리 · 목 통증</a></li>
-        <li><a class="section-pills__link" href="#cat-4">무릎 · 어깨 · 관절</a></li>
-        <li><a class="section-pills__link" href="#featured-hubs">자주 찾는 진료 안내</a></li>
-      </ul>
-    </nav>
-  </div>
 </section>
 
 <!-- ============================================================
@@ -334,92 +322,98 @@
      conditions.js rather than a template decision made once for all of them.
      See `contentBlock` in components.html for what each type renders.
      ============================================================ -->
+<section class="section container" data-pulse-section="body:guide-finder" id="guide-finder">
+  
+
+<div class="guide-finder" data-guide-finder="" data-count-tpl="{total}개 중 {n}개 표시" data-empty-msg="일치하는 가이드가 없습니다. 다른 단어로 검색하거나 (201) 408-5151로 전화해 직접 물어보셔도 됩니다.">
+  <div class="guide-finder__bar">
+    <label class="guide-finder__sr" for="guide-finder-input">가이드 검색</label>
+    <input id="guide-finder-input" class="guide-finder__input" type="search" placeholder="증상, 부위, 검사명으로 검색 (예: MRI, 허리, 무릎, 교통사고)..." autocomplete="off" data-guide-input="">
+    <span class="guide-finder__count" data-guide-count="" aria-live="polite">전체 56개 가이드</span>
+  </div>
+  <div class="guide-finder__topics" role="group" aria-label="주제별 필터">
+    <button type="button" class="guide-finder__chip is-active" data-guide-topic="all" aria-pressed="true">전체 (56)</button>
+    <button type="button" class="guide-finder__chip" data-guide-topic="cat-1" aria-pressed="false">교통사고 후유증 (13)</button>
+    <button type="button" class="guide-finder__chip" data-guide-topic="cat-2" aria-pressed="false">신경 · 저림 검사 (11)</button>
+    <button type="button" class="guide-finder__chip" data-guide-topic="cat-3" aria-pressed="false">허리 · 목 통증 (15)</button>
+    <button type="button" class="guide-finder__chip" data-guide-topic="cat-4" aria-pressed="false">무릎 · 어깨 · 관절 (17)</button>
+  </div>
+  <p class="guide-finder__empty" data-guide-empty="" hidden=""></p>
+</div>
+
+
+</section>
 <section class="section container" data-pulse-section="body:cat-1" id="cat-1" aria-labelledby="cat-1-title">
   
 
 <div class="section-heading section-heading--start">
   <h2 class="section-heading__title" id="cat-1-title">교통사고 후유증</h2>
 </div>
-<div class="bento-grid bento-grid--3">
-  <article class="bento-card">
-    <div class="bento-card__head">
-      <span class="bento-card__num">01</span>
-    </div>
+<div class="bento-grid bento-grid--3" data-guide-group="cat-1">
+  <article class="bento-card" data-guide-card="cat-1">
     <h3 class="bento-card__title">응급실 X-ray는 정상인데 왜 계속 아플까요?</h3>
     <p class="bento-card__text">응급실 X-ray는 뼈가 부러졌는지만 확인합니다. 디스크, 신경, 힘줄, 뇌진탕 손상은 보이지 않습니다.</p>
     <a class="bento-card__link" href="/v2/kr/guides/normal-er-xray-after-car-accident/">가이드 읽기 <span aria-hidden="true">→</span></a>
   </article>
-  <article class="bento-card">
-    <div class="bento-card__head">
-      <span class="bento-card__num">02</span>
-    </div>
+  <article class="bento-card" data-guide-card="cat-1">
     <h3 class="bento-card__title">교통사고 며칠 뒤 시작된 두통, 뇌진탕인가요 목 때문인가요?</h3>
     <p class="bento-card__text">머리를 부딪히지 않아도 사고 며칠 뒤 두통이 생기는 이유와, 뇌진탕과 목에서 오는 두통을 구분하는 방법.</p>
     <a class="bento-card__link" href="/v2/kr/guides/delayed-headache-after-car-accident/">가이드 읽기 <span aria-hidden="true">→</span></a>
   </article>
-  <article class="bento-card">
-    <div class="bento-card__head">
-      <span class="bento-card__num">03</span>
-    </div>
+  <article class="bento-card" data-guide-card="cat-1">
     <h3 class="bento-card__title">교통사고 후 의사와 카이로프랙틱, 어디로 가야 할까요?</h3>
     <p class="bento-card__text">MRI 처방, 근전도 신경 검사, 약 처방, 영상 유도 주사까지 병원 의사(MD)와 카이로프랙틱의 진료 범위 차이.</p>
     <a class="bento-card__link" href="/v2/kr/guides/chiropractor-vs-physiatrist-nj-accident/">가이드 읽기 <span aria-hidden="true">→</span></a>
   </article>
-  <article class="bento-card">
-    <div class="bento-card__head">
-      <span class="bento-card__num">04</span>
-    </div>
+  <article class="bento-card" data-guide-card="cat-1">
     <h3 class="bento-card__title">교통사고 후 허리 통증, 단순 근육통인가요 디스크나 천장관절인가요?</h3>
     <p class="bento-card__text">교통사고 뒤 허리 통증은 근육 염좌, 허리 디스크, 척추와 골반이 만나는 천장관절 손상에서 비롯됩니다. 원인에 따라 치료 방향이 달라집니다.</p>
     <a class="bento-card__link" href="/v2/kr/guides/lower-back-pain-after-car-accident/">가이드 읽기 <span aria-hidden="true">→</span></a>
   </article>
-  <article class="bento-card">
-    <div class="bento-card__head">
-      <span class="bento-card__num">05</span>
-    </div>
+  <article class="bento-card" data-guide-card="cat-1">
     <h3 class="bento-card__title">안전벨트 닿은 어깨 통증, 단순 타박상인가요 힘줄 손상인가요?</h3>
     <p class="bento-card__text">안전벨트가 지나간 어깨는 겉멍만 든 경우도 있지만, 충돌 순간 힘줄(회전근개)이나 쇄골 끝 관절이 다쳐 X-ray에 안 보이는 통증이 남기도 합니다.</p>
     <a class="bento-card__link" href="/v2/kr/guides/shoulder-pain-from-seatbelt-car-accident/">가이드 읽기 <span aria-hidden="true">→</span></a>
   </article>
-  <article class="bento-card">
-    <div class="bento-card__head">
-      <span class="bento-card__num">06</span>
-    </div>
+  <article class="bento-card" data-guide-card="cat-1">
     <h3 class="bento-card__title">대시보드에 무릎을 부딪혔을 때, 뼈가 안 부러져도 확인해야 할 것들</h3>
     <p class="bento-card__text">정면 충돌로 무릎이 대시보드에 부딪히면 뼈가 멀쩡해도 뒤쪽 인대(후방십자인대), 무릎뼈 뒤 연골, 반월상 연골판이 다칠 수 있습니다.</p>
     <a class="bento-card__link" href="/v2/kr/guides/knee-hit-dashboard-car-accident/">가이드 읽기 <span aria-hidden="true">→</span></a>
   </article>
-  <article class="bento-card">
-    <div class="bento-card__head">
-      <span class="bento-card__num">07</span>
-    </div>
+  <article class="bento-card" data-guide-card="cat-1">
     <h3 class="bento-card__title">교통사고 목 통증(채찍 손상), 보통 얼마나 가고 언제 다시 봐야 할까요?</h3>
     <p class="bento-card__text">가벼운 목 근육 염좌는 보통 2~4주 안에 서서히 가라앉습니다. 한 달이 지나도 뻣뻣함·두통·팔 저림이 남는다면 목 관절, 디스크, 신경을 다시 확인해야 합니다.</p>
     <a class="bento-card__link" href="/v2/kr/guides/how-long-should-whiplash-last/">가이드 읽기 <span aria-hidden="true">→</span></a>
   </article>
-  <article class="bento-card">
-    <div class="bento-card__head">
-      <span class="bento-card__num">08</span>
-    </div>
+  <article class="bento-card" data-guide-card="cat-1">
     <h3 class="bento-card__title">교통사고 후 MRI, 언제 꼭 찍어야 하나요?</h3>
     <p class="bento-card__text">응급실 X-ray와 CT는 골절과 출혈을 확인하는 검사입니다. 디스크, 신경, 인대 손상을 보는 MRI는 진찰 소견과 경과에 맞춰 시기를 정하는 편이 정확합니다.</p>
     <a class="bento-card__link" href="/v2/kr/guides/car-accident-when-to-get-mri/">가이드 읽기 <span aria-hidden="true">→</span></a>
   </article>
-  <article class="bento-card">
-    <div class="bento-card__head">
-      <span class="bento-card__num">09</span>
-    </div>
+  <article class="bento-card" data-guide-card="cat-1">
     <h3 class="bento-card__title">교통사고 후 팔·다리 저림, 근전도(EMG) 검사가 왜 중요할까요?</h3>
     <p class="bento-card__text">사고 뒤 팔이나 다리가 저리고 힘이 빠진다면 근육통이 아니라 신경이 눌리거나 늘어난 신호일 수 있습니다. 진찰, MRI, 근전도 검사를 함께 보면 원인이 분명해집니다.</p>
     <a class="bento-card__link" href="/v2/kr/guides/car-accident-arm-or-leg-numbness/">가이드 읽기 <span aria-hidden="true">→</span></a>
   </article>
-  <article class="bento-card">
-    <div class="bento-card__head">
-      <span class="bento-card__num">10</span>
-    </div>
+  <article class="bento-card" data-guide-card="cat-1">
     <h3 class="bento-card__title">뇌진탕 후 직장 복귀와 스마트폰·운전, 언제 어떻게 다시 시작할까요?</h3>
     <p class="bento-card__text">어두운 방에 몇 주씩 누워만 있으면 회복이 오히려 늦어집니다. 증상을 살피며 화면 보기, 업무, 운전을 단계적으로 늘려 가는 안전한 복귀 방법을 안내합니다.</p>
     <a class="bento-card__link" href="/v2/kr/guides/returning-to-work-and-driving-after-concussion/">가이드 읽기 <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-1">
+    <h3 class="bento-card__title">후방 추돌 교통사고 후 처음 2주 증상 체크리스트</h3>
+    <p class="bento-card__text">사고 당일에는 긴장과 아드레날린 때문에 목, 허리, 어깨, 머리 통증을 놓치기 쉽습니다. 처음 2주간 살펴야 할 증상과 응급실 기준, 진료 기록 정리 요령을 안내합니다.</p>
+    <a class="bento-card__link" href="/v2/kr/guides/rear-end-collision-injury-checklist/">가이드 읽기 <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-1">
+    <h3 class="bento-card__title">교통사고 안전벨트·에어백 충격 후 가슴·갈비뼈·쇄골 통증 구분</h3>
+    <p class="bento-card__text">안전벨트와 에어백이 몸을 잡아 줄 때 가슴과 갈비뼈, 쇄골에 큰 압력이 걸립니다. 즉시 응급실에 가야 할 심장·폐 위험 신호와 흔한 흉벽·갈비뼈 타박상을 구분해 드립니다.</p>
+    <a class="bento-card__link" href="/v2/kr/guides/airbag-and-seatbelt-chest-rib-pain/">가이드 읽기 <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-1">
+    <h3 class="bento-card__title">교통사고 후 응급실 · 어전트케어(Urgent Care) · 척추·통증 전문의 선택 기준</h3>
+    <p class="bento-card__text">모든 교통사고 환자가 응급실에 가야 하는 것은 아니며, 어전트케어(Urgent Care)는 장기 재활이나 신경 검사를 맡기 어렵습니다. 각 의료기관의 역할과 진료 범위를 비교해 드립니다.</p>
+    <a class="bento-card__link" href="/v2/kr/guides/car-accident-when-to-see-specialist-vs-urgent-care/">가이드 읽기 <span aria-hidden="true">→</span></a>
   </article>
 </div>
 
@@ -431,70 +425,61 @@
 <div class="section-heading section-heading--start">
   <h2 class="section-heading__title" id="cat-2-title">신경 · 저림 검사</h2>
 </div>
-<div class="bento-grid bento-grid--3">
-  <article class="bento-card">
-    <div class="bento-card__head">
-      <span class="bento-card__num">01</span>
-    </div>
+<div class="bento-grid bento-grid--3" data-guide-group="cat-2">
+  <article class="bento-card" data-guide-card="cat-2">
     <h3 class="bento-card__title">근전도(EMG)와 MRI, 눌린 신경은 어떤 검사로 찾나요?</h3>
     <p class="bento-card__text">MRI는 척추의 겉모습을 찍는 사진이고, 근전도는 신경 신호가 잘 흐르는지 확인하는 검사입니다.</p>
     <a class="bento-card__link" href="/v2/kr/guides/emg-vs-mri-pinched-nerve/">가이드 읽기 <span aria-hidden="true">→</span></a>
   </article>
-  <article class="bento-card">
-    <div class="bento-card__head">
-      <span class="bento-card__num">02</span>
-    </div>
+  <article class="bento-card" data-guide-card="cat-2">
     <h3 class="bento-card__title">밤에 손이 저릴 때 원인 구분: 손목, 팔꿈치, 목</h3>
     <p class="bento-card__text">자다가 손을 털며 깬다면 어느 손가락이 저린지가 첫 단서입니다. 손목, 팔꿈치, 목 원인의 차이와 근전도 검사 안내입니다.</p>
     <a class="bento-card__link" href="/v2/kr/guides/hand-numbness-at-night-carpal-tunnel-vs-neck/">가이드 읽기 <span aria-hidden="true">→</span></a>
   </article>
-  <article class="bento-card">
-    <div class="bento-card__head">
-      <span class="bento-card__num">03</span>
-    </div>
+  <article class="bento-card" data-guide-card="cat-2">
     <h3 class="bento-card__title">근전도(EMG) 신경 검사, 어떻게 진행되고 많이 아픈가요?</h3>
     <p class="bento-card__text">근전도 검사가 실제로 어떤 느낌인지, 검사 시간과 간단한 준비 사항, 검사 당일 원장에게 바로 결과를 들을 수 있는 과정을 알기 쉽게 안내합니다.</p>
     <a class="bento-card__link" href="/v2/kr/guides/what-to-expect-at-emg-nerve-test/">가이드 읽기 <span aria-hidden="true">→</span></a>
   </article>
-  <article class="bento-card">
-    <div class="bento-card__head">
-      <span class="bento-card__num">04</span>
-    </div>
+  <article class="bento-card" data-guide-card="cat-2">
     <h3 class="bento-card__title">발이 저리고 화끈거릴 때, 말초신경 문제인가요 허리 때문인가요?</h3>
     <p class="bento-card__text">발 저림과 화끈거림은 당뇨 등 말초신경병증, 허리 신경 눌림, 안쪽 복숭아뼈 뒤 발목 신경 터널 압박 등 세 가지 원인에서 옵니다.</p>
     <a class="bento-card__link" href="/v2/kr/guides/foot-tingling-diabetes-vs-back/">가이드 읽기 <span aria-hidden="true">→</span></a>
   </article>
-  <article class="bento-card">
-    <div class="bento-card__head">
-      <span class="bento-card__num">05</span>
-    </div>
+  <article class="bento-card" data-guide-card="cat-2">
     <h3 class="bento-card__title">통증의 정확한 원인을 찾고 가라앉히는 신경차단술</h3>
     <p class="bento-card__text">MRI에 여러 퇴행 소견이 함께 보일 때 실제 통증의 출발점인 신경을 확인하고, 만성 뒤통수 두통과 목·허리 통증을 완화하는 원리입니다.</p>
     <a class="bento-card__link" href="/v2/kr/guides/nerve-block-for-chronic-headache-or-back/">가이드 읽기 <span aria-hidden="true">→</span></a>
   </article>
-  <article class="bento-card">
-    <div class="bento-card__head">
-      <span class="bento-card__num">06</span>
-    </div>
+  <article class="bento-card" data-guide-card="cat-2">
     <h3 class="bento-card__title">목이 아픈데 어지럽고 두통까지 날 수 있나요?</h3>
     <p class="bento-card__text">굳은 위쪽 목 관절과 뒤통수 아래 근육은 한쪽 머리 두통과 어지러운 느낌을 만들 수 있습니다. 다만 귓속 어지럼증, 편두통, 뇌진탕과 구분이 필요합니다.</p>
     <a class="bento-card__link" href="/v2/kr/guides/neck-pain-causing-dizziness-or-headache/">가이드 읽기 <span aria-hidden="true">→</span></a>
   </article>
-  <article class="bento-card">
-    <div class="bento-card__head">
-      <span class="bento-card__num">07</span>
-    </div>
+  <article class="bento-card" data-guide-card="cat-2">
     <h3 class="bento-card__title">컵을 자꾸 떨어뜨리고 손에 힘이 빠질 때, 놓치지 말아야 할 신경 원인</h3>
     <p class="bento-card__text">단추 채우기가 서툴거나 커피잔을 놓칠 만큼 손 힘이 빠진다면 단순 저림보다 신경 압박이 진행된 신호일 수 있어 손목·팔꿈치·목을 일찍 확인하는 편이 좋습니다.</p>
     <a class="bento-card__link" href="/v2/kr/guides/hand-weakness-dropping-objects-causes/">가이드 읽기 <span aria-hidden="true">→</span></a>
   </article>
-  <article class="bento-card">
-    <div class="bento-card__head">
-      <span class="bento-card__num">08</span>
-    </div>
+  <article class="bento-card" data-guide-card="cat-2">
     <h3 class="bento-card__title">뇌졸중·뇌손상 후 뻣뻣한 근육 경직을 푸는 의료용 보톡스 치료</h3>
     <p class="bento-card__text">중풍이나 뇌손상 이후 팔·손·종아리가 뻣뻣하게 굳는 근육 경직에서 초음파·근전도 유도 보톡스 주사로 일상 동작과 보행을 편하게 돕는 과정입니다.</p>
     <a class="bento-card__link" href="/v2/kr/guides/botox-for-tight-muscles-after-stroke/">가이드 읽기 <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-2">
+    <h3 class="bento-card__title">새끼손가락과 약지가 저릴 때: 팔꿈치·손목·목 신경 구분과 근전도</h3>
+    <p class="bento-card__text">새끼손가락과 약지가 저리면 흔히 아는 손목터널증후군이 아니라 팔꿈치 안쪽이나 손목 바깥쪽, 아래쪽 목 신경 압박일 수 있습니다. 위치별 차이점과 근전도 검사 원리를 안내합니다.</p>
+    <a class="bento-card__link" href="/v2/kr/guides/numbness-in-pinky-and-ring-finger/">가이드 읽기 <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-2">
+    <h3 class="bento-card__title">허벅지 바깥쪽만 화끈거리고 저릴 때: 좌골신경통과 다른 원인</h3>
+    <p class="bento-card__text">무릎 아래로는 전혀 안 내려가고 다리 힘도 멀쩡한데 허벅지 바깥쪽 피부만 화끈거리거나 남의 살처럼 둔하다면 허리 디스크가 아니라 앞쪽 골반 틈에서 피부 감각 신경이 눌렸을 수 있습니다.</p>
+    <a class="bento-card__link" href="/v2/kr/guides/thigh-burning-numbness-not-sciatica/">가이드 읽기 <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-2">
+    <h3 class="bento-card__title">척추·신경·관절 첫 진료 전 준비물과 진료 순서</h3>
+    <p class="bento-card__text">MRI CD와 결과지, 복용 중인 약 목록, 편한 복장, 증상 메모, 보험 카드까지 첫 방문 시 챙기면 도움이 되는 준비물과 진료실 진행 과정입니다.</p>
+    <a class="bento-card__link" href="/v2/kr/guides/preparing-for-first-pain-specialist-visit/">가이드 읽기 <span aria-hidden="true">→</span></a>
   </article>
 </div>
 
@@ -506,94 +491,81 @@
 <div class="section-heading section-heading--start">
   <h2 class="section-heading__title" id="cat-3-title">허리 · 목 통증</h2>
 </div>
-<div class="bento-grid bento-grid--3">
-  <article class="bento-card">
-    <div class="bento-card__head">
-      <span class="bento-card__num">01</span>
-    </div>
+<div class="bento-grid bento-grid--3" data-guide-group="cat-3">
+  <article class="bento-card" data-guide-card="cat-3">
     <h3 class="bento-card__title">MRI에 디스크가 나왔는데 꼭 수술해야 하나요?</h3>
     <p class="bento-card__text">무섭게 들리는 MRI 판독 용어의 실제 뜻과, 대부분 수술 없이 좋아지는 이유, 수술을 검토해야 하는 예외 신호.</p>
     <a class="bento-card__link" href="/v2/kr/guides/bulging-disc-mri-do-i-need-surgery/">가이드 읽기 <span aria-hidden="true">→</span></a>
   </article>
-  <article class="bento-card">
-    <div class="bento-card__head">
-      <span class="bento-card__num">02</span>
-    </div>
+  <article class="bento-card" data-guide-card="cat-3">
     <h3 class="bento-card__title">척추 주사와 물리치료, 무엇을 먼저 받아야 할까요?</h3>
     <p class="bento-card__text">물리치료만으로 충분한 경우와, X-ray 유도 주사로 심한 신경 통증을 가라앉힌 뒤 재활을 이어가는 회복 방법.</p>
     <a class="bento-card__link" href="/v2/kr/guides/epidural-injection-vs-physical-therapy/">가이드 읽기 <span aria-hidden="true">→</span></a>
   </article>
-  <article class="bento-card">
-    <div class="bento-card__head">
-      <span class="bento-card__num">03</span>
-    </div>
+  <article class="bento-card" data-guide-card="cat-3">
     <h3 class="bento-card__title">척추관협착증: 허리 수술 없이 더 멀리 걷는 방법</h3>
     <p class="bento-card__text">마트 쇼핑카트에 기대면 바로 편해지는 이유와, 허리 공간을 넓혀 주는 물리치료·실시간 X-ray 주사로 걷는 거리를 늘리는 방법입니다.</p>
     <a class="bento-card__link" href="/v2/kr/guides/spinal-stenosis-walking-without-surgery/">가이드 읽기 <span aria-hidden="true">→</span></a>
   </article>
-  <article class="bento-card">
-    <div class="bento-card__head">
-      <span class="bento-card__num">04</span>
-    </div>
+  <article class="bento-card" data-guide-card="cat-3">
     <h3 class="bento-card__title">엉덩이와 다리 통증, 허리(좌골신경통) 때문인가요 고관절 때문인가요?</h3>
     <p class="bento-card__text">허리 신경 눌림, 깊은 고관절 관절염, 골반 바깥쪽 힘줄 염증은 모두 엉덩이와 다리를 아프게 합니다. 통증이 시작되는 자리가 첫 단서입니다.</p>
     <a class="bento-card__link" href="/v2/kr/guides/sciatica-vs-hip-arthritis/">가이드 읽기 <span aria-hidden="true">→</span></a>
   </article>
-  <article class="bento-card">
-    <div class="bento-card__head">
-      <span class="bento-card__num">05</span>
-    </div>
+  <article class="bento-card" data-guide-card="cat-3">
     <h3 class="bento-card__title">실시간 X-ray 허리·목 척추 주사 시술 과정 안내</h3>
     <p class="bento-card__text">척추 주사가 막연히 두려우셨다면 접수부터 국소 마취, 실시간 X-ray 확인, 당일 귀가까지의 실제 순서를 미리 확인해 보십시오.</p>
     <a class="bento-card__link" href="/v2/kr/guides/what-happens-during-spinal-injection/">가이드 읽기 <span aria-hidden="true">→</span></a>
   </article>
-  <article class="bento-card">
-    <div class="bento-card__head">
-      <span class="bento-card__num">06</span>
-    </div>
+  <article class="bento-card" data-guide-card="cat-3">
     <h3 class="bento-card__title">풀리지 않는 어깨·등 근육 뭉침과 통증유발점 주사</h3>
     <p class="bento-card__text">마사지나 찜질을 해도 며칠 만에 다시 딱딱하게 굳는 근육 뭉침의 특징과, 짧은 진료실 주사·재활로 악순환을 끊는 방법입니다.</p>
     <a class="bento-card__link" href="/v2/kr/guides/trigger-point-injection-for-muscle-knots/">가이드 읽기 <span aria-hidden="true">→</span></a>
   </article>
-  <article class="bento-card">
-    <div class="bento-card__head">
-      <span class="bento-card__num">07</span>
-    </div>
+  <article class="bento-card" data-guide-card="cat-3">
     <h3 class="bento-card__title">뉴저지 직장에서 허리·목을 다쳤을 때: 진찰부터 업무 복귀까지</h3>
     <p class="bento-card__text">무거운 물건을 들거나 미끄러져 허리·목을 다쳤을 때 초기 보고와 기록 정리, 신경 진찰, 안전한 업무 복귀 순서를 알기 쉽게 안내합니다.</p>
     <a class="bento-card__link" href="/v2/kr/guides/work-injury-back-and-neck-care-nj/">가이드 읽기 <span aria-hidden="true">→</span></a>
   </article>
-  <article class="bento-card">
-    <div class="bento-card__head">
-      <span class="bento-card__num">08</span>
-    </div>
+  <article class="bento-card" data-guide-card="cat-3">
     <h3 class="bento-card__title">하루 종일 앉아 일할 때 생기는 거북목·허리 통증, 스트레칭만으로 안 풀리는 이유</h3>
     <p class="bento-card__text">모니터 앞에서 목을 늘리고 스트레칭을 해도 20분 만에 다시 굳는다면, 약해진 지지 근육과 낮은 화면 높이, 오래 앉는 습관부터 바꾸어야 합니다.</p>
     <a class="bento-card__link" href="/v2/kr/guides/sitting-all-day-neck-and-back-pain/">가이드 읽기 <span aria-hidden="true">→</span></a>
   </article>
-  <article class="bento-card">
-    <div class="bento-card__head">
-      <span class="bento-card__num">09</span>
-    </div>
+  <article class="bento-card" data-guide-card="cat-3">
     <h3 class="bento-card__title">좌골신경통이 갑자기 심해진 첫 주, 어떻게 대처해야 할까요?</h3>
     <p class="bento-card__text">엉덩이와 다리로 찌릿하게 뻗치는 좌골신경통 첫 주에는 꼼짝없이 눕기보다 짧은 평지 걷기, 편한 수면 자세, 오래 앉기 줄이기가 회복에 도움이 됩니다.</p>
     <a class="bento-card__link" href="/v2/kr/guides/sciatica-flare-up-first-week-guide/">가이드 읽기 <span aria-hidden="true">→</span></a>
   </article>
-  <article class="bento-card">
-    <div class="bento-card__head">
-      <span class="bento-card__num">10</span>
-    </div>
+  <article class="bento-card" data-guide-card="cat-3">
     <h3 class="bento-card__title">스테로이드 주사의 연간 안전 횟수와 간격 기준</h3>
     <p class="bento-card__text">척추 경막외 주사와 관절 스테로이드 주사의 연간 권장 횟수, 당뇨 환자의 혈당 변화, 힘줄 보호 기준, 스테로이드 없는 대안 치료 안내입니다.</p>
     <a class="bento-card__link" href="/v2/kr/guides/how-many-steroid-injections-are-safe/">가이드 읽기 <span aria-hidden="true">→</span></a>
   </article>
-  <article class="bento-card">
-    <div class="bento-card__head">
-      <span class="bento-card__num">11</span>
-    </div>
+  <article class="bento-card" data-guide-card="cat-3">
     <h3 class="bento-card__title">허리·목 MRI 결과지 용어의 쉬운 뜻과 실제 치료 기준</h3>
     <p class="bento-card__text">MRI 판독지에 자주 적히는 디스크 팽윤, 탈출, 척추관 협착, 후관절 마모, 신경 접촉의 쉬운 뜻과 정상 노화 소견을 실제 증상과 맞춰 보는 방법입니다.</p>
     <a class="bento-card__link" href="/v2/kr/guides/mri-words-explained-in-plain-english/">가이드 읽기 <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-3">
+    <h3 class="bento-card__title">허리를 갑자기 삐끗했을 때 처음 48시간 안전 대처법</h3>
+    <p class="bento-card__text">무거운 것을 들거나 허리를 숙이다가 갑자기 허리가 잠겼을 때, 무조건 누워만 있으면 오히려 더 굳어집니다. 처음 48시간의 안전한 자세·걷기 요령과 병원 진찰 기준을 안내합니다.</p>
+    <a class="bento-card__link" href="/v2/kr/guides/sudden-lower-back-spasm-what-to-do/">가이드 읽기 <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-3">
+    <h3 class="bento-card__title">아침에 일어날 때 허리가 가장 뻣뻣하고 아픈 이유</h3>
+    <p class="bento-card__text">잠들기 전에는 괜찮았는데 아침 첫걸음마다 허리가 굳어 움직이기 힘들다면 밤사이 디스크 수분 흡수, 작은 관절 뻣뻣함, 수면 자세나 염증성 신호가 원인일 수 있습니다.</p>
+    <a class="bento-card__link" href="/v2/kr/guides/back-pain-worse-in-the-morning/">가이드 읽기 <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-3">
+    <h3 class="bento-card__title">골다공증 환자의 갑작스러운 등·허리 통증과 안전한 운동</h3>
+    <p class="bento-card__text">뼈가 약해진 상태에서 기침이나 가벼운 물건 들기 후 갑자기 등·허리가 아플 때 작은 척추 압박골절을 일찍 확인해야 하는 이유와 척추를 지키는 재활 요령입니다.</p>
+    <a class="bento-card__link" href="/v2/kr/guides/osteoporosis-back-pain-and-safe-exercise/">가이드 읽기 <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-3">
+    <h3 class="bento-card__title">냉찜질 vs 온찜질, 허리·목·관절 통증별 선택 기준</h3>
+    <p class="bento-card__text">갓 삔 발목과 부은 무릎에는 냉찜질, 아침 허리 뻣뻣함과 뭉친 목 근육에는 온찜질을 쓰는 쉬운 원칙과 당뇨·감각 저하 시 피부 안전 수칙입니다.</p>
+    <a class="bento-card__link" href="/v2/kr/guides/cold-vs-heat-for-back-neck-and-joint-pain/">가이드 읽기 <span aria-hidden="true">→</span></a>
   </article>
 </div>
 
@@ -605,110 +577,91 @@
 <div class="section-heading section-heading--start">
   <h2 class="section-heading__title" id="cat-4-title">무릎 · 어깨 · 관절</h2>
 </div>
-<div class="bento-grid bento-grid--3">
-  <article class="bento-card">
-    <div class="bento-card__head">
-      <span class="bento-card__num">01</span>
-    </div>
+<div class="bento-grid bento-grid--3" data-guide-group="cat-4">
+  <article class="bento-card" data-guide-card="cat-4">
     <h3 class="bento-card__title">무릎 주사 비교: 스테로이드, 연골주사, PRP</h3>
     <p class="bento-card__text">무릎에 많이 쓰는 세 가지 주사의 효과 속도, 유지 기간, 보험 적용 여부와 내 무릎에 맞는 선택 기준을 정리해 드립니다.</p>
     <a class="bento-card__link" href="/v2/kr/guides/knee-injections-cortisone-gel-prp/">가이드 읽기 <span aria-hidden="true">→</span></a>
   </article>
-  <article class="bento-card">
-    <div class="bento-card__head">
-      <span class="bento-card__num">02</span>
-    </div>
+  <article class="bento-card" data-guide-card="cat-4">
     <h3 class="bento-card__title">회전근개 파열: 수술 없이 회복되는 경우와 수술 기준</h3>
     <p class="bento-card__text">어깨 힘줄이 찢어졌다고 모두 수술하는 것은 아닙니다. 파열 형태와 팔 힘, 초음파 검사로 치료 방향을 정하는 기준입니다.</p>
     <a class="bento-card__link" href="/v2/kr/guides/rotator-cuff-partial-vs-full-tear/">가이드 읽기 <span aria-hidden="true">→</span></a>
   </article>
-  <article class="bento-card">
-    <div class="bento-card__head">
-      <span class="bento-card__num">03</span>
-    </div>
+  <article class="bento-card" data-guide-card="cat-4">
     <h3 class="bento-card__title">오십견 3단계 경과와 시기별 치료 방법</h3>
     <p class="bento-card__text">초기에 무리하게 스트레칭하면 오히려 통증이 심해지는 이유와, 단계에 맞춘 초음파 주사·물리치료로 회복을 앞당기는 방법입니다.</p>
     <a class="bento-card__link" href="/v2/kr/guides/frozen-shoulder-stages-recovery/">가이드 읽기 <span aria-hidden="true">→</span></a>
   </article>
-  <article class="bento-card">
-    <div class="bento-card__head">
-      <span class="bento-card__num">04</span>
-    </div>
+  <article class="bento-card" data-guide-card="cat-4">
     <h3 class="bento-card__title">초음파 유도 관절 주사가 일반 주사보다 정확한 이유</h3>
     <p class="bento-card__text">예전에 맞은 어깨·무릎 주사가 효과가 없었던 이유와, 실시간 초음파 화면을 보며 시술할 때의 정확도와 안전성 차이를 안내해 드립니다.</p>
     <a class="bento-card__link" href="/v2/kr/guides/ultrasound-vs-blind-joint-injection/">가이드 읽기 <span aria-hidden="true">→</span></a>
   </article>
-  <article class="bento-card">
-    <div class="bento-card__head">
-      <span class="bento-card__num">05</span>
-    </div>
+  <article class="bento-card" data-guide-card="cat-4">
     <h3 class="bento-card__title">테니스 엘보, 아킬레스건, 어깨 힘줄 통증에 PRP 주사가 도움되는 경우</h3>
     <p class="bento-card__text">쉬어도 잘 낫지 않는 오래된 힘줄 통증에서 스테로이드 반복 대신 초음파 유도 PRP(비보험 진료)를 검토하는 이유와 회복 과정입니다.</p>
     <a class="bento-card__link" href="/v2/kr/guides/prp-for-tennis-elbow-and-tendons/">가이드 읽기 <span aria-hidden="true">→</span></a>
   </article>
-  <article class="bento-card">
-    <div class="bento-card__head">
-      <span class="bento-card__num">06</span>
-    </div>
+  <article class="bento-card" data-guide-card="cat-4">
     <h3 class="bento-card__title">발뒤꿈치와 오래된 힘줄 통증을 돕는 체외충격파 치료</h3>
     <p class="bento-card__text">바늘이나 마취 주사 없이 피부 바깥에서 음파 에너지를 전달해 족저근막염, 아킬레스건, 테니스 엘보, 어깨 석회 통증의 회복을 돕는 방법입니다.</p>
     <a class="bento-card__link" href="/v2/kr/guides/shockwave-therapy-for-heel-and-tendon-pain/">가이드 읽기 <span aria-hidden="true">→</span></a>
   </article>
-  <article class="bento-card">
-    <div class="bento-card__head">
-      <span class="bento-card__num">07</span>
-    </div>
+  <article class="bento-card" data-guide-card="cat-4">
     <h3 class="bento-card__title">다치거나 통증이 도졌을 때 물리치료 시작 시기</h3>
     <p class="bento-card__text">무조건 오래 누워 쉬면 관절이 굳고, 너무 빨리 무리하면 통증이 덧납니다. 다친 직후 48시간부터 근력 회복까지의 안전한 재활 순서입니다.</p>
     <a class="bento-card__link" href="/v2/kr/guides/when-to-start-physical-therapy-after-injury/">가이드 읽기 <span aria-hidden="true">→</span></a>
   </article>
-  <article class="bento-card">
-    <div class="bento-card__head">
-      <span class="bento-card__num">08</span>
-    </div>
+  <article class="bento-card" data-guide-card="cat-4">
     <h3 class="bento-card__title">병원에서 맞는 영양주사(IV 테라피): 예약 전 확인 사항</h3>
     <p class="bento-card__text">비보험 웰빙 영양주사를 고민 중이시라면 일반 드립 라운지와 의사 진료실의 차이, 사전 확인이 필요한 건강 상태와 현실적인 기대치를 확인해 보십시오.</p>
     <a class="bento-card__link" href="/v2/kr/guides/iv-vitamin-therapy-medical-clinic-vs-drip-bar/">가이드 읽기 <span aria-hidden="true">→</span></a>
   </article>
-  <article class="bento-card">
-    <div class="bento-card__head">
-      <span class="bento-card__num">09</span>
-    </div>
+  <article class="bento-card" data-guide-card="cat-4">
     <h3 class="bento-card__title">골프·테니스·피클볼 통증, 운동을 쉬지 않고 관절을 지키는 방법</h3>
     <p class="bento-card__text">스윙과 라켓 동작에서 팔꿈치, 어깨, 손목, 허리에 무리가 쌓이는 이유와 수술 없이 운동을 이어가는 비수술 관리 방법입니다.</p>
     <a class="bento-card__link" href="/v2/kr/guides/golf-and-pickleball-shoulder-elbow-injuries/">가이드 읽기 <span aria-hidden="true">→</span></a>
   </article>
-  <article class="bento-card">
-    <div class="bento-card__head">
-      <span class="bento-card__num">10</span>
-    </div>
+  <article class="bento-card" data-guide-card="cat-4">
     <h3 class="bento-card__title">계단을 오르내릴 때 무릎이 아픈 이유와 비수술 관리</h3>
     <p class="bento-card__text">오를 때와 내려갈 때, 오래 앉았다 일어날 때의 통증 차이로 무릎뼈 마찰, 반월상 연골 손상, 초기 관절염을 구분하는 방법입니다.</p>
     <a class="bento-card__link" href="/v2/kr/guides/knee-pain-going-up-or-down-stairs/">가이드 읽기 <span aria-hidden="true">→</span></a>
   </article>
-  <article class="bento-card">
-    <div class="bento-card__head">
-      <span class="bento-card__num">11</span>
-    </div>
+  <article class="bento-card" data-guide-card="cat-4">
     <h3 class="bento-card__title">옆으로 누워 잘 때 골반 바깥쪽이 아픈 이유</h3>
     <p class="bento-card__text">수면을 방해하는 고관절 바깥쪽 점액낭염·힘줄 손상을 고관절 관절염 및 허리 신경 통증과 구분하는 기준과 오늘 밤부터 적용할 베개 요령입니다.</p>
     <a class="bento-card__link" href="/v2/kr/guides/hip-pain-sleeping-on-your-side/">가이드 읽기 <span aria-hidden="true">→</span></a>
   </article>
-  <article class="bento-card">
-    <div class="bento-card__head">
-      <span class="bento-card__num">12</span>
-    </div>
+  <article class="bento-card" data-guide-card="cat-4">
     <h3 class="bento-card__title">아침 첫걸음에 발뒤꿈치가 찌릿한 이유와 구분 방법</h3>
     <p class="bento-card__text">아침에 침대에서 내려올 때 뒤꿈치가 찌르는 통증에서 족저근막염, 발목 신경 눌림(발목터널증후군), 아킬레스건 손상을 구분하는 기준입니다.</p>
     <a class="bento-card__link" href="/v2/kr/guides/morning-heel-pain-plantar-fasciitis-vs-nerve/">가이드 읽기 <span aria-hidden="true">→</span></a>
   </article>
-  <article class="bento-card">
-    <div class="bento-card__head">
-      <span class="bento-card__num">13</span>
-    </div>
+  <article class="bento-card" data-guide-card="cat-4">
     <h3 class="bento-card__title">밤에 누우면 어깨 통증이 심해지는 원인과 수면 요령</h3>
     <p class="bento-card__text">낮보다 밤에 회전근개 손상, 오십견, 어깨 석회, 점액낭염이 더 욱신거리는 이유와 오늘 밤 바로 써 볼 수 있는 베개 배치, 초음파 진단 방법입니다.</p>
     <a class="bento-card__link" href="/v2/kr/guides/shoulder-pain-at-night-cant-sleep/">가이드 읽기 <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-4">
+    <h3 class="bento-card__title">무릎 뒤쪽 뻐근함과 물혹, 베이커 낭종의 원인과 확인 사항</h3>
+    <p class="bento-card__text">무릎 뒤에 물주머니가 만져지는 이유와 무릎 관절염·연골 손상을 함께 다스려야 재발을 줄이는 이유, 종아리 혈전 감별 기준입니다.</p>
+    <a class="bento-card__link" href="/v2/kr/guides/swelling-behind-the-knee-bakers-cyst/">가이드 읽기 <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-4">
+    <h3 class="bento-card__title">달리기와 빠른 걷기 후 무릎·정강이·발 통증 관리</h3>
+    <p class="bento-card__text">운동량을 늘릴 때 흔히 과부하가 걸리는 바깥쪽 무릎, 무릎뼈 앞, 정강이, 발뒤꿈치 통증을 구분하고 운동을 이어가며 회복하는 방법입니다.</p>
+    <a class="bento-card__link" href="/v2/kr/guides/running-and-walking-knee-shin-pain/">가이드 읽기 <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-4">
+    <h3 class="bento-card__title">아침마다 걸리고 딸깍거리는 손가락, 방아쇠수지 치료 선택</h3>
+    <p class="bento-card__text">손가락을 구부릴 때 딸깍 걸리는 방아쇠수지의 원인, 밤용 부목이 도움이 되는 시기, 초음파 유도 주사와 간단한 시술의 차이입니다.</p>
+    <a class="bento-card__link" href="/v2/kr/guides/clicking-or-catching-finger-treatment/">가이드 읽기 <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="bento-card" data-guide-card="cat-4">
+    <h3 class="bento-card__title">아기 안기·요리·컴퓨터 작업으로 아픈 엄지 쪽 손목 통증</h3>
+    <p class="bento-card__text">육아, 주방 일, 컴퓨터·스마트폰 사용에서 흔한 엄지 쪽 손목 건초염(드퀘르뱅병)의 손 동작 교정법과 엄지 고정 부목, 초음파 진료 안내입니다.</p>
+    <a class="bento-card__link" href="/v2/kr/guides/wrist-pain-new-parents-and-desk-work/">가이드 읽기 <span aria-hidden="true">→</span></a>
   </article>
 </div>
 
@@ -937,7 +890,7 @@
         <script defer="" src="/v2/assets/js/nav.js?v=c5a42078"></script>
         <script defer="" src="/v2/assets/js/actionbar.js?v=70eba73b"></script>
         <script defer="" src="/v2/assets/js/notice.js?v=d40556b1"></script>
-        <script defer="" src="/v2/assets/js/interactive.js?v=a52d258b"></script>
+        <script defer="" src="/v2/assets/js/interactive.js?v=5312d8d2"></script>
 
         <!--
         This script adds a class to the body after scrolling 100px
