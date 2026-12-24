@@ -53,7 +53,7 @@
         --><link rel="stylesheet" href="/v2/css/tokens.css?v=3da6abc9">
         <link rel="stylesheet" href="/v2/css/root.css?v=fc512214">
         <link rel="stylesheet" href="/v2/css/base.css?v=98603fb9">
-        <link rel="stylesheet" href="/v2/css/components.css?v=7ddf4354">
+        <link rel="stylesheet" href="/v2/css/components.css?v=8899ad6d">
         <link rel="preload" as="font" type="font/woff2" href="/v2/assets/fonts/pretendard-ko-core.woff2" crossorigin="">
         <link rel="stylesheet" href="/v2/css/korean.css?v=2b51d48b">
         <link rel="stylesheet" href="/v2/css/pages.css?v=61528488"><script type="application/ld+json">
@@ -280,32 +280,21 @@
 
 
 <!-- ============================================================
-     Hero — one of three openings
-
-     "urgent" and "offer" are the two spotlight panels, doing exactly what
-     they do on the index except that the panel title is this page's h1,
-     which is what the `heading` parameter is for. On a phone the panel runs
-     edge to edge and meets the header directly: --join-prev drops the lead's
-     top margin, which was otherwise a strip of page white between the bottom
-     of the fixed header and the top of a full-width coloured panel.
-
-     "lead" is no panel at all — a topper, the h1, the paragraph, and the
-     points set as a checklist under it. It is the right opening for a page
-     whose job is to explain rather than to convert, and it exists because a
-     navy panel on every page in the library turns a serious claim into
-     wallpaper. Its optional photograph runs full width beneath the copy,
-     where it introduces the page rather than decorating a box.
+     Hero — flagship masthead, editorial split lead, or spotlight
      ============================================================ -->
 <section class="editorial-hero" aria-labelledby="chiro-vs-md-title" data-pulse-section="lead">
   <div class="container editorial-hero__inner editorial-hero__inner--split">
     <div class="editorial-hero__copy">
-      <p class="editorial-eyebrow"><span class="editorial-eyebrow__dot" aria-hidden="true"></span>교통사고 병원 선택 가이드</p>
+      <nav class="editorial-crumb" aria-label="현재 위치"><a href="/v2/kr/">홈</a><span aria-hidden="true">/</span><a href="/v2/kr/guides/">진료 비교 가이드</a>
+      </nav>
+
       <h1 class="editorial-hero__title" id="chiro-vs-md-title">뉴저지 교통사고 후 카이로프랙틱 vs 재활의학과 전문의(MD)</h1>
       <p class="editorial-hero__text">버겐카운티에서 교통사고가 난 뒤 가까운 카이로프랙틱부터 방문하셨다가, 의사의 진찰을 따로 받아야 하는지 고민하시는 분이 많습니다. 두 분야는 진료 범위가 다르며, 오직 의사(MD)만 시행할 수 있는 검사·시술·기록을 초기에 파악해 두시는 것이 중요합니다.</p>
-      <div class="button-group editorial-hero__actions">
+      <div class="editorial-hero__actions">
+        <span class="editorial-hero__call-btn">
 <a href="tel:201-408-5151" class="button" data-pulse="lead.call" data-pulse-place="detail-hero"><span class="button__icon" style="--button-icon: url('/v2/assets/svgs/call.svg')" aria-hidden="true"></span>(201) 408-5151로 전화하기
 </a>
-
+</span>
 <a href="/v2/kr/car-accident-injury/" class="button button--ghost" data-pulse-place="detail-hero-alt">교통사고 후유증 진료
 </a>
 
@@ -386,38 +375,38 @@
     <tbody>
       <tr>
         <th scope="row">의사 면허 및 신경학적 진찰</th>
-        <td class="is-highlight">미국 전문의(MD · 3개 보드)</td>
-        <td>카이로프랙틱 범위</td>
+        <td class="is-highlight" data-label="재활의학과 전문의(PM&amp;R MD)">미국 전문의(MD · 3개 보드)</td>
+        <td data-label="카이로프랙틱(DC)">카이로프랙틱 범위</td>
       </tr>
       <tr>
         <th scope="row">MRI 처방 및 진찰 대조 판독</th>
-        <td class="is-highlight">직접 처방 및 임상 대조</td>
-        <td>의학적 처치 필요 시 의사 의뢰</td>
+        <td class="is-highlight" data-label="재활의학과 전문의(PM&amp;R MD)">직접 처방 및 임상 대조</td>
+        <td data-label="카이로프랙틱(DC)">의학적 처치 필요 시 의사 의뢰</td>
       </tr>
       <tr>
         <th scope="row">근전도·신경전도 검사(EMG)</th>
-        <td class="is-highlight">원내 ABEM 전문의 직접 시행</td>
-        <td>일반 진료 범위 외</td>
+        <td class="is-highlight" data-label="재활의학과 전문의(PM&amp;R MD)">원내 ABEM 전문의 직접 시행</td>
+        <td data-label="카이로프랙틱(DC)">일반 진료 범위 외</td>
       </tr>
       <tr>
         <th scope="row">전문의약품 처방</th>
-        <td class="is-highlight">가능</td>
-        <td>불가</td>
+        <td class="is-highlight" data-label="재활의학과 전문의(PM&amp;R MD)">가능</td>
+        <td data-label="카이로프랙틱(DC)">불가</td>
       </tr>
       <tr>
         <th scope="row">영상 유도 주사(C-arm · 초음파)</th>
-        <td class="is-highlight">가능(경막외·신경차단술·관절)</td>
-        <td>불가</td>
+        <td class="is-highlight" data-label="재활의학과 전문의(PM&amp;R MD)">가능(경막외·신경차단술·관절)</td>
+        <td data-label="카이로프랙틱(DC)">불가</td>
       </tr>
       <tr>
         <th scope="row">뇌진탕·뇌손상 의학 평가</th>
-        <td class="is-highlight">가능(뇌손상의학 전문의)</td>
-        <td>불가</td>
+        <td class="is-highlight" data-label="재활의학과 전문의(PM&amp;R MD)">가능(뇌손상의학 전문의)</td>
+        <td data-label="카이로프랙틱(DC)">불가</td>
       </tr>
       <tr>
         <th scope="row">물리치료 연계</th>
-        <td class="is-highlight">원내 협력 클리닉(JC Physical Therapy)</td>
-        <td>수기 교정 및 물리 요법</td>
+        <td class="is-highlight" data-label="재활의학과 전문의(PM&amp;R MD)">원내 협력 클리닉(JC Physical Therapy)</td>
+        <td data-label="카이로프랙틱(DC)">수기 교정 및 물리 요법</td>
       </tr>
     </tbody>
   </table>

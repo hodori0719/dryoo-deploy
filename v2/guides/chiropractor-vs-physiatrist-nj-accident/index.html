@@ -53,7 +53,7 @@
         --><link rel="stylesheet" href="/v2/css/tokens.css?v=3da6abc9">
         <link rel="stylesheet" href="/v2/css/root.css?v=fc512214">
         <link rel="stylesheet" href="/v2/css/base.css?v=98603fb9">
-        <link rel="stylesheet" href="/v2/css/components.css?v=7ddf4354">
+        <link rel="stylesheet" href="/v2/css/components.css?v=8899ad6d">
         <link rel="stylesheet" href="/v2/css/pages.css?v=61528488"><script type="application/ld+json">
         {
           "@context": "https://schema.org",
@@ -279,32 +279,21 @@
 
 
 <!-- ============================================================
-     Hero — one of three openings
-
-     "urgent" and "offer" are the two spotlight panels, doing exactly what
-     they do on the index except that the panel title is this page's h1,
-     which is what the `heading` parameter is for. On a phone the panel runs
-     edge to edge and meets the header directly: --join-prev drops the lead's
-     top margin, which was otherwise a strip of page white between the bottom
-     of the fixed header and the top of a full-width coloured panel.
-
-     "lead" is no panel at all — a topper, the h1, the paragraph, and the
-     points set as a checklist under it. It is the right opening for a page
-     whose job is to explain rather than to convert, and it exists because a
-     navy panel on every page in the library turns a serious claim into
-     wallpaper. Its optional photograph runs full width beneath the copy,
-     where it introduces the page rather than decorating a box.
+     Hero — flagship masthead, editorial split lead, or spotlight
      ============================================================ -->
 <section class="editorial-hero" aria-labelledby="chiro-vs-md-title" data-pulse-section="lead">
   <div class="container editorial-hero__inner editorial-hero__inner--split">
     <div class="editorial-hero__copy">
-      <p class="editorial-eyebrow"><span class="editorial-eyebrow__dot" aria-hidden="true"></span>Choosing your accident doctor</p>
+      <nav class="editorial-crumb" aria-label="Breadcrumb"><a href="/v2/">Home</a><span aria-hidden="true">/</span><a href="/v2/guides/">Clinical Guides</a>
+      </nav>
+
       <h1 class="editorial-hero__title" id="chiro-vs-md-title">Chiropractor vs. medical doctor (physiatrist) after a NJ car accident.</h1>
       <p class="editorial-hero__text">After a crash in Bergen County, many injured drivers start at a walk-in chiropractic office and wonder whether they also need to see a medical doctor. The two roles are not interchangeable — and knowing what only a board-certified physician can test, treat, and document prevents surprises months later.</p>
-      <div class="button-group editorial-hero__actions">
+      <div class="editorial-hero__actions">
+        <span class="editorial-hero__call-btn">
 <a href="tel:201-408-5151" class="button" data-pulse="lead.call" data-pulse-place="detail-hero"><span class="button__icon" style="--button-icon: url('/v2/assets/svgs/call.svg')" aria-hidden="true"></span>Call (201) 408-5151
 </a>
-
+</span>
 <a href="/v2/car-accident-injury/" class="button button--ghost" data-pulse-place="detail-hero-alt">Car Accident Injury Care
 </a>
 
@@ -385,38 +374,38 @@
     <tbody>
       <tr>
         <th scope="row">Medical degree &amp; full neurological exam</th>
-        <td class="is-highlight">Yes (MD, board-certified)</td>
-        <td>Chiropractic scope</td>
+        <td class="is-highlight" data-label="Physiatrist (PM&amp;R MD)">Yes (MD, board-certified)</td>
+        <td data-label="Chiropractor (DC)">Chiropractic scope</td>
       </tr>
       <tr>
         <th scope="row">MRI &amp; advanced imaging interpretation</th>
-        <td class="is-highlight">Orders and correlates directly to exam</td>
-        <td>Varies; typically refers for medical management</td>
+        <td class="is-highlight" data-label="Physiatrist (PM&amp;R MD)">Orders and correlates directly to exam</td>
+        <td data-label="Chiropractor (DC)">Varies; typically refers for medical management</td>
       </tr>
       <tr>
         <th scope="row">EMG &amp; nerve conduction testing</th>
-        <td class="is-highlight">In-office ABEM board-certified testing</td>
-        <td>Not within standard chiropractic scope</td>
+        <td class="is-highlight" data-label="Physiatrist (PM&amp;R MD)">In-office ABEM board-certified testing</td>
+        <td data-label="Chiropractor (DC)">Not within standard chiropractic scope</td>
       </tr>
       <tr>
         <th scope="row">Prescription medication when needed</th>
-        <td class="is-highlight">Yes</td>
-        <td>No</td>
+        <td class="is-highlight" data-label="Physiatrist (PM&amp;R MD)">Yes</td>
+        <td data-label="Chiropractor (DC)">No</td>
       </tr>
       <tr>
         <th scope="row">Image-guided injections (C-arm / ultrasound)</th>
-        <td class="is-highlight">Yes (epidural, nerve block, joint)</td>
-        <td>No</td>
+        <td class="is-highlight" data-label="Physiatrist (PM&amp;R MD)">Yes (epidural, nerve block, joint)</td>
+        <td data-label="Chiropractor (DC)">No</td>
       </tr>
       <tr>
         <th scope="row">Concussion / brain injury medical care</th>
-        <td class="is-highlight">Yes (ABPMR Brain Injury board-certified)</td>
-        <td>No</td>
+        <td class="is-highlight" data-label="Physiatrist (PM&amp;R MD)">Yes (ABPMR Brain Injury board-certified)</td>
+        <td data-label="Chiropractor (DC)">No</td>
       </tr>
       <tr>
         <th scope="row">Coordinated physical therapy</th>
-        <td class="is-highlight">In-house partner PT (JC Physical Therapy)</td>
-        <td>Manual adjustments &amp; modalities</td>
+        <td class="is-highlight" data-label="Physiatrist (PM&amp;R MD)">In-house partner PT (JC Physical Therapy)</td>
+        <td data-label="Chiropractor (DC)">Manual adjustments &amp; modalities</td>
       </tr>
     </tbody>
   </table>

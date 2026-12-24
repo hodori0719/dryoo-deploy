@@ -53,7 +53,7 @@
         --><link rel="stylesheet" href="/v2/css/tokens.css?v=3da6abc9">
         <link rel="stylesheet" href="/v2/css/root.css?v=fc512214">
         <link rel="stylesheet" href="/v2/css/base.css?v=98603fb9">
-        <link rel="stylesheet" href="/v2/css/components.css?v=7ddf4354">
+        <link rel="stylesheet" href="/v2/css/components.css?v=8899ad6d">
         <link rel="preload" as="font" type="font/woff2" href="/v2/assets/fonts/pretendard-ko-core.woff2" crossorigin="">
         <link rel="stylesheet" href="/v2/css/korean.css?v=2b51d48b">
         <link rel="stylesheet" href="/v2/css/pages.css?v=61528488"><script type="application/ld+json">
@@ -280,26 +280,14 @@
 
 
 <!-- ============================================================
-     Hero — one of three openings
-
-     "urgent" and "offer" are the two spotlight panels, doing exactly what
-     they do on the index except that the panel title is this page's h1,
-     which is what the `heading` parameter is for. On a phone the panel runs
-     edge to edge and meets the header directly: --join-prev drops the lead's
-     top margin, which was otherwise a strip of page white between the bottom
-     of the fixed header and the top of a full-width coloured panel.
-
-     "lead" is no panel at all — a topper, the h1, the paragraph, and the
-     points set as a checklist under it. It is the right opening for a page
-     whose job is to explain rather than to convert, and it exists because a
-     navy panel on every page in the library turns a serious claim into
-     wallpaper. Its optional photograph runs full width beneath the copy,
-     where it introduces the page rather than decorating a box.
+     Hero — flagship masthead, editorial split lead, or spotlight
      ============================================================ -->
 <section class="editorial-hero" aria-labelledby="emg-title" data-pulse-section="lead">
   <div class="container editorial-hero__inner editorial-hero__inner--split">
     <div class="editorial-hero__copy">
-      <p class="editorial-eyebrow"><span class="editorial-eyebrow__dot" aria-hidden="true"></span>진단 검사</p>
+      <nav class="editorial-crumb" aria-label="현재 위치"><a href="/v2/kr/">홈</a><span aria-hidden="true">/</span><a href="/v2/kr/treatments/">진료안내</a>
+      </nav>
+
       <h1 class="editorial-hero__title" id="emg-title">근전도·신경전도 검사</h1>
       <p class="editorial-hero__text">전기진단검사는 신경과 근육이 영상에서 어떻게 보이는지가 아니라 실제로 어떻게 기능하고 있는지를 측정합니다. 신경전도 검사는 신경을 따라 전달되는 신호의 속도와 크기를 측정하고, 근전도는 근육의 전기적 활동을 기록합니다. 두 검사는 같은 질문의 서로 다른 부분에 답하기 때문에 함께 시행하며, 이를 통해 신경이 영향을 받았는지, 경로의 어디에서인지, 얼마나 심한지, 대략 언제부터인지를 확인할 수 있습니다.</p>
     </div>
@@ -481,7 +469,7 @@
   
 
 <div class="ix-widget" data-ix-widget="">
-  <div class="ix-widget__header"><span class="ix-widget__eyebrow">인터랙티브 참고 도구</span>
+  <div class="ix-widget__header">
     <h2 class="ix-widget__title" id="nerve-locator-title">어느 부위가 저리거나 감각이 둔한가요?</h2><p class="ix-widget__text">가장 가까운 증상 양상을 선택하시면 근전도·신경전도 검사에서 우선 확인하는 신경 경로를 보실 수 있습니다.</p>
   </div>
   <div class="ix-widget__tabs" role="tablist" aria-label="어느 부위가 저리거나 감각이 둔한가요?">

@@ -53,7 +53,7 @@
         --><link rel="stylesheet" href="/v2/css/tokens.css?v=3da6abc9">
         <link rel="stylesheet" href="/v2/css/root.css?v=fc512214">
         <link rel="stylesheet" href="/v2/css/base.css?v=98603fb9">
-        <link rel="stylesheet" href="/v2/css/components.css?v=7ddf4354">
+        <link rel="stylesheet" href="/v2/css/components.css?v=8899ad6d">
         <link rel="stylesheet" href="/v2/css/pages.css?v=61528488"><script type="application/ld+json">
         {
           "@context": "https://schema.org",
@@ -279,32 +279,21 @@
 
 
 <!-- ============================================================
-     Hero — one of three openings
-
-     "urgent" and "offer" are the two spotlight panels, doing exactly what
-     they do on the index except that the panel title is this page's h1,
-     which is what the `heading` parameter is for. On a phone the panel runs
-     edge to edge and meets the header directly: --join-prev drops the lead's
-     top margin, which was otherwise a strip of page white between the bottom
-     of the fixed header and the top of a full-width coloured panel.
-
-     "lead" is no panel at all — a topper, the h1, the paragraph, and the
-     points set as a checklist under it. It is the right opening for a page
-     whose job is to explain rather than to convert, and it exists because a
-     navy panel on every page in the library turns a serious claim into
-     wallpaper. Its optional photograph runs full width beneath the copy,
-     where it introduces the page rather than decorating a box.
+     Hero — flagship masthead, editorial split lead, or spotlight
      ============================================================ -->
 <section class="editorial-hero" aria-labelledby="ny-commuters-title" data-pulse-section="lead">
   <div class="container editorial-hero__inner editorial-hero__inner--split">
     <div class="editorial-hero__copy">
-      <p class="editorial-eyebrow"><span class="editorial-eyebrow__dot" aria-hidden="true"></span>Manhattan · Upper West Side · Washington Heights · Bronx · Rockland</p>
+      <nav class="editorial-crumb" aria-label="Breadcrumb"><a href="/v2/">Home</a><span aria-hidden="true">/</span><a href="/v2/contact/">Contact</a>
+      </nav>
+
       <h1 class="editorial-hero__title" id="ny-commuters-title">Ten minutes across the George Washington Bridge — without hospital waitlists.</h1>
       <p class="editorial-hero__text">Roughly one in five patients reaching our clinic comes from New York — either crossing the George Washington Bridge from Upper Manhattan and the Bronx, driving south from Rockland County on the Palisades Parkway, or commuting daily with a New York auto policy when a collision happens in New Jersey.</p>
-      <div class="button-group editorial-hero__actions">
+      <div class="editorial-hero__actions">
+        <span class="editorial-hero__call-btn">
 <a href="tel:201-408-5151" class="button" data-pulse="lead.call" data-pulse-place="detail-hero"><span class="button__icon" style="--button-icon: url('/v2/assets/svgs/call.svg')" aria-hidden="true"></span>Call (201) 408-5151
 </a>
-
+</span>
 <a href="/v2/nj-car-accident-pip-guide/" class="button button--ghost" data-pulse-place="detail-hero-alt">NJ PIP &amp; NY Driver Guide
 </a>
 
@@ -428,23 +417,23 @@
     <tbody>
       <tr>
         <th scope="row">Physician continuity</th>
-        <td class="is-highlight">Dr. Yoo personally examines, runs EMG, and performs every injection</td>
-        <td>Often split across fellows, separate EMG labs, and injection suites</td>
+        <td class="is-highlight" data-label="Dr. Yoo Rehab Clinic (Englewood)">Dr. Yoo personally examines, runs EMG, and performs every injection</td>
+        <td data-label="Large NYC hospital system">Often split across fellows, separate EMG labs, and injection suites</td>
       </tr>
       <tr>
         <th scope="row">Scheduling speed</th>
-        <td class="is-highlight">Direct phone scheduling; Mon–Fri plus Saturday appointments</td>
-        <td>Often weeks to months between consult, EMG, and procedure</td>
+        <td class="is-highlight" data-label="Dr. Yoo Rehab Clinic (Englewood)">Direct phone scheduling; Mon–Fri plus Saturday appointments</td>
+        <td data-label="Large NYC hospital system">Often weeks to months between consult, EMG, and procedure</td>
       </tr>
       <tr>
         <th scope="row">Korean &amp; English care</th>
-        <td class="is-highlight">Native bilingual physician explanations and follow-up</td>
-        <td>Interpreter lines or limited specialist availability</td>
+        <td class="is-highlight" data-label="Dr. Yoo Rehab Clinic (Englewood)">Native bilingual physician explanations and follow-up</td>
+        <td data-label="Large NYC hospital system">Interpreter lines or limited specialist availability</td>
       </tr>
       <tr>
         <th scope="row">Parking &amp; arrival</th>
-        <td class="is-highlight">Direct surface parking at 25 Rockwood Place</td>
-        <td>Garage fees and crowded multi-building campuses</td>
+        <td class="is-highlight" data-label="Dr. Yoo Rehab Clinic (Englewood)">Direct surface parking at 25 Rockwood Place</td>
+        <td data-label="Large NYC hospital system">Garage fees and crowded multi-building campuses</td>
       </tr>
     </tbody>
   </table>

@@ -53,7 +53,7 @@
         --><link rel="stylesheet" href="/v2/css/tokens.css?v=3da6abc9">
         <link rel="stylesheet" href="/v2/css/root.css?v=fc512214">
         <link rel="stylesheet" href="/v2/css/base.css?v=98603fb9">
-        <link rel="stylesheet" href="/v2/css/components.css?v=7ddf4354">
+        <link rel="stylesheet" href="/v2/css/components.css?v=8899ad6d">
         <link rel="stylesheet" href="/v2/css/pages.css?v=61528488"><script type="application/ld+json">
         {
           "@context": "https://schema.org",
@@ -279,26 +279,14 @@
 
 
 <!-- ============================================================
-     Hero — one of three openings
-
-     "urgent" and "offer" are the two spotlight panels, doing exactly what
-     they do on the index except that the panel title is this page's h1,
-     which is what the `heading` parameter is for. On a phone the panel runs
-     edge to edge and meets the header directly: --join-prev drops the lead's
-     top margin, which was otherwise a strip of page white between the bottom
-     of the fixed header and the top of a full-width coloured panel.
-
-     "lead" is no panel at all — a topper, the h1, the paragraph, and the
-     points set as a checklist under it. It is the right opening for a page
-     whose job is to explain rather than to convert, and it exists because a
-     navy panel on every page in the library turns a serious claim into
-     wallpaper. Its optional photograph runs full width beneath the copy,
-     where it introduces the page rather than decorating a box.
+     Hero — flagship masthead, editorial split lead, or spotlight
      ============================================================ -->
 <section class="editorial-hero" aria-labelledby="emg-title" data-pulse-section="lead">
   <div class="container editorial-hero__inner editorial-hero__inner--split">
     <div class="editorial-hero__copy">
-      <p class="editorial-eyebrow"><span class="editorial-eyebrow__dot" aria-hidden="true"></span>Diagnostic testing</p>
+      <nav class="editorial-crumb" aria-label="Breadcrumb"><a href="/v2/">Home</a><span aria-hidden="true">/</span><a href="/v2/treatments/">Treatments</a>
+      </nav>
+
       <h1 class="editorial-hero__title" id="emg-title">EMG and nerve conduction study</h1>
       <p class="editorial-hero__text">Electrodiagnostic testing measures how nerves and muscles are actually functioning, rather than how they appear on an image. A nerve conduction study measures the speed and strength of signals travelling along a nerve; electromyography records the electrical activity of muscle. The two are performed together because each answers a different part of the same question, and together they can establish whether a nerve is affected, where along its course, how severely, and roughly how long it has been so.</p>
     </div>
@@ -480,7 +468,7 @@
   
 
 <div class="ix-widget" data-ix-widget="">
-  <div class="ix-widget__header"><span class="ix-widget__eyebrow">Interactive reference</span>
+  <div class="ix-widget__header">
     <h2 class="ix-widget__title" id="nerve-locator-title">Where is your numbness or tingling?</h2><p class="ix-widget__text">Select the pattern closest to your symptoms to see which nerve pathways EMG and nerve conduction studies check first.</p>
   </div>
   <div class="ix-widget__tabs" role="tablist" aria-label="Where is your numbness or tingling?">

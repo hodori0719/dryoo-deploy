@@ -53,7 +53,7 @@
         --><link rel="stylesheet" href="/v2/css/tokens.css?v=3da6abc9">
         <link rel="stylesheet" href="/v2/css/root.css?v=fc512214">
         <link rel="stylesheet" href="/v2/css/base.css?v=98603fb9">
-        <link rel="stylesheet" href="/v2/css/components.css?v=7ddf4354">
+        <link rel="stylesheet" href="/v2/css/components.css?v=8899ad6d">
         <link rel="preload" as="font" type="font/woff2" href="/v2/assets/fonts/pretendard-ko-core.woff2" crossorigin="">
         <link rel="stylesheet" href="/v2/css/korean.css?v=2b51d48b">
         <link rel="stylesheet" href="/v2/css/pages.css?v=61528488"><script type="application/ld+json">
@@ -280,26 +280,14 @@
 
 
 <!-- ============================================================
-     Hero — one of three openings
-
-     "urgent" and "offer" are the two spotlight panels, doing exactly what
-     they do on the index except that the panel title is this page's h1,
-     which is what the `heading` parameter is for. On a phone the panel runs
-     edge to edge and meets the header directly: --join-prev drops the lead's
-     top margin, which was otherwise a strip of page white between the bottom
-     of the fixed header and the top of a full-width coloured panel.
-
-     "lead" is no panel at all — a topper, the h1, the paragraph, and the
-     points set as a checklist under it. It is the right opening for a page
-     whose job is to explain rather than to convert, and it exists because a
-     navy panel on every page in the library turns a serious claim into
-     wallpaper. Its optional photograph runs full width beneath the copy,
-     where it introduces the page rather than decorating a box.
+     Hero — flagship masthead, editorial split lead, or spotlight
      ============================================================ -->
 <section class="editorial-hero" aria-labelledby="cervicogenic-headache-title" data-pulse-section="lead">
   <div class="container editorial-hero__inner editorial-hero__inner--split">
     <div class="editorial-hero__copy">
-      <p class="editorial-eyebrow"><span class="editorial-eyebrow__dot" aria-hidden="true"></span>경추 · 두통</p>
+      <nav class="editorial-crumb" aria-label="현재 위치"><a href="/v2/kr/">홈</a><span aria-hidden="true">/</span><a href="/v2/kr/treatments/">진료안내</a>
+      </nav>
+
       <h1 class="editorial-hero__title" id="cervicogenic-headache-title">경추성 두통</h1>
       <p class="editorial-hero__text">경추성 두통은 뇌 자체가 아니라 상부 경추 관절(C1~C3), 추간판, 후두하 근육에서 비롯되는 이차성 두통입니다. 상부 목 신경과 얼굴·눈 주위 감각 신경이 뇌간에서 만나기 때문에 목 관절 염증이 한쪽 눈 뒤나 관자놀이 통증으로 느껴지며, 일반 두통약이나 편두통 약에 잘 반응하지 않는 특징이 있습니다.</p>
     </div>
@@ -385,27 +373,27 @@
     <tbody>
       <tr>
         <th scope="row">주요 원인</th>
-        <td class="is-highlight">상부 경추 관절·근육·후두신경</td>
-        <td>뇌 신경혈관 경로</td>
-        <td>두피·목 주변 근육 긴장</td>
+        <td class="is-highlight" data-label="경추성 두통">상부 경추 관절·근육·후두신경</td>
+        <td data-label="편두통">뇌 신경혈관 경로</td>
+        <td data-label="긴장성 두통">두피·목 주변 근육 긴장</td>
       </tr>
       <tr>
         <th scope="row">통증 양상</th>
-        <td class="is-highlight">뒤통수에서 한쪽 눈·관자놀이로 퍼짐</td>
-        <td>욱신거림, 좌우 교대 가능</td>
-        <td>머리 양쪽을 조이는 띠 형태</td>
+        <td class="is-highlight" data-label="경추성 두통">뒤통수에서 한쪽 눈·관자놀이로 퍼짐</td>
+        <td data-label="편두통">욱신거림, 좌우 교대 가능</td>
+        <td data-label="긴장성 두통">머리 양쪽을 조이는 띠 형태</td>
       </tr>
       <tr>
         <th scope="row">목 움직임 영향</th>
-        <td class="is-highlight">목 자세·회전에 의해 뚜렷이 유발</td>
-        <td>목 뻣뻣함 동반 가능하나 기계적 유발 적음</td>
-        <td>스트레스·피로와 관련</td>
+        <td class="is-highlight" data-label="경추성 두통">목 자세·회전에 의해 뚜렷이 유발</td>
+        <td data-label="편두통">목 뻣뻣함 동반 가능하나 기계적 유발 적음</td>
+        <td data-label="긴장성 두통">스트레스·피로와 관련</td>
       </tr>
       <tr>
         <th scope="row">목 치료 반응</th>
-        <td class="is-highlight">높음(경추 재활, 후두·후관절 차단술)</td>
-        <td>부분적</td>
-        <td>자세 교정 시 중간 정도</td>
+        <td class="is-highlight" data-label="경추성 두통">높음(경추 재활, 후두·후관절 차단술)</td>
+        <td data-label="편두통">부분적</td>
+        <td data-label="긴장성 두통">자세 교정 시 중간 정도</td>
       </tr>
     </tbody>
   </table>

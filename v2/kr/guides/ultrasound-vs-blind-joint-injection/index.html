@@ -53,7 +53,7 @@
         --><link rel="stylesheet" href="/v2/css/tokens.css?v=3da6abc9">
         <link rel="stylesheet" href="/v2/css/root.css?v=fc512214">
         <link rel="stylesheet" href="/v2/css/base.css?v=98603fb9">
-        <link rel="stylesheet" href="/v2/css/components.css?v=7ddf4354">
+        <link rel="stylesheet" href="/v2/css/components.css?v=8899ad6d">
         <link rel="preload" as="font" type="font/woff2" href="/v2/assets/fonts/pretendard-ko-core.woff2" crossorigin="">
         <link rel="stylesheet" href="/v2/css/korean.css?v=2b51d48b">
         <link rel="stylesheet" href="/v2/css/pages.css?v=61528488"><script type="application/ld+json">
@@ -280,32 +280,21 @@
 
 
 <!-- ============================================================
-     Hero — one of three openings
-
-     "urgent" and "offer" are the two spotlight panels, doing exactly what
-     they do on the index except that the panel title is this page's h1,
-     which is what the `heading` parameter is for. On a phone the panel runs
-     edge to edge and meets the header directly: --join-prev drops the lead's
-     top margin, which was otherwise a strip of page white between the bottom
-     of the fixed header and the top of a full-width coloured panel.
-
-     "lead" is no panel at all — a topper, the h1, the paragraph, and the
-     points set as a checklist under it. It is the right opening for a page
-     whose job is to explain rather than to convert, and it exists because a
-     navy panel on every page in the library turns a serious claim into
-     wallpaper. Its optional photograph runs full width beneath the copy,
-     where it introduces the page rather than decorating a box.
+     Hero — flagship masthead, editorial split lead, or spotlight
      ============================================================ -->
 <section class="editorial-hero" aria-labelledby="ultrasound-vs-blind-title" data-pulse-section="lead">
   <div class="container editorial-hero__inner editorial-hero__inner--split">
     <div class="editorial-hero__copy">
-      <p class="editorial-eyebrow"><span class="editorial-eyebrow__dot" aria-hidden="true"></span>실시간 영상 유도 시술</p>
+      <nav class="editorial-crumb" aria-label="현재 위치"><a href="/v2/kr/">홈</a><span aria-hidden="true">/</span><a href="/v2/kr/guides/">진료 비교 가이드</a>
+      </nav>
+
       <h1 class="editorial-hero__title" id="ultrasound-vs-blind-title">초음파 유도 주사 vs 일반 관절 주사, 왜 결과 차이가 날까요?</h1>
       <p class="editorial-hero__text">이전에 어깨나 무릎 주사를 맞고 “하나도 효과가 없었다”고 말씀하시는 환자분 중에는 관절 자체가 치료에 반응하지 않는 것이 아니라, 겉에서 만져 보고 놓는 일반 주사가 실제 관절강이나 점액낭을 빗겨 주변 지방·근육에 들어갔던 경우가 적지 않습니다. 실시간 초음파는 방사선 없이 바늘 끝이 목표 지점에 도달하는 순간을 직접 눈으로 확인합니다.</p>
-      <div class="button-group editorial-hero__actions">
+      <div class="editorial-hero__actions">
+        <span class="editorial-hero__call-btn">
 <a href="tel:201-408-5151" class="button" data-pulse="lead.call" data-pulse-place="detail-hero"><span class="button__icon" style="--button-icon: url('/v2/assets/svgs/call.svg')" aria-hidden="true"></span>(201) 408-5151로 전화하기
 </a>
-
+</span>
 <a href="/v2/kr/treatments/musculoskeletal-ultrasound/" class="button button--ghost" data-pulse-place="detail-hero-alt">근골격계 초음파 안내
 </a>
 
@@ -385,28 +374,28 @@
     <tbody>
       <tr>
         <th scope="row">관절강·점액낭 도달 확인</th>
-        <td class="is-highlight">바늘 끝과 약물 퍼짐을 화면으로 직접 확인</td>
-        <td>외부 해부학적 감각에 의존</td>
+        <td class="is-highlight" data-label="실시간 초음파 유도">바늘 끝과 약물 퍼짐을 화면으로 직접 확인</td>
+        <td data-label="일반 주사(겉표지 의존)">외부 해부학적 감각에 의존</td>
       </tr>
       <tr>
         <th scope="row">혈관·신경 회피 안전성</th>
-        <td class="is-highlight">실시간으로 보며 안전하게 회피</td>
-        <td>평균 해부학 위치에만 의존</td>
+        <td class="is-highlight" data-label="실시간 초음파 유도">실시간으로 보며 안전하게 회피</td>
+        <td data-label="일반 주사(겉표지 의존)">평균 해부학 위치에만 의존</td>
       </tr>
       <tr>
         <th scope="row">관절 물(삼출액) 흡인</th>
-        <td class="is-highlight">고인 관절액 위치를 정확히 찾아 제거</td>
-        <td>깊거나 작은 관절액은 놓치기 쉬움</td>
+        <td class="is-highlight" data-label="실시간 초음파 유도">고인 관절액 위치를 정확히 찾아 제거</td>
+        <td data-label="일반 주사(겉표지 의존)">깊거나 작은 관절액은 놓치기 쉬움</td>
       </tr>
       <tr>
         <th scope="row">PRP·힘줄 병변 시술</th>
-        <td class="is-highlight">손상 부위에 정확히 주입하는 데 필수</td>
-        <td>목표 힘줄 병변을 빗나갈 위험 높음</td>
+        <td class="is-highlight" data-label="실시간 초음파 유도">손상 부위에 정확히 주입하는 데 필수</td>
+        <td data-label="일반 주사(겉표지 의존)">목표 힘줄 병변을 빗나갈 위험 높음</td>
       </tr>
       <tr>
         <th scope="row">방사선 노출</th>
-        <td class="is-highlight">없음(음파 이용)</td>
-        <td>없음</td>
+        <td class="is-highlight" data-label="실시간 초음파 유도">없음(음파 이용)</td>
+        <td data-label="일반 주사(겉표지 의존)">없음</td>
       </tr>
     </tbody>
   </table>

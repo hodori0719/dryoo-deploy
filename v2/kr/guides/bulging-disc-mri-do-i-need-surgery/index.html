@@ -53,7 +53,7 @@
         --><link rel="stylesheet" href="/v2/css/tokens.css?v=3da6abc9">
         <link rel="stylesheet" href="/v2/css/root.css?v=fc512214">
         <link rel="stylesheet" href="/v2/css/base.css?v=98603fb9">
-        <link rel="stylesheet" href="/v2/css/components.css?v=7ddf4354">
+        <link rel="stylesheet" href="/v2/css/components.css?v=8899ad6d">
         <link rel="preload" as="font" type="font/woff2" href="/v2/assets/fonts/pretendard-ko-core.woff2" crossorigin="">
         <link rel="stylesheet" href="/v2/css/korean.css?v=2b51d48b">
         <link rel="stylesheet" href="/v2/css/pages.css?v=61528488"><script type="application/ld+json">
@@ -280,32 +280,21 @@
 
 
 <!-- ============================================================
-     Hero — one of three openings
-
-     "urgent" and "offer" are the two spotlight panels, doing exactly what
-     they do on the index except that the panel title is this page's h1,
-     which is what the `heading` parameter is for. On a phone the panel runs
-     edge to edge and meets the header directly: --join-prev drops the lead's
-     top margin, which was otherwise a strip of page white between the bottom
-     of the fixed header and the top of a full-width coloured panel.
-
-     "lead" is no panel at all — a topper, the h1, the paragraph, and the
-     points set as a checklist under it. It is the right opening for a page
-     whose job is to explain rather than to convert, and it exists because a
-     navy panel on every page in the library turns a serious claim into
-     wallpaper. Its optional photograph runs full width beneath the copy,
-     where it introduces the page rather than decorating a box.
+     Hero — flagship masthead, editorial split lead, or spotlight
      ============================================================ -->
 <section class="editorial-hero" aria-labelledby="bulging-disc-surgery-title" data-pulse-section="lead">
   <div class="container editorial-hero__inner editorial-hero__inner--split">
     <div class="editorial-hero__copy">
-      <p class="editorial-eyebrow"><span class="editorial-eyebrow__dot" aria-hidden="true"></span>비수술 척추 진료</p>
+      <nav class="editorial-crumb" aria-label="현재 위치"><a href="/v2/kr/">홈</a><span aria-hidden="true">/</span><a href="/v2/kr/guides/">진료 비교 가이드</a>
+      </nav>
+
       <h1 class="editorial-hero__title" id="bulging-disc-surgery-title">MRI에 디스크 팽윤·탈출이 나왔는데, 꼭 수술해야 하나요?</h1>
       <p class="editorial-hero__text">포털에서 MRI 결과지를 열어 “디스크 탈수”, “광범위 팽윤”, “추간공 협착” 같은 낯선 의학 용어를 보면 당장 수술을 받아야 할 것 같은 걱정이 듭니다. 하지만 대다수 경우 이 문구들은 수술 신호가 아니며, 치료는 사진이 아니라 환자분의 실제 신경 증상과 진찰 소견을 기준으로 결정합니다.</p>
-      <div class="button-group editorial-hero__actions">
+      <div class="editorial-hero__actions">
+        <span class="editorial-hero__call-btn">
 <a href="tel:201-408-5151" class="button" data-pulse="lead.call" data-pulse-place="detail-hero"><span class="button__icon" style="--button-icon: url('/v2/assets/svgs/call.svg')" aria-hidden="true"></span>(201) 408-5151로 전화하기
 </a>
-
+</span>
 <a href="/v2/kr/conditions/herniated-disc/" class="button button--ghost" data-pulse-place="detail-hero-alt">추간판탈출증 상세보기
 </a>
 
@@ -425,23 +414,23 @@
     <tbody>
       <tr>
         <th scope="row">허리·목 통증과 팔다리 방사통</th>
-        <td class="is-highlight">표준 일차 치료(물리치료·약물·C-arm 주사)</td>
-        <td>충분한 비수술 치료에도 극심한 장애 지속 시</td>
+        <td class="is-highlight" data-label="비수술 우선(재활의학과)">표준 일차 치료(물리치료·약물·C-arm 주사)</td>
+        <td data-label="신속한 수술 상담 고려">충분한 비수술 치료에도 극심한 장애 지속 시</td>
       </tr>
       <tr>
         <th scope="row">간헐적 경미한 저림</th>
-        <td class="is-highlight">비수술 회복 가능성 매우 높음</td>
-        <td>대개 불필요</td>
+        <td class="is-highlight" data-label="비수술 우선(재활의학과)">비수술 회복 가능성 매우 높음</td>
+        <td data-label="신속한 수술 상담 고려">대개 불필요</td>
       </tr>
       <tr>
         <th scope="row">점점 심해지는 발목·손 힘 빠짐</th>
-        <td class="is-highlight">신속한 신경 진찰 및 근전도 확인</td>
-        <td>적기 수술 상담 필요</td>
+        <td class="is-highlight" data-label="비수술 우선(재활의학과)">신속한 신경 진찰 및 근전도 확인</td>
+        <td data-label="신속한 수술 상담 고려">적기 수술 상담 필요</td>
       </tr>
       <tr>
         <th scope="row">대소변 장애·회음부 감각 저하</th>
-        <td class="is-highlight">즉시 응급실 방문</td>
-        <td>응급 감압 수술 대상</td>
+        <td class="is-highlight" data-label="비수술 우선(재활의학과)">즉시 응급실 방문</td>
+        <td data-label="신속한 수술 상담 고려">응급 감압 수술 대상</td>
       </tr>
     </tbody>
   </table>

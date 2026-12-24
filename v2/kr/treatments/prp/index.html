@@ -53,7 +53,7 @@
         --><link rel="stylesheet" href="/v2/css/tokens.css?v=3da6abc9">
         <link rel="stylesheet" href="/v2/css/root.css?v=fc512214">
         <link rel="stylesheet" href="/v2/css/base.css?v=98603fb9">
-        <link rel="stylesheet" href="/v2/css/components.css?v=7ddf4354">
+        <link rel="stylesheet" href="/v2/css/components.css?v=8899ad6d">
         <link rel="preload" as="font" type="font/woff2" href="/v2/assets/fonts/pretendard-ko-core.woff2" crossorigin="">
         <link rel="stylesheet" href="/v2/css/korean.css?v=2b51d48b">
         <link rel="stylesheet" href="/v2/css/pages.css?v=61528488"><script type="application/ld+json">
@@ -280,26 +280,14 @@
 
 
 <!-- ============================================================
-     Hero — one of three openings
-
-     "urgent" and "offer" are the two spotlight panels, doing exactly what
-     they do on the index except that the panel title is this page's h1,
-     which is what the `heading` parameter is for. On a phone the panel runs
-     edge to edge and meets the header directly: --join-prev drops the lead's
-     top margin, which was otherwise a strip of page white between the bottom
-     of the fixed header and the top of a full-width coloured panel.
-
-     "lead" is no panel at all — a topper, the h1, the paragraph, and the
-     points set as a checklist under it. It is the right opening for a page
-     whose job is to explain rather than to convert, and it exists because a
-     navy panel on every page in the library turns a serious claim into
-     wallpaper. Its optional photograph runs full width beneath the copy,
-     where it introduces the page rather than decorating a box.
+     Hero — flagship masthead, editorial split lead, or spotlight
      ============================================================ -->
 <section class="editorial-hero" aria-labelledby="prp-title" data-pulse-section="lead">
   <div class="container editorial-hero__inner editorial-hero__inner--split">
     <div class="editorial-hero__copy">
-      <p class="editorial-eyebrow"><span class="editorial-eyebrow__dot" aria-hidden="true"></span>생물학적 주사치료</p>
+      <nav class="editorial-crumb" aria-label="현재 위치"><a href="/v2/kr/">홈</a><span aria-hidden="true">/</span><a href="/v2/kr/treatments/">진료안내</a>
+      </nav>
+
       <h1 class="editorial-hero__title" id="prp-title">PRP(자가혈 소판 풍부 혈장)</h1>
       <p class="editorial-hero__text">PRP는 환자 본인의 혈액을 소량 채혈한 뒤 원심분리기로 혈소판 성분을 분리·농축하여 만듭니다. 혈소판에는 조직 회복에 관여하는 성장인자가 들어 있으며, 이 농축액을 손상된 힘줄, 인대, 관절에 주입하여 회복 과정에 영향을 주는 것을 목적으로 합니다. 자가 조직을 사용하는 치료이므로 타인의 혈액이 사용되지 않으며, 스테로이드를 포함하지 않습니다.</p>
     </div>
@@ -537,7 +525,7 @@
   
 
 <div class="ix-widget" data-ix-widget="">
-  <div class="ix-widget__header"><span class="ix-widget__eyebrow">인터랙티브 참고 도구</span>
+  <div class="ix-widget__header">
     <h2 class="ix-widget__title" id="injection-compare-title">비수술 무릎 주사치료 비교</h2><p class="ix-widget__text">초음파 유도 하에 시행하는 주요 무릎 주사 선택지를 눌러 작용 방식과 적합한 상황을 비교해 보세요.</p>
   </div>
   <div class="ix-widget__tabs" role="tablist" aria-label="비수술 무릎 주사치료 비교">

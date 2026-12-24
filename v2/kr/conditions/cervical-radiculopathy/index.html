@@ -53,7 +53,7 @@
         --><link rel="stylesheet" href="/v2/css/tokens.css?v=3da6abc9">
         <link rel="stylesheet" href="/v2/css/root.css?v=fc512214">
         <link rel="stylesheet" href="/v2/css/base.css?v=98603fb9">
-        <link rel="stylesheet" href="/v2/css/components.css?v=7ddf4354">
+        <link rel="stylesheet" href="/v2/css/components.css?v=8899ad6d">
         <link rel="preload" as="font" type="font/woff2" href="/v2/assets/fonts/pretendard-ko-core.woff2" crossorigin="">
         <link rel="stylesheet" href="/v2/css/korean.css?v=2b51d48b">
         <link rel="stylesheet" href="/v2/css/pages.css?v=61528488"><script type="application/ld+json">
@@ -280,26 +280,14 @@
 
 
 <!-- ============================================================
-     Hero — one of three openings
-
-     "urgent" and "offer" are the two spotlight panels, doing exactly what
-     they do on the index except that the panel title is this page's h1,
-     which is what the `heading` parameter is for. On a phone the panel runs
-     edge to edge and meets the header directly: --join-prev drops the lead's
-     top margin, which was otherwise a strip of page white between the bottom
-     of the fixed header and the top of a full-width coloured panel.
-
-     "lead" is no panel at all — a topper, the h1, the paragraph, and the
-     points set as a checklist under it. It is the right opening for a page
-     whose job is to explain rather than to convert, and it exists because a
-     navy panel on every page in the library turns a serious claim into
-     wallpaper. Its optional photograph runs full width beneath the copy,
-     where it introduces the page rather than decorating a box.
+     Hero — flagship masthead, editorial split lead, or spotlight
      ============================================================ -->
 <section class="editorial-hero" aria-labelledby="cervical-radiculopathy-title" data-pulse-section="lead">
   <div class="container editorial-hero__inner editorial-hero__inner--split">
     <div class="editorial-hero__copy">
-      <p class="editorial-eyebrow"><span class="editorial-eyebrow__dot" aria-hidden="true"></span>경추 · 신경</p>
+      <nav class="editorial-crumb" aria-label="현재 위치"><a href="/v2/kr/">홈</a><span aria-hidden="true">/</span><a href="/v2/kr/treatments/">진료안내</a>
+      </nav>
+
       <h1 class="editorial-hero__title" id="cervical-radiculopathy-title">경추 신경근병증</h1>
       <p class="editorial-hero__text">경추 신경근병증은 목뼈 사이에서 나오는 신경근이 추간판 탈출, 골극, 추간공 협착 등에 의해 눌리거나 염증이 생긴 상태입니다. 각 경추 신경근이 담당하는 팔과 손가락 영역이 정해져 있어, 목 통증보다 날개뼈 통증이나 팔·손가락 저림이 먼저 뚜렷하게 나타나는 경우가 많습니다.</p>
     </div>
@@ -382,23 +370,23 @@
     <tbody>
       <tr>
         <th scope="row">C5 신경근</th>
-        <td class="is-highlight">어깨 바깥쪽과 위팔</td>
-        <td>팔을 옆으로 들어 올리는 힘</td>
+        <td class="is-highlight" data-label="통증 및 저림 영역">어깨 바깥쪽과 위팔</td>
+        <td data-label="대표적 힘 빠짐 부위">팔을 옆으로 들어 올리는 힘</td>
       </tr>
       <tr>
         <th scope="row">C6 신경근</th>
-        <td class="is-highlight">엄지·검지 손가락과 팔 바깥쪽</td>
-        <td>팔꿈치 굽힘 및 손목 젖힘</td>
+        <td class="is-highlight" data-label="통증 및 저림 영역">엄지·검지 손가락과 팔 바깥쪽</td>
+        <td data-label="대표적 힘 빠짐 부위">팔꿈치 굽힘 및 손목 젖힘</td>
       </tr>
       <tr>
         <th scope="row">C7 신경근</th>
-        <td class="is-highlight">가운데 손가락과 팔 뒤쪽</td>
-        <td>팔꿈치를 펴는 힘(삼두근)</td>
+        <td class="is-highlight" data-label="통증 및 저림 영역">가운데 손가락과 팔 뒤쪽</td>
+        <td data-label="대표적 힘 빠짐 부위">팔꿈치를 펴는 힘(삼두근)</td>
       </tr>
       <tr>
         <th scope="row">C8 신경근</th>
-        <td class="is-highlight">약지·새끼 손가락과 팔 안쪽</td>
-        <td>손가락 악력 및 미세 집기</td>
+        <td class="is-highlight" data-label="통증 및 저림 영역">약지·새끼 손가락과 팔 안쪽</td>
+        <td data-label="대표적 힘 빠짐 부위">손가락 악력 및 미세 집기</td>
       </tr>
     </tbody>
   </table>

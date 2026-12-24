@@ -53,7 +53,7 @@
         --><link rel="stylesheet" href="/v2/css/tokens.css?v=3da6abc9">
         <link rel="stylesheet" href="/v2/css/root.css?v=fc512214">
         <link rel="stylesheet" href="/v2/css/base.css?v=98603fb9">
-        <link rel="stylesheet" href="/v2/css/components.css?v=7ddf4354">
+        <link rel="stylesheet" href="/v2/css/components.css?v=8899ad6d">
         <link rel="stylesheet" href="/v2/css/pages.css?v=61528488"><script type="application/ld+json">
         {
           "@context": "https://schema.org",
@@ -279,32 +279,21 @@
 
 
 <!-- ============================================================
-     Hero — one of three openings
-
-     "urgent" and "offer" are the two spotlight panels, doing exactly what
-     they do on the index except that the panel title is this page's h1,
-     which is what the `heading` parameter is for. On a phone the panel runs
-     edge to edge and meets the header directly: --join-prev drops the lead's
-     top margin, which was otherwise a strip of page white between the bottom
-     of the fixed header and the top of a full-width coloured panel.
-
-     "lead" is no panel at all — a topper, the h1, the paragraph, and the
-     points set as a checklist under it. It is the right opening for a page
-     whose job is to explain rather than to convert, and it exists because a
-     navy panel on every page in the library turns a serious claim into
-     wallpaper. Its optional photograph runs full width beneath the copy,
-     where it introduces the page rather than decorating a box.
+     Hero — flagship masthead, editorial split lead, or spotlight
      ============================================================ -->
 <section class="editorial-hero" aria-labelledby="paramus-hackensack-title" data-pulse-section="lead">
   <div class="container editorial-hero__inner editorial-hero__inner--split">
     <div class="editorial-hero__copy">
-      <p class="editorial-eyebrow"><span class="editorial-eyebrow__dot" aria-hidden="true"></span>Paramus · Hackensack · Teaneck · Route 4 &amp; Route 17</p>
+      <nav class="editorial-crumb" aria-label="Breadcrumb"><a href="/v2/">Home</a><span aria-hidden="true">/</span><a href="/v2/contact/">Contact</a>
+      </nav>
+
       <h1 class="editorial-hero__title" id="paramus-hackensack-title">Spine care, EMG nerve testing, and accident evaluation near Paramus and Hackensack.</h1>
       <p class="editorial-hero__text">Directly east on Route 4 from Paramus, Hackensack, and Teaneck, Dr. Yoo Rehab Clinic gives central Bergen County patients rapid access to a triple board-certified physician for spinal injections, electrodiagnostic nerve testing, and post-collision injury evaluation.</p>
-      <div class="button-group editorial-hero__actions">
+      <div class="editorial-hero__actions">
+        <span class="editorial-hero__call-btn">
 <a href="tel:201-408-5151" class="button" data-pulse="lead.call" data-pulse-place="detail-hero"><span class="button__icon" style="--button-icon: url('/v2/assets/svgs/call.svg')" aria-hidden="true"></span>Call (201) 408-5151
 </a>
-
+</span>
 <a href="/v2/treatments/emg-nerve-conduction-study/" class="button button--ghost" data-pulse-place="detail-hero-alt">EMG &amp; Nerve Testing
 </a>
 

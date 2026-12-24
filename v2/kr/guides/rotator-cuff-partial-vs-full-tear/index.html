@@ -53,7 +53,7 @@
         --><link rel="stylesheet" href="/v2/css/tokens.css?v=3da6abc9">
         <link rel="stylesheet" href="/v2/css/root.css?v=fc512214">
         <link rel="stylesheet" href="/v2/css/base.css?v=98603fb9">
-        <link rel="stylesheet" href="/v2/css/components.css?v=7ddf4354">
+        <link rel="stylesheet" href="/v2/css/components.css?v=8899ad6d">
         <link rel="preload" as="font" type="font/woff2" href="/v2/assets/fonts/pretendard-ko-core.woff2" crossorigin="">
         <link rel="stylesheet" href="/v2/css/korean.css?v=2b51d48b">
         <link rel="stylesheet" href="/v2/css/pages.css?v=61528488"><script type="application/ld+json">
@@ -280,32 +280,21 @@
 
 
 <!-- ============================================================
-     Hero — one of three openings
-
-     "urgent" and "offer" are the two spotlight panels, doing exactly what
-     they do on the index except that the panel title is this page's h1,
-     which is what the `heading` parameter is for. On a phone the panel runs
-     edge to edge and meets the header directly: --join-prev drops the lead's
-     top margin, which was otherwise a strip of page white between the bottom
-     of the fixed header and the top of a full-width coloured panel.
-
-     "lead" is no panel at all — a topper, the h1, the paragraph, and the
-     points set as a checklist under it. It is the right opening for a page
-     whose job is to explain rather than to convert, and it exists because a
-     navy panel on every page in the library turns a serious claim into
-     wallpaper. Its optional photograph runs full width beneath the copy,
-     where it introduces the page rather than decorating a box.
+     Hero — flagship masthead, editorial split lead, or spotlight
      ============================================================ -->
 <section class="editorial-hero" aria-labelledby="rotator-cuff-guide-title" data-pulse-section="lead">
   <div class="container editorial-hero__inner editorial-hero__inner--split">
     <div class="editorial-hero__copy">
-      <p class="editorial-eyebrow"><span class="editorial-eyebrow__dot" aria-hidden="true"></span>어깨 · 초음파 진료</p>
+      <nav class="editorial-crumb" aria-label="현재 위치"><a href="/v2/kr/">홈</a><span aria-hidden="true">/</span><a href="/v2/kr/guides/">진료 비교 가이드</a>
+      </nav>
+
       <h1 class="editorial-hero__title" id="rotator-cuff-guide-title">회전근개 파열: 부분 파열과 전층 파열, 언제 수술이 필요한가요?</h1>
       <p class="editorial-hero__text">“어깨 힘줄이 찢어졌다”는 말을 들으면 바로 수술을 떠올리기 쉽지만, 다수의 임상 연구는 부분 파열의 대부분과 만성 퇴행성 전층 파열의 상당수가 체계적 물리치료와 초음파 유도 비수술 치료만으로 통증 없는 어깨 기능을 회복한다는 사실을 보여 줍니다.</p>
-      <div class="button-group editorial-hero__actions">
+      <div class="editorial-hero__actions">
+        <span class="editorial-hero__call-btn">
 <a href="tel:201-408-5151" class="button" data-pulse="lead.call" data-pulse-place="detail-hero"><span class="button__icon" style="--button-icon: url('/v2/assets/svgs/call.svg')" aria-hidden="true"></span>(201) 408-5151로 전화하기
 </a>
-
+</span>
 <a href="/v2/kr/conditions/rotator-cuff-injury/" class="button button--ghost" data-pulse-place="detail-hero-alt">회전근개 손상 상세보기
 </a>
 
@@ -386,18 +375,18 @@
     <tbody>
       <tr>
         <th scope="row">건병증 · 부분 파열</th>
-        <td>팔을 들 때 통증, 서서히 심해지는 야간통</td>
-        <td class="is-highlight">견갑·회전근개 재활, 초음파 유도 점액낭 주사 또는 비보험 PRP</td>
+        <td data-label="대표적 경과">팔을 들 때 통증, 서서히 심해지는 야간통</td>
+        <td class="is-highlight" data-label="우선 권장 치료">견갑·회전근개 재활, 초음파 유도 점액낭 주사 또는 비보험 PRP</td>
       </tr>
       <tr>
         <th scope="row">만성 퇴행성 전층 파열</th>
-        <td>55세 이상에서 점진적 발생, 팔 거상 유지</td>
-        <td class="is-highlight">체계적 비수술 재활 우선(임상 근거 충분)</td>
+        <td data-label="대표적 경과">55세 이상에서 점진적 발생, 팔 거상 유지</td>
+        <td class="is-highlight" data-label="우선 권장 치료">체계적 비수술 재활 우선(임상 근거 충분)</td>
       </tr>
       <tr>
         <th scope="row">급성 외상성 전층 파열</th>
-        <td>낙상·강한 당김 직후 갑작스러운 팔 힘 빠짐</td>
-        <td class="is-highlight">신속한 MRI 확인 및 적기 정형외과 수술 상담</td>
+        <td data-label="대표적 경과">낙상·강한 당김 직후 갑작스러운 팔 힘 빠짐</td>
+        <td class="is-highlight" data-label="우선 권장 치료">신속한 MRI 확인 및 적기 정형외과 수술 상담</td>
       </tr>
     </tbody>
   </table>

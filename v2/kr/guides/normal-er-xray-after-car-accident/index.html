@@ -53,7 +53,7 @@
         --><link rel="stylesheet" href="/v2/css/tokens.css?v=3da6abc9">
         <link rel="stylesheet" href="/v2/css/root.css?v=fc512214">
         <link rel="stylesheet" href="/v2/css/base.css?v=98603fb9">
-        <link rel="stylesheet" href="/v2/css/components.css?v=7ddf4354">
+        <link rel="stylesheet" href="/v2/css/components.css?v=8899ad6d">
         <link rel="preload" as="font" type="font/woff2" href="/v2/assets/fonts/pretendard-ko-core.woff2" crossorigin="">
         <link rel="stylesheet" href="/v2/css/korean.css?v=2b51d48b">
         <link rel="stylesheet" href="/v2/css/pages.css?v=61528488"><script type="application/ld+json">
@@ -280,32 +280,21 @@
 
 
 <!-- ============================================================
-     Hero — one of three openings
-
-     "urgent" and "offer" are the two spotlight panels, doing exactly what
-     they do on the index except that the panel title is this page's h1,
-     which is what the `heading` parameter is for. On a phone the panel runs
-     edge to edge and meets the header directly: --join-prev drops the lead's
-     top margin, which was otherwise a strip of page white between the bottom
-     of the fixed header and the top of a full-width coloured panel.
-
-     "lead" is no panel at all — a topper, the h1, the paragraph, and the
-     points set as a checklist under it. It is the right opening for a page
-     whose job is to explain rather than to convert, and it exists because a
-     navy panel on every page in the library turns a serious claim into
-     wallpaper. Its optional photograph runs full width beneath the copy,
-     where it introduces the page rather than decorating a box.
+     Hero — flagship masthead, editorial split lead, or spotlight
      ============================================================ -->
 <section class="editorial-hero" aria-labelledby="er-xray-guide-title" data-pulse-section="lead">
   <div class="container editorial-hero__inner editorial-hero__inner--split">
     <div class="editorial-hero__copy">
-      <p class="editorial-eyebrow"><span class="editorial-eyebrow__dot" aria-hidden="true"></span>교통사고 진료 가이드</p>
+      <nav class="editorial-crumb" aria-label="현재 위치"><a href="/v2/kr/">홈</a><span aria-hidden="true">/</span><a href="/v2/kr/guides/">진료 비교 가이드</a>
+      </nav>
+
       <h1 class="editorial-hero__title" id="er-xray-guide-title">응급실 X-ray가 정상인데도 사고 후 통증이 심해지는 이유</h1>
       <p class="editorial-hero__text">교통사고 직후 응급실에서 “뼈에는 이상 없으니 진통제를 드시고 지켜보세요”라는 말을 듣고 귀가하셨다가, 이틀 뒤 목이 굳고 두통이나 팔 저림이 시작되어 놀라는 분이 매우 많습니다. 응급실 X-ray는 골절을 배제하는 핵심 역할을 하지만, 추돌 사고에서 실제로 다치는 연부조직과 신경은 일반 X-ray에 나타나지 않습니다.</p>
-      <div class="button-group editorial-hero__actions">
+      <div class="editorial-hero__actions">
+        <span class="editorial-hero__call-btn">
 <a href="tel:201-408-5151" class="button" data-pulse="lead.call" data-pulse-place="detail-hero"><span class="button__icon" style="--button-icon: url('/v2/assets/svgs/call.svg')" aria-hidden="true"></span>(201) 408-5151로 전화하기
 </a>
-
+</span>
 <a href="/v2/kr/car-accident-injury/" class="button button--ghost" data-pulse-place="detail-hero-alt">교통사고 후유증 진료
 </a>
 
@@ -386,28 +375,28 @@
     <tbody>
       <tr>
         <th scope="row">척추·사지 골절</th>
-        <td>확인 가능(응급실 핵심 목적)</td>
-        <td class="is-highlight">응급실 영상 검토 및 정렬 확인</td>
+        <td data-label="응급실 X-ray 확인 여부">확인 가능(응급실 핵심 목적)</td>
+        <td class="is-highlight" data-label="전문의 후속 확인 방법">응급실 영상 검토 및 정렬 확인</td>
       </tr>
       <tr>
         <th scope="row">목·허리 디스크 탈출</th>
-        <td>보이지 않음</td>
-        <td class="is-highlight">신경학적 진찰 및 필요 시 MRI</td>
+        <td data-label="응급실 X-ray 확인 여부">보이지 않음</td>
+        <td class="is-highlight" data-label="전문의 후속 확인 방법">신경학적 진찰 및 필요 시 MRI</td>
       </tr>
       <tr>
         <th scope="row">팔·다리 신경 압박(저림)</th>
-        <td>보이지 않음</td>
-        <td class="is-highlight">ABEM 근전도·신경전도 검사</td>
+        <td data-label="응급실 X-ray 확인 여부">보이지 않음</td>
+        <td class="is-highlight" data-label="전문의 후속 확인 방법">ABEM 근전도·신경전도 검사</td>
       </tr>
       <tr>
         <th scope="row">어깨 회전근개·무릎 연골판</th>
-        <td>보이지 않음</td>
-        <td class="is-highlight">진료실 실시간 근골격 초음파</td>
+        <td data-label="응급실 X-ray 확인 여부">보이지 않음</td>
+        <td class="is-highlight" data-label="전문의 후속 확인 방법">진료실 실시간 근골격 초음파</td>
       </tr>
       <tr>
         <th scope="row">뇌진탕·뇌진탕 후 증후군</th>
-        <td>X-ray·일반 CT 모두 정상</td>
-        <td class="is-highlight">뇌손상의학 전문의 전정·경추 통합 평가</td>
+        <td data-label="응급실 X-ray 확인 여부">X-ray·일반 CT 모두 정상</td>
+        <td class="is-highlight" data-label="전문의 후속 확인 방법">뇌손상의학 전문의 전정·경추 통합 평가</td>
       </tr>
     </tbody>
   </table>

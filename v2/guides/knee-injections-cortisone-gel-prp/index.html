@@ -53,7 +53,7 @@
         --><link rel="stylesheet" href="/v2/css/tokens.css?v=3da6abc9">
         <link rel="stylesheet" href="/v2/css/root.css?v=fc512214">
         <link rel="stylesheet" href="/v2/css/base.css?v=98603fb9">
-        <link rel="stylesheet" href="/v2/css/components.css?v=7ddf4354">
+        <link rel="stylesheet" href="/v2/css/components.css?v=8899ad6d">
         <link rel="stylesheet" href="/v2/css/pages.css?v=61528488"><script type="application/ld+json">
         {
           "@context": "https://schema.org",
@@ -279,32 +279,21 @@
 
 
 <!-- ============================================================
-     Hero — one of three openings
-
-     "urgent" and "offer" are the two spotlight panels, doing exactly what
-     they do on the index except that the panel title is this page's h1,
-     which is what the `heading` parameter is for. On a phone the panel runs
-     edge to edge and meets the header directly: --join-prev drops the lead's
-     top margin, which was otherwise a strip of page white between the bottom
-     of the fixed header and the top of a full-width coloured panel.
-
-     "lead" is no panel at all — a topper, the h1, the paragraph, and the
-     points set as a checklist under it. It is the right opening for a page
-     whose job is to explain rather than to convert, and it exists because a
-     navy panel on every page in the library turns a serious claim into
-     wallpaper. Its optional photograph runs full width beneath the copy,
-     where it introduces the page rather than decorating a box.
+     Hero — flagship masthead, editorial split lead, or spotlight
      ============================================================ -->
 <section class="editorial-hero" aria-labelledby="knee-injections-guide-title" data-pulse-section="lead">
   <div class="container editorial-hero__inner editorial-hero__inner--split">
     <div class="editorial-hero__copy">
-      <p class="editorial-eyebrow"><span class="editorial-eyebrow__dot" aria-hidden="true"></span>Knee &amp; joint care</p>
+      <nav class="editorial-crumb" aria-label="Breadcrumb"><a href="/v2/">Home</a><span aria-hidden="true">/</span><a href="/v2/guides/">Clinical Guides</a>
+      </nav>
+
       <h1 class="editorial-hero__title" id="knee-injections-guide-title">Knee injections compared: cortisone vs. gel vs. PRP.</h1>
       <p class="editorial-hero__text">When knee osteoarthritis or stubborn tendon pain limits stairs and walking, patients often hear three very different injection names — steroid (cortisone), lubricating gel (hyaluronic acid), and platelet-rich plasma (PRP). Each serves a distinct biological role, and matching the right option to your joint stage under live ultrasound guidance makes all the difference.</p>
-      <div class="button-group editorial-hero__actions">
+      <div class="editorial-hero__actions">
+        <span class="editorial-hero__call-btn">
 <a href="tel:201-408-5151" class="button" data-pulse="lead.call" data-pulse-place="detail-hero"><span class="button__icon" style="--button-icon: url('/v2/assets/svgs/call.svg')" aria-hidden="true"></span>Call (201) 408-5151
 </a>
-
+</span>
 <a href="/v2/conditions/knee-pain/" class="button button--ghost" data-pulse-place="detail-hero-alt">Knee Pain Overview
 </a>
 
@@ -388,33 +377,33 @@
     <tbody>
       <tr>
         <th scope="row">How it works</th>
-        <td>Potent anti-inflammatory calm</td>
-        <td>Lubricates &amp; cushions joint fluid</td>
-        <td class="is-highlight">Concentrated autologous growth factors</td>
+        <td data-label="Cortisone (Steroid)">Potent anti-inflammatory calm</td>
+        <td data-label="Hyaluronic Acid (Gel)">Lubricates &amp; cushions joint fluid</td>
+        <td class="is-highlight" data-label="PRP (Self-Pay)">Concentrated autologous growth factors</td>
       </tr>
       <tr>
         <th scope="row">Typical onset</th>
-        <td>Fast (days)</td>
-        <td>Gradual (2–4 weeks)</td>
-        <td class="is-highlight">Gradual (3–8 weeks)</td>
+        <td data-label="Cortisone (Steroid)">Fast (days)</td>
+        <td data-label="Hyaluronic Acid (Gel)">Gradual (2–4 weeks)</td>
+        <td class="is-highlight" data-label="PRP (Self-Pay)">Gradual (3–8 weeks)</td>
       </tr>
       <tr>
         <th scope="row">Typical relief window</th>
-        <td>Weeks to a few months</td>
-        <td>Often several months</td>
-        <td class="is-highlight">Often 6–12+ months in mild–moderate OA</td>
+        <td data-label="Cortisone (Steroid)">Weeks to a few months</td>
+        <td data-label="Hyaluronic Acid (Gel)">Often several months</td>
+        <td class="is-highlight" data-label="PRP (Self-Pay)">Often 6–12+ months in mild–moderate OA</td>
       </tr>
       <tr>
         <th scope="row">Best suited for</th>
-        <td>Hot, swollen acute flares</td>
-        <td>Mild-to-moderate OA; steroid-sparing</td>
-        <td class="is-highlight">Early–moderate OA, active adults, patellar tendon</td>
+        <td data-label="Cortisone (Steroid)">Hot, swollen acute flares</td>
+        <td data-label="Hyaluronic Acid (Gel)">Mild-to-moderate OA; steroid-sparing</td>
+        <td class="is-highlight" data-label="PRP (Self-Pay)">Early–moderate OA, active adults, patellar tendon</td>
       </tr>
       <tr>
         <th scope="row">Insurance / billing</th>
-        <td>Typically covered by insurance</td>
-        <td>Often covered for confirmed OA (plan rules)</td>
-        <td class="is-highlight">Elective self-pay; full pricing shared upfront</td>
+        <td data-label="Cortisone (Steroid)">Typically covered by insurance</td>
+        <td data-label="Hyaluronic Acid (Gel)">Often covered for confirmed OA (plan rules)</td>
+        <td class="is-highlight" data-label="PRP (Self-Pay)">Elective self-pay; full pricing shared upfront</td>
       </tr>
     </tbody>
   </table>
@@ -426,7 +415,7 @@
   
 
 <div class="ix-widget" data-ix-widget="">
-  <div class="ix-widget__header"><span class="ix-widget__eyebrow">Match your knee pattern</span>
+  <div class="ix-widget__header">
     <h2 class="ix-widget__title" id="knee-picker-title">Which knee situation sounds most like yours?</h2><p class="ix-widget__text">Select a scenario to see which non-surgical approach physicians typically discuss first.</p>
   </div>
   <div class="ix-widget__tabs" role="tablist" aria-label="Which knee situation sounds most like yours?">

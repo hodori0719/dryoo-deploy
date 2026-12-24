@@ -53,7 +53,7 @@
         --><link rel="stylesheet" href="/v2/css/tokens.css?v=3da6abc9">
         <link rel="stylesheet" href="/v2/css/root.css?v=fc512214">
         <link rel="stylesheet" href="/v2/css/base.css?v=98603fb9">
-        <link rel="stylesheet" href="/v2/css/components.css?v=7ddf4354">
+        <link rel="stylesheet" href="/v2/css/components.css?v=8899ad6d">
         <link rel="stylesheet" href="/v2/css/pages.css?v=61528488"><script type="application/ld+json">
         {
           "@context": "https://schema.org",
@@ -280,32 +280,21 @@
 
 
 <!-- ============================================================
-     Hero — one of three openings
-
-     "urgent" and "offer" are the two spotlight panels, doing exactly what
-     they do on the index except that the panel title is this page's h1,
-     which is what the `heading` parameter is for. On a phone the panel runs
-     edge to edge and meets the header directly: --join-prev drops the lead's
-     top margin, which was otherwise a strip of page white between the bottom
-     of the fixed header and the top of a full-width coloured panel.
-
-     "lead" is no panel at all — a topper, the h1, the paragraph, and the
-     points set as a checklist under it. It is the right opening for a page
-     whose job is to explain rather than to convert, and it exists because a
-     navy panel on every page in the library turns a serious claim into
-     wallpaper. Its optional photograph runs full width beneath the copy,
-     where it introduces the page rather than decorating a box.
+     Hero — flagship masthead, editorial split lead, or spotlight
      ============================================================ -->
 <section class="editorial-hero" aria-labelledby="guides-index-title" data-pulse-section="lead">
   <div class="container editorial-hero__inner editorial-hero__inner--split">
     <div class="editorial-hero__copy">
-      <p class="editorial-eyebrow"><span class="editorial-eyebrow__dot" aria-hidden="true"></span>Physician-written clinical library</p>
+      <nav class="editorial-crumb" aria-label="Breadcrumb"><a href="/v2/">Home</a>
+      </nav>
+
       <h1 class="editorial-hero__title" id="guides-index-title">Clear answers for the spine, nerve, joint, and accident decisions patients face most.</h1>
       <p class="editorial-hero__text">Whether you are staring at a “bulging disc” MRI report, weighing cortisone vs. gel vs. PRP for knee pain, or wondering why your neck still hurts after a normal ER X-ray, these guides lay out the real clinical tradeoffs in plain language.</p>
-      <div class="button-group editorial-hero__actions">
+      <div class="editorial-hero__actions">
+        <span class="editorial-hero__call-btn">
 <a href="tel:201-408-5151" class="button" data-pulse="lead.call" data-pulse-place="detail-hero"><span class="button__icon" style="--button-icon: url('/v2/assets/svgs/call.svg')" aria-hidden="true"></span>Call (201) 408-5151
 </a>
-
+</span>
 <a href="/v2/treatments/" class="button button--ghost" data-pulse-place="detail-hero-alt">All Treatments
 </a>
 
@@ -314,9 +303,9 @@
     <figure class="editorial-hero__art">
       <div class="editorial-hero__art-frame">
         <picture class="editorial-hero__img">
-      <source type="image/webp" srcset="/v2/images/emg-nerve-pathway-200w.webp 200w, /v2/images/emg-nerve-pathway-400w.webp 400w, /v2/images/emg-nerve-pathway-850w.webp 850w" sizes="(max-width: 62.4375em) 100vw, 44vw">
-  <source type="image/jpeg" srcset="/v2/images/emg-nerve-pathway-200w.jpeg 200w, /v2/images/emg-nerve-pathway-400w.jpeg 400w, /v2/images/emg-nerve-pathway-850w.jpeg 850w" sizes="(max-width: 62.4375em) 100vw, 44vw">
-      <img src="/v2/images/emg-nerve-pathway-200w.jpeg" width="850" height="478" alt="Anatomical illustration of nerve pathways and clinical diagnostic guidance" loading="eager" decoding="async">
+      <source type="image/webp" srcset="/v2/images/guides-editorial-scene-200w.webp 200w, /v2/images/guides-editorial-scene-400w.webp 400w, /v2/images/guides-editorial-scene-850w.webp 850w" sizes="(max-width: 62.4375em) 100vw, 44vw">
+  <source type="image/jpeg" srcset="/v2/images/guides-editorial-scene-200w.jpeg 200w, /v2/images/guides-editorial-scene-400w.jpeg 400w, /v2/images/guides-editorial-scene-850w.jpeg 850w" sizes="(max-width: 62.4375em) 100vw, 44vw">
+      <img src="/v2/images/guides-editorial-scene-200w.jpeg" width="850" height="478" alt="Sunlit editorial brand illustration of Dr. Yoo Rehab Clinic in Englewood, NJ" loading="eager" decoding="async">
     </picture>
       </div>
       <figcaption class="editorial-hero__caption">Written around the diagnostic framework of a triple board-certified PM&amp;R, Electrodiagnostic, and Brain Injury specialist.</figcaption>
@@ -353,7 +342,7 @@
 <div class="bento-grid bento-grid--3">
   <article class="bento-card">
     <div class="bento-card__head">
-      <span class="bento-card__num">01</span><span class="bento-card__tag">Clinical guide</span>
+      <span class="bento-card__num">01</span>
     </div>
     <h3 class="bento-card__title">Why your ER X-ray was normal — and why it still hurts</h3>
     <p class="bento-card__text">Emergency X-rays check for broken bones, not herniated discs, pinched nerves, torn tendons, or concussions.</p>
@@ -361,7 +350,7 @@
   </article>
   <article class="bento-card">
     <div class="bento-card__head">
-      <span class="bento-card__num">02</span><span class="bento-card__tag">Clinical guide</span>
+      <span class="bento-card__num">02</span>
     </div>
     <h3 class="bento-card__title">Delayed headache after a car accident: concussion vs. neck injury</h3>
     <p class="bento-card__text">Why headaches often start days after a crash — and how a Brain Injury Medicine specialist separates concussion from upper-neck pain.</p>
@@ -369,7 +358,7 @@
   </article>
   <article class="bento-card">
     <div class="bento-card__head">
-      <span class="bento-card__num">03</span><span class="bento-card__tag">Clinical guide</span>
+      <span class="bento-card__num">03</span>
     </div>
     <h3 class="bento-card__title">Chiropractor vs. medical doctor (physiatrist) after a NJ car accident</h3>
     <p class="bento-card__text">Understanding the exact difference in medical scope — MRI orders, EMG nerve testing, image-guided injections, and medical records.</p>
@@ -388,7 +377,7 @@
 <div class="bento-grid bento-grid--2">
   <article class="bento-card">
     <div class="bento-card__head">
-      <span class="bento-card__num">01</span><span class="bento-card__tag">Clinical guide</span>
+      <span class="bento-card__num">01</span>
     </div>
     <h3 class="bento-card__title">EMG vs. MRI for a pinched nerve: which test do you actually need?</h3>
     <p class="bento-card__text">MRI takes a picture of anatomy; EMG measures how the nerve actually fires. Here is how they work together.</p>
@@ -396,7 +385,7 @@
   </article>
   <article class="bento-card">
     <div class="bento-card__head">
-      <span class="bento-card__num">02</span><span class="bento-card__tag">Clinical guide</span>
+      <span class="bento-card__num">02</span>
     </div>
     <h3 class="bento-card__title">Hand numbness at night: carpal tunnel vs. cubital tunnel vs. neck</h3>
     <p class="bento-card__text">Waking up shaking your hand out? Which fingers go numb gives the first clue — and EMG/NCS settles the diagnosis in one visit.</p>
@@ -415,7 +404,7 @@
 <div class="bento-grid bento-grid--3">
   <article class="bento-card">
     <div class="bento-card__head">
-      <span class="bento-card__num">01</span><span class="bento-card__tag">Clinical guide</span>
+      <span class="bento-card__num">01</span>
     </div>
     <h3 class="bento-card__title">My MRI says “bulging disc” — do I need spine surgery?</h3>
     <p class="bento-card__text">Why MRI disc wording sounds scarier than it is, how most herniations calm down non-surgically, and the few true surgical red flags.</p>
@@ -423,7 +412,7 @@
   </article>
   <article class="bento-card">
     <div class="bento-card__head">
-      <span class="bento-card__num">02</span><span class="bento-card__tag">Clinical guide</span>
+      <span class="bento-card__num">02</span>
     </div>
     <h3 class="bento-card__title">Epidural steroid injection vs. physical therapy: how they work together</h3>
     <p class="bento-card__text">They are not competing choices — learn when physical therapy alone is enough and when a C-arm epidural opens the door to recovery.</p>
@@ -431,7 +420,7 @@
   </article>
   <article class="bento-card">
     <div class="bento-card__head">
-      <span class="bento-card__num">03</span><span class="bento-card__tag">Clinical guide</span>
+      <span class="bento-card__num">03</span>
     </div>
     <h3 class="bento-card__title">Spinal stenosis: how to walk farther without back surgery</h3>
     <p class="bento-card__text">Why leaning on a shopping cart feels better immediately — and how flexion-based rehab and C-arm epidurals restore walking tolerance.</p>
@@ -450,7 +439,7 @@
 <div class="bento-grid bento-grid--3">
   <article class="bento-card">
     <div class="bento-card__head">
-      <span class="bento-card__num">01</span><span class="bento-card__tag">Clinical guide</span>
+      <span class="bento-card__num">01</span>
     </div>
     <h3 class="bento-card__title">Knee injections compared: cortisone vs. hyaluronic acid (gel) vs. PRP</h3>
     <p class="bento-card__text">Side-by-side breakdown of the three main ultrasound-guided knee injections — speed, longevity, insurance vs. self-pay, and best match.</p>
@@ -458,7 +447,7 @@
   </article>
   <article class="bento-card">
     <div class="bento-card__head">
-      <span class="bento-card__num">02</span><span class="bento-card__tag">Clinical guide</span>
+      <span class="bento-card__num">02</span>
     </div>
     <h3 class="bento-card__title">Rotator cuff tear: partial vs. full-thickness — when is surgery needed?</h3>
     <p class="bento-card__text">Hearing “torn rotator cuff” does not automatically mean shoulder surgery. How tear type, strength, and dynamic ultrasound guide care.</p>
@@ -466,7 +455,7 @@
   </article>
   <article class="bento-card">
     <div class="bento-card__head">
-      <span class="bento-card__num">03</span><span class="bento-card__tag">Clinical guide</span>
+      <span class="bento-card__num">03</span>
     </div>
     <h3 class="bento-card__title">Frozen shoulder stages: freezing, frozen &amp; thawing — how to speed recovery</h3>
     <p class="bento-card__text">Why aggressive stretching too early backfires, how early ultrasound-guided intra-articular injection eases night pain, and stage-matched rehab.</p>
@@ -474,7 +463,7 @@
   </article>
   <article class="bento-card">
     <div class="bento-card__head">
-      <span class="bento-card__num">04</span><span class="bento-card__tag">Clinical guide</span>
+      <span class="bento-card__num">04</span>
     </div>
     <h3 class="bento-card__title">Ultrasound-guided vs. blind (landmark) joint injections: why imaging matters</h3>
     <p class="bento-card__text">Why placing a needle by feel misses the target more often than patients realize — and how live ultrasound makes joint and tendon care safer and more accurate.</p>

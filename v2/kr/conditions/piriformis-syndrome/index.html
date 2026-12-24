@@ -53,7 +53,7 @@
         --><link rel="stylesheet" href="/v2/css/tokens.css?v=3da6abc9">
         <link rel="stylesheet" href="/v2/css/root.css?v=fc512214">
         <link rel="stylesheet" href="/v2/css/base.css?v=98603fb9">
-        <link rel="stylesheet" href="/v2/css/components.css?v=7ddf4354">
+        <link rel="stylesheet" href="/v2/css/components.css?v=8899ad6d">
         <link rel="preload" as="font" type="font/woff2" href="/v2/assets/fonts/pretendard-ko-core.woff2" crossorigin="">
         <link rel="stylesheet" href="/v2/css/korean.css?v=2b51d48b">
         <link rel="stylesheet" href="/v2/css/pages.css?v=61528488"><script type="application/ld+json">
@@ -280,26 +280,14 @@
 
 
 <!-- ============================================================
-     Hero — one of three openings
-
-     "urgent" and "offer" are the two spotlight panels, doing exactly what
-     they do on the index except that the panel title is this page's h1,
-     which is what the `heading` parameter is for. On a phone the panel runs
-     edge to edge and meets the header directly: --join-prev drops the lead's
-     top margin, which was otherwise a strip of page white between the bottom
-     of the fixed header and the top of a full-width coloured panel.
-
-     "lead" is no panel at all — a topper, the h1, the paragraph, and the
-     points set as a checklist under it. It is the right opening for a page
-     whose job is to explain rather than to convert, and it exists because a
-     navy panel on every page in the library turns a serious claim into
-     wallpaper. Its optional photograph runs full width beneath the copy,
-     where it introduces the page rather than decorating a box.
+     Hero — flagship masthead, editorial split lead, or spotlight
      ============================================================ -->
 <section class="editorial-hero" aria-labelledby="piriformis-syndrome-title" data-pulse-section="lead">
   <div class="container editorial-hero__inner editorial-hero__inner--split">
     <div class="editorial-hero__copy">
-      <p class="editorial-eyebrow"><span class="editorial-eyebrow__dot" aria-hidden="true"></span>고관절 · 좌골신경</p>
+      <nav class="editorial-crumb" aria-label="현재 위치"><a href="/v2/kr/">홈</a><span aria-hidden="true">/</span><a href="/v2/kr/treatments/">진료안내</a>
+      </nav>
+
       <h1 class="editorial-hero__title" id="piriformis-syndrome-title">이상근 증후군</h1>
       <p class="editorial-hero__text">이상근은 엉덩이 깊은 곳에서 고관절을 바깥으로 돌리는 작은 근육으로, 바로 아래로 굵은 좌골신경이 지나갑니다. 오래 앉아 있거나 달리기 과사용, 낙상 후 이상근이 단단히 뭉치면 허리디스크가 없어도 좌골신경을 자극해 엉덩이와 허벅지 뒤쪽으로 뻗치는 통증을 일으킵니다.</p>
     </div>
@@ -382,28 +370,28 @@
     <tbody>
       <tr>
         <th scope="row">가장 아픈 부위</th>
-        <td class="is-highlight">엉덩이 정중앙 깊은 곳</td>
-        <td>허리 아래 및 척추 주변</td>
+        <td class="is-highlight" data-label="이상근 증후군">엉덩이 정중앙 깊은 곳</td>
+        <td data-label="허리디스크 방사통">허리 아래 및 척추 주변</td>
       </tr>
       <tr>
         <th scope="row">앉을 때 악화 이유</th>
-        <td class="is-highlight">엉덩이 압박이 근육·신경을 직접 자극</td>
-        <td>허리 굴곡으로 디스크 압력 증가</td>
+        <td class="is-highlight" data-label="이상근 증후군">엉덩이 압박이 근육·신경을 직접 자극</td>
+        <td data-label="허리디스크 방사통">허리 굴곡으로 디스크 압력 증가</td>
       </tr>
       <tr>
         <th scope="row">요통 동반 여부</th>
-        <td class="is-highlight">없거나 매우 경미</td>
-        <td>동반되는 경우 많음</td>
+        <td class="is-highlight" data-label="이상근 증후군">없거나 매우 경미</td>
+        <td data-label="허리디스크 방사통">동반되는 경우 많음</td>
       </tr>
       <tr>
         <th scope="row">발목 힘 빠짐·반사 저하</th>
-        <td class="is-highlight">드묾</td>
-        <td>L5·S1 압박 시 흔히 동반</td>
+        <td class="is-highlight" data-label="이상근 증후군">드묾</td>
+        <td data-label="허리디스크 방사통">L5·S1 압박 시 흔히 동반</td>
       </tr>
       <tr>
         <th scope="row">진단 방법</th>
-        <td class="is-highlight">고관절 유발 진찰, 근전도, 초음파 차단술</td>
-        <td>요추 MRI, 신경학적 진찰, 근전도</td>
+        <td class="is-highlight" data-label="이상근 증후군">고관절 유발 진찰, 근전도, 초음파 차단술</td>
+        <td data-label="허리디스크 방사통">요추 MRI, 신경학적 진찰, 근전도</td>
       </tr>
     </tbody>
   </table>

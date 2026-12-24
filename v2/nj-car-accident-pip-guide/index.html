@@ -53,7 +53,7 @@
         --><link rel="stylesheet" href="/v2/css/tokens.css?v=3da6abc9">
         <link rel="stylesheet" href="/v2/css/root.css?v=fc512214">
         <link rel="stylesheet" href="/v2/css/base.css?v=98603fb9">
-        <link rel="stylesheet" href="/v2/css/components.css?v=7ddf4354">
+        <link rel="stylesheet" href="/v2/css/components.css?v=8899ad6d">
         <link rel="stylesheet" href="/v2/css/pages.css?v=61528488"><script type="application/ld+json">
         {
           "@context": "https://schema.org",
@@ -280,32 +280,21 @@
 
 
 <!-- ============================================================
-     Hero — one of three openings
-
-     "urgent" and "offer" are the two spotlight panels, doing exactly what
-     they do on the index except that the panel title is this page's h1,
-     which is what the `heading` parameter is for. On a phone the panel runs
-     edge to edge and meets the header directly: --join-prev drops the lead's
-     top margin, which was otherwise a strip of page white between the bottom
-     of the fixed header and the top of a full-width coloured panel.
-
-     "lead" is no panel at all — a topper, the h1, the paragraph, and the
-     points set as a checklist under it. It is the right opening for a page
-     whose job is to explain rather than to convert, and it exists because a
-     navy panel on every page in the library turns a serious claim into
-     wallpaper. Its optional photograph runs full width beneath the copy,
-     where it introduces the page rather than decorating a box.
+     Hero — flagship masthead, editorial split lead, or spotlight
      ============================================================ -->
 <section class="editorial-hero" aria-labelledby="pip-guide-title" data-pulse-section="lead">
   <div class="container editorial-hero__inner editorial-hero__inner--split">
     <div class="editorial-hero__copy">
-      <p class="editorial-eyebrow"><span class="editorial-eyebrow__dot" aria-hidden="true"></span>New Jersey &amp; New York Commuters</p>
+      <nav class="editorial-crumb" aria-label="Breadcrumb"><a href="/v2/">Home</a><span aria-hidden="true">/</span><a href="/v2/car-accident-injury/">Car Accident Care</a>
+      </nav>
+
       <h1 class="editorial-hero__title" id="pip-guide-title">How auto medical coverage works after a car accident in New Jersey.</h1>
       <p class="editorial-hero__text">After a crash on Route 4, Route 17, I-95, or near the George Washington Bridge, people often put off seeing a doctor because they think fault has to be settled first — or because their car is insured in New York. Knowing the basics lets you get examined while symptoms are still straightforward to treat and document.</p>
-      <div class="button-group editorial-hero__actions">
+      <div class="editorial-hero__actions">
+        <span class="editorial-hero__call-btn">
 <a href="tel:201-408-5151" class="button" data-pulse="lead.call" data-pulse-place="detail-hero"><span class="button__icon" style="--button-icon: url('/v2/assets/svgs/call.svg')" aria-hidden="true"></span>Call (201) 408-5151
 </a>
-
+</span>
 <a href="/v2/car-accident-injury/" class="button button--ghost" data-pulse-place="detail-hero-alt">Car Accident Injury Care
 </a>
 
@@ -437,23 +426,23 @@
     <tbody>
       <tr>
         <th scope="row">Who pays for medical care?</th>
-        <td class="is-highlight">Your own NJ PIP coverage regardless of fault</td>
-        <td>Most major NY insurers licensed in NJ automatically extend NJ PIP coverage (Deemer rule)</td>
+        <td class="is-highlight" data-label="NJ Auto Policy">Your own NJ PIP coverage regardless of fault</td>
+        <td data-label="NY Auto Policy (Crash in NJ)">Most major NY insurers licensed in NJ automatically extend NJ PIP coverage (Deemer rule)</td>
       </tr>
       <tr>
         <th scope="row">Wait for fault determination?</th>
-        <td class="is-highlight">No — treatment starts immediately</td>
-        <td>No — medical care begins under your own policy</td>
+        <td class="is-highlight" data-label="NJ Auto Policy">No — treatment starts immediately</td>
+        <td data-label="NY Auto Policy (Crash in NJ)">No — medical care begins under your own policy</td>
       </tr>
       <tr>
         <th scope="row">Ideal first physician visit</th>
-        <td class="is-highlight">Within the first 2–3 weeks (inside the 21-day notice window)</td>
-        <td>Within the first 2–3 weeks so baseline injuries are documented cleanly</td>
+        <td class="is-highlight" data-label="NJ Auto Policy">Within the first 2–3 weeks (inside the 21-day notice window)</td>
+        <td data-label="NY Auto Policy (Crash in NJ)">Within the first 2–3 weeks so baseline injuries are documented cleanly</td>
       </tr>
       <tr>
         <th scope="row">What to bring to visit 1</th>
-        <td class="is-highlight">Auto insurance card, claim number (if opened), police report</td>
-        <td>NY auto insurance card, accident date, police report — our desk checks coverage with you</td>
+        <td class="is-highlight" data-label="NJ Auto Policy">Auto insurance card, claim number (if opened), police report</td>
+        <td data-label="NY Auto Policy (Crash in NJ)">NY auto insurance card, accident date, police report — our desk checks coverage with you</td>
       </tr>
     </tbody>
   </table>

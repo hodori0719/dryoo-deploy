@@ -53,7 +53,7 @@
         --><link rel="stylesheet" href="/v2/css/tokens.css?v=3da6abc9">
         <link rel="stylesheet" href="/v2/css/root.css?v=fc512214">
         <link rel="stylesheet" href="/v2/css/base.css?v=98603fb9">
-        <link rel="stylesheet" href="/v2/css/components.css?v=7ddf4354">
+        <link rel="stylesheet" href="/v2/css/components.css?v=8899ad6d">
         <link rel="preload" as="font" type="font/woff2" href="/v2/assets/fonts/pretendard-ko-core.woff2" crossorigin="">
         <link rel="stylesheet" href="/v2/css/korean.css?v=2b51d48b">
         <link rel="stylesheet" href="/v2/css/pages.css?v=61528488"><script type="application/ld+json">
@@ -281,100 +281,89 @@
 
 
 <!-- ============================================================
-     Hero — one of three openings
-
-     "urgent" and "offer" are the two spotlight panels, doing exactly what
-     they do on the index except that the panel title is this page's h1,
-     which is what the `heading` parameter is for. On a phone the panel runs
-     edge to edge and meets the header directly: --join-prev drops the lead's
-     top margin, which was otherwise a strip of page white between the bottom
-     of the fixed header and the top of a full-width coloured panel.
-
-     "lead" is no panel at all — a topper, the h1, the paragraph, and the
-     points set as a checklist under it. It is the right opening for a page
-     whose job is to explain rather than to convert, and it exists because a
-     navy panel on every page in the library turns a serious claim into
-     wallpaper. Its optional photograph runs full width beneath the copy,
-     where it introduces the page rather than decorating a box.
+     Hero — flagship masthead, editorial split lead, or spotlight
      ============================================================ -->
-<section class="section section--lead section--join-prev container" aria-labelledby="accident-title" data-pulse-section="intro">
-  
-<div class="spotlight spotlight--urgent bleed-mobile">
-  <div class="spotlight__main">
-  <div class="spotlight__media"><span class="spotlight__mark" style="--spotlight-mark: url('/v2/assets/svgs/icon-injury-stroke.svg')" aria-hidden="true"></span>
-  </div>
+<div class="flagship-masthead container bleed-mobile">
+  <section class="flagship-hero" aria-labelledby="accident-title" data-pulse-section="intro">
+    <div class="flagship-hero__rings" aria-hidden="true"></div>
+    <div class="flagship-hero__grid">
+      <div class="flagship-hero__copy">
+        <nav class="flagship-crumb" aria-label="현재 위치">
+              <a href="/v2/kr/">홈</a><span aria-hidden="true">/</span>
+              <span aria-current="page">교통사고</span>
+        </nav>
 
-  <div class="spotlight__body">
-    <p class="spotlight__eyebrow">교통사고 후유증</p>
-    <h1 class="spotlight__title" id="accident-title">사고 후에는 먼저 의사의 진료를 받으셔야 합니다.</h1>
-    <p class="spotlight__text">교통사고로 인한 목·허리 통증은 며칠이 지난 뒤에 나타나는 경우가 많고, 초기 몇 주가 후유증이 남을지를 좌우합니다. 이 시기에 필요한 것은 전문의의 진찰, 진찰에서 필요하다고 판단된 검사, 확인된 소견의 기록입니다. 초기에 기록으로 남지 않은 연부조직·신경 손상은 나중에 입증하기 어렵습니다.</p>
-    <ul class="spotlight__points">
-      <li>
-<svg class="tick spotlight__tick" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false">
-  <path d="M2.5 8.5l3.8 3.8L13.5 4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
-</svg>
-<span>전문의의 직접 진찰</span></li>
-      <li>
-<svg class="tick spotlight__tick" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false">
-  <path d="M2.5 8.5l3.8 3.8L13.5 4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
-</svg>
-<span>진찰에서 필요하다고 판단되는 경우의 근전도·신경전도 검사</span></li>
-      <li>
-<svg class="tick spotlight__tick" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false">
-  <path d="M2.5 8.5l3.8 3.8L13.5 4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
-</svg>
-<span>척추와 관절 주사치료 시의 영상 유도</span></li>
-      <li>
-<svg class="tick spotlight__tick" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false">
-  <path d="M2.5 8.5l3.8 3.8L13.5 4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
-</svg>
-<span>매 진료 소견의 진료기록 기재</span></li>
-    </ul>
-    <p class="spotlight__note">뉴저지주 자동차보험에는 과실 여부와 관계없이 사고 후 치료비를 보장하는 PIP(자동차 상해 치료비 보장)가 포함되어 있습니다. 보험 정보를 가지고 연락 주시면 보장 내용을 함께 확인해 드리겠습니다.</p>
-    <div class="button-group spotlight__actions">
-<a href="tel:201-408-5151" class="button button--on-dark" data-pulse-place="spotlight-urgent"><span class="button__icon" style="--button-icon: url('/v2/assets/svgs/call.svg')" aria-hidden="true"></span>(201) 408-5151로 전화하기
+        <h1 class="flagship-hero__title" id="accident-title">교통사고 후, <span class="flagship-hero__accent">3개 전문의</span>의 진찰이 먼저입니다.</h1>
+        <p class="flagship-hero__text">교통사고로 인한 목·허리·신경 손상은 24~72시간 뒤에 본격적으로 나타나는 경우가 많고, 응급실 X-ray에서는 정상으로 보이는 일이 흔합니다. 진찰·근전도·영상 유도 치료·기록까지 한 곳에서 받으실 수 있습니다.</p>
+        <dl class="flagship-metrics">
+          <div class="flagship-metrics__item">
+            <dt>전문의 자격 3개</dt>
+            <dd>재활 · 근전도 · 뇌손상의학</dd>
+          </div>
+          <div class="flagship-metrics__item">
+            <dt>원스톱 검사·치료</dt>
+            <dd>근전도 · 초음파 · C-arm · 물리치료</dd>
+          </div>
+          <div class="flagship-metrics__item">
+            <dt>NJ PIP · 뉴욕보험</dt>
+            <dd>무과실 보장 내용 함께 확인</dd>
+          </div>
+        </dl>
+
+        <div class="flagship-hero__actions">
+          <span class="flagship-hero__call-wrap">
+            
+<a href="tel:201-408-5151" class="button button--on-dark" data-pulse="lead.call" data-pulse-place="flagship-hero"><span class="button__icon" style="--button-icon: url('/v2/assets/svgs/call.svg')" aria-hidden="true"></span>(201) 408-5151로 전화하기
 </a>
 
-    </div>
-  </div>
-  </div>
-  <div class="spotlight__extra">
-<div class="steps"><h2 class="steps__title">회복까지의 과정</h2>
-  <ol class="steps__list">
-    <li class="step">
-      <span class="step__num" aria-hidden="true">1</span>
-      <span class="step__body">
-        <span class="step__title">예약</span>
-        <span class="step__text">사고 날짜와 보험 정보, 어떤 증상이 있으신지를 알려주시면 됩니다. 전화로 연락 주십시오.</span>
-      </span>
-    </li>
-    <li class="step">
-      <span class="step__num" aria-hidden="true">2</span>
-      <span class="step__body">
-        <span class="step__title">첫 진료</span>
-        <span class="step__text">유중선 원장이 병력을 확인한 뒤, 다른 증상이나 손상이 있는지 진찰하거나 검사할 수 있습니다.</span>
-      </span>
-    </li>
-    <li class="step">
-      <span class="step__num" aria-hidden="true">3</span>
-      <span class="step__body">
-        <span class="step__title">치료</span>
-        <span class="step__text">진단에 따라 물리치료, 약물치료, 영상 유도 주사치료 등을 시행합니다. 교통사고로 인한 손상은 대부분 수술 없이 치료합니다.</span>
-      </span>
-    </li>
-    <li class="step">
-      <span class="step__num" aria-hidden="true">4</span>
-      <span class="step__body">
-        <span class="step__title">진료기록</span>
-        <span class="step__text">매 진료의 소견은 진료기록으로 작성됩니다. 요청하시면 본인, 보험사, 또는 변호사에게 사본을 발급해 드립니다.</span>
-      </span>
-    </li>
-  </ol>
-</div>
-</div>
-</div>
+          </span>
+          <a class="flagship-hero__jump" href="#crash-triage">증상별 확인하기 <span aria-hidden="true">↓</span></a>
+        </div>
+        <p class="flagship-hero__note">뉴저지주 자동차보험에는 과실 여부와 관계없이 사고 후 치료비를 보장하는 PIP(자동차 상해 치료비 보장)가 포함되어 있습니다. 보험 정보를 가지고 연락 주시면 보장 내용을 함께 확인해 드리겠습니다.</p>
+      </div>
 
+      <div class="flagship-hero__visual">
+        <figure class="flagship-hero__stage">
+          <picture class="flagship-hero__art">
+      <source type="image/webp" srcset="/v2/images/flagship-mva-scene-200w.webp 200w, /v2/images/flagship-mva-scene-400w.webp 400w, /v2/images/flagship-mva-scene-850w.webp 850w" sizes="(max-width: 62.4375em) 100vw, 46vw">
+  <source type="image/jpeg" srcset="/v2/images/flagship-mva-scene-200w.jpeg 200w, /v2/images/flagship-mva-scene-400w.jpeg 400w, /v2/images/flagship-mva-scene-850w.jpeg 850w" sizes="(max-width: 62.4375em) 100vw, 46vw">
+      <img src="/v2/images/flagship-mva-scene-200w.jpeg" width="850" height="478" alt="고속도로 추돌 이후 척추·신경 정밀 진단과 잉글우드 병원 회복으로 이어지는 에디토리얼 일러스트" loading="eager" decoding="async">
+    </picture>
+        </figure>
+        <div class="flagship-doctor">
+          <img class="flagship-doctor__avatar" src="/v2/assets/images/author-dryoo.png" alt="유중선 원장 (Jason J. Yoo, MD) · 4.9★" width="48" height="48" loading="eager" decoding="async">
+          <div class="flagship-doctor__meta">
+            <strong>유중선 원장 (Jason J. Yoo, MD) · 4.9★</strong>
+            <span>미국 재활의학 · 근전도(ABEM) · 뇌손상의학 전문의 · 한/영 직접 진료</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="credentials" aria-label="유중선 원장의 학력 및 전문의 자격">
+  <ul class="credentials__list">
+    <li class="credentials__item">
+      <img src="/v2/assets/images/badge-patients-choice.webp" alt="U.S. News &amp; World Report Patients&#39; Top Choice Award (환자 평가 기반 수상)" loading="lazy" decoding="async" height="72">
+    </li>
+    <li class="credentials__item">
+      <img src="/v2/assets/svgs/badge-yonsei.svg" alt="연세대학교 의과대학" loading="lazy" decoding="async" height="72">
+    </li>
+    <li class="credentials__item">
+      <img src="/v2/assets/images/badge-aapmr.png" alt="미국 재활의학회(AAPMR)" loading="lazy" decoding="async" height="72">
+    </li>
+    <li class="credentials__item">
+      <img src="/v2/assets/images/badge-abem.png" alt="근전도 전문의 인증(ABEM)" loading="lazy" decoding="async" height="72">
+    </li>
+    <li class="credentials__item">
+      <img src="/v2/assets/images/badge-bim.png" alt="뇌손상의학 전문의 인증(ABPMR)" loading="lazy" decoding="async" height="72">
+    </li>
+    <li class="credentials__item">
+      <img src="/v2/assets/images/badge-abpmr10.png" alt="미국 재활의학과 전문의 인증 10년(ABPMR)" loading="lazy" decoding="async" height="72">
+    </li>
+  </ul>
 </section>
+
+</div>
 
 <!-- ============================================================
      The body, in the order the entry asked for
@@ -388,7 +377,7 @@
   
 
 <div class="ix-widget" data-ix-widget="">
-  <div class="ix-widget__header"><span class="ix-widget__eyebrow">사고 후 증상별 안내</span>
+  <div class="ix-widget__header">
     <h2 class="ix-widget__title" id="crash-triage-title">사고 이후 어떤 증상이 느껴지시나요?</h2><p class="ix-widget__text">현재 가장 가까운 증상을 선택하시면 응급실 X-ray에서 놓치기 쉬운 이유와 확인 검사를 한눈에 보실 수 있습니다.</p>
   </div>
   <div class="ix-widget__tabs" role="tablist" aria-label="사고 이후 어떤 증상이 느껴지시나요?">
@@ -530,22 +519,6 @@
 
 
 </section>
-<section class="section container" data-pulse-section="body:mechanics" id="mechanics">
-  
-
-<figure class="figure-block figure-block--diagram">
-  <div class="figure-block__frame">
-    <picture class="figure-block__media">
-      <source type="image/webp" srcset="/v2/images/mva-cervical-concussion-200w.webp 200w, /v2/images/mva-cervical-concussion-400w.webp 400w, /v2/images/mva-cervical-concussion-850w.webp 850w" sizes="(max-width: 75em) 100vw, 68.75rem">
-  <source type="image/jpeg" srcset="/v2/images/mva-cervical-concussion-200w.jpeg 200w, /v2/images/mva-cervical-concussion-400w.jpeg 400w, /v2/images/mva-cervical-concussion-850w.jpeg 850w" sizes="(max-width: 75em) 100vw, 68.75rem">
-      <img src="/v2/images/mva-cervical-concussion-200w.jpeg" width="850" height="478" alt="교통사고 추돌 시 경추 디스크와 신경근, 뇌에 동시에 작용하는 충격을 보여주는 의학 삽화" loading="lazy" decoding="async">
-    </picture>
-  </div>
-  <figcaption class="figure-block__caption">추돌 충격은 경추 디스크, 후관절, 신경근, 뇌에 동시에 작용하며, 이러한 손상은 응급실 일반 X-ray에서는 정상으로 보이는 경우가 많습니다.</figcaption>
-</figure>
-
-
-</section>
 <section class="section container" data-pulse-section="body:er-vs-md" id="er-vs-md" aria-labelledby="er-vs-md-title">
   
 
@@ -570,33 +543,33 @@
     <tbody>
       <tr>
         <th scope="row">골절 및 급성 출혈</th>
-        <td>핵심 확인 대상(X-ray / CT)</td>
-        <td class="is-highlight">응급실 영상 검토 후 후속 진료 계획 수립</td>
+        <td data-label="응급실 / 어전트케어">핵심 확인 대상(X-ray / CT)</td>
+        <td class="is-highlight" data-label="닥터유 재활통증병원(전문의)">응급실 영상 검토 후 후속 진료 계획 수립</td>
       </tr>
       <tr>
         <th scope="row">디스크·인대·후관절 손상</th>
-        <td>일반 X-ray에서 보이지 않음</td>
-        <td class="is-highlight">척추 정밀 진찰, MRI 처방 및 C-arm 유도 시술</td>
+        <td data-label="응급실 / 어전트케어">일반 X-ray에서 보이지 않음</td>
+        <td class="is-highlight" data-label="닥터유 재활통증병원(전문의)">척추 정밀 진찰, MRI 처방 및 C-arm 유도 시술</td>
       </tr>
       <tr>
         <th scope="row">팔·다리 신경 저림</th>
-        <td>대개 진통제 처방 후 퇴원</td>
-        <td class="is-highlight">원내 ABEM 근전도·신경전도 검사로 객관적 확인</td>
+        <td data-label="응급실 / 어전트케어">대개 진통제 처방 후 퇴원</td>
+        <td class="is-highlight" data-label="닥터유 재활통증병원(전문의)">원내 ABEM 근전도·신경전도 검사로 객관적 확인</td>
       </tr>
       <tr>
         <th scope="row">어깨·무릎 힘줄 손상</th>
-        <td>실시간 초음파 검사 드묾</td>
-        <td class="is-highlight">진료실 근골격 초음파로 즉시 확인</td>
+        <td data-label="응급실 / 어전트케어">실시간 초음파 검사 드묾</td>
+        <td class="is-highlight" data-label="닥터유 재활통증병원(전문의)">진료실 근골격 초음파로 즉시 확인</td>
       </tr>
       <tr>
         <th scope="row">뇌진탕·집중력 저하</th>
-        <td>CT 정상 ≠ 뇌진탕 아님</td>
-        <td class="is-highlight">뇌손상의학 전문의의 전정·경추 통합 평가</td>
+        <td data-label="응급실 / 어전트케어">CT 정상 ≠ 뇌진탕 아님</td>
+        <td class="is-highlight" data-label="닥터유 재활통증병원(전문의)">뇌손상의학 전문의의 전정·경추 통합 평가</td>
       </tr>
       <tr>
         <th scope="row">치료 연계 및 진료기록</th>
-        <td>단회 퇴원 요약지</td>
-        <td class="is-highlight">원내 물리치료 연계 및 매 진료 체계적 기록</td>
+        <td data-label="응급실 / 어전트케어">단회 퇴원 요약지</td>
+        <td class="is-highlight" data-label="닥터유 재활통증병원(전문의)">원내 물리치료 연계 및 매 진료 체계적 기록</td>
       </tr>
     </tbody>
   </table>
@@ -640,6 +613,22 @@
     </div>
   </li>
 </ol>
+
+
+</section>
+<section class="section container" data-pulse-section="body:mechanics" id="mechanics">
+  
+
+<figure class="figure-block figure-block--diagram">
+  <div class="figure-block__frame">
+    <picture class="figure-block__media">
+      <source type="image/webp" srcset="/v2/images/mva-cervical-concussion-200w.webp 200w, /v2/images/mva-cervical-concussion-400w.webp 400w, /v2/images/mva-cervical-concussion-850w.webp 850w" sizes="(max-width: 75em) 100vw, 68.75rem">
+  <source type="image/jpeg" srcset="/v2/images/mva-cervical-concussion-200w.jpeg 200w, /v2/images/mva-cervical-concussion-400w.jpeg 400w, /v2/images/mva-cervical-concussion-850w.jpeg 850w" sizes="(max-width: 75em) 100vw, 68.75rem">
+      <img src="/v2/images/mva-cervical-concussion-200w.jpeg" width="850" height="478" alt="교통사고 추돌 시 경추 디스크와 신경근, 뇌에 동시에 작용하는 충격을 보여주는 의학 삽화" loading="lazy" decoding="async">
+    </picture>
+  </div>
+  <figcaption class="figure-block__caption">추돌 충격은 경추 디스크, 후관절, 신경근, 뇌에 동시에 작용하며, 이러한 손상은 응급실 일반 X-ray에서는 정상으로 보이는 경우가 많습니다.</figcaption>
+</figure>
 
 
 </section>
@@ -693,45 +682,6 @@
         <h3 class="treatment__title">
           뇌진탕 및 뇌진탕 후 증후군</h3>
         <p class="treatment__text">머리 충격 이후의 두통, 집중력 저하, 어지럼, 수면장애입니다. 뇌진탕은 의식을 잃어야만 생기는 것이 아니며, 증상이 몇 주간 이어지기도 합니다.</p>
-      </span>
-    </div>
-  </li>
-</ul>
-
-
-</section>
-<section class="section container" data-pulse-section="body:testing" id="testing" aria-labelledby="testing-title">
-  
-
-<div class="section-heading section-heading--start">
-  <h2 class="section-heading__title" id="testing-title">손상을 확인하는 검사</h2><p class="section-heading__text">교통사고 보상은 환자분이 호소하시는 증상이 아니라 검사로 확인된 소견을 근거로 판단됩니다. 주관적인 증상을 객관적인 소견으로 바꿔 주는 검사입니다.</p>
-</div>
-
-<ul class="treatment-list">
-  <li class="treatment">
-    <div class="treatment__row">
-      <span class="treatment__main">
-        <h3 class="treatment__title">
-          근전도 및 신경전도 검사</h3>
-        <p class="treatment__text">신경이 실제로 어떻게 작동하는지를 측정합니다. &quot;팔이 저리다&quot;와 &quot;몇 번 신경근에 손상이 확인되었다&quot;의 차이를 만드는 검사입니다.</p>
-      </span>
-    </div>
-  </li>
-  <li class="treatment">
-    <div class="treatment__row">
-      <span class="treatment__main">
-        <h3 class="treatment__title">
-          근골격계 초음파</h3>
-        <p class="treatment__text">방사선 노출 없이 힘줄, 인대, 관절을 실시간으로 확인합니다. 일반 X-ray에 나타나지 않는 연부조직 손상을 찾는 데 사용합니다.</p>
-      </span>
-    </div>
-  </li>
-  <li class="treatment">
-    <div class="treatment__row">
-      <span class="treatment__main">
-        <h3 class="treatment__title">
-          투시장비(C-arm)</h3>
-        <p class="treatment__text">실시간 X-ray로 위치를 확인하여, 검사에서 확인된 바로 그 분절에 척추 주사치료를 시행합니다.</p>
       </span>
     </div>
   </li>

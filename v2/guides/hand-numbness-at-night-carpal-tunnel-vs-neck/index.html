@@ -53,7 +53,7 @@
         --><link rel="stylesheet" href="/v2/css/tokens.css?v=3da6abc9">
         <link rel="stylesheet" href="/v2/css/root.css?v=fc512214">
         <link rel="stylesheet" href="/v2/css/base.css?v=98603fb9">
-        <link rel="stylesheet" href="/v2/css/components.css?v=7ddf4354">
+        <link rel="stylesheet" href="/v2/css/components.css?v=8899ad6d">
         <link rel="stylesheet" href="/v2/css/pages.css?v=61528488"><script type="application/ld+json">
         {
           "@context": "https://schema.org",
@@ -279,32 +279,21 @@
 
 
 <!-- ============================================================
-     Hero — one of three openings
-
-     "urgent" and "offer" are the two spotlight panels, doing exactly what
-     they do on the index except that the panel title is this page's h1,
-     which is what the `heading` parameter is for. On a phone the panel runs
-     edge to edge and meets the header directly: --join-prev drops the lead's
-     top margin, which was otherwise a strip of page white between the bottom
-     of the fixed header and the top of a full-width coloured panel.
-
-     "lead" is no panel at all — a topper, the h1, the paragraph, and the
-     points set as a checklist under it. It is the right opening for a page
-     whose job is to explain rather than to convert, and it exists because a
-     navy panel on every page in the library turns a serious claim into
-     wallpaper. Its optional photograph runs full width beneath the copy,
-     where it introduces the page rather than decorating a box.
+     Hero — flagship masthead, editorial split lead, or spotlight
      ============================================================ -->
 <section class="editorial-hero" aria-labelledby="hand-numbness-guide-title" data-pulse-section="lead">
   <div class="container editorial-hero__inner editorial-hero__inner--split">
     <div class="editorial-hero__copy">
-      <p class="editorial-eyebrow"><span class="editorial-eyebrow__dot" aria-hidden="true"></span>Nerve entrapment &amp; spine</p>
+      <nav class="editorial-crumb" aria-label="Breadcrumb"><a href="/v2/">Home</a><span aria-hidden="true">/</span><a href="/v2/guides/">Clinical Guides</a>
+      </nav>
+
       <h1 class="editorial-hero__title" id="hand-numbness-guide-title">Hand numbness at night: is it carpal tunnel or your neck?</h1>
       <p class="editorial-hero__text">Waking up at 3 AM shaking a numb hand out is one of the classic reasons people seek nerve testing — yet treating the wrist when the real pinch sits in the elbow or neck (or vice versa) wastes months. Paying attention to exactly which fingers tingle narrows the search immediately.</p>
-      <div class="button-group editorial-hero__actions">
+      <div class="editorial-hero__actions">
+        <span class="editorial-hero__call-btn">
 <a href="tel:201-408-5151" class="button" data-pulse="lead.call" data-pulse-place="detail-hero"><span class="button__icon" style="--button-icon: url('/v2/assets/svgs/call.svg')" aria-hidden="true"></span>Call (201) 408-5151
 </a>
-
+</span>
 <a href="/v2/treatments/emg-nerve-conduction-study/" class="button button--ghost" data-pulse-place="detail-hero-alt">EMG / NCS Testing
 </a>
 
@@ -388,27 +377,27 @@
     <tbody>
       <tr>
         <th scope="row">Fingers affected</th>
-        <td class="is-highlight">Thumb, index, middle, half of ring</td>
-        <td>Outer ring finger &amp; pinky</td>
-        <td>Follows single dermatome + arm/shoulder ache</td>
+        <td class="is-highlight" data-label="Carpal Tunnel">Thumb, index, middle, half of ring</td>
+        <td data-label="Cubital Tunnel">Outer ring finger &amp; pinky</td>
+        <td data-label="Cervical Spine (C6–C8)">Follows single dermatome + arm/shoulder ache</td>
       </tr>
       <tr>
         <th scope="row">Why night flares it</th>
-        <td class="is-highlight">Sleeping with flexed wrists compresses canal</td>
-        <td>Sleeping with bent elbows stretches ulnar nerve</td>
-        <td>Pillow height &amp; neck rotation narrow foramen</td>
+        <td class="is-highlight" data-label="Carpal Tunnel">Sleeping with flexed wrists compresses canal</td>
+        <td data-label="Cubital Tunnel">Sleeping with bent elbows stretches ulnar nerve</td>
+        <td data-label="Cervical Spine (C6–C8)">Pillow height &amp; neck rotation narrow foramen</td>
       </tr>
       <tr>
         <th scope="row">First conservative step</th>
-        <td class="is-highlight">Neutral wrist night splint</td>
-        <td>Padded elbow extension night splint</td>
-        <td>Cervical PT &amp; ergonomic unloading</td>
+        <td class="is-highlight" data-label="Carpal Tunnel">Neutral wrist night splint</td>
+        <td data-label="Cubital Tunnel">Padded elbow extension night splint</td>
+        <td data-label="Cervical Spine (C6–C8)">Cervical PT &amp; ergonomic unloading</td>
       </tr>
       <tr>
         <th scope="row">Objective test</th>
-        <td class="is-highlight">Median nerve conduction across wrist</td>
-        <td>Ulnar conduction across elbow</td>
-        <td>Cervical needle EMG + MRI if indicated</td>
+        <td class="is-highlight" data-label="Carpal Tunnel">Median nerve conduction across wrist</td>
+        <td data-label="Cubital Tunnel">Ulnar conduction across elbow</td>
+        <td data-label="Cervical Spine (C6–C8)">Cervical needle EMG + MRI if indicated</td>
       </tr>
     </tbody>
   </table>

@@ -53,7 +53,7 @@
         --><link rel="stylesheet" href="/v2/css/tokens.css?v=3da6abc9">
         <link rel="stylesheet" href="/v2/css/root.css?v=fc512214">
         <link rel="stylesheet" href="/v2/css/base.css?v=98603fb9">
-        <link rel="stylesheet" href="/v2/css/components.css?v=7ddf4354">
+        <link rel="stylesheet" href="/v2/css/components.css?v=8899ad6d">
         <link rel="stylesheet" href="/v2/css/pages.css?v=61528488"><script type="application/ld+json">
         {
           "@context": "https://schema.org",
@@ -280,100 +280,89 @@
 
 
 <!-- ============================================================
-     Hero — one of three openings
-
-     "urgent" and "offer" are the two spotlight panels, doing exactly what
-     they do on the index except that the panel title is this page's h1,
-     which is what the `heading` parameter is for. On a phone the panel runs
-     edge to edge and meets the header directly: --join-prev drops the lead's
-     top margin, which was otherwise a strip of page white between the bottom
-     of the fixed header and the top of a full-width coloured panel.
-
-     "lead" is no panel at all — a topper, the h1, the paragraph, and the
-     points set as a checklist under it. It is the right opening for a page
-     whose job is to explain rather than to convert, and it exists because a
-     navy panel on every page in the library turns a serious claim into
-     wallpaper. Its optional photograph runs full width beneath the copy,
-     where it introduces the page rather than decorating a box.
+     Hero — flagship masthead, editorial split lead, or spotlight
      ============================================================ -->
-<section class="section section--lead section--join-prev container" aria-labelledby="accident-title" data-pulse-section="intro">
-  
-<div class="spotlight spotlight--urgent bleed-mobile">
-  <div class="spotlight__main">
-  <div class="spotlight__media"><span class="spotlight__mark" style="--spotlight-mark: url('/v2/assets/svgs/icon-injury-stroke.svg')" aria-hidden="true"></span>
-  </div>
+<div class="flagship-masthead container bleed-mobile">
+  <section class="flagship-hero" aria-labelledby="accident-title" data-pulse-section="intro">
+    <div class="flagship-hero__rings" aria-hidden="true"></div>
+    <div class="flagship-hero__grid">
+      <div class="flagship-hero__copy">
+        <nav class="flagship-crumb" aria-label="Breadcrumb">
+              <a href="/v2/">Home</a><span aria-hidden="true">/</span>
+              <span aria-current="page">Motor vehicle accidents</span>
+        </nav>
 
-  <div class="spotlight__body">
-    <p class="spotlight__eyebrow">Motor vehicle accidents</p>
-    <h1 class="spotlight__title" id="accident-title">After a crash, see a medical doctor first.</h1>
-    <p class="spotlight__text">Neck and back pain from a collision often does not arrive until days later, and the first few weeks are what decide how much of it becomes permanent. That period calls for an examination by a physician, testing where the examination justifies it, and a written record of what was found — a soft-tissue or nerve injury that goes undocumented early is hard to establish afterwards.</p>
-    <ul class="spotlight__points">
-      <li>
-<svg class="tick spotlight__tick" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false">
-  <path d="M2.5 8.5l3.8 3.8L13.5 4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
-</svg>
-<span>An examination by a physician</span></li>
-      <li>
-<svg class="tick spotlight__tick" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false">
-  <path d="M2.5 8.5l3.8 3.8L13.5 4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
-</svg>
-<span>Nerve conduction testing where the examination calls for it</span></li>
-      <li>
-<svg class="tick spotlight__tick" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false">
-  <path d="M2.5 8.5l3.8 3.8L13.5 4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
-</svg>
-<span>Image guidance for any injection into the spine or a joint</span></li>
-      <li>
-<svg class="tick spotlight__tick" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false">
-  <path d="M2.5 8.5l3.8 3.8L13.5 4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
-</svg>
-<span>Findings written into the medical record at every visit</span></li>
-    </ul>
-    <p class="spotlight__note">New Jersey auto policies include personal injury protection (PIP), which pays for medical treatment after a crash regardless of who caused it. Call with your policy details and we will go through your coverage with you.</p>
-    <div class="button-group spotlight__actions">
-<a href="tel:201-408-5151" class="button button--on-dark" data-pulse-place="spotlight-urgent"><span class="button__icon" style="--button-icon: url('/v2/assets/svgs/call.svg')" aria-hidden="true"></span>Call (201) 408-5151
+        <h1 class="flagship-hero__title" id="accident-title">After a crash, see a <span class="flagship-hero__accent">triple-board MD</span> first.</h1>
+        <p class="flagship-hero__text">Neck, back, and nerve injuries from a collision often peak 24 to 72 hours after impact — and routinely look normal on an emergency-room X-ray. Get examined, tested, treated, and documented by one physician under one roof.</p>
+        <dl class="flagship-metrics">
+          <div class="flagship-metrics__item">
+            <dt>3 Board Certs</dt>
+            <dd>PM&amp;R · EMG · Brain Injury</dd>
+          </div>
+          <div class="flagship-metrics__item">
+            <dt>Same Office</dt>
+            <dd>EMG · Ultrasound · C-Arm · PT</dd>
+          </div>
+          <div class="flagship-metrics__item">
+            <dt>NJ PIP &amp; NY</dt>
+            <dd>No-fault coverage review</dd>
+          </div>
+        </dl>
+
+        <div class="flagship-hero__actions">
+          <span class="flagship-hero__call-wrap">
+            
+<a href="tel:201-408-5151" class="button button--on-dark" data-pulse="lead.call" data-pulse-place="flagship-hero"><span class="button__icon" style="--button-icon: url('/v2/assets/svgs/call.svg')" aria-hidden="true"></span>Call (201) 408-5151
 </a>
 
-    </div>
-  </div>
-  </div>
-  <div class="spotlight__extra">
-<div class="steps"><h2 class="steps__title">Your path to recovery</h2>
-  <ol class="steps__list">
-    <li class="step">
-      <span class="step__num" aria-hidden="true">1</span>
-      <span class="step__body">
-        <span class="step__title">Making an appointment</span>
-        <span class="step__text">Call with the date of the accident, any insurance information, and a description of your symptoms.</span>
-      </span>
-    </li>
-    <li class="step">
-      <span class="step__num" aria-hidden="true">2</span>
-      <span class="step__body">
-        <span class="step__title">The first visit</span>
-        <span class="step__text">Dr. Yoo takes a history and may examine or test you for further symptoms or injuries.</span>
-      </span>
-    </li>
-    <li class="step">
-      <span class="step__num" aria-hidden="true">3</span>
-      <span class="step__body">
-        <span class="step__title">Treatment</span>
-        <span class="step__text">Depending on the diagnosis, this may involve physical therapy, medication, or an image-guided injection. Most injuries from a collision are managed without surgery.</span>
-      </span>
-    </li>
-    <li class="step">
-      <span class="step__num" aria-hidden="true">4</span>
-      <span class="step__body">
-        <span class="step__title">Your records</span>
-        <span class="step__text">Findings from each visit are documented in your medical record. Copies can be released to you, to an insurer, or to an attorney at your request.</span>
-      </span>
-    </li>
-  </ol>
-</div>
-</div>
-</div>
+          </span>
+          <a class="flagship-hero__jump" href="#crash-triage">Check your symptoms <span aria-hidden="true">↓</span></a>
+        </div>
+        <p class="flagship-hero__note">New Jersey auto policies include personal injury protection (PIP), which pays for medical treatment after a crash regardless of who caused it. Call with your policy details and we will go through your coverage with you.</p>
+      </div>
 
+      <div class="flagship-hero__visual">
+        <figure class="flagship-hero__stage">
+          <picture class="flagship-hero__art">
+      <source type="image/webp" srcset="/v2/images/flagship-mva-scene-200w.webp 200w, /v2/images/flagship-mva-scene-400w.webp 400w, /v2/images/flagship-mva-scene-850w.webp 850w" sizes="(max-width: 62.4375em) 100vw, 46vw">
+  <source type="image/jpeg" srcset="/v2/images/flagship-mva-scene-200w.jpeg 200w, /v2/images/flagship-mva-scene-400w.jpeg 400w, /v2/images/flagship-mva-scene-850w.jpeg 850w" sizes="(max-width: 62.4375em) 100vw, 46vw">
+      <img src="/v2/images/flagship-mva-scene-200w.jpeg" width="850" height="478" alt="Editorial illustration of a commuter highway transitioning through diagnostic spinal and nerve evaluation into a modern Englewood clinic" loading="eager" decoding="async">
+    </picture>
+        </figure>
+        <div class="flagship-doctor">
+          <img class="flagship-doctor__avatar" src="/v2/assets/images/author-dryoo.png" alt="Jason J. Yoo, MD · 4.9★" width="48" height="48" loading="eager" decoding="async">
+          <div class="flagship-doctor__meta">
+            <strong>Jason J. Yoo, MD · 4.9★</strong>
+            <span>ABPMR · ABEM Electrodiagnostics · Brain Injury Medicine · EN/KR</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="credentials" aria-label="Dr. Yoo&#39;s credentials and board certifications">
+  <ul class="credentials__list">
+    <li class="credentials__item">
+      <img src="/v2/assets/images/badge-patients-choice.webp" alt="Patients&#39; Top Choice Award, U.S. News &amp; World Report" loading="lazy" decoding="async" height="72">
+    </li>
+    <li class="credentials__item">
+      <img src="/v2/assets/svgs/badge-yonsei.svg" alt="Yonsei University College of Medicine" loading="lazy" decoding="async" height="72">
+    </li>
+    <li class="credentials__item">
+      <img src="/v2/assets/images/badge-aapmr.png" alt="American Academy of Physical Medicine and Rehabilitation" loading="lazy" decoding="async" height="72">
+    </li>
+    <li class="credentials__item">
+      <img src="/v2/assets/images/badge-abem.png" alt="American Board of Electrodiagnostic Medicine" loading="lazy" decoding="async" height="72">
+    </li>
+    <li class="credentials__item">
+      <img src="/v2/assets/images/badge-bim.png" alt="ABPMR Brain Injury Medicine, board certified" loading="lazy" decoding="async" height="72">
+    </li>
+    <li class="credentials__item">
+      <img src="/v2/assets/images/badge-abpmr10.png" alt="ABPMR board certified, 10 years" loading="lazy" decoding="async" height="72">
+    </li>
+  </ul>
 </section>
+
+</div>
 
 <!-- ============================================================
      The body, in the order the entry asked for
@@ -387,7 +376,7 @@
   
 
 <div class="ix-widget" data-ix-widget="">
-  <div class="ix-widget__header"><span class="ix-widget__eyebrow">Post-collision symptom guide</span>
+  <div class="ix-widget__header">
     <h2 class="ix-widget__title" id="crash-triage-title">What are you noticing since the accident?</h2><p class="ix-widget__text">Tap the pattern closest to how you feel to see why plain ER X-rays often miss it and which physician test confirms it.</p>
   </div>
   <div class="ix-widget__tabs" role="tablist" aria-label="What are you noticing since the accident?">
@@ -529,22 +518,6 @@
 
 
 </section>
-<section class="section container" data-pulse-section="body:mechanics" id="mechanics">
-  
-
-<figure class="figure-block figure-block--diagram">
-  <div class="figure-block__frame">
-    <picture class="figure-block__media">
-      <source type="image/webp" srcset="/v2/images/mva-cervical-concussion-200w.webp 200w, /v2/images/mva-cervical-concussion-400w.webp 400w, /v2/images/mva-cervical-concussion-850w.webp 850w" sizes="(max-width: 75em) 100vw, 68.75rem">
-  <source type="image/jpeg" srcset="/v2/images/mva-cervical-concussion-200w.jpeg 200w, /v2/images/mva-cervical-concussion-400w.jpeg 400w, /v2/images/mva-cervical-concussion-850w.jpeg 850w" sizes="(max-width: 75em) 100vw, 68.75rem">
-      <img src="/v2/images/mva-cervical-concussion-200w.jpeg" width="850" height="478" alt="Anatomical illustration of cervical spine acceleration-deceleration forces, nerve roots, and mild concussion mechanics during a collision" loading="lazy" decoding="async">
-    </picture>
-  </div>
-  <figcaption class="figure-block__caption">Collision forces load the cervical discs, facet joints, nerve roots, and brain simultaneously — structures that routinely appear normal on an emergency-room X-ray.</figcaption>
-</figure>
-
-
-</section>
 <section class="section container" data-pulse-section="body:er-vs-md" id="er-vs-md" aria-labelledby="er-vs-md-title">
   
 
@@ -569,33 +542,33 @@
     <tbody>
       <tr>
         <th scope="row">Fractures &amp; acute bleeding</th>
-        <td>Primary focus (X-ray / CT)</td>
-        <td class="is-highlight">Reviews ER films and builds full follow-up plan</td>
+        <td data-label="Emergency Room / Urgent Care">Primary focus (X-ray / CT)</td>
+        <td class="is-highlight" data-label="Dr. Yoo Rehab Clinic (PM&amp;R MD)">Reviews ER films and builds full follow-up plan</td>
       </tr>
       <tr>
         <th scope="row">Discs, ligaments &amp; facet joints</th>
-        <td>Not visible on plain X-ray</td>
-        <td class="is-highlight">Detailed spine exam, MRI orders &amp; C-arm guided care</td>
+        <td data-label="Emergency Room / Urgent Care">Not visible on plain X-ray</td>
+        <td class="is-highlight" data-label="Dr. Yoo Rehab Clinic (PM&amp;R MD)">Detailed spine exam, MRI orders &amp; C-arm guided care</td>
       </tr>
       <tr>
         <th scope="row">Arm or leg nerve numbness</th>
-        <td>Typically discharged with pills</td>
-        <td class="is-highlight">In-office ABEM board-certified EMG &amp; nerve conduction study</td>
+        <td data-label="Emergency Room / Urgent Care">Typically discharged with pills</td>
+        <td class="is-highlight" data-label="Dr. Yoo Rehab Clinic (PM&amp;R MD)">In-office ABEM board-certified EMG &amp; nerve conduction study</td>
       </tr>
       <tr>
         <th scope="row">Shoulder / knee soft tissue</th>
-        <td>Rarely imaged live</td>
-        <td class="is-highlight">Real-time musculoskeletal ultrasound evaluation</td>
+        <td data-label="Emergency Room / Urgent Care">Rarely imaged live</td>
+        <td class="is-highlight" data-label="Dr. Yoo Rehab Clinic (PM&amp;R MD)">Real-time musculoskeletal ultrasound evaluation</td>
       </tr>
       <tr>
         <th scope="row">Concussion &amp; focus issues</th>
-        <td>Normal CT ≠ cleared of concussion</td>
-        <td class="is-highlight">Brain Injury Medicine board-certified evaluation</td>
+        <td data-label="Emergency Room / Urgent Care">Normal CT ≠ cleared of concussion</td>
+        <td class="is-highlight" data-label="Dr. Yoo Rehab Clinic (PM&amp;R MD)">Brain Injury Medicine board-certified evaluation</td>
       </tr>
       <tr>
         <th scope="row">Continuity &amp; records</th>
-        <td>Single discharge summary</td>
-        <td class="is-highlight">Ongoing MD care, in-house PT, complete visit-by-visit record</td>
+        <td data-label="Emergency Room / Urgent Care">Single discharge summary</td>
+        <td class="is-highlight" data-label="Dr. Yoo Rehab Clinic (PM&amp;R MD)">Ongoing MD care, in-house PT, complete visit-by-visit record</td>
       </tr>
     </tbody>
   </table>
@@ -639,6 +612,22 @@
     </div>
   </li>
 </ol>
+
+
+</section>
+<section class="section container" data-pulse-section="body:mechanics" id="mechanics">
+  
+
+<figure class="figure-block figure-block--diagram">
+  <div class="figure-block__frame">
+    <picture class="figure-block__media">
+      <source type="image/webp" srcset="/v2/images/mva-cervical-concussion-200w.webp 200w, /v2/images/mva-cervical-concussion-400w.webp 400w, /v2/images/mva-cervical-concussion-850w.webp 850w" sizes="(max-width: 75em) 100vw, 68.75rem">
+  <source type="image/jpeg" srcset="/v2/images/mva-cervical-concussion-200w.jpeg 200w, /v2/images/mva-cervical-concussion-400w.jpeg 400w, /v2/images/mva-cervical-concussion-850w.jpeg 850w" sizes="(max-width: 75em) 100vw, 68.75rem">
+      <img src="/v2/images/mva-cervical-concussion-200w.jpeg" width="850" height="478" alt="Anatomical illustration of cervical spine acceleration-deceleration forces, nerve roots, and mild concussion mechanics during a collision" loading="lazy" decoding="async">
+    </picture>
+  </div>
+  <figcaption class="figure-block__caption">Collision forces load the cervical discs, facet joints, nerve roots, and brain simultaneously — structures that routinely appear normal on an emergency-room X-ray.</figcaption>
+</figure>
 
 
 </section>
@@ -692,45 +681,6 @@
         <h3 class="treatment__title">
           Concussion and post-concussion symptoms</h3>
         <p class="treatment__text">Headache, poor concentration, dizziness and disturbed sleep after a head impact. A concussion does not require losing consciousness, and the symptoms can persist for weeks after one.</p>
-      </span>
-    </div>
-  </li>
-</ul>
-
-
-</section>
-<section class="section container" data-pulse-section="body:testing" id="testing" aria-labelledby="testing-title">
-  
-
-<div class="section-heading section-heading--start">
-  <h2 class="section-heading__title" id="testing-title">How an injury gets established</h2><p class="section-heading__text">An accident claim turns on what can be demonstrated rather than on what is reported. These are the tests that turn a symptom into a finding.</p>
-</div>
-
-<ul class="treatment-list">
-  <li class="treatment">
-    <div class="treatment__row">
-      <span class="treatment__main">
-        <h3 class="treatment__title">
-          Electromyography (EMG) and nerve conduction study</h3>
-        <p class="treatment__text">Measures what a nerve is actually doing. It is the difference between &quot;my arm feels numb&quot; and a documented nerve injury at a named level.</p>
-      </span>
-    </div>
-  </li>
-  <li class="treatment">
-    <div class="treatment__row">
-      <span class="treatment__main">
-        <h3 class="treatment__title">
-          Musculoskeletal ultrasound</h3>
-        <p class="treatment__text">Live imaging of tendons, ligaments and joints, with no radiation — used to find soft-tissue damage that plain films do not show.</p>
-      </span>
-    </div>
-  </li>
-  <li class="treatment">
-    <div class="treatment__row">
-      <span class="treatment__main">
-        <h3 class="treatment__title">
-          C-arm fluoroscopy</h3>
-        <p class="treatment__text">Real-time X-ray guidance, so a spinal injection reaches the exact level the testing identified.</p>
       </span>
     </div>
   </li>

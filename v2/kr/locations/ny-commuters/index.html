@@ -53,7 +53,7 @@
         --><link rel="stylesheet" href="/v2/css/tokens.css?v=3da6abc9">
         <link rel="stylesheet" href="/v2/css/root.css?v=fc512214">
         <link rel="stylesheet" href="/v2/css/base.css?v=98603fb9">
-        <link rel="stylesheet" href="/v2/css/components.css?v=7ddf4354">
+        <link rel="stylesheet" href="/v2/css/components.css?v=8899ad6d">
         <link rel="preload" as="font" type="font/woff2" href="/v2/assets/fonts/pretendard-ko-core.woff2" crossorigin="">
         <link rel="stylesheet" href="/v2/css/korean.css?v=2b51d48b">
         <link rel="stylesheet" href="/v2/css/pages.css?v=61528488"><script type="application/ld+json">
@@ -280,32 +280,21 @@
 
 
 <!-- ============================================================
-     Hero — one of three openings
-
-     "urgent" and "offer" are the two spotlight panels, doing exactly what
-     they do on the index except that the panel title is this page's h1,
-     which is what the `heading` parameter is for. On a phone the panel runs
-     edge to edge and meets the header directly: --join-prev drops the lead's
-     top margin, which was otherwise a strip of page white between the bottom
-     of the fixed header and the top of a full-width coloured panel.
-
-     "lead" is no panel at all — a topper, the h1, the paragraph, and the
-     points set as a checklist under it. It is the right opening for a page
-     whose job is to explain rather than to convert, and it exists because a
-     navy panel on every page in the library turns a serious claim into
-     wallpaper. Its optional photograph runs full width beneath the copy,
-     where it introduces the page rather than decorating a box.
+     Hero — flagship masthead, editorial split lead, or spotlight
      ============================================================ -->
 <section class="editorial-hero" aria-labelledby="ny-commuters-title" data-pulse-section="lead">
   <div class="container editorial-hero__inner editorial-hero__inner--split">
     <div class="editorial-hero__copy">
-      <p class="editorial-eyebrow"><span class="editorial-eyebrow__dot" aria-hidden="true"></span>맨해튼 · 어퍼웨스트 · 워싱턴하이츠 · 브롱스 · 락랜드카운티</p>
+      <nav class="editorial-crumb" aria-label="현재 위치"><a href="/v2/kr/">홈</a><span aria-hidden="true">/</span><a href="/v2/kr/contact/">오시는 길</a>
+      </nav>
+
       <h1 class="editorial-hero__title" id="ny-commuters-title">조지워싱턴 브리지 건너 10분, 대형 병원 대기 없는 한인 전문의 진료</h1>
       <p class="editorial-hero__text">실제로 본원을 찾는 환자 다섯 분 중 한 분은 뉴욕 지역에서 오십니다. 맨해튼·브롱스에서 GWB를 건너오거나 락랜드카운티에서 팰리세이즈 파크웨이를 타고 내려오시는 분, 그리고 뉴욕 자동차보험으로 뉴저지 도로에서 사고를 당하신 통근 운전자분들을 위해 신속한 진찰과 검사를 제공합니다.</p>
-      <div class="button-group editorial-hero__actions">
+      <div class="editorial-hero__actions">
+        <span class="editorial-hero__call-btn">
 <a href="tel:201-408-5151" class="button" data-pulse="lead.call" data-pulse-place="detail-hero"><span class="button__icon" style="--button-icon: url('/v2/assets/svgs/call.svg')" aria-hidden="true"></span>(201) 408-5151로 전화하기
 </a>
-
+</span>
 <a href="/v2/kr/nj-car-accident-pip-guide/" class="button button--ghost" data-pulse-place="detail-hero-alt">뉴저지 PIP · 뉴욕 운전자 안내
 </a>
 
@@ -429,23 +418,23 @@
     <tbody>
       <tr>
         <th scope="row">전문의 일관 진료</th>
-        <td class="is-highlight">유중선 원장이 진찰·근전도·모든 영상 유도 주사를 직접 시행</td>
-        <td>진찰, 근전도실, 주사센터가 각각 분리되는 경우 많음</td>
+        <td class="is-highlight" data-label="닥터유 재활통증병원(잉글우드)">유중선 원장이 진찰·근전도·모든 영상 유도 주사를 직접 시행</td>
+        <td data-label="뉴욕 대형 대학병원 시스템">진찰, 근전도실, 주사센터가 각각 분리되는 경우 많음</td>
       </tr>
       <tr>
         <th scope="row">예약 및 검사 속도</th>
-        <td class="is-highlight">전화로 빠른 예약, 평일 주 5일 및 토요일 예약 진료</td>
-        <td>진찰 후 검사·시술까지 수주~수개월 대기 빈번</td>
+        <td class="is-highlight" data-label="닥터유 재활통증병원(잉글우드)">전화로 빠른 예약, 평일 주 5일 및 토요일 예약 진료</td>
+        <td data-label="뉴욕 대형 대학병원 시스템">진찰 후 검사·시술까지 수주~수개월 대기 빈번</td>
       </tr>
       <tr>
         <th scope="row">한국어 소통</th>
-        <td class="is-highlight">연세대·몬테피오레 수련 원장의 직접 한국어 설명</td>
-        <td>통역 연결 또는 한인 전문의 선택지 제한</td>
+        <td class="is-highlight" data-label="닥터유 재활통증병원(잉글우드)">연세대·몬테피오레 수련 원장의 직접 한국어 설명</td>
+        <td data-label="뉴욕 대형 대학병원 시스템">통역 연결 또는 한인 전문의 선택지 제한</td>
       </tr>
       <tr>
         <th scope="row">주차 및 접근성</th>
-        <td class="is-highlight">25 Rockwood Place 건물 주차장 바로 이용</td>
-        <td>높은 도심 주차비와 복잡한 건물 이동</td>
+        <td class="is-highlight" data-label="닥터유 재활통증병원(잉글우드)">25 Rockwood Place 건물 주차장 바로 이용</td>
+        <td data-label="뉴욕 대형 대학병원 시스템">높은 도심 주차비와 복잡한 건물 이동</td>
       </tr>
     </tbody>
   </table>

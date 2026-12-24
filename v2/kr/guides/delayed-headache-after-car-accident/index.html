@@ -53,7 +53,7 @@
         --><link rel="stylesheet" href="/v2/css/tokens.css?v=3da6abc9">
         <link rel="stylesheet" href="/v2/css/root.css?v=fc512214">
         <link rel="stylesheet" href="/v2/css/base.css?v=98603fb9">
-        <link rel="stylesheet" href="/v2/css/components.css?v=7ddf4354">
+        <link rel="stylesheet" href="/v2/css/components.css?v=8899ad6d">
         <link rel="preload" as="font" type="font/woff2" href="/v2/assets/fonts/pretendard-ko-core.woff2" crossorigin="">
         <link rel="stylesheet" href="/v2/css/korean.css?v=2b51d48b">
         <link rel="stylesheet" href="/v2/css/pages.css?v=61528488"><script type="application/ld+json">
@@ -280,32 +280,21 @@
 
 
 <!-- ============================================================
-     Hero — one of three openings
-
-     "urgent" and "offer" are the two spotlight panels, doing exactly what
-     they do on the index except that the panel title is this page's h1,
-     which is what the `heading` parameter is for. On a phone the panel runs
-     edge to edge and meets the header directly: --join-prev drops the lead's
-     top margin, which was otherwise a strip of page white between the bottom
-     of the fixed header and the top of a full-width coloured panel.
-
-     "lead" is no panel at all — a topper, the h1, the paragraph, and the
-     points set as a checklist under it. It is the right opening for a page
-     whose job is to explain rather than to convert, and it exists because a
-     navy panel on every page in the library turns a serious claim into
-     wallpaper. Its optional photograph runs full width beneath the copy,
-     where it introduces the page rather than decorating a box.
+     Hero — flagship masthead, editorial split lead, or spotlight
      ============================================================ -->
 <section class="editorial-hero" aria-labelledby="delayed-headache-title" data-pulse-section="lead">
   <div class="container editorial-hero__inner editorial-hero__inner--split">
     <div class="editorial-hero__copy">
-      <p class="editorial-eyebrow"><span class="editorial-eyebrow__dot" aria-hidden="true"></span>뇌손상 · 상부 경추</p>
+      <nav class="editorial-crumb" aria-label="현재 위치"><a href="/v2/kr/">홈</a><span aria-hidden="true">/</span><a href="/v2/kr/guides/">진료 비교 가이드</a>
+      </nav>
+
       <h1 class="editorial-hero__title" id="delayed-headache-title">교통사고 후 며칠 뒤 시작되는 두통, 뇌진탕인가요 목 때문인가요?</h1>
       <p class="editorial-hero__text">추돌 사고 당시 머리를 부딪히지도 않았고 기절하지도 않아 안심했는데, 2~5일 뒤부터 두통, 눈 피로감, 어지럼, 집중력 저하가 시작되는 경우가 흔합니다. 급격한 가감속 충격이 뇌와 상부 경추 관절에 동시에 작용하므로 두 영역을 함께 평가해야 합니다.</p>
-      <div class="button-group editorial-hero__actions">
+      <div class="editorial-hero__actions">
+        <span class="editorial-hero__call-btn">
 <a href="tel:201-408-5151" class="button" data-pulse="lead.call" data-pulse-place="detail-hero"><span class="button__icon" style="--button-icon: url('/v2/assets/svgs/call.svg')" aria-hidden="true"></span>(201) 408-5151로 전화하기
 </a>
-
+</span>
 <a href="/v2/kr/conditions/concussion/" class="button button--ghost" data-pulse-place="detail-hero-alt">뇌진탕 진료 안내
 </a>
 
@@ -385,23 +374,23 @@
     <tbody>
       <tr>
         <th scope="row">통증 양상</th>
-        <td class="is-highlight">머리 전체 눌림감, 이마·눈 뒤 묵직함</td>
-        <td>뒤통수 아래에서 한쪽 관자놀이·눈 뒤로 퍼짐</td>
+        <td class="is-highlight" data-label="뇌진탕 후 두통">머리 전체 눌림감, 이마·눈 뒤 묵직함</td>
+        <td data-label="경추성(목) 두통">뒤통수 아래에서 한쪽 관자놀이·눈 뒤로 퍼짐</td>
       </tr>
       <tr>
         <th scope="row">악화 요인</th>
-        <td class="is-highlight">화면·독서, 밝은 빛, 복잡한 장소</td>
-        <td>고개 회전, 거울 확인, 오래 앉은 자세</td>
+        <td class="is-highlight" data-label="뇌진탕 후 두통">화면·독서, 밝은 빛, 복잡한 장소</td>
+        <td data-label="경추성(목) 두통">고개 회전, 거울 확인, 오래 앉은 자세</td>
       </tr>
       <tr>
         <th scope="row">동반 증상</th>
-        <td class="is-highlight">어지럼, 멍함, 피로, 수면 패턴 변화</td>
-        <td>목 뻣뻣함, 뒤통수 아래 누를 때 압통</td>
+        <td class="is-highlight" data-label="뇌진탕 후 두통">어지럼, 멍함, 피로, 수면 패턴 변화</td>
+        <td data-label="경추성(목) 두통">목 뻣뻣함, 뒤통수 아래 누를 때 압통</td>
       </tr>
       <tr>
         <th scope="row">표적 치료</th>
-        <td class="is-highlight">전정·시각 재활, 단계적 일상 복귀</td>
-        <td>경추 물리치료, 후두·후관절 신경차단술</td>
+        <td class="is-highlight" data-label="뇌진탕 후 두통">전정·시각 재활, 단계적 일상 복귀</td>
+        <td data-label="경추성(목) 두통">경추 물리치료, 후두·후관절 신경차단술</td>
       </tr>
     </tbody>
   </table>

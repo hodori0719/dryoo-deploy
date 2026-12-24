@@ -53,7 +53,7 @@
         --><link rel="stylesheet" href="/v2/css/tokens.css?v=3da6abc9">
         <link rel="stylesheet" href="/v2/css/root.css?v=fc512214">
         <link rel="stylesheet" href="/v2/css/base.css?v=98603fb9">
-        <link rel="stylesheet" href="/v2/css/components.css?v=7ddf4354">
+        <link rel="stylesheet" href="/v2/css/components.css?v=8899ad6d">
         <link rel="stylesheet" href="/v2/css/pages.css?v=61528488"><script type="application/ld+json">
         {
           "@context": "https://schema.org",
@@ -279,26 +279,14 @@
 
 
 <!-- ============================================================
-     Hero — one of three openings
-
-     "urgent" and "offer" are the two spotlight panels, doing exactly what
-     they do on the index except that the panel title is this page's h1,
-     which is what the `heading` parameter is for. On a phone the panel runs
-     edge to edge and meets the header directly: --join-prev drops the lead's
-     top margin, which was otherwise a strip of page white between the bottom
-     of the fixed header and the top of a full-width coloured panel.
-
-     "lead" is no panel at all — a topper, the h1, the paragraph, and the
-     points set as a checklist under it. It is the right opening for a page
-     whose job is to explain rather than to convert, and it exists because a
-     navy panel on every page in the library turns a serious claim into
-     wallpaper. Its optional photograph runs full width beneath the copy,
-     where it introduces the page rather than decorating a box.
+     Hero — flagship masthead, editorial split lead, or spotlight
      ============================================================ -->
 <section class="editorial-hero" aria-labelledby="cubital-tunnel-syndrome-title" data-pulse-section="lead">
   <div class="container editorial-hero__inner editorial-hero__inner--split">
     <div class="editorial-hero__copy">
-      <p class="editorial-eyebrow"><span class="editorial-eyebrow__dot" aria-hidden="true"></span>Elbow, hand &amp; peripheral nerves</p>
+      <nav class="editorial-crumb" aria-label="Breadcrumb"><a href="/v2/">Home</a><span aria-hidden="true">/</span><a href="/v2/treatments/">Treatments</a>
+      </nav>
+
       <h1 class="editorial-hero__title" id="cubital-tunnel-syndrome-title">Cubital tunnel syndrome</h1>
       <p class="editorial-hero__text">Cubital tunnel syndrome is the second most common peripheral nerve entrapment in the arm after carpal tunnel syndrome. It occurs when the ulnar nerve — the “funny bone” nerve running through a narrow tunnel on the inner side of the elbow — becomes stretched or compressed by prolonged elbow bending or leaning on desks and armrests.</p>
     </div>
@@ -381,18 +369,18 @@
     <tbody>
       <tr>
         <th scope="row">Cubital tunnel syndrome</th>
-        <td class="is-highlight">Ring finger (outer half) and pinky finger</td>
-        <td>Inner elbow (ulnar nerve)</td>
+        <td class="is-highlight" data-label="Fingers affected">Ring finger (outer half) and pinky finger</td>
+        <td data-label="Compression site">Inner elbow (ulnar nerve)</td>
       </tr>
       <tr>
         <th scope="row">Carpal tunnel syndrome</th>
-        <td class="is-highlight">Thumb, index, middle, and half of ring finger</td>
-        <td>Wrist canal (median nerve)</td>
+        <td class="is-highlight" data-label="Fingers affected">Thumb, index, middle, and half of ring finger</td>
+        <td data-label="Compression site">Wrist canal (median nerve)</td>
       </tr>
       <tr>
         <th scope="row">C8 cervical radiculopathy</th>
-        <td class="is-highlight">Ring and pinky fingers + inner forearm/neck ache</td>
-        <td>Lower neck spinal root</td>
+        <td class="is-highlight" data-label="Fingers affected">Ring and pinky fingers + inner forearm/neck ache</td>
+        <td data-label="Compression site">Lower neck spinal root</td>
       </tr>
     </tbody>
   </table>

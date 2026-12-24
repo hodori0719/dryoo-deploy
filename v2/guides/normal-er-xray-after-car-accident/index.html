@@ -53,7 +53,7 @@
         --><link rel="stylesheet" href="/v2/css/tokens.css?v=3da6abc9">
         <link rel="stylesheet" href="/v2/css/root.css?v=fc512214">
         <link rel="stylesheet" href="/v2/css/base.css?v=98603fb9">
-        <link rel="stylesheet" href="/v2/css/components.css?v=7ddf4354">
+        <link rel="stylesheet" href="/v2/css/components.css?v=8899ad6d">
         <link rel="stylesheet" href="/v2/css/pages.css?v=61528488"><script type="application/ld+json">
         {
           "@context": "https://schema.org",
@@ -279,32 +279,21 @@
 
 
 <!-- ============================================================
-     Hero — one of three openings
-
-     "urgent" and "offer" are the two spotlight panels, doing exactly what
-     they do on the index except that the panel title is this page's h1,
-     which is what the `heading` parameter is for. On a phone the panel runs
-     edge to edge and meets the header directly: --join-prev drops the lead's
-     top margin, which was otherwise a strip of page white between the bottom
-     of the fixed header and the top of a full-width coloured panel.
-
-     "lead" is no panel at all — a topper, the h1, the paragraph, and the
-     points set as a checklist under it. It is the right opening for a page
-     whose job is to explain rather than to convert, and it exists because a
-     navy panel on every page in the library turns a serious claim into
-     wallpaper. Its optional photograph runs full width beneath the copy,
-     where it introduces the page rather than decorating a box.
+     Hero — flagship masthead, editorial split lead, or spotlight
      ============================================================ -->
 <section class="editorial-hero" aria-labelledby="er-xray-guide-title" data-pulse-section="lead">
   <div class="container editorial-hero__inner editorial-hero__inner--split">
     <div class="editorial-hero__copy">
-      <p class="editorial-eyebrow"><span class="editorial-eyebrow__dot" aria-hidden="true"></span>Car accident clinical guide</p>
+      <nav class="editorial-crumb" aria-label="Breadcrumb"><a href="/v2/">Home</a><span aria-hidden="true">/</span><a href="/v2/guides/">Clinical Guides</a>
+      </nav>
+
       <h1 class="editorial-hero__title" id="er-xray-guide-title">Why your ER X-ray was normal — and why you still hurt.</h1>
       <p class="editorial-hero__text">One of the most common things patients hear after a crash is “your X-rays look fine, take ibuprofen and follow up if needed.” Two days later, their neck locks up, headaches start, or an arm begins tingling. An emergency-room X-ray does one critical job — ruling out broken bones — while leaving soft tissue, discs, and nerves completely unseen.</p>
-      <div class="button-group editorial-hero__actions">
+      <div class="editorial-hero__actions">
+        <span class="editorial-hero__call-btn">
 <a href="tel:201-408-5151" class="button" data-pulse="lead.call" data-pulse-place="detail-hero"><span class="button__icon" style="--button-icon: url('/v2/assets/svgs/call.svg')" aria-hidden="true"></span>Call (201) 408-5151
 </a>
-
+</span>
 <a href="/v2/car-accident-injury/" class="button button--ghost" data-pulse-place="detail-hero-alt">Car Accident Injury Care
 </a>
 
@@ -385,28 +374,28 @@
     <tbody>
       <tr>
         <th scope="row">Fractured vertebra or bone</th>
-        <td>Yes — primary ER purpose</td>
-        <td class="is-highlight">Reviewed alongside alignment and stability</td>
+        <td data-label="Visible on ER X-ray?">Yes — primary ER purpose</td>
+        <td class="is-highlight" data-label="How a physician finds it">Reviewed alongside alignment and stability</td>
       </tr>
       <tr>
         <th scope="row">Herniated or bulging disc</th>
-        <td>No</td>
-        <td class="is-highlight">Neurological spine exam + targeted MRI</td>
+        <td data-label="Visible on ER X-ray?">No</td>
+        <td class="is-highlight" data-label="How a physician finds it">Neurological spine exam + targeted MRI</td>
       </tr>
       <tr>
         <th scope="row">Pinched arm or leg nerve</th>
-        <td>No</td>
-        <td class="is-highlight">ABEM board-certified EMG &amp; nerve conduction study</td>
+        <td data-label="Visible on ER X-ray?">No</td>
+        <td class="is-highlight" data-label="How a physician finds it">ABEM board-certified EMG &amp; nerve conduction study</td>
       </tr>
       <tr>
         <th scope="row">Rotator cuff or knee tear</th>
-        <td>No</td>
-        <td class="is-highlight">Real-time musculoskeletal ultrasound in the exam room</td>
+        <td data-label="Visible on ER X-ray?">No</td>
+        <td class="is-highlight" data-label="How a physician finds it">Real-time musculoskeletal ultrasound in the exam room</td>
       </tr>
       <tr>
         <th scope="row">Concussion / mild brain injury</th>
-        <td>No (nor on routine CT)</td>
-        <td class="is-highlight">Neurological, vestibular, and cervical specialist exam</td>
+        <td data-label="Visible on ER X-ray?">No (nor on routine CT)</td>
+        <td class="is-highlight" data-label="How a physician finds it">Neurological, vestibular, and cervical specialist exam</td>
       </tr>
     </tbody>
   </table>
