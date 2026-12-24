@@ -53,7 +53,7 @@
         --><link rel="stylesheet" href="/v2/css/tokens.css?v=3da6abc9">
         <link rel="stylesheet" href="/v2/css/root.css?v=fc512214">
         <link rel="stylesheet" href="/v2/css/base.css?v=98603fb9">
-        <link rel="stylesheet" href="/v2/css/components.css?v=6de74f15">
+        <link rel="stylesheet" href="/v2/css/components.css?v=7ddf4354">
         <link rel="stylesheet" href="/v2/css/pages.css?v=61528488"><script type="application/ld+json">
         {
           "@context": "https://schema.org",
@@ -383,65 +383,262 @@
      conditions.js rather than a template decision made once for all of them.
      See `contentBlock` in components.html for what each type renders.
      ============================================================ -->
+<section class="section container" data-pulse-section="body:crash-triage" id="crash-triage" aria-labelledby="crash-triage-title">
+  
+
+<div class="ix-widget" data-ix-widget="">
+  <div class="ix-widget__header"><span class="ix-widget__eyebrow">Post-collision symptom guide</span>
+    <h2 class="ix-widget__title" id="crash-triage-title">What are you noticing since the accident?</h2><p class="ix-widget__text">Tap the pattern closest to how you feel to see why plain ER X-rays often miss it and which physician test confirms it.</p>
+  </div>
+  <div class="ix-widget__tabs" role="tablist" aria-label="What are you noticing since the accident?">
+    <button type="button" class="ix-widget__tab is-active" role="tab" aria-selected="true" data-ix-tab="neck-stiff">
+      Neck stiffness &amp; base-of-skull ache
+    </button>
+    <button type="button" class="ix-widget__tab" role="tab" aria-selected="false" data-ix-tab="tingling">
+      Arm or leg tingling / shooting pain
+    </button>
+    <button type="button" class="ix-widget__tab" role="tab" aria-selected="false" data-ix-tab="headache-fog">
+      Headache, dizziness or mental fog
+    </button>
+    <button type="button" class="ix-widget__tab" role="tab" aria-selected="false" data-ix-tab="shoulder-knee">
+      Shoulder seatbelt or knee dashboard pain
+    </button>
+  </div>
+  <div class="ix-widget__panels">
+    <div class="ix-widget__panel is-active" role="tabpanel" data-ix-panel="neck-stiff">
+      <div class="ix-widget__summary">
+        <h3 class="ix-widget__panel-title">Whiplash, facet joint sprain &amp; cervical disc load</h3>
+        <p class="ix-widget__panel-text">Adrenaline often masks soft-tissue injury at the scene; stiffness and painful head rotation typically build 24 to 72 hours after impact.</p>
+      </div>
+      <dl class="ix-widget__facts">
+        <div class="ix-widget__fact">
+          <dt>Why ER X-rays look normal</dt>
+          <dd>Plain X-rays check for broken bones, not facet capsules, ligaments, or discs</dd>
+        </div>
+        <div class="ix-widget__fact">
+          <dt>Physician next step</dt>
+          <dd>Cervical orthopedic/neurological exam, targeted rehab, or image-guided care if persistent</dd>
+        </div>
+      </dl>
+      <div class="ix-widget__links">
+        <a class="ix-widget__link" href="/v2/conditions/whiplash/">Whiplash reference <span aria-hidden="true">→</span></a>
+        <a class="ix-widget__link" href="/v2/guides/normal-er-xray-after-car-accident/">Normal ER X-ray guide <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+    <div class="ix-widget__panel" role="tabpanel" data-ix-panel="tingling" hidden="">
+      <div class="ix-widget__summary">
+        <h3 class="ix-widget__panel-title">Pinched spinal nerve root (cervical or lumbar radiculopathy)</h3>
+        <p class="ix-widget__panel-text">Swelling around an injured disc can irritate an exiting nerve root days or weeks later, sending burning or numbness into specific fingers or toes.</p>
+      </div>
+      <dl class="ix-widget__facts">
+        <div class="ix-widget__fact">
+          <dt>Objective confirmation</dt>
+          <dd>ABEM board-certified EMG &amp; nerve conduction study directly measures nerve irritation</dd>
+        </div>
+        <div class="ix-widget__fact">
+          <dt>Why it matters</dt>
+          <dd>Turns a subjective symptom into a documented nerve-level finding for treatment and records</dd>
+        </div>
+      </dl>
+      <div class="ix-widget__links">
+        <a class="ix-widget__link" href="/v2/treatments/emg-nerve-conduction-study/">EMG &amp; nerve conduction study <span aria-hidden="true">→</span></a>
+        <a class="ix-widget__link" href="/v2/guides/emg-vs-mri-pinched-nerve/">EMG vs. MRI guide <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+    <div class="ix-widget__panel" role="tabpanel" data-ix-panel="headache-fog" hidden="">
+      <div class="ix-widget__summary">
+        <h3 class="ix-widget__panel-title">Concussion &amp; cervicogenic headache overlap</h3>
+        <p class="ix-widget__panel-text">You do not have to hit your head or black out to sustain a concussion — rapid deceleration jolts both the brain and upper neck joints at once.</p>
+      </div>
+      <dl class="ix-widget__facts">
+        <div class="ix-widget__fact">
+          <dt>Specialist edge</dt>
+          <dd>Dr. Yoo holds ABPMR board certification in Brain Injury Medicine</dd>
+        </div>
+        <div class="ix-widget__fact">
+          <dt>Why routine CT is normal</dt>
+          <dd>Emergency CT checks for bleeding; concussion is a functional disruption</dd>
+        </div>
+      </dl>
+      <div class="ix-widget__links">
+        <a class="ix-widget__link" href="/v2/conditions/concussion/">Concussion &amp; post-concussion <span aria-hidden="true">→</span></a>
+        <a class="ix-widget__link" href="/v2/guides/delayed-headache-after-car-accident/">Delayed headache after a crash <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+    <div class="ix-widget__panel" role="tabpanel" data-ix-panel="shoulder-knee" hidden="">
+      <div class="ix-widget__summary">
+        <h3 class="ix-widget__panel-title">Rotator cuff, meniscus, or ligament strain</h3>
+        <p class="ix-widget__panel-text">Bracing against the steering wheel, catching the shoulder belt, or striking the dashboard commonly injures soft-tissue tendons and cartilage.</p>
+      </div>
+      <dl class="ix-widget__facts">
+        <div class="ix-widget__fact">
+          <dt>In-office diagnostic tool</dt>
+          <dd>Live musculoskeletal ultrasound images tendons, joint fluid, and tears without radiation</dd>
+        </div>
+        <div class="ix-widget__fact">
+          <dt>Targeted non-surgical care</dt>
+          <dd>In-house physical therapy plus ultrasound-guided injections only when indicated</dd>
+        </div>
+      </dl>
+      <div class="ix-widget__links">
+        <a class="ix-widget__link" href="/v2/conditions/shoulder-pain/">Shoulder pain overview <span aria-hidden="true">→</span></a>
+        <a class="ix-widget__link" href="/v2/conditions/knee-pain/">Knee pain overview <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+</section>
 <section class="section container" data-pulse-section="body:delayed" id="delayed" aria-labelledby="delayed-title">
   
 
 <div class="section-heading section-heading--start">
   <h2 class="section-heading__title" id="delayed-title">Why symptoms often arrive late</h2><p class="section-heading__text">The most common reason a collision injury goes unassessed is that it did not hurt on the day.</p>
 </div>
-
-<ul class="treatment-list">
-  <li class="treatment">
-    <div class="treatment__row">
-      <span class="treatment__main">
-        <h3 class="treatment__title">
-          The response to a crash suppresses pain</h3>
-        <p class="treatment__text">For some hours after an impact, and sometimes for longer than a day, the body damps down what it would normally report. What you feel at the roadside is a poor guide to what has been injured.</p>
-      </span>
+<div class="bento-grid bento-grid--2">
+  <article class="bento-card">
+    <div class="bento-card__head">
+      <span class="bento-card__num">01</span>
     </div>
-  </li>
-  <li class="treatment">
-    <div class="treatment__row">
-      <span class="treatment__main">
-        <h3 class="treatment__title">
-          Soft tissue becomes painful as it swells</h3>
-        <p class="treatment__text">Muscle, ligament and joint capsule injuries hurt as inflammation develops rather than at the moment of injury, which is why stiffness and pain typically set in over the following day or two.</p>
-      </span>
+    <h3 class="bento-card__title">The response to a crash suppresses pain</h3>
+    <p class="bento-card__text">For some hours after an impact, and sometimes for longer than a day, the body damps down what it would normally report. What you feel at the roadside is a poor guide to what has been injured.</p>
+  </article>
+  <article class="bento-card">
+    <div class="bento-card__head">
+      <span class="bento-card__num">02</span>
     </div>
-  </li>
-  <li class="treatment">
-    <div class="treatment__row">
-      <span class="treatment__main">
-        <h3 class="treatment__title">
-          Nerve symptoms can lag further behind</h3>
-        <p class="treatment__text">Numbness, tingling or weakness in an arm or a leg may appear days or weeks later, as a disc injury or the swelling around it begins to affect a nerve root.</p>
-      </span>
+    <h3 class="bento-card__title">Soft tissue becomes painful as it swells</h3>
+    <p class="bento-card__text">Muscle, ligament and joint capsule injuries hurt as inflammation develops rather than at the moment of injury, which is why stiffness and pain typically set in over the following day or two.</p>
+  </article>
+  <article class="bento-card">
+    <div class="bento-card__head">
+      <span class="bento-card__num">03</span>
     </div>
-  </li>
-  <li class="treatment">
-    <div class="treatment__row">
-      <span class="treatment__main">
-        <h3 class="treatment__title">
-          Low speed does not mean low force</h3>
-        <p class="treatment__text">Damage to a vehicle corresponds poorly with injury to the people in it. A collision that leaves a car looking almost untouched can still load the neck well beyond what it tolerates.</p>
-      </span>
+    <h3 class="bento-card__title">Nerve symptoms can lag further behind</h3>
+    <p class="bento-card__text">Numbness, tingling or weakness in an arm or a leg may appear days or weeks later, as a disc injury or the swelling around it begins to affect a nerve root.</p>
+  </article>
+  <article class="bento-card">
+    <div class="bento-card__head">
+      <span class="bento-card__num">04</span>
     </div>
-  </li>
-</ul>
+    <h3 class="bento-card__title">Low speed does not mean low force</h3>
+    <p class="bento-card__text">Damage to a vehicle corresponds poorly with injury to the people in it. A collision that leaves a car looking almost untouched can still load the neck well beyond what it tolerates.</p>
+  </article>
+</div>
 
 
 </section>
 <section class="section container" data-pulse-section="body:mechanics" id="mechanics">
   
 
-<figure class="figure-block bleed-mobile">
-  <picture class="figure-block__media">
+<figure class="figure-block figure-block--diagram">
+  <div class="figure-block__frame">
+    <picture class="figure-block__media">
       <source type="image/webp" srcset="/v2/images/mva-cervical-concussion-200w.webp 200w, /v2/images/mva-cervical-concussion-400w.webp 400w, /v2/images/mva-cervical-concussion-850w.webp 850w" sizes="(max-width: 75em) 100vw, 68.75rem">
   <source type="image/jpeg" srcset="/v2/images/mva-cervical-concussion-200w.jpeg 200w, /v2/images/mva-cervical-concussion-400w.jpeg 400w, /v2/images/mva-cervical-concussion-850w.jpeg 850w" sizes="(max-width: 75em) 100vw, 68.75rem">
       <img src="/v2/images/mva-cervical-concussion-200w.jpeg" width="850" height="478" alt="Anatomical illustration of cervical spine acceleration-deceleration forces, nerve roots, and mild concussion mechanics during a collision" loading="lazy" decoding="async">
     </picture>
+  </div>
   <figcaption class="figure-block__caption">Collision forces load the cervical discs, facet joints, nerve roots, and brain simultaneously — structures that routinely appear normal on an emergency-room X-ray.</figcaption>
 </figure>
+
+
+</section>
+<section class="section container" data-pulse-section="body:er-vs-md" id="er-vs-md" aria-labelledby="er-vs-md-title">
+  
+
+<div class="section-heading section-heading--start">
+  <h2 class="section-heading__title" id="er-vs-md-title">Emergency room check vs. dedicated post-accident physician evaluation</h2><p class="section-heading__text">The ER rules out life-threatening fractures and bleeding; a physiatrist finds and documents the soft-tissue, disc, nerve, and concussion injuries that linger.</p>
+</div>
+<div class="cmp-wrap">
+  <table class="cmp-table">
+    <thead>
+      <tr>
+        <th scope="col">
+          What is evaluated
+        </th>
+        <th scope="col">
+          Emergency Room / Urgent Care
+        </th>
+        <th scope="col" class="is-highlight">
+          Dr. Yoo Rehab Clinic (PM&amp;R MD)
+        </th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">Fractures &amp; acute bleeding</th>
+        <td>Primary focus (X-ray / CT)</td>
+        <td class="is-highlight">Reviews ER films and builds full follow-up plan</td>
+      </tr>
+      <tr>
+        <th scope="row">Discs, ligaments &amp; facet joints</th>
+        <td>Not visible on plain X-ray</td>
+        <td class="is-highlight">Detailed spine exam, MRI orders &amp; C-arm guided care</td>
+      </tr>
+      <tr>
+        <th scope="row">Arm or leg nerve numbness</th>
+        <td>Typically discharged with pills</td>
+        <td class="is-highlight">In-office ABEM board-certified EMG &amp; nerve conduction study</td>
+      </tr>
+      <tr>
+        <th scope="row">Shoulder / knee soft tissue</th>
+        <td>Rarely imaged live</td>
+        <td class="is-highlight">Real-time musculoskeletal ultrasound evaluation</td>
+      </tr>
+      <tr>
+        <th scope="row">Concussion &amp; focus issues</th>
+        <td>Normal CT ≠ cleared of concussion</td>
+        <td class="is-highlight">Brain Injury Medicine board-certified evaluation</td>
+      </tr>
+      <tr>
+        <th scope="row">Continuity &amp; records</th>
+        <td>Single discharge summary</td>
+        <td class="is-highlight">Ongoing MD care, in-house PT, complete visit-by-visit record</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+
+</section>
+<section class="section container" data-pulse-section="body:recovery-clock" id="recovery-clock" aria-labelledby="recovery-clock-title">
+  
+
+<div class="section-heading section-heading--start">
+  <h2 class="section-heading__title" id="recovery-clock-title">How post-collision symptoms and care unfold</h2>
+</div>
+<ol class="v-timeline">
+  <li class="v-timeline__item">
+    <div class="v-timeline__marker" aria-hidden="true">1</div>
+    <div class="v-timeline__card"><span class="v-timeline__phase">Day 0</span>
+      <h3 class="v-timeline__title">Scene adrenaline hides soft-tissue trauma</h3>
+      <p class="v-timeline__text">Get emergency care for severe pain, head impact, confusion, or weakness. Otherwise capture photos, the police report number, and insurance information.</p>
+    </div>
+  </li>
+  <li class="v-timeline__item">
+    <div class="v-timeline__marker" aria-hidden="true">2</div>
+    <div class="v-timeline__card"><span class="v-timeline__phase">24–72 Hours</span>
+      <h3 class="v-timeline__title">Stiffness, headaches, and muscle guarding peak</h3>
+      <p class="v-timeline__text">As inflammation develops in cervical facet capsules, discs, and muscles, pain rises sharply — the ideal time to open your auto PIP claim and schedule an MD exam.</p>
+    </div>
+  </li>
+  <li class="v-timeline__item">
+    <div class="v-timeline__marker" aria-hidden="true">3</div>
+    <div class="v-timeline__card"><span class="v-timeline__phase">Weeks 1–3</span>
+      <h3 class="v-timeline__title">Baseline physician evaluation &amp; objective testing</h3>
+      <p class="v-timeline__text">Early evaluation documents every affected region inside New Jersey’s initial treatment window, orders imaging or EMG when warranted, and starts coordinated rehab.</p>
+    </div>
+  </li>
+  <li class="v-timeline__item">
+    <div class="v-timeline__marker" aria-hidden="true">4</div>
+    <div class="v-timeline__card"><span class="v-timeline__phase">Weeks 3–8+</span>
+      <h3 class="v-timeline__title">Targeted non-surgical recovery</h3>
+      <p class="v-timeline__text">Most crash injuries recover with structured physical therapy; persistent nerve or joint pain is addressed with live fluoroscopy or ultrasound-guided injections.</p>
+    </div>
+  </li>
+</ol>
 
 
 </section>
@@ -544,7 +741,7 @@
 <section class="section container" data-pulse-section="body:guides" id="guides" aria-labelledby="guides-title">
   
 <div class="section-heading section-heading--start">
-  <h2 class="section-heading__title" id="guides-title">Coverage, testing, and North Jersey locations</h2><p class="section-heading__text">Practical guides for New Jersey and New York drivers injured in a collision.</p>
+  <h2 class="section-heading__title" id="guides-title">Coverage, decision guides, and North Jersey locations</h2><p class="section-heading__text">Practical guides for New Jersey and New York drivers injured in a collision.</p>
 </div>
 
 <ul class="link-grid"><li class="link-card">
@@ -555,23 +752,23 @@
       <span class="chev" aria-hidden="true">&rsaquo;</span>
     </a>
   </li><li class="link-card">
-    <a class="link-card__inner" href="/v2/treatments/emg-nerve-conduction-study/">
+    <a class="link-card__inner" href="/v2/guides/normal-er-xray-after-car-accident/">
       <span class="link-card__body">
-        <h3 class="link-card__title">EMG &amp; nerve conduction study</h3><p class="link-card__text">Objective nerve testing for numbness or radiating arm/leg pain after a crash.</p>
+        <h3 class="link-card__title">Why your ER X-ray was normal — and why it still hurts</h3><p class="link-card__text">What plain X-rays miss after a collision and what tests find the real source.</p>
       </span>
       <span class="chev" aria-hidden="true">&rsaquo;</span>
     </a>
   </li><li class="link-card">
-    <a class="link-card__inner" href="/v2/locations/fort-lee/">
+    <a class="link-card__inner" href="/v2/guides/chiropractor-vs-physiatrist-nj-accident/">
       <span class="link-card__body">
-        <h3 class="link-card__title">Fort Lee &amp; GWB patients</h3><p class="link-card__text">10 minutes north of Fort Lee and the George Washington Bridge.</p>
+        <h3 class="link-card__title">Chiropractor vs. medical doctor after a NJ car accident</h3><p class="link-card__text">How MD diagnostics, EMG, imaging, and records complement hands-on care.</p>
       </span>
       <span class="chev" aria-hidden="true">&rsaquo;</span>
     </a>
   </li><li class="link-card">
-    <a class="link-card__inner" href="/v2/locations/paramus-hackensack/">
+    <a class="link-card__inner" href="/v2/guides/delayed-headache-after-car-accident/">
       <span class="link-card__body">
-        <h3 class="link-card__title">Paramus, Hackensack &amp; Teaneck patients</h3><p class="link-card__text">10–15 minutes east on Route 4 from central Bergen County.</p>
+        <h3 class="link-card__title">Delayed headache after a car accident</h3><p class="link-card__text">Separating post-concussion symptoms from upper-neck cervicogenic headache.</p>
       </span>
       <span class="chev" aria-hidden="true">&rsaquo;</span>
     </a>
@@ -874,6 +1071,10 @@
         <li><a href="/v2/locations/palisades-park/">Palisades Park &amp; Ridgefield</a></li>
         <li><a href="/v2/locations/paramus-hackensack/">Paramus, Hackensack &amp; Teaneck</a></li>
         <li><a href="/v2/locations/northern-valley/">Tenafly, Closter &amp; Northern Valley</a></li>
+        <li><a href="/v2/locations/hudson-waterfront/">Edgewater, Hoboken &amp; Hudson</a></li>
+        <li><a href="/v2/locations/west-bergen-passaic/">Ridgewood, Fair Lawn &amp; Wayne</a></li>
+        <li><a href="/v2/locations/ny-commuters/">NYC, Bronx &amp; Rockland (GWB)</a></li>
+        <li><a href="/v2/guides/">Clinical Guides</a></li>
         <li><a href="/v2/car-accident-injury/">Car Accident Injury Care</a></li>
         <li><a href="/v2/nj-car-accident-pip-guide/">NJ PIP &amp; NY Driver Guide</a></li>
       </ul>
@@ -915,6 +1116,7 @@
         <script defer="" src="/v2/assets/js/nav.js?v=c5a42078"></script>
         <script defer="" src="/v2/assets/js/actionbar.js?v=70eba73b"></script>
         <script defer="" src="/v2/assets/js/notice.js?v=d40556b1"></script>
+        <script defer="" src="/v2/assets/js/interactive.js?v=a52d258b"></script>
 
         <!--
         This script adds a class to the body after scrolling 100px

@@ -53,7 +53,7 @@
         --><link rel="stylesheet" href="/v2/css/tokens.css?v=3da6abc9">
         <link rel="stylesheet" href="/v2/css/root.css?v=fc512214">
         <link rel="stylesheet" href="/v2/css/base.css?v=98603fb9">
-        <link rel="stylesheet" href="/v2/css/components.css?v=6de74f15">
+        <link rel="stylesheet" href="/v2/css/components.css?v=7ddf4354">
         <link rel="stylesheet" href="/v2/css/pages.css?v=61528488"><script type="application/ld+json">
         {
           "@context": "https://schema.org",
@@ -295,22 +295,35 @@
      wallpaper. Its optional photograph runs full width beneath the copy,
      where it introduces the page rather than decorating a box.
      ============================================================ -->
-<section class="section section--lead container" aria-labelledby="emg-title" data-pulse-section="lead">
-  <div class="page-lead"><p class="section-topper">Diagnostic testing</p>
-    <h1 class="page-lead__title" id="emg-title">EMG and nerve conduction study</h1>
-    <p class="page-lead__text">Electrodiagnostic testing measures how nerves and muscles are actually functioning, rather than how they appear on an image. A nerve conduction study measures the speed and strength of signals travelling along a nerve; electromyography records the electrical activity of muscle. The two are performed together because each answers a different part of the same question, and together they can establish whether a nerve is affected, where along its course, how severely, and roughly how long it has been so.</p>
-  </div>
-</section>
-<section class="section section--flush-top container" data-pulse-section="hero-media">
-  
-<figure class="figure-block bleed-mobile">
-  <picture class="figure-block__media">
-      <source type="image/webp" srcset="/v2/images/emg-200w.webp 200w, /v2/images/emg-400w.webp 400w, /v2/images/emg-850w.webp 850w" sizes="(max-width: 75em) 100vw, 68.75rem">
-  <source type="image/jpeg" srcset="/v2/images/emg-200w.jpeg 200w, /v2/images/emg-400w.jpeg 400w, /v2/images/emg-850w.jpeg 850w" sizes="(max-width: 75em) 100vw, 68.75rem">
-      <img src="/v2/images/emg-200w.jpeg" width="850" height="327" alt="A clinician performing an electromyography test" loading="lazy" decoding="async">
+<section class="editorial-hero" aria-labelledby="emg-title" data-pulse-section="lead">
+  <div class="container editorial-hero__inner editorial-hero__inner--split">
+    <div class="editorial-hero__copy">
+      <p class="editorial-eyebrow"><span class="editorial-eyebrow__dot" aria-hidden="true"></span>Diagnostic testing</p>
+      <h1 class="editorial-hero__title" id="emg-title">EMG and nerve conduction study</h1>
+      <p class="editorial-hero__text">Electrodiagnostic testing measures how nerves and muscles are actually functioning, rather than how they appear on an image. A nerve conduction study measures the speed and strength of signals travelling along a nerve; electromyography records the electrical activity of muscle. The two are performed together because each answers a different part of the same question, and together they can establish whether a nerve is affected, where along its course, how severely, and roughly how long it has been so.</p>
+    </div>
+    <figure class="editorial-hero__art">
+      <div class="editorial-hero__art-frame">
+        <picture class="editorial-hero__img">
+      <source type="image/webp" srcset="/v2/images/emg-200w.webp 200w, /v2/images/emg-400w.webp 400w, /v2/images/emg-850w.webp 850w" sizes="(max-width: 62.4375em) 100vw, 44vw">
+  <source type="image/jpeg" srcset="/v2/images/emg-200w.jpeg 200w, /v2/images/emg-400w.jpeg 400w, /v2/images/emg-850w.jpeg 850w" sizes="(max-width: 62.4375em) 100vw, 44vw">
+      <img src="/v2/images/emg-200w.jpeg" width="850" height="327" alt="A clinician performing an electromyography test" loading="eager" decoding="async">
     </picture>
-</figure>
-
+      </div>
+    </figure>
+  </div>
+  <div class="container editorial-hero__foot">
+    <nav class="section-pills" aria-label="On this page">
+      <span class="section-pills__label">On this page</span>
+      <ul class="section-pills__list">
+        <li><a class="section-pills__link" href="#answers">What the test can establish</a></li>
+        <li><a class="section-pills__link" href="#expect">What the test involves</a></li>
+        <li><a class="section-pills__link" href="#limits">Limitations</a></li>
+        <li><a class="section-pills__link" href="#nerve-locator">Symptom explorer</a></li>
+        <li><a class="section-pills__link" href="#faq">Common questions</a></li>
+      </ul>
+    </nav>
+  </div>
 </section>
 
 <!-- ============================================================
@@ -372,12 +385,14 @@
 <section class="section container" data-pulse-section="body:pathway" id="pathway">
   
 
-<figure class="figure-block bleed-mobile">
-  <picture class="figure-block__media">
+<figure class="figure-block figure-block--diagram">
+  <div class="figure-block__frame">
+    <picture class="figure-block__media">
       <source type="image/webp" srcset="/v2/images/emg-nerve-pathway-200w.webp 200w, /v2/images/emg-nerve-pathway-400w.webp 400w, /v2/images/emg-nerve-pathway-850w.webp 850w" sizes="(max-width: 75em) 100vw, 68.75rem">
   <source type="image/jpeg" srcset="/v2/images/emg-nerve-pathway-200w.jpeg 200w, /v2/images/emg-nerve-pathway-400w.jpeg 400w, /v2/images/emg-nerve-pathway-850w.jpeg 850w" sizes="(max-width: 75em) 100vw, 68.75rem">
       <img src="/v2/images/emg-nerve-pathway-200w.jpeg" width="850" height="478" alt="Anatomical illustration of peripheral nerve conduction signals along the upper extremity" loading="lazy" decoding="async">
     </picture>
+  </div>
   <figcaption class="figure-block__caption">Nerve conduction studies and EMG trace electrical signal speed and muscle activation to pinpoint whether symptoms begin at a spinal root or peripheral nerve.</figcaption>
 </figure>
 
@@ -458,6 +473,113 @@
     </div>
   </li>
 </ul>
+
+
+</section>
+<section class="section container" data-pulse-section="body:nerve-locator" id="nerve-locator" aria-labelledby="nerve-locator-title">
+  
+
+<div class="ix-widget" data-ix-widget="">
+  <div class="ix-widget__header"><span class="ix-widget__eyebrow">Interactive reference</span>
+    <h2 class="ix-widget__title" id="nerve-locator-title">Where is your numbness or tingling?</h2><p class="ix-widget__text">Select the pattern closest to your symptoms to see which nerve pathways EMG and nerve conduction studies check first.</p>
+  </div>
+  <div class="ix-widget__tabs" role="tablist" aria-label="Where is your numbness or tingling?">
+    <button type="button" class="ix-widget__tab is-active" role="tab" aria-selected="true" data-ix-tab="thumb-middle">
+      Thumb, index &amp; middle fingers
+    </button>
+    <button type="button" class="ix-widget__tab" role="tab" aria-selected="false" data-ix-tab="ring-pinky">
+      Ring &amp; pinky fingers
+    </button>
+    <button type="button" class="ix-widget__tab" role="tab" aria-selected="false" data-ix-tab="both-feet">
+      Both feet / toes symmetrically
+    </button>
+    <button type="button" class="ix-widget__tab" role="tab" aria-selected="false" data-ix-tab="one-leg">
+      One leg shooting down from hip
+    </button>
+  </div>
+  <div class="ix-widget__panels">
+    <div class="ix-widget__panel is-active" role="tabpanel" data-ix-panel="thumb-middle">
+      <div class="ix-widget__summary">
+        <h3 class="ix-widget__panel-title">Median nerve (carpal tunnel) vs. C6–C7 neck root</h3>
+        <p class="ix-widget__panel-text">Nighttime tingling that shakes out in the thumb, index, and middle fingers most often reflects median nerve compression at the wrist, though a C6 or C7 cervical disc can produce an identical pattern.</p>
+      </div>
+      <dl class="ix-widget__facts">
+        <div class="ix-widget__fact">
+          <dt>Primary NCS check</dt>
+          <dd>Median nerve conduction across the wrist carpal tunnel</dd>
+        </div>
+        <div class="ix-widget__fact">
+          <dt>Spine check (EMG)</dt>
+          <dd>C6–C7 cervical myotomes to rule out neck-level compression</dd>
+        </div>
+      </dl>
+      <div class="ix-widget__links">
+        <a class="ix-widget__link" href="/v2/conditions/carpal-tunnel-syndrome/">Carpal tunnel syndrome <span aria-hidden="true">→</span></a>
+        <a class="ix-widget__link" href="/v2/conditions/cervical-radiculopathy/">Cervical radiculopathy <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+    <div class="ix-widget__panel" role="tabpanel" data-ix-panel="ring-pinky" hidden="">
+      <div class="ix-widget__summary">
+        <h3 class="ix-widget__panel-title">Ulnar nerve (cubital tunnel) vs. C8 neck root</h3>
+        <p class="ix-widget__panel-text">Numbness strictly in the ring and little fingers points toward ulnar nerve compression at the inner elbow — especially when bending the elbow at night — or lower cervical C8 root irritation.</p>
+      </div>
+      <dl class="ix-widget__facts">
+        <div class="ix-widget__fact">
+          <dt>Primary NCS check</dt>
+          <dd>Ulnar nerve conduction speed across the elbow segment</dd>
+        </div>
+        <div class="ix-widget__fact">
+          <dt>Spine check (EMG)</dt>
+          <dd>C8–T1 intrinsic hand and forearm muscles</dd>
+        </div>
+      </dl>
+      <div class="ix-widget__links">
+        <a class="ix-widget__link" href="/v2/conditions/cubital-tunnel-syndrome/">Cubital tunnel syndrome <span aria-hidden="true">→</span></a>
+        <a class="ix-widget__link" href="/v2/conditions/cervical-radiculopathy/">Cervical radiculopathy <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+    <div class="ix-widget__panel" role="tabpanel" data-ix-panel="both-feet" hidden="">
+      <div class="ix-widget__summary">
+        <h3 class="ix-widget__panel-title">Length-dependent peripheral neuropathy vs. lumbar stenosis</h3>
+        <p class="ix-widget__panel-text">Gradual stocking-pattern tingling or burning in both feet commonly stems from metabolic or nutritional peripheral neuropathy, while lumbar stenosis or L5–S1 radiculopathy can coexist.</p>
+      </div>
+      <dl class="ix-widget__facts">
+        <div class="ix-widget__fact">
+          <dt>Primary NCS check</dt>
+          <dd>Sural, peroneal, and tibial sensory/motor amplitudes</dd>
+        </div>
+        <div class="ix-widget__fact">
+          <dt>Spine check (EMG)</dt>
+          <dd>L4–S1 muscles to separate distal neuropathy from spinal roots</dd>
+        </div>
+      </dl>
+      <div class="ix-widget__links">
+        <a class="ix-widget__link" href="/v2/conditions/peripheral-neuropathy/">Peripheral neuropathy <span aria-hidden="true">→</span></a>
+        <a class="ix-widget__link" href="/v2/conditions/lumbar-radiculopathy/">Lumbar radiculopathy <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+    <div class="ix-widget__panel" role="tabpanel" data-ix-panel="one-leg" hidden="">
+      <div class="ix-widget__summary">
+        <h3 class="ix-widget__panel-title">Lumbar nerve root (L4–S1) vs. peroneal nerve</h3>
+        <p class="ix-widget__panel-text">One-sided pain and numbness shooting below the knee usually originates at a lumbar nerve root, though focal peroneal nerve compression at the outer knee can also cause foot drop.</p>
+      </div>
+      <dl class="ix-widget__facts">
+        <div class="ix-widget__fact">
+          <dt>Primary NCS check</dt>
+          <dd>Peroneal &amp; tibial conduction across the knee and ankle</dd>
+        </div>
+        <div class="ix-widget__fact">
+          <dt>Spine check (EMG)</dt>
+          <dd>L4, L5, and S1 muscles plus paraspinal screen</dd>
+        </div>
+      </dl>
+      <div class="ix-widget__links">
+        <a class="ix-widget__link" href="/v2/conditions/sciatica/">Sciatica <span aria-hidden="true">→</span></a>
+        <a class="ix-widget__link" href="/v2/conditions/lumbar-radiculopathy/">Lumbar radiculopathy <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </div>
+</div>
 
 
 </section>
@@ -592,6 +714,41 @@
     <a class="link-card__inner" href="/v2/conditions/peripheral-neuropathy/">
       <span class="link-card__body">
         <h3 class="link-card__title">Peripheral neuropathy</h3><p class="link-card__text">Numbness, tingling, burning, or weakness in the feet or hands — diagnosed objectively with EMG and nerve conduction studies.</p>
+      </span>
+      <span class="chev" aria-hidden="true">&rsaquo;</span>
+    </a>
+  </li><li class="link-card">
+    <a class="link-card__inner" href="/v2/conditions/cervical-radiculopathy/">
+      <span class="link-card__body">
+        <h3 class="link-card__title">Cervical radiculopathy</h3><p class="link-card__text">A pinched nerve root in the neck sending sharp pain, tingling, or weakness down the shoulder blade, arm, or fingers.</p>
+      </span>
+      <span class="chev" aria-hidden="true">&rsaquo;</span>
+    </a>
+  </li><li class="link-card">
+    <a class="link-card__inner" href="/v2/conditions/lumbar-radiculopathy/">
+      <span class="link-card__body">
+        <h3 class="link-card__title">Lumbar radiculopathy</h3><p class="link-card__text">Lower-back nerve root compression causing shooting leg pain, foot numbness, or leg weakness along L4, L5, or S1 pathways.</p>
+      </span>
+      <span class="chev" aria-hidden="true">&rsaquo;</span>
+    </a>
+  </li><li class="link-card">
+    <a class="link-card__inner" href="/v2/conditions/piriformis-syndrome/">
+      <span class="link-card__body">
+        <h3 class="link-card__title">Piriformis syndrome</h3><p class="link-card__text">Deep buttock pain and radiating leg tingling caused by irritation of the sciatic nerve beneath the piriformis muscle.</p>
+      </span>
+      <span class="chev" aria-hidden="true">&rsaquo;</span>
+    </a>
+  </li><li class="link-card">
+    <a class="link-card__inner" href="/v2/conditions/cubital-tunnel-syndrome/">
+      <span class="link-card__body">
+        <h3 class="link-card__title">Cubital tunnel syndrome</h3><p class="link-card__text">Compression of the ulnar nerve at the inner elbow causing ring-and-pinky finger numbness and weakening hand grip.</p>
+      </span>
+      <span class="chev" aria-hidden="true">&rsaquo;</span>
+    </a>
+  </li><li class="link-card">
+    <a class="link-card__inner" href="/v2/conditions/shoulder-pain/">
+      <span class="link-card__body">
+        <h3 class="link-card__title">Shoulder pain</h3><p class="link-card__text">Pain reaching overhead, fastening a seatbelt, or sleeping on one side — distinguishing rotator cuff, frozen shoulder, AC joint, and neck causes.</p>
       </span>
       <span class="chev" aria-hidden="true">&rsaquo;</span>
     </a>
@@ -782,6 +939,10 @@
         <li><a href="/v2/locations/palisades-park/">Palisades Park &amp; Ridgefield</a></li>
         <li><a href="/v2/locations/paramus-hackensack/">Paramus, Hackensack &amp; Teaneck</a></li>
         <li><a href="/v2/locations/northern-valley/">Tenafly, Closter &amp; Northern Valley</a></li>
+        <li><a href="/v2/locations/hudson-waterfront/">Edgewater, Hoboken &amp; Hudson</a></li>
+        <li><a href="/v2/locations/west-bergen-passaic/">Ridgewood, Fair Lawn &amp; Wayne</a></li>
+        <li><a href="/v2/locations/ny-commuters/">NYC, Bronx &amp; Rockland (GWB)</a></li>
+        <li><a href="/v2/guides/">Clinical Guides</a></li>
         <li><a href="/v2/car-accident-injury/">Car Accident Injury Care</a></li>
         <li><a href="/v2/nj-car-accident-pip-guide/">NJ PIP &amp; NY Driver Guide</a></li>
       </ul>
@@ -823,6 +984,7 @@
         <script defer="" src="/v2/assets/js/nav.js?v=c5a42078"></script>
         <script defer="" src="/v2/assets/js/actionbar.js?v=70eba73b"></script>
         <script defer="" src="/v2/assets/js/notice.js?v=d40556b1"></script>
+        <script defer="" src="/v2/assets/js/interactive.js?v=a52d258b"></script>
 
         <!--
         This script adds a class to the body after scrolling 100px

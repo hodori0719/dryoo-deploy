@@ -53,7 +53,7 @@
         --><link rel="stylesheet" href="/v2/css/tokens.css?v=3da6abc9">
         <link rel="stylesheet" href="/v2/css/root.css?v=fc512214">
         <link rel="stylesheet" href="/v2/css/base.css?v=98603fb9">
-        <link rel="stylesheet" href="/v2/css/components.css?v=6de74f15">
+        <link rel="stylesheet" href="/v2/css/components.css?v=7ddf4354">
         <link rel="preload" as="font" type="font/woff2" href="/v2/assets/fonts/pretendard-ko-core.woff2" crossorigin="">
         <link rel="stylesheet" href="/v2/css/korean.css?v=2b51d48b">
         <link rel="stylesheet" href="/v2/css/pages.css?v=61528488"><script type="application/ld+json">
@@ -384,65 +384,262 @@
      conditions.js rather than a template decision made once for all of them.
      See `contentBlock` in components.html for what each type renders.
      ============================================================ -->
+<section class="section container" data-pulse-section="body:crash-triage" id="crash-triage" aria-labelledby="crash-triage-title">
+  
+
+<div class="ix-widget" data-ix-widget="">
+  <div class="ix-widget__header"><span class="ix-widget__eyebrow">사고 후 증상별 안내</span>
+    <h2 class="ix-widget__title" id="crash-triage-title">사고 이후 어떤 증상이 느껴지시나요?</h2><p class="ix-widget__text">현재 가장 가까운 증상을 선택하시면 응급실 X-ray에서 놓치기 쉬운 이유와 확인 검사를 한눈에 보실 수 있습니다.</p>
+  </div>
+  <div class="ix-widget__tabs" role="tablist" aria-label="사고 이후 어떤 증상이 느껴지시나요?">
+    <button type="button" class="ix-widget__tab is-active" role="tab" aria-selected="true" data-ix-tab="neck-stiff">
+      목 뻣뻣함 · 뒤통수 통증
+    </button>
+    <button type="button" class="ix-widget__tab" role="tab" aria-selected="false" data-ix-tab="tingling">
+      팔·다리 저림 및 뻗치는 통증
+    </button>
+    <button type="button" class="ix-widget__tab" role="tab" aria-selected="false" data-ix-tab="headache-fog">
+      두통 · 어지럼 · 멍한 느낌
+    </button>
+    <button type="button" class="ix-widget__tab" role="tab" aria-selected="false" data-ix-tab="shoulder-knee">
+      안전벨트 어깨 · 대시보드 무릎 통증
+    </button>
+  </div>
+  <div class="ix-widget__panels">
+    <div class="ix-widget__panel is-active" role="tabpanel" data-ix-panel="neck-stiff">
+      <div class="ix-widget__summary">
+        <h3 class="ix-widget__panel-title">편타성 손상, 경추 후관절 염좌 및 디스크 충격</h3>
+        <p class="ix-widget__panel-text">사고 당일에는 긴장으로 덜 아프다가 24~72시간이 지나면서 고개를 돌리기 어렵고 뒷목이 굳는 양상이 전형적입니다.</p>
+      </div>
+      <dl class="ix-widget__facts">
+        <div class="ix-widget__fact">
+          <dt>응급실 X-ray 정상 이유</dt>
+          <dd>일반 X-ray는 골절만 확인하며 인대·후관절·디스크는 보이지 않음</dd>
+        </div>
+        <div class="ix-widget__fact">
+          <dt>전문의 확인 절차</dt>
+          <dd>경추 정형·신경학적 진찰, 맞춤 재활, 필요 시 영상 유도 주사</dd>
+        </div>
+      </dl>
+      <div class="ix-widget__links">
+        <a class="ix-widget__link" href="/v2/kr/conditions/whiplash/">편타성 손상 상세 안내 <span aria-hidden="true">→</span></a>
+        <a class="ix-widget__link" href="/v2/kr/guides/normal-er-xray-after-car-accident/">응급실 X-ray 정상인데 아픈 이유 <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+    <div class="ix-widget__panel" role="tabpanel" data-ix-panel="tingling" hidden="">
+      <div class="ix-widget__summary">
+        <h3 class="ix-widget__panel-title">경추·요추 신경근 압박(신경근병증)</h3>
+        <p class="ix-widget__panel-text">손상된 디스크 주변 부종이 며칠~몇 주 뒤 신경근을 자극하면 특정 손가락이나 다리로 저림과 힘 빠짐이 내려옵니다.</p>
+      </div>
+      <dl class="ix-widget__facts">
+        <div class="ix-widget__fact">
+          <dt>객관적 확진 검사</dt>
+          <dd>미국 근전도 전문의(ABEM)의 근전도·신경전도 검사로 신경 손상 직접 측정</dd>
+        </div>
+        <div class="ix-widget__fact">
+          <dt>중요한 이유</dt>
+          <dd>주관적 저림을 객관적 분절 소견으로 확정해 치료와 기록 근거 확보</dd>
+        </div>
+      </dl>
+      <div class="ix-widget__links">
+        <a class="ix-widget__link" href="/v2/kr/treatments/emg-nerve-conduction-study/">근전도·신경전도 검사 <span aria-hidden="true">→</span></a>
+        <a class="ix-widget__link" href="/v2/kr/guides/emg-vs-mri-pinched-nerve/">근전도 vs MRI 비교 가이드 <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+    <div class="ix-widget__panel" role="tabpanel" data-ix-panel="headache-fog" hidden="">
+      <div class="ix-widget__summary">
+        <h3 class="ix-widget__panel-title">경도 뇌진탕 및 경추성 두통 동반</h3>
+        <p class="ix-widget__panel-text">머리를 직접 부딪히지 않았거나 기절하지 않았어도 추돌 가감속 충격만으로 뇌진탕과 상부 목 두통이 함께 생길 수 있습니다.</p>
+      </div>
+      <dl class="ix-widget__facts">
+        <div class="ix-widget__fact">
+          <dt>전문의 강점</dt>
+          <dd>유중선 원장은 미국 뇌손상의학(ABPMR) 전문의 자격 보유</dd>
+        </div>
+        <div class="ix-widget__fact">
+          <dt>CT가 정상인 이유</dt>
+          <dd>응급 CT는 출혈을 배제하며 뇌진탕은 기능적 이상이라 정상으로 나옴</dd>
+        </div>
+      </dl>
+      <div class="ix-widget__links">
+        <a class="ix-widget__link" href="/v2/kr/conditions/concussion/">뇌진탕 및 뇌진탕 후 증후군 <span aria-hidden="true">→</span></a>
+        <a class="ix-widget__link" href="/v2/kr/guides/delayed-headache-after-car-accident/">교통사고 후 지연성 두통 가이드 <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+    <div class="ix-widget__panel" role="tabpanel" data-ix-panel="shoulder-knee" hidden="">
+      <div class="ix-widget__summary">
+        <h3 class="ix-widget__panel-title">회전근개, 반월상연골, 인대 연부조직 손상</h3>
+        <p class="ix-widget__panel-text">핸들을 꽉 잡거나 안전벨트·대시보드에 부딪히면서 어깨 힘줄이나 무릎 연골판이 손상되는 경우가 흔합니다.</p>
+      </div>
+      <dl class="ix-widget__facts">
+        <div class="ix-widget__fact">
+          <dt>원내 진단 장비</dt>
+          <dd>방사선 없는 실시간 근골격 초음파로 힘줄 파열과 관절액 즉시 확인</dd>
+        </div>
+        <div class="ix-widget__fact">
+          <dt>비수술 치료</dt>
+          <dd>원내 협력 물리치료와 필요 시 초음파 유도 정밀 주사 연계</dd>
+        </div>
+      </dl>
+      <div class="ix-widget__links">
+        <a class="ix-widget__link" href="/v2/kr/conditions/shoulder-pain/">어깨 통증 안내 <span aria-hidden="true">→</span></a>
+        <a class="ix-widget__link" href="/v2/kr/conditions/knee-pain/">무릎 통증 안내 <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+</section>
 <section class="section container" data-pulse-section="body:delayed" id="delayed" aria-labelledby="delayed-title">
   
 
 <div class="section-heading section-heading--start">
   <h2 class="section-heading__title" id="delayed-title">증상이 늦게 나타나는 이유</h2><p class="section-heading__text">교통사고 손상이 진찰 없이 넘어가는 가장 흔한 이유는, 사고 당일에는 아프지 않았다는 것입니다.</p>
 </div>
-
-<ul class="treatment-list">
-  <li class="treatment">
-    <div class="treatment__row">
-      <span class="treatment__main">
-        <h3 class="treatment__title">
-          사고 직후에는 아픈 줄 모릅니다</h3>
-        <p class="treatment__text">충격 이후 몇 시간, 때로는 하루가 넘도록 몸은 평소라면 느꼈을 통증을 억제합니다. 사고 현장에서 느끼는 정도는 실제로 무엇이 손상되었는지를 알려주지 못합니다.</p>
-      </span>
+<div class="bento-grid bento-grid--2">
+  <article class="bento-card">
+    <div class="bento-card__head">
+      <span class="bento-card__num">01</span>
     </div>
-  </li>
-  <li class="treatment">
-    <div class="treatment__row">
-      <span class="treatment__main">
-        <h3 class="treatment__title">
-          붓기 시작하면서 아파집니다</h3>
-        <p class="treatment__text">근육, 인대, 관절낭의 손상은 다친 순간이 아니라 염증이 생기면서 아픕니다. 뻣뻣함과 통증이 하루 이틀에 걸쳐 시작되는 이유입니다.</p>
-      </span>
+    <h3 class="bento-card__title">사고 직후에는 아픈 줄 모릅니다</h3>
+    <p class="bento-card__text">충격 이후 몇 시간, 때로는 하루가 넘도록 몸은 평소라면 느꼈을 통증을 억제합니다. 사고 현장에서 느끼는 정도는 실제로 무엇이 손상되었는지를 알려주지 못합니다.</p>
+  </article>
+  <article class="bento-card">
+    <div class="bento-card__head">
+      <span class="bento-card__num">02</span>
     </div>
-  </li>
-  <li class="treatment">
-    <div class="treatment__row">
-      <span class="treatment__main">
-        <h3 class="treatment__title">
-          저림과 힘 빠짐은 더 늦게 옵니다</h3>
-        <p class="treatment__text">팔이나 다리의 저림, 감각 저하, 힘 빠짐은 며칠에서 몇 주 뒤에 나타나기도 합니다. 추간판 손상이나 그 주변의 부종이 신경근에 영향을 주기 시작하면서입니다.</p>
-      </span>
+    <h3 class="bento-card__title">붓기 시작하면서 아파집니다</h3>
+    <p class="bento-card__text">근육, 인대, 관절낭의 손상은 다친 순간이 아니라 염증이 생기면서 아픕니다. 뻣뻣함과 통증이 하루 이틀에 걸쳐 시작되는 이유입니다.</p>
+  </article>
+  <article class="bento-card">
+    <div class="bento-card__head">
+      <span class="bento-card__num">03</span>
     </div>
-  </li>
-  <li class="treatment">
-    <div class="treatment__row">
-      <span class="treatment__main">
-        <h3 class="treatment__title">
-          차가 멀쩡해도 몸은 다칩니다</h3>
-        <p class="treatment__text">차량의 파손 정도는 탑승자의 손상 정도와 잘 맞아떨어지지 않습니다. 겉으로 거의 멀쩡해 보이는 사고에서도 목에는 견딜 수 있는 범위를 넘는 힘이 가해질 수 있습니다.</p>
-      </span>
+    <h3 class="bento-card__title">저림과 힘 빠짐은 더 늦게 옵니다</h3>
+    <p class="bento-card__text">팔이나 다리의 저림, 감각 저하, 힘 빠짐은 며칠에서 몇 주 뒤에 나타나기도 합니다. 추간판 손상이나 그 주변의 부종이 신경근에 영향을 주기 시작하면서입니다.</p>
+  </article>
+  <article class="bento-card">
+    <div class="bento-card__head">
+      <span class="bento-card__num">04</span>
     </div>
-  </li>
-</ul>
+    <h3 class="bento-card__title">차가 멀쩡해도 몸은 다칩니다</h3>
+    <p class="bento-card__text">차량의 파손 정도는 탑승자의 손상 정도와 잘 맞아떨어지지 않습니다. 겉으로 거의 멀쩡해 보이는 사고에서도 목에는 견딜 수 있는 범위를 넘는 힘이 가해질 수 있습니다.</p>
+  </article>
+</div>
 
 
 </section>
 <section class="section container" data-pulse-section="body:mechanics" id="mechanics">
   
 
-<figure class="figure-block bleed-mobile">
-  <picture class="figure-block__media">
+<figure class="figure-block figure-block--diagram">
+  <div class="figure-block__frame">
+    <picture class="figure-block__media">
       <source type="image/webp" srcset="/v2/images/mva-cervical-concussion-200w.webp 200w, /v2/images/mva-cervical-concussion-400w.webp 400w, /v2/images/mva-cervical-concussion-850w.webp 850w" sizes="(max-width: 75em) 100vw, 68.75rem">
   <source type="image/jpeg" srcset="/v2/images/mva-cervical-concussion-200w.jpeg 200w, /v2/images/mva-cervical-concussion-400w.jpeg 400w, /v2/images/mva-cervical-concussion-850w.jpeg 850w" sizes="(max-width: 75em) 100vw, 68.75rem">
       <img src="/v2/images/mva-cervical-concussion-200w.jpeg" width="850" height="478" alt="교통사고 추돌 시 경추 디스크와 신경근, 뇌에 동시에 작용하는 충격을 보여주는 의학 삽화" loading="lazy" decoding="async">
     </picture>
+  </div>
   <figcaption class="figure-block__caption">추돌 충격은 경추 디스크, 후관절, 신경근, 뇌에 동시에 작용하며, 이러한 손상은 응급실 일반 X-ray에서는 정상으로 보이는 경우가 많습니다.</figcaption>
 </figure>
+
+
+</section>
+<section class="section container" data-pulse-section="body:er-vs-md" id="er-vs-md" aria-labelledby="er-vs-md-title">
+  
+
+<div class="section-heading section-heading--start">
+  <h2 class="section-heading__title" id="er-vs-md-title">응급실 확인과 사고 후 전문의 정밀 평가의 차이</h2><p class="section-heading__text">응급실은 골절과 급성 출혈을 배제하는 곳이며, 재활의학과 전문의는 이후 오래 남는 디스크·신경·힘줄·뇌진탕 손상을 찾아 치료하고 기록합니다.</p>
+</div>
+<div class="cmp-wrap">
+  <table class="cmp-table">
+    <thead>
+      <tr>
+        <th scope="col">
+          확인 항목
+        </th>
+        <th scope="col">
+          응급실 / 어전트케어
+        </th>
+        <th scope="col" class="is-highlight">
+          닥터유 재활통증병원(전문의)
+        </th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">골절 및 급성 출혈</th>
+        <td>핵심 확인 대상(X-ray / CT)</td>
+        <td class="is-highlight">응급실 영상 검토 후 후속 진료 계획 수립</td>
+      </tr>
+      <tr>
+        <th scope="row">디스크·인대·후관절 손상</th>
+        <td>일반 X-ray에서 보이지 않음</td>
+        <td class="is-highlight">척추 정밀 진찰, MRI 처방 및 C-arm 유도 시술</td>
+      </tr>
+      <tr>
+        <th scope="row">팔·다리 신경 저림</th>
+        <td>대개 진통제 처방 후 퇴원</td>
+        <td class="is-highlight">원내 ABEM 근전도·신경전도 검사로 객관적 확인</td>
+      </tr>
+      <tr>
+        <th scope="row">어깨·무릎 힘줄 손상</th>
+        <td>실시간 초음파 검사 드묾</td>
+        <td class="is-highlight">진료실 근골격 초음파로 즉시 확인</td>
+      </tr>
+      <tr>
+        <th scope="row">뇌진탕·집중력 저하</th>
+        <td>CT 정상 ≠ 뇌진탕 아님</td>
+        <td class="is-highlight">뇌손상의학 전문의의 전정·경추 통합 평가</td>
+      </tr>
+      <tr>
+        <th scope="row">치료 연계 및 진료기록</th>
+        <td>단회 퇴원 요약지</td>
+        <td class="is-highlight">원내 물리치료 연계 및 매 진료 체계적 기록</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+
+</section>
+<section class="section container" data-pulse-section="body:recovery-clock" id="recovery-clock" aria-labelledby="recovery-clock-title">
+  
+
+<div class="section-heading section-heading--start">
+  <h2 class="section-heading__title" id="recovery-clock-title">사고 이후 증상 변화와 권장 진료 흐름</h2>
+</div>
+<ol class="v-timeline">
+  <li class="v-timeline__item">
+    <div class="v-timeline__marker" aria-hidden="true">1</div>
+    <div class="v-timeline__card"><span class="v-timeline__phase">사고 당일</span>
+      <h3 class="v-timeline__title">긴장과 아드레날린이 연부조직 통증을 가리는 시기</h3>
+      <p class="v-timeline__text">심한 통증·머리 충격·어지럼·힘 빠짐이 있으면 응급실로 가시고, 그렇지 않다면 현장 사진, 경찰 리포트 번호, 보험 정보를 확보해 두십시오.</p>
+    </div>
+  </li>
+  <li class="v-timeline__item">
+    <div class="v-timeline__marker" aria-hidden="true">2</div>
+    <div class="v-timeline__card"><span class="v-timeline__phase">24~72시간</span>
+      <h3 class="v-timeline__title">목·허리 뻣뻣함과 두통이 본격화되는 시기</h3>
+      <p class="v-timeline__text">염증이 진행되면서 통증이 뚜렷해집니다. 본인 자동차보험사에 치료(PIP) 접수를 시작하고 전문의 첫 진료를 예약하기 가장 좋은 시점입니다.</p>
+    </div>
+  </li>
+  <li class="v-timeline__item">
+    <div class="v-timeline__marker" aria-hidden="true">3</div>
+    <div class="v-timeline__card"><span class="v-timeline__phase">1~3주 이내</span>
+      <h3 class="v-timeline__title">전문의 초기 진찰 및 객관적 검사 확립</h3>
+      <p class="v-timeline__text">뉴저지 초기 통지 기간 안에 모든 통증 부위를 정확히 기록하고, 필요한 경우 MRI·근전도·초음파 검사와 재활을 시작합니다.</p>
+    </div>
+  </li>
+  <li class="v-timeline__item">
+    <div class="v-timeline__marker" aria-hidden="true">4</div>
+    <div class="v-timeline__card"><span class="v-timeline__phase">3~8주 이후</span>
+      <h3 class="v-timeline__title">비수술 맞춤 회복 및 표적 시술</h3>
+      <p class="v-timeline__text">체계적 물리치료로 대부분 호전되며, 신경통이나 관절 염증이 남을 경우에만 C-arm·초음파 유도 주사치료를 정밀하게 적용합니다.</p>
+    </div>
+  </li>
+</ol>
 
 
 </section>
@@ -545,7 +742,7 @@
 <section class="section container" data-pulse-section="body:guides" id="guides" aria-labelledby="guides-title">
   
 <div class="section-heading section-heading--start">
-  <h2 class="section-heading__title" id="guides-title">보험 안내, 검사 및 북부 뉴저지 오시는 길</h2><p class="section-heading__text">뉴저지·뉴욕 운전자분들이 사고 직후 가장 먼저 확인하시는 실용 안내입니다.</p>
+  <h2 class="section-heading__title" id="guides-title">보험 안내, 비교 가이드 및 북부 뉴저지 오시는 길</h2><p class="section-heading__text">뉴저지·뉴욕 운전자분들이 사고 직후 가장 먼저 확인하시는 실용 안내입니다.</p>
 </div>
 
 <ul class="link-grid"><li class="link-card">
@@ -556,23 +753,23 @@
       <span class="chev" aria-hidden="true">&rsaquo;</span>
     </a>
   </li><li class="link-card">
-    <a class="link-card__inner" href="/v2/kr/treatments/emg-nerve-conduction-study/">
+    <a class="link-card__inner" href="/v2/kr/guides/normal-er-xray-after-car-accident/">
       <span class="link-card__body">
-        <h3 class="link-card__title">근전도·신경전도 검사</h3><p class="link-card__text">사고 후 팔다리 저림과 신경 손상을 객관적으로 확인하는 검사.</p>
+        <h3 class="link-card__title">응급실 X-ray 정상인데 계속 아픈 이유</h3><p class="link-card__text">일반 X-ray가 놓치는 연부조직·디스크·신경 손상과 확인 검사.</p>
       </span>
       <span class="chev" aria-hidden="true">&rsaquo;</span>
     </a>
   </li><li class="link-card">
-    <a class="link-card__inner" href="/v2/kr/locations/fort-lee/">
+    <a class="link-card__inner" href="/v2/kr/guides/chiropractor-vs-physiatrist-nj-accident/">
       <span class="link-card__body">
-        <h3 class="link-card__title">포트리 · GWB 인근 안내</h3><p class="link-card__text">포트리와 조지워싱턴 브리지에서 차로 10분 거리.</p>
+        <h3 class="link-card__title">뉴저지 교통사고 후 카이로프랙틱 vs 재활의학과 전문의</h3><p class="link-card__text">전문의의 진찰, 근전도, MRI 처방, 진료기록이 중요한 이유.</p>
       </span>
       <span class="chev" aria-hidden="true">&rsaquo;</span>
     </a>
   </li><li class="link-card">
-    <a class="link-card__inner" href="/v2/kr/locations/paramus-hackensack/">
+    <a class="link-card__inner" href="/v2/kr/guides/delayed-headache-after-car-accident/">
       <span class="link-card__body">
-        <h3 class="link-card__title">파라무스 · 해켄색 · 티넥 인근 안내</h3><p class="link-card__text">Route 4 동쪽 방면으로 10~15분 거리.</p>
+        <h3 class="link-card__title">교통사고 후 며칠 뒤 시작되는 두통</h3><p class="link-card__text">뇌진탕 두통과 목에서 올라오는 경추성 두통의 구분.</p>
       </span>
       <span class="chev" aria-hidden="true">&rsaquo;</span>
     </a>
@@ -875,6 +1072,10 @@
         <li><a href="/v2/kr/locations/palisades-park/">팰리세이즈파크 · 리지필드</a></li>
         <li><a href="/v2/kr/locations/paramus-hackensack/">파라무스 · 해켄색 · 티넥</a></li>
         <li><a href="/v2/kr/locations/northern-valley/">테너플라이 · 클로스터 · 노던밸리</a></li>
+        <li><a href="/v2/kr/locations/hudson-waterfront/">에지워터 · 호보큰 · 노스버겐</a></li>
+        <li><a href="/v2/kr/locations/west-bergen-passaic/">리지우드 · 페어론 · 웨인</a></li>
+        <li><a href="/v2/kr/locations/ny-commuters/">뉴욕 · 브롱스 · 락랜드(GWB)</a></li>
+        <li><a href="/v2/kr/guides/">전문의 비교 가이드</a></li>
         <li><a href="/v2/kr/car-accident-injury/">교통사고 후유증 진료</a></li>
         <li><a href="/v2/kr/nj-car-accident-pip-guide/">뉴저지 PIP · 뉴욕 운전자 안내</a></li>
       </ul>
@@ -916,6 +1117,7 @@
         <script defer="" src="/v2/assets/js/nav.js?v=c5a42078"></script>
         <script defer="" src="/v2/assets/js/actionbar.js?v=70eba73b"></script>
         <script defer="" src="/v2/assets/js/notice.js?v=d40556b1"></script>
+        <script defer="" src="/v2/assets/js/interactive.js?v=a52d258b"></script>
 
         <!--
         This script adds a class to the body after scrolling 100px

@@ -53,7 +53,7 @@
         --><link rel="stylesheet" href="/v2/css/tokens.css?v=3da6abc9">
         <link rel="stylesheet" href="/v2/css/root.css?v=fc512214">
         <link rel="stylesheet" href="/v2/css/base.css?v=98603fb9">
-        <link rel="stylesheet" href="/v2/css/components.css?v=6de74f15">
+        <link rel="stylesheet" href="/v2/css/components.css?v=7ddf4354">
         <link rel="preload" as="font" type="font/woff2" href="/v2/assets/fonts/pretendard-ko-core.woff2" crossorigin="">
         <link rel="stylesheet" href="/v2/css/korean.css?v=2b51d48b">
         <link rel="stylesheet" href="/v2/css/pages.css?v=61528488"><script type="application/ld+json">
@@ -296,22 +296,35 @@
      wallpaper. Its optional photograph runs full width beneath the copy,
      where it introduces the page rather than decorating a box.
      ============================================================ -->
-<section class="section section--lead container" aria-labelledby="emg-title" data-pulse-section="lead">
-  <div class="page-lead"><p class="section-topper">진단 검사</p>
-    <h1 class="page-lead__title" id="emg-title">근전도·신경전도 검사</h1>
-    <p class="page-lead__text">전기진단검사는 신경과 근육이 영상에서 어떻게 보이는지가 아니라 실제로 어떻게 기능하고 있는지를 측정합니다. 신경전도 검사는 신경을 따라 전달되는 신호의 속도와 크기를 측정하고, 근전도는 근육의 전기적 활동을 기록합니다. 두 검사는 같은 질문의 서로 다른 부분에 답하기 때문에 함께 시행하며, 이를 통해 신경이 영향을 받았는지, 경로의 어디에서인지, 얼마나 심한지, 대략 언제부터인지를 확인할 수 있습니다.</p>
-  </div>
-</section>
-<section class="section section--flush-top container" data-pulse-section="hero-media">
-  
-<figure class="figure-block bleed-mobile">
-  <picture class="figure-block__media">
-      <source type="image/webp" srcset="/v2/images/emg-200w.webp 200w, /v2/images/emg-400w.webp 400w, /v2/images/emg-850w.webp 850w" sizes="(max-width: 75em) 100vw, 68.75rem">
-  <source type="image/jpeg" srcset="/v2/images/emg-200w.jpeg 200w, /v2/images/emg-400w.jpeg 400w, /v2/images/emg-850w.jpeg 850w" sizes="(max-width: 75em) 100vw, 68.75rem">
-      <img src="/v2/images/emg-200w.jpeg" width="850" height="327" alt="근전도 검사를 시행하는 의료진" loading="lazy" decoding="async">
+<section class="editorial-hero" aria-labelledby="emg-title" data-pulse-section="lead">
+  <div class="container editorial-hero__inner editorial-hero__inner--split">
+    <div class="editorial-hero__copy">
+      <p class="editorial-eyebrow"><span class="editorial-eyebrow__dot" aria-hidden="true"></span>진단 검사</p>
+      <h1 class="editorial-hero__title" id="emg-title">근전도·신경전도 검사</h1>
+      <p class="editorial-hero__text">전기진단검사는 신경과 근육이 영상에서 어떻게 보이는지가 아니라 실제로 어떻게 기능하고 있는지를 측정합니다. 신경전도 검사는 신경을 따라 전달되는 신호의 속도와 크기를 측정하고, 근전도는 근육의 전기적 활동을 기록합니다. 두 검사는 같은 질문의 서로 다른 부분에 답하기 때문에 함께 시행하며, 이를 통해 신경이 영향을 받았는지, 경로의 어디에서인지, 얼마나 심한지, 대략 언제부터인지를 확인할 수 있습니다.</p>
+    </div>
+    <figure class="editorial-hero__art">
+      <div class="editorial-hero__art-frame">
+        <picture class="editorial-hero__img">
+      <source type="image/webp" srcset="/v2/images/emg-200w.webp 200w, /v2/images/emg-400w.webp 400w, /v2/images/emg-850w.webp 850w" sizes="(max-width: 62.4375em) 100vw, 44vw">
+  <source type="image/jpeg" srcset="/v2/images/emg-200w.jpeg 200w, /v2/images/emg-400w.jpeg 400w, /v2/images/emg-850w.jpeg 850w" sizes="(max-width: 62.4375em) 100vw, 44vw">
+      <img src="/v2/images/emg-200w.jpeg" width="850" height="327" alt="근전도 검사를 시행하는 의료진" loading="eager" decoding="async">
     </picture>
-</figure>
-
+      </div>
+    </figure>
+  </div>
+  <div class="container editorial-hero__foot">
+    <nav class="section-pills" aria-label="이 페이지 목차">
+      <span class="section-pills__label">바로가기</span>
+      <ul class="section-pills__list">
+        <li><a class="section-pills__link" href="#answers">검사로 알 수 있는 것</a></li>
+        <li><a class="section-pills__link" href="#expect">검사 과정</a></li>
+        <li><a class="section-pills__link" href="#limits">검사의 한계</a></li>
+        <li><a class="section-pills__link" href="#nerve-locator">증상별 신경 탐색</a></li>
+        <li><a class="section-pills__link" href="#faq">자주 묻는 질문</a></li>
+      </ul>
+    </nav>
+  </div>
 </section>
 
 <!-- ============================================================
@@ -373,12 +386,14 @@
 <section class="section container" data-pulse-section="body:pathway" id="pathway">
   
 
-<figure class="figure-block bleed-mobile">
-  <picture class="figure-block__media">
+<figure class="figure-block figure-block--diagram">
+  <div class="figure-block__frame">
+    <picture class="figure-block__media">
       <source type="image/webp" srcset="/v2/images/emg-nerve-pathway-200w.webp 200w, /v2/images/emg-nerve-pathway-400w.webp 400w, /v2/images/emg-nerve-pathway-850w.webp 850w" sizes="(max-width: 75em) 100vw, 68.75rem">
   <source type="image/jpeg" srcset="/v2/images/emg-nerve-pathway-200w.jpeg 200w, /v2/images/emg-nerve-pathway-400w.jpeg 400w, /v2/images/emg-nerve-pathway-850w.jpeg 850w" sizes="(max-width: 75em) 100vw, 68.75rem">
       <img src="/v2/images/emg-nerve-pathway-200w.jpeg" width="850" height="478" alt="상지 말초신경 경로를 따라 전달되는 신경전도 전기 신호를 보여주는 의학 삽화" loading="lazy" decoding="async">
     </picture>
+  </div>
   <figcaption class="figure-block__caption">신경전도 검사와 근전도 검사는 전기 신호 전달 속도와 근육 반응을 측정해 척추 신경근 압박과 말초신경 손상을 구분합니다.</figcaption>
 </figure>
 
@@ -459,6 +474,113 @@
     </div>
   </li>
 </ul>
+
+
+</section>
+<section class="section container" data-pulse-section="body:nerve-locator" id="nerve-locator" aria-labelledby="nerve-locator-title">
+  
+
+<div class="ix-widget" data-ix-widget="">
+  <div class="ix-widget__header"><span class="ix-widget__eyebrow">인터랙티브 참고 도구</span>
+    <h2 class="ix-widget__title" id="nerve-locator-title">어느 부위가 저리거나 감각이 둔한가요?</h2><p class="ix-widget__text">가장 가까운 증상 양상을 선택하시면 근전도·신경전도 검사에서 우선 확인하는 신경 경로를 보실 수 있습니다.</p>
+  </div>
+  <div class="ix-widget__tabs" role="tablist" aria-label="어느 부위가 저리거나 감각이 둔한가요?">
+    <button type="button" class="ix-widget__tab is-active" role="tab" aria-selected="true" data-ix-tab="thumb-middle">
+      엄지·검지·중지 손가락
+    </button>
+    <button type="button" class="ix-widget__tab" role="tab" aria-selected="false" data-ix-tab="ring-pinky">
+      약지·새끼손가락
+    </button>
+    <button type="button" class="ix-widget__tab" role="tab" aria-selected="false" data-ix-tab="both-feet">
+      양발·발가락 대칭 저림
+    </button>
+    <button type="button" class="ix-widget__tab" role="tab" aria-selected="false" data-ix-tab="one-leg">
+      한쪽 엉덩이~다리 방사통
+    </button>
+  </div>
+  <div class="ix-widget__panels">
+    <div class="ix-widget__panel is-active" role="tabpanel" data-ix-panel="thumb-middle">
+      <div class="ix-widget__summary">
+        <h3 class="ix-widget__panel-title">정중신경(손목터널) vs 경추 6·7번 신경근</h3>
+        <p class="ix-widget__panel-text">밤에 손을 털어야 풀리는 엄지·검지·중지 저림은 손목 정중신경 압박이 가장 흔하지만, 경추 6·7번 목디스크도 비슷한 분포를 보입니다.</p>
+      </div>
+      <dl class="ix-widget__facts">
+        <div class="ix-widget__fact">
+          <dt>우선 신경전도 확인</dt>
+          <dd>손목 수근관 구간의 정중신경 전달 속도</dd>
+        </div>
+        <div class="ix-widget__fact">
+          <dt>척추 근전도 확인</dt>
+          <dd>C6~C7 경추 신경근 지배 근육 감별</dd>
+        </div>
+      </dl>
+      <div class="ix-widget__links">
+        <a class="ix-widget__link" href="/v2/kr/conditions/carpal-tunnel-syndrome/">손목터널증후군 <span aria-hidden="true">→</span></a>
+        <a class="ix-widget__link" href="/v2/kr/conditions/cervical-radiculopathy/">경추 신경근병증 <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+    <div class="ix-widget__panel" role="tabpanel" data-ix-panel="ring-pinky" hidden="">
+      <div class="ix-widget__summary">
+        <h3 class="ix-widget__panel-title">척골신경(팔꿈치터널) vs 경추 8번 신경근</h3>
+        <p class="ix-widget__panel-text">약지와 새끼손가락에 국한된 저림은 팔꿈치 안쪽 척골신경 압박이나 하부 경추 C8 신경근 자극을 시사합니다.</p>
+      </div>
+      <dl class="ix-widget__facts">
+        <div class="ix-widget__fact">
+          <dt>우선 신경전도 확인</dt>
+          <dd>팔꿈치 구간을 가로지르는 척골신경 전도 속도</dd>
+        </div>
+        <div class="ix-widget__fact">
+          <dt>척추 근전도 확인</dt>
+          <dd>C8~T1 손 안쪽 미세 근육 및 전완 근육</dd>
+        </div>
+      </dl>
+      <div class="ix-widget__links">
+        <a class="ix-widget__link" href="/v2/kr/conditions/cubital-tunnel-syndrome/">팔꿈치터널증후군 <span aria-hidden="true">→</span></a>
+        <a class="ix-widget__link" href="/v2/kr/conditions/cervical-radiculopathy/">경추 신경근병증 <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+    <div class="ix-widget__panel" role="tabpanel" data-ix-panel="both-feet" hidden="">
+      <div class="ix-widget__summary">
+        <h3 class="ix-widget__panel-title">말초신경병증 vs 요추 척추관협착증</h3>
+        <p class="ix-widget__panel-text">양발 끝에서 양말 신은 부위처럼 서서히 올라오는 저림과 화끈거림은 대사성·영양성 말초신경병증이 흔하며 허리 협착증이 동반될 수 있습니다.</p>
+      </div>
+      <dl class="ix-widget__facts">
+        <div class="ix-widget__fact">
+          <dt>우선 신경전도 확인</dt>
+          <dd>비복신경·비골신경·경골신경의 감각 및 운동 진폭</dd>
+        </div>
+        <div class="ix-widget__fact">
+          <dt>척추 근전도 확인</dt>
+          <dd>L4~S1 분절 근육으로 척추 신경근 병변 감별</dd>
+        </div>
+      </dl>
+      <div class="ix-widget__links">
+        <a class="ix-widget__link" href="/v2/kr/conditions/peripheral-neuropathy/">말초신경병증 <span aria-hidden="true">→</span></a>
+        <a class="ix-widget__link" href="/v2/kr/conditions/lumbar-radiculopathy/">요추 신경근병증 <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+    <div class="ix-widget__panel" role="tabpanel" data-ix-panel="one-leg" hidden="">
+      <div class="ix-widget__summary">
+        <h3 class="ix-widget__panel-title">요추 신경근(L4~S1) vs 비골신경 압박</h3>
+        <p class="ix-widget__panel-text">한쪽 엉덩이에서 무릎 아래까지 찌릿하게 뻗치는 통증은 요추 신경근 압박이 주원인이며, 무릎 바깥쪽 비골신경 압박과도 구분합니다.</p>
+      </div>
+      <dl class="ix-widget__facts">
+        <div class="ix-widget__fact">
+          <dt>우선 신경전도 확인</dt>
+          <dd>무릎·발목 구간의 비골신경 및 경골신경 전도</dd>
+        </div>
+        <div class="ix-widget__fact">
+          <dt>척추 근전도 확인</dt>
+          <dd>L4·L5·S1 지배 근육과 척추기립근 확인</dd>
+        </div>
+      </dl>
+      <div class="ix-widget__links">
+        <a class="ix-widget__link" href="/v2/kr/conditions/sciatica/">좌골신경통 <span aria-hidden="true">→</span></a>
+        <a class="ix-widget__link" href="/v2/kr/conditions/lumbar-radiculopathy/">요추 신경근병증 <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </div>
+</div>
 
 
 </section>
@@ -593,6 +715,41 @@
     <a class="link-card__inner" href="/v2/kr/conditions/peripheral-neuropathy/">
       <span class="link-card__body">
         <h3 class="link-card__title">말초신경병증</h3><p class="link-card__text">손발 저림, 화끈거림, 감각 저하, 균형 저하 — 근전도·신경전도 검사로 척추 문제와 말초신경 원인을 객관적으로 감별.</p>
+      </span>
+      <span class="chev" aria-hidden="true">&rsaquo;</span>
+    </a>
+  </li><li class="link-card">
+    <a class="link-card__inner" href="/v2/kr/conditions/cervical-radiculopathy/">
+      <span class="link-card__body">
+        <h3 class="link-card__title">경추 신경근병증(목디스크 신경 압박)</h3><p class="link-card__text">목에서 나오는 신경근이 눌려 날개뼈, 팔, 특정 손가락으로 뻗치는 방사통·저림·힘 빠짐의 감별과 비수술 치료.</p>
+      </span>
+      <span class="chev" aria-hidden="true">&rsaquo;</span>
+    </a>
+  </li><li class="link-card">
+    <a class="link-card__inner" href="/v2/kr/conditions/lumbar-radiculopathy/">
+      <span class="link-card__body">
+        <h3 class="link-card__title">요추 신경근병증(허리디스크 방사통)</h3><p class="link-card__text">허리 신경근 압박으로 엉덩이에서 다리·발까지 뻗치는 방사통, 감각 저하, 발목 힘 빠짐의 분절별 감별과 비수술 치료.</p>
+      </span>
+      <span class="chev" aria-hidden="true">&rsaquo;</span>
+    </a>
+  </li><li class="link-card">
+    <a class="link-card__inner" href="/v2/kr/conditions/piriformis-syndrome/">
+      <span class="link-card__body">
+        <h3 class="link-card__title">이상근 증후군</h3><p class="link-card__text">엉덩이 깊은 곳 이상근 아래에서 좌골신경이 자극되어 생기는 둔부 통증과 허벅지 저림의 감별과 초음파 치료.</p>
+      </span>
+      <span class="chev" aria-hidden="true">&rsaquo;</span>
+    </a>
+  </li><li class="link-card">
+    <a class="link-card__inner" href="/v2/kr/conditions/cubital-tunnel-syndrome/">
+      <span class="link-card__body">
+        <h3 class="link-card__title">팔꿈치터널증후군(척골신경 압박)</h3><p class="link-card__text">팔꿈치 안쪽 척골신경이 눌려 약지·새끼손가락이 저리고 손 힘이 떨어지는 질환의 근전도 진단과 비수술 치료.</p>
+      </span>
+      <span class="chev" aria-hidden="true">&rsaquo;</span>
+    </a>
+  </li><li class="link-card">
+    <a class="link-card__inner" href="/v2/kr/conditions/shoulder-pain/">
+      <span class="link-card__body">
+        <h3 class="link-card__title">어깨 통증</h3><p class="link-card__text">팔을 들거나 옆으로 누울 때의 어깨 통증 — 회전근개, 오십견, 견쇄관절염, 목디스크 연관통의 동적 초음파 감별.</p>
       </span>
       <span class="chev" aria-hidden="true">&rsaquo;</span>
     </a>
@@ -783,6 +940,10 @@
         <li><a href="/v2/kr/locations/palisades-park/">팰리세이즈파크 · 리지필드</a></li>
         <li><a href="/v2/kr/locations/paramus-hackensack/">파라무스 · 해켄색 · 티넥</a></li>
         <li><a href="/v2/kr/locations/northern-valley/">테너플라이 · 클로스터 · 노던밸리</a></li>
+        <li><a href="/v2/kr/locations/hudson-waterfront/">에지워터 · 호보큰 · 노스버겐</a></li>
+        <li><a href="/v2/kr/locations/west-bergen-passaic/">리지우드 · 페어론 · 웨인</a></li>
+        <li><a href="/v2/kr/locations/ny-commuters/">뉴욕 · 브롱스 · 락랜드(GWB)</a></li>
+        <li><a href="/v2/kr/guides/">전문의 비교 가이드</a></li>
         <li><a href="/v2/kr/car-accident-injury/">교통사고 후유증 진료</a></li>
         <li><a href="/v2/kr/nj-car-accident-pip-guide/">뉴저지 PIP · 뉴욕 운전자 안내</a></li>
       </ul>
@@ -824,6 +985,7 @@
         <script defer="" src="/v2/assets/js/nav.js?v=c5a42078"></script>
         <script defer="" src="/v2/assets/js/actionbar.js?v=70eba73b"></script>
         <script defer="" src="/v2/assets/js/notice.js?v=d40556b1"></script>
+        <script defer="" src="/v2/assets/js/interactive.js?v=a52d258b"></script>
 
         <!--
         This script adds a class to the body after scrolling 100px

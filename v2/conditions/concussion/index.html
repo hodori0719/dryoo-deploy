@@ -53,7 +53,7 @@
         --><link rel="stylesheet" href="/v2/css/tokens.css?v=3da6abc9">
         <link rel="stylesheet" href="/v2/css/root.css?v=fc512214">
         <link rel="stylesheet" href="/v2/css/base.css?v=98603fb9">
-        <link rel="stylesheet" href="/v2/css/components.css?v=6de74f15">
+        <link rel="stylesheet" href="/v2/css/components.css?v=7ddf4354">
         <link rel="stylesheet" href="/v2/css/pages.css?v=61528488"><script type="application/ld+json">
         {
           "@context": "https://schema.org",
@@ -295,33 +295,58 @@
      wallpaper. Its optional photograph runs full width beneath the copy,
      where it introduces the page rather than decorating a box.
      ============================================================ -->
-<section class="section section--lead container" aria-labelledby="concussion-title" data-pulse-section="lead">
-  <div class="page-lead"><p class="section-topper">Brain &amp; head injury</p>
-    <h1 class="page-lead__title" id="concussion-title">Concussion and post-concussion syndrome</h1>
-    <p class="page-lead__text">A concussion is a mild traumatic brain injury caused by a direct blow to the head or by rapid acceleration and deceleration of the neck and torso — such as a rear-end car collision or a fall. Most concussions occur without losing consciousness, and standard CT or MRI scans are typically normal because the disruption is functional rather than structural bleeding.</p>
+<section class="editorial-hero" aria-labelledby="concussion-title" data-pulse-section="lead">
+  <div class="container editorial-hero__inner editorial-hero__inner--split">
+    <div class="editorial-hero__copy">
+      <p class="editorial-eyebrow"><span class="editorial-eyebrow__dot" aria-hidden="true"></span>Brain &amp; head injury</p>
+      <h1 class="editorial-hero__title" id="concussion-title">Concussion and post-concussion syndrome</h1>
+      <p class="editorial-hero__text">A concussion is a mild traumatic brain injury caused by a direct blow to the head or by rapid acceleration and deceleration of the neck and torso — such as a rear-end car collision or a fall. Most concussions occur without losing consciousness, and standard CT or MRI scans are typically normal because the disruption is functional rather than structural bleeding.</p>
+    </div>
+    <figure class="editorial-hero__art">
+      <div class="editorial-hero__art-frame">
+        <picture class="editorial-hero__img">
+      <source type="image/webp" srcset="/v2/images/mva-cervical-concussion-200w.webp 200w, /v2/images/mva-cervical-concussion-400w.webp 400w, /v2/images/mva-cervical-concussion-850w.webp 850w" sizes="(max-width: 62.4375em) 100vw, 44vw">
+  <source type="image/jpeg" srcset="/v2/images/mva-cervical-concussion-200w.jpeg 200w, /v2/images/mva-cervical-concussion-400w.jpeg 400w, /v2/images/mva-cervical-concussion-850w.jpeg 850w" sizes="(max-width: 62.4375em) 100vw, 44vw">
+      <img src="/v2/images/mva-cervical-concussion-200w.jpeg" width="850" height="478" alt="Anatomical illustration of cervical spine acceleration-deceleration and mild brain injury mechanics" loading="eager" decoding="async">
+    </picture>
+      </div>
+      <figcaption class="editorial-hero__caption">Rapid acceleration-deceleration loads both the cervical spine and brain simultaneously.</figcaption>
+    </figure>
   </div>
-  <ul class="tick-list tick-list--split">
-    <li>
+  <div class="container editorial-hero__foot">
+    <div class="editorial-signals">
+      <ul class="tick-list tick-list--split">
+        <li>
 <svg class="tick tick-list__tick" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false">
   <path d="M2.5 8.5l3.8 3.8L13.5 4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
 </svg>
 <span>Headache, pressure in the head, or worsening neck-base pain after impact</span></li>
-    <li>
+        <li>
 <svg class="tick tick-list__tick" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false">
   <path d="M2.5 8.5l3.8 3.8L13.5 4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
 </svg>
 <span>Dizziness, balance difficulty, or visual discomfort when reading or using screens</span></li>
-    <li>
+        <li>
 <svg class="tick tick-list__tick" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false">
   <path d="M2.5 8.5l3.8 3.8L13.5 4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
 </svg>
 <span>Mental fogginess, slowed concentration, or memory lapses</span></li>
-    <li>
+        <li>
 <svg class="tick tick-list__tick" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true" focusable="false">
   <path d="M2.5 8.5l3.8 3.8L13.5 4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
 </svg>
 <span>Sensitivity to light or noise, irritability, and disrupted sleep</span></li>
-  </ul>
+      </ul>
+    </div>
+    <nav class="section-pills" aria-label="On this page">
+      <span class="section-pills__label">On this page</span>
+      <ul class="section-pills__list">
+        <li><a class="section-pills__link" href="#symptoms">How symptoms evolve after a mild brain injury</a></li>
+        <li><a class="section-pills__link" href="#evaluation">How concussion is evaluated and managed</a></li>
+        <li><a class="section-pills__link" href="#faq">Questions patients ask about concussion</a></li>
+      </ul>
+    </nav>
+  </div>
 </section>
 
 <!-- ============================================================
@@ -332,20 +357,6 @@
      conditions.js rather than a template decision made once for all of them.
      See `contentBlock` in components.html for what each type renders.
      ============================================================ -->
-<section class="section container" data-pulse-section="body:mechanics" id="mechanics">
-  
-
-<figure class="figure-block bleed-mobile">
-  <picture class="figure-block__media">
-      <source type="image/webp" srcset="/v2/images/mva-cervical-concussion-200w.webp 200w, /v2/images/mva-cervical-concussion-400w.webp 400w, /v2/images/mva-cervical-concussion-850w.webp 850w" sizes="(max-width: 75em) 100vw, 68.75rem">
-  <source type="image/jpeg" srcset="/v2/images/mva-cervical-concussion-200w.jpeg 200w, /v2/images/mva-cervical-concussion-400w.jpeg 400w, /v2/images/mva-cervical-concussion-850w.jpeg 850w" sizes="(max-width: 75em) 100vw, 68.75rem">
-      <img src="/v2/images/mva-cervical-concussion-200w.jpeg" width="850" height="478" alt="Anatomical illustration of cervical spine acceleration-deceleration and mild brain injury mechanics" loading="lazy" decoding="async">
-    </picture>
-  <figcaption class="figure-block__caption">Rapid acceleration-deceleration loads both the cervical spine and brain simultaneously — which is why post-concussion headaches and dizziness frequently overlap with whiplash.</figcaption>
-</figure>
-
-
-</section>
 <section class="section container" data-pulse-section="body:symptoms" id="symptoms" aria-labelledby="symptoms-title">
   
 
@@ -737,6 +748,10 @@
         <li><a href="/v2/locations/palisades-park/">Palisades Park &amp; Ridgefield</a></li>
         <li><a href="/v2/locations/paramus-hackensack/">Paramus, Hackensack &amp; Teaneck</a></li>
         <li><a href="/v2/locations/northern-valley/">Tenafly, Closter &amp; Northern Valley</a></li>
+        <li><a href="/v2/locations/hudson-waterfront/">Edgewater, Hoboken &amp; Hudson</a></li>
+        <li><a href="/v2/locations/west-bergen-passaic/">Ridgewood, Fair Lawn &amp; Wayne</a></li>
+        <li><a href="/v2/locations/ny-commuters/">NYC, Bronx &amp; Rockland (GWB)</a></li>
+        <li><a href="/v2/guides/">Clinical Guides</a></li>
         <li><a href="/v2/car-accident-injury/">Car Accident Injury Care</a></li>
         <li><a href="/v2/nj-car-accident-pip-guide/">NJ PIP &amp; NY Driver Guide</a></li>
       </ul>
@@ -778,6 +793,7 @@
         <script defer="" src="/v2/assets/js/nav.js?v=c5a42078"></script>
         <script defer="" src="/v2/assets/js/actionbar.js?v=70eba73b"></script>
         <script defer="" src="/v2/assets/js/notice.js?v=d40556b1"></script>
+        <script defer="" src="/v2/assets/js/interactive.js?v=a52d258b"></script>
 
         <!--
         This script adds a class to the body after scrolling 100px
