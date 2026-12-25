@@ -343,6 +343,16 @@
         if (!res.ok || !body.ok) {
           throw new Error(body.error || 'Request failed');
         }
+        if (window.__pulse && typeof window.__pulse.track === 'function') {
+          window.__pulse.track('lead.callback_submit', {
+            declared: true,
+            place: 'contact-form',
+            lang: payload.lang,
+            topic: payload.topic,
+            time_mode: payload.bestTime,
+            has_note: Boolean(rawNote),
+          }, { now: true });
+        }
         form.hidden = true;
         if (partnerBadge) partnerBadge.hidden = true;
         showMessage(

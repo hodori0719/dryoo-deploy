@@ -8,6 +8,10 @@ window.__PULSE_CONFIG__ = {
       "primary": true,
       "note": "tel: tap — a claim, not an observation"
     },
+    "lead.callback_submit": {
+      "primary": true,
+      "note": "confirmed contact callback form submission (HTTP 200)"
+    },
     "lead.kakao": {
       "note": "KakaoTalk channel; inactive while client.kakaoChannel is empty"
     },
