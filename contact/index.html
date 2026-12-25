@@ -328,10 +328,9 @@
             </ul>
         </nav>
 
-        <!--Phone CTA-->
-        <a class="cs-phone-cta" href="tel:2014085151" aria-label="Call us at (201) 408-5151" data-pulse="lead.call" data-pulse-place="header">
-            <span class="cs-phone-number">+1 (201) 408-5151</span>
-            <span class="cs-phone-hours">M-F: 9AM-5:30PM</span>
+        <!--Phone CTA (dynamically switches to callback request after hours)--><a class="cs-phone-cta" href="tel:2014085151" aria-label="Call us at (201) 408-5151" data-pulse="lead.call" data-pulse-place="header" data-header-cta data-open-href="tel:2014085151" data-open-title="+1 (201) 408-5151" data-open-sub="M-F: 9AM-5:30PM" data-closed-href="/contact/#callback-form" data-closed-title="Request a Callback" data-closed-sub="Closed · M–F 9AM–5:30PM">
+            <span class="cs-phone-number" data-header-cta-title>+1 (201) 408-5151</span>
+            <span class="cs-phone-hours" data-header-cta-sub>M-F: 9AM-5:30PM</span>
         </a>
     </div>
 </div>
@@ -344,104 +343,156 @@
 
 
 
+
+
+<link rel="stylesheet" href="/css/contact-funnel.css?v=61a9ec4f">
+
 <!-- ============================================================
-     Book / ask — the lead.
-
-     What this page used to be: one panel listing phone, email, fax, address
-     and hours as five typographically equal rows, then a map. The page was
-     titled for booking and asking and offered no way to do either — the phone
-     number was a row in a definition list, ranked level with the fax.
-
-     (An inert contact form led the page before that. No action endpoint,
-     submit permanently disabled, its own button text telling the reader to
-     call instead. Removed; git has the strings if it ever comes back.)
-
-     So the phone is now a button, and it leads.
-
-     Beside it used to be a three-row table: Monday to Friday, Saturday by
-     appointment, Sunday closed. Two of those three rows say when NOT to
-     call, given the same weight as the row that says when to — and a heading
-     over the top of them made a section out of a single fact. It is one line
-     under the button now, which is where it was needed: the button raises
-     "is anyone there right now?" and the line answers it.
-
-     Email, fax and the address stand beside it on a desktop and under it on a
-     phone, so nobody who came to book reads past a fax number to do it.
+     Book / ask — dynamic hours-aware primary action + jump to directions.
      ============================================================ -->
 <section class="section section--lead container" data-pulse-section="lead">
   <div class="visit visit--single visit--doctor bleed-mobile">
     <div class="visit__col">
       <h1 class="page-title visit__title">Book an appointment</h1>
-      <p>Call and we will check your insurance, find a time, and answer what a visit would involve. There is no form to fill in first.</p>
+      <p>Call during clinic hours to check insurance and schedule, or leave a quick callback request anytime and our office will call you back.</p>
 
-      <div class="button-group">
-        
-<a href="tel:201-408-5151" class="button" data-pulse="lead.call" data-pulse-place="contact-cta"><span class="button__icon" style="--button-icon: url('/assets/svgs/call.svg')" aria-hidden="true"></span>Call (201) 408-5151
-</a>
-
+      <div class="button-group" data-hours-swap>
+        <a class="button" href="tel:201-408-5151" data-role="call" data-pulse="lead.call" data-pulse-place="contact-cta">
+          <img class="button__icon" src="/assets/svgs/call.svg" alt="" width="20" height="20" aria-hidden="true">
+          <span>Call (201) 408-5151</span>
+        </a>
+        <a class="button button--ghost" href="#callback-form" data-role="callback" data-pulse="lead.callback_cta" data-pulse-place="contact-cta">
+          <span>Request a callback</span>
+        </a>
       </div>
 
-      <p class="visit__open">Open Monday to Friday, 9:00 AM – 5:30 PM</p>
-    </div><div class="visit__details" aria-labelledby="details-title" role="group">
-    <h2 class="visually-hidden" id="details-title">Contact details</h2>
-  <ul class="info-list info-list--panel">
-    <li>
-      <span class="info-list__label">Phone</span>
-      <a class="info-list__value" href="tel:201-408-5151" data-pulse="lead.call" data-pulse-place="contact">(201) 408-5151</a>
-    </li>
+      <p class="visit__status" data-contact-status data-open-msg="Open now · Monday–Friday, 9:00 AM – 5:30 PM ET" data-closed-msg="Currently closed · Leave a quick request below for a next-business-day callback">
+        <span class="visit__status-dot" aria-hidden="true"></span>
+        <span data-contact-status-text>Open Monday to Friday, 9:00 AM – 5:30 PM</span>
+      </p>
 
-    <li>
-      <span class="info-list__label">Email</span>
-      <a class="info-list__value" href="mailto:dryoorehab@gmail.com" data-pulse="lead.email" data-pulse-place="contact">dryoorehab@gmail.com</a>
-    </li>
-    <li>
-      <span class="info-list__label">Fax</span>
-      <span class="info-list__value">(201) 408-5353</span>
-    </li>
-
-    <li>
-      <span class="info-list__label">Address</span>
-      <span class="info-list__value">
-        <a href="https://maps.app.goo.gl/wuRER31yewgWgnAy8" target="_blank" rel="noopener" data-pulse="intent.map" data-pulse-place="contact">
-          25 Rockwood Pl Suite 220,<br>
-          Englewood, NJ 07631
+      <div>
+        <a class="visit__jump" href="#directions" data-pulse="intent.jump_directions" data-pulse-place="contact-hero">
+          <span aria-hidden="true">↓</span> Jump to directions &amp; parking
         </a>
-        <span class="map-links">
-          <a href="https://maps.app.goo.gl/wuRER31yewgWgnAy8" target="_blank" rel="noopener" data-pulse="intent.map" data-pulse-place="contact-google">Google Maps</a>
-          <span aria-hidden="true">·</span>
-          <a href="https://maps.apple.com/?address=25%20Rockwood%20Pl,%20Suite%20220,%20Englewood,%20NJ%2007631&amp;ll=40.879624,-73.985646&amp;q=Dr.%20Yoo%20Rehab%20Clinic" target="_blank" rel="noopener" data-pulse="intent.map" data-pulse-place="contact-apple">Apple Maps</a>
-        </span>
-      </span>
-    </li>
-  </ul>
+      </div>
+    </div>
+
+    <div class="visit__details" aria-labelledby="details-title" role="group">
+      <h2 class="visually-hidden" id="details-title">Contact details</h2>
+      <ul class="info-list info-list--panel">
+        <li>
+          <span class="info-list__label">Phone</span>
+          <a class="info-list__value" href="tel:201-408-5151" data-pulse="lead.call" data-pulse-place="contact">(201) 408-5151</a>
+        </li>
+
+        <li>
+          <span class="info-list__label">Email</span>
+          <a class="info-list__value" href="mailto:dryoorehab@gmail.com" data-pulse="lead.email" data-pulse-place="contact">dryoorehab@gmail.com</a>
+        </li>
+        <li>
+          <span class="info-list__label">Fax</span>
+          <span class="info-list__value">(201) 408-5353</span>
+        </li>
+
+        <li>
+          <span class="info-list__label">Address</span>
+          <span class="info-list__value">
+            <a href="https://maps.app.goo.gl/wuRER31yewgWgnAy8" target="_blank" rel="noopener" data-pulse="intent.map" data-pulse-place="contact">
+              25 Rockwood Pl Suite 220,<br>
+              Englewood, NJ 07631
+            </a>
+            <span class="map-links">
+              <a href="https://maps.app.goo.gl/wuRER31yewgWgnAy8" target="_blank" rel="noopener" data-pulse="intent.map" data-pulse-place="contact-google">Google Maps</a>
+              <span aria-hidden="true">·</span>
+              <a href="https://maps.apple.com/?address=25%20Rockwood%20Pl,%20Suite%20220,%20Englewood,%20NJ%2007631&amp;ll=40.879624,-73.985646&amp;q=Dr.%20Yoo%20Rehab%20Clinic" target="_blank" rel="noopener" data-pulse="intent.map" data-pulse-place="contact-apple">Apple Maps</a>
+            </span>
+          </span>
+        </li>
+      </ul>
     </div>
     <img class="visit__doctor" src="/assets/images/brand/dryoo-walking-720.webp" srcset="/assets/images/brand/dryoo-walking-400.webp 400w, /assets/images/brand/dryoo-walking-720.webp 720w" sizes="14rem" alt="" width="720" height="1423" decoding="async">
   </div>
 </section>
 
 <!-- ============================================================
-     Getting here.
-
-     Above the map, not below it, because it answers what a map cannot: where
-     to put the car, whether there are steps, which suite. A pin is a
-     coordinate — this is the part that gets somebody through the door, and
-     for an older patient it is the difference between arriving and phoning
-     from the car park.
-
-     The photograph is the building rather than an interior, for the same
-     reason: on this page a photograph is wayfinding. It is what the reader
-     is looking at as they pull in, and the lot in front of it is the free
-     parking made good on.
-
-     Photo first in the DOM because that is the mobile order; desktop assigns
-     both columns explicitly, so the reading order there is still copy-left.
-
-     The address and the fax number used to sit at the top of this panel.
-     They are contact details rather than wayfinding and they are in the
-     block above now; what is left here is the three things that actually
-     get somebody from the car park to the door.
+     Easy zero-PHI Callback / Contact Form
      ============================================================ -->
-<section class="section section--to-map container" data-pulse-section="hours">
+<section class="section container" id="callback-form" data-pulse-section="callback-form">
+  <div class="funnel-card funnel-card--tinted">
+    <div class="funnel-header">
+      <h2 class="funnel-title">Request a callback</h2>
+      <p class="funnel-lead">Prefer not to call right now, or visiting after hours? Leave your name and phone number and our front desk will call you during business hours (Mon–Fri, 9:00 AM – 5:30 PM).</p>
+    </div>
+
+    <form class="funnel-form" data-callback-form data-endpoint="" data-fallback-email="dryoorehab@gmail.com" data-turnstile-key="" data-lang="en" novalidate>
+      <div class="funnel-field">
+        <label for="cb-name">Your name *</label>
+        <input id="cb-name" name="name" type="text" autocomplete="name" maxlength="80" required placeholder="Full name">
+      </div>
+
+      <div class="funnel-field">
+        <label for="cb-phone">Phone number *</label>
+        <input id="cb-phone" name="phone" type="tel" autocomplete="tel" maxlength="32" required placeholder="(201) 555-0123">
+      </div>
+
+      <div class="funnel-field">
+        <label for="cb-lang">Preferred language</label>
+        <select id="cb-lang" name="lang">
+          <option value="en" selected>English</option>
+          <option value="kr">한국어 (Korean)</option>
+        </select>
+      </div>
+
+      <div class="funnel-field">
+        <label for="cb-time">Best time to call</label>
+        <select id="cb-time" name="bestTime">
+          <option value="anytime">Anytime (9:00 AM – 5:30 PM)</option>
+          <option value="morning">Morning (9:00 AM – 12:00 PM)</option>
+          <option value="afternoon">Afternoon (12:00 PM – 5:30 PM)</option>
+        </select>
+      </div>
+
+      <div class="funnel-field funnel-field--full">
+        <label for="cb-topic">How can we help?</label>
+        <select id="cb-topic" name="topic">
+          <option value="general">New appointment or general question</option>
+          <option value="car-accident">Car accident injury / NJ PIP</option>
+          <option value="spine-nerve">Back, neck, sciatica, or EMG nerve test</option>
+          <option value="joint-sports">Shoulder, knee, joint, or PRP care</option>
+          <option value="partner-referral">Referring office, physician, or attorney inquiry</option>
+        </select>
+      </div>
+
+      <div class="funnel-field funnel-field--full">
+        <label for="cb-note">Brief note (optional)</label>
+        <textarea id="cb-note" name="note" maxlength="400" placeholder="Example: New patient with neck pain after a crash, looking for next week."></textarea>
+      </div>
+
+      <!-- Hidden anti-bot honeypot -->
+      <div class="funnel-hp" aria-hidden="true">
+        <label for="cb-company">Company website</label>
+        <input id="cb-company" name="company_website" type="text" tabindex="-1" autocomplete="off">
+      </div>
+
+      <div class="funnel-field funnel-field--full" data-turnstile-slot></div>
+
+      <div class="funnel-field funnel-field--full">
+        <p class="funnel-privacy">For your privacy, please do not enter dates of birth, Social Security numbers, or detailed medical records in this form.</p>
+        <div class="funnel-actions">
+          <button type="submit" class="funnel-submit" data-pulse="lead.callback_submit" data-pulse-place="contact-form">Send callback request</button>
+        </div>
+      </div>
+    </form>
+
+    <div class="funnel-feedback" data-callback-feedback hidden aria-live="polite"></div>
+  </div>
+</section>
+
+<!-- ============================================================
+     Getting here — Directions, parking, step-free access & Suite 220.
+     ============================================================ -->
+<section class="section section--to-map container" id="directions" data-pulse-section="hours">
   <div class="contact-panel">
     <picture class="contact-panel__media">
       <source type="image/webp" srcset="/images/building-200w.webp 200w, /images/building-400w.webp 400w, /images/building-850w.webp 850w, /images/building-1920w.webp 1920w" sizes="(max-width: 62.5em) 100vw, 55vw">
@@ -490,8 +541,7 @@
 </section>
 
 <!-- ============================================================
-     Map — deliberately close to the panel above rather than a full section
-     gap away. The two are one idea: where the clinic is, and how to reach it.
+     Map
      ============================================================ -->
 <section class="section section--flush-top container" data-pulse-section="map">
   <div class="map-embed">
@@ -504,7 +554,61 @@
   </div>
 </section>
 
+<!-- ============================================================
+     For Referring Offices & Partners
+     ============================================================ -->
+<section class="section container" id="partners" data-pulse-section="partners">
+  <div class="funnel-card">
+    <div class="funnel-header">
+      <h2 class="funnel-title">For referring offices &amp; partners</h2>
+      <p class="funnel-lead">We coordinate directly with primary care physicians, orthopedic and neurosurgery practices, physical therapists, chiropractors, and personal injury attorneys across Bergen County and Northern NJ.</p>
+    </div>
+
+    <div class="partners-grid">
+      <div>
+        <ul class="partners-list">
+          <li>Physician-performed EMG &amp; nerve conduction studies (ABEM board-certified — never technician-run)</li>
+          <li>In-office C-arm fluoroscopy spine injections (epidural, nerve block) and ultrasound-guided joint/tendon care</li>
+          <li>Post-collision spine, nerve, and concussion evaluations (ABPMR Brain Injury Medicine board-certified)</li>
+          <li>Full bilingual English and Korean consultations and clear physician reports</li>
+        </ul>
+        <div class="partners-cta-row">
+          <button type="button" class="funnel-submit" data-prefill-topic="partner-referral" data-pulse="lead.partner_cta" data-pulse-place="contact-partners">Send partner or referral inquiry</button>
+        </div>
+      </div>
+
+      <dl class="partners-facts">
+        <div class="partners-fact">
+          <dt>Direct phone</dt>
+          <dd><a href="tel:201-408-5151" data-pulse="lead.call" data-pulse-place="partners">(201) 408-5151</a></dd>
+        </div>
+        <div class="partners-fact">
+          <dt>Direct fax</dt>
+          <dd>(201) 408-5353</dd>
+        </div>
+        <div class="partners-fact">
+          <dt>Clinic email</dt>
+          <dd><a href="mailto:dryoorehab@gmail.com" data-pulse="lead.email" data-pulse-place="partners">dryoorehab@gmail.com</a></dd>
+        </div>
+        <div class="partners-fact">
+          <dt>Dr. Jason Yoo NPI-1</dt>
+          <dd>1225348022</dd>
+        </div>
+        <div class="partners-fact">
+          <dt>Practice NPI-2</dt>
+          <dd>1295412088</dd>
+        </div>
+        <div class="partners-fact">
+          <dt>NJ Medical License</dt>
+          <dd>25MA87007500</dd>
+        </div>
+      </dl>
+    </div>
+  </div>
+</section>
+
 <script defer src="/assets/js/scenes.js?v=e95866ab"></script>
+<script defer src="/assets/js/contact-funnel.js?v=f385b9e7"></script>
 
 </main>
         <!-- ============================================ -->
@@ -598,22 +702,22 @@
                     <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2 4.5 20.29l.71.71L12 18l6.79 3 .71-.71z"/></svg>
                     <span>Directions</span>
                 </a>
-                <a class="button button--compact actionbar__call" href="tel:201-408-5151" aria-label="Call (201) 408-5151" data-pulse="lead.call" data-pulse-place="actionbar">
+                <a class="button button--compact actionbar__call" href="tel:201-408-5151" aria-label="Call (201) 408-5151" data-pulse="lead.call" data-pulse-place="actionbar" data-bar-cta data-open-href="tel:201-408-5151" data-open-text="(201) 408-5151" data-open-aria="Call (201) 408-5151" data-closed-href="/contact/#callback-form" data-closed-text="Request callback" data-closed-aria="Request callback">
                     <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56-.35-.12-.74-.03-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z"/></svg>
-                    <span>(201) 408-5151</span>
+                    <span data-bar-cta-text>(201) 408-5151</span>
                 </a>
             </div>
             <div class="actionbar__info">
                 <p class="actionbar__hours">
                     <span class="status-dot" data-open-dot hidden>
                         <span class="visually-hidden">Open now</span>
-                    </span>Open M–F: 9AM–5:30PM
+                    </span><span data-bar-hours-text data-open-hours="Open M–F: 9AM–5:30PM" data-closed-hours="Closed now · Opens M–F 9AM">Open M–F: 9AM–5:30PM</span>
                 </p>
                 <p class="actionbar__address">25 Rockwood Pl #220, Englewood NJ</p>
             </div>
         </div><script defer src="/assets/js/pulse.js?v=789f2e9c"></script>
         <script defer src="/assets/js/nav.js?v=c5a42078"></script>
-        <script defer src="/assets/js/actionbar.js?v=70eba73b"></script>
+        <script defer src="/assets/js/actionbar.js?v=eea1beff"></script>
         <script defer src="/assets/js/notice.js?v=d40556b1"></script>
         <script defer src="/assets/js/interactive.js?v=5312d8d2"></script>
 

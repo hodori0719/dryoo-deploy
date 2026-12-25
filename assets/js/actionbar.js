@@ -176,11 +176,82 @@
     return minutes >= OPEN_FROM && minutes < OPEN_UNTIL;
   }
 
+  function getForcedHoursState() {
+    try {
+      var q = new URLSearchParams(window.location.search).get('hours');
+      if (q === 'open') return true;
+      if (q === 'closed') return false;
+    } catch (e) {}
+    return null;
+  }
+
   function refreshOpenState() {
-    if (!dot) return;
-    var open = isOpenInNewYork();
-    // null means we could not determine it — leave the dot hidden.
-    dot.hidden = open !== true;
+    var forced = getForcedHoursState();
+    var open = forced !== null ? forced : isOpenInNewYork();
+
+    if (open === null) {
+      if (dot) dot.hidden = true;
+      return;
+    }
+
+    root.setAttribute('data-clinic-status', open ? 'open' : 'closed');
+    if (dot) dot.hidden = !open;
+
+    // 1. Mobile sticky actionbar CTA & hours text
+    var barCta = bar.querySelector('[data-bar-cta]');
+    var barCtaText = bar.querySelector('[data-bar-cta-text]');
+    var barHours = bar.querySelector('[data-bar-hours-text]');
+    if (barCta && barCtaText) {
+      barCta.setAttribute('href', barCta.getAttribute(open ? 'data-open-href' : 'data-closed-href'));
+      barCta.setAttribute('aria-label', barCta.getAttribute(open ? 'data-open-aria' : 'data-closed-aria'));
+      barCta.setAttribute('data-pulse', open ? 'lead.call' : 'lead.callback_cta');
+      barCtaText.textContent = barCta.getAttribute(open ? 'data-open-text' : 'data-closed-text');
+    }
+    if (barHours) {
+      barHours.textContent = barHours.getAttribute(open ? 'data-open-hours' : 'data-closed-hours');
+    }
+
+    // 2. Desktop header CTA
+    var headerCta = document.querySelector('[data-header-cta]');
+    if (headerCta) {
+      var hTitle = headerCta.querySelector('[data-header-cta-title]');
+      var hSub = headerCta.querySelector('[data-header-cta-sub]');
+      headerCta.setAttribute('href', headerCta.getAttribute(open ? 'data-open-href' : 'data-closed-href'));
+      headerCta.setAttribute('data-pulse', open ? 'lead.call' : 'lead.callback_cta');
+      if (hTitle) hTitle.textContent = headerCta.getAttribute(open ? 'data-open-title' : 'data-closed-title');
+      if (hSub) hSub.textContent = headerCta.getAttribute(open ? 'data-open-sub' : 'data-closed-sub');
+    }
+
+    // 3. Contact page dynamic button priority & live status line
+    var swapGroup = document.querySelector('[data-hours-swap]');
+    if (swapGroup) {
+      var callBtn = swapGroup.querySelector('[data-role="call"]');
+      var cbBtn = swapGroup.querySelector('[data-role="callback"]');
+      if (callBtn && cbBtn) {
+        if (open) {
+          callBtn.classList.remove('button--ghost');
+          cbBtn.classList.add('button--ghost');
+          if (swapGroup.firstElementChild !== callBtn) {
+            swapGroup.insertBefore(callBtn, cbBtn);
+          }
+        } else {
+          cbBtn.classList.remove('button--ghost');
+          callBtn.classList.add('button--ghost');
+          if (swapGroup.firstElementChild !== cbBtn) {
+            swapGroup.insertBefore(cbBtn, callBtn);
+          }
+        }
+      }
+    }
+
+    var statusLine = document.querySelector('[data-contact-status]');
+    if (statusLine) {
+      statusLine.classList.toggle('is-open', open);
+      var statusText = statusLine.querySelector('[data-contact-status-text]');
+      if (statusText) {
+        statusText.textContent = statusLine.getAttribute(open ? 'data-open-msg' : 'data-closed-msg');
+      }
+    }
   }
 
   refreshOpenState();

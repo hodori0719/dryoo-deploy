@@ -330,10 +330,9 @@
             </ul>
         </nav>
 
-        <!--Phone CTA-->
-        <a class="cs-phone-cta" href="tel:2014085151" aria-label="(201) 408-5151로 전화하기" data-pulse="lead.call" data-pulse-place="header">
-            <span class="cs-phone-number">+1 (201) 408-5151</span>
-            <span class="cs-phone-hours">월~금 09:00~17:30</span>
+        <!--Phone CTA (dynamically switches to callback request after hours)--><a class="cs-phone-cta" href="tel:2014085151" aria-label="(201) 408-5151로 전화하기" data-pulse="lead.call" data-pulse-place="header" data-header-cta data-open-href="tel:2014085151" data-open-title="+1 (201) 408-5151" data-open-sub="월~금 09:00~17:30" data-closed-href="/kr/contact/#callback-form" data-closed-title="전화 요청 남기기" data-closed-sub="진료 종료 · 월–금 09:00–17:30">
+            <span class="cs-phone-number" data-header-cta-title>+1 (201) 408-5151</span>
+            <span class="cs-phone-hours" data-header-cta-sub>월~금 09:00~17:30</span>
         </a>
     </div>
 </div>
@@ -501,22 +500,22 @@
                     <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2 4.5 20.29l.71.71L12 18l6.79 3 .71-.71z"/></svg>
                     <span>길찾기</span>
                 </a>
-                <a class="button button--compact actionbar__call" href="tel:201-408-5151" aria-label="(201) 408-5151로 전화하기" data-pulse="lead.call" data-pulse-place="actionbar">
+                <a class="button button--compact actionbar__call" href="tel:201-408-5151" aria-label="(201) 408-5151로 전화하기" data-pulse="lead.call" data-pulse-place="actionbar" data-bar-cta data-open-href="tel:201-408-5151" data-open-text="(201) 408-5151" data-open-aria="(201) 408-5151로 전화하기" data-closed-href="/kr/contact/#callback-form" data-closed-text="전화 요청 남기기" data-closed-aria="전화 요청 남기기">
                     <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56-.35-.12-.74-.03-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z"/></svg>
-                    <span>(201) 408-5151</span>
+                    <span data-bar-cta-text>(201) 408-5151</span>
                 </a>
             </div>
             <div class="actionbar__info">
                 <p class="actionbar__hours">
                     <span class="status-dot" data-open-dot hidden>
                         <span class="visually-hidden">지금 진료 중</span>
-                    </span>진료시간 월~금 오전 9시~오후 5시 30분
+                    </span><span data-bar-hours-text data-open-hours="진료시간 월~금 오전 9시~오후 5시 30분" data-closed-hours="현재 진료 종료 · 평일 오전 9시 오픈">진료시간 월~금 오전 9시~오후 5시 30분</span>
                 </p>
                 <p class="actionbar__address">25 Rockwood Pl #220, Englewood NJ</p>
             </div>
         </div><script defer src="/assets/js/pulse.js?v=789f2e9c"></script>
         <script defer src="/assets/js/nav.js?v=c5a42078"></script>
-        <script defer src="/assets/js/actionbar.js?v=70eba73b"></script>
+        <script defer src="/assets/js/actionbar.js?v=eea1beff"></script>
         <script defer src="/assets/js/notice.js?v=d40556b1"></script>
         <script defer src="/assets/js/interactive.js?v=5312d8d2"></script>
 
