@@ -55,7 +55,7 @@
         <link rel="stylesheet" href="/css/base.css?v=e1a18656">
         <link rel="stylesheet" href="/css/components.css?v=e14b2907">
         <link rel="stylesheet" href="/css/pages.css?v=d08fe430">
-        <link rel="stylesheet" href="/css/contact-funnel.css?v=d3885025"><script type="application/ld+json">
+        <link rel="stylesheet" href="/css/contact-funnel.css?v=198ba664"><script type="application/ld+json">
         {
           "@context": "https://schema.org",
           "@graph": [
@@ -443,28 +443,25 @@
       <h1 class="page-title visit__title">Book an appointment</h1>
       <p>Call during clinic hours to check insurance and schedule, or leave a quick message anytime and our office will call you back.</p>
 
-      <div class="button-group" data-hours-swap="light">
-        <a class="button" href="tel:201-408-5151" data-role="call" data-pulse="lead.call" data-pulse-place="contact-cta">
+      <div class="button-group visit__actions" data-hours-swap="light">
+        <a class="button button--compact" href="tel:201-408-5151" data-role="call" data-pulse="lead.call" data-pulse-place="contact-cta">
           <span class="button__icon" style="--button-icon: url('/assets/svgs/call.svg')" aria-hidden="true"></span>
           <span>Call (201) 408-5151</span>
         </a>
-        <a class="button button--ghost" href="#callback-form" data-role="callback" data-pulse="lead.callback_cta" data-pulse-place="contact-cta">
+        <a class="button button--ghost button--compact" href="#callback-form" data-role="callback" data-pulse="lead.callback_cta" data-pulse-place="contact-cta">
           <span>Leave a message</span>
         </a>
       </div>
 
-      <p class="visit__status" data-contact-status data-open-msg="Open now · Monday–Friday, 9:00 AM – 5:30 PM ET" data-closed-msg="Currently closed · Leave a quick message below for a next-business-day callback">
-        <span class="visit__status-dot" aria-hidden="true"></span>
-        <span data-contact-status-text>Open Monday to Friday, 9:00 AM – 5:30 PM</span>
-      </p>
-
-      <div class="visit__jumps">
-        <a class="visit__jump" href="#directions" data-pulse="intent.jump_directions" data-pulse-place="contact-hero">
-          <span aria-hidden="true">↓</span> Jump to directions &amp; parking
-        </a>
-        <a class="visit__jump" href="#partners" data-pulse="intent.jump_partners" data-pulse-place="contact-hero">
-          <span aria-hidden="true">↓</span> Referring offices &amp; partners
-        </a>
+      <div class="visit__meta">
+        <span class="visit__status" data-contact-status data-open-msg="Open now · M–F 9–5:30" data-closed-msg="Closed · M–F 9–5:30">
+          <span class="visit__status-dot" aria-hidden="true"></span>
+          <span data-contact-status-text>M–F 9–5:30</span>
+        </span>
+        <span class="visit__sep" aria-hidden="true">·</span>
+        <a class="visit__jump" href="#directions" data-pulse="intent.jump_directions" data-pulse-place="contact-hero">Directions <span aria-hidden="true">↓</span></a>
+        <span class="visit__sep" aria-hidden="true">·</span>
+        <a class="visit__jump" href="#partners" data-pulse="intent.jump_partners" data-pulse-place="contact-hero">Partners <span aria-hidden="true">↓</span></a>
       </div>
     </div>
 
@@ -703,15 +700,15 @@
           <a class="info-list__value" href="mailto:info@dryoopain.com" data-pulse="lead.email" data-pulse-place="partners">info@dryoopain.com</a>
         </li>
         <li>
-          <span class="info-list__label"></span>
+          <span class="info-list__label">Dr. Jason Yoo NPI-1</span>
           <span class="info-list__value">1225348022</span>
         </li>
         <li>
-          <span class="info-list__label"></span>
+          <span class="info-list__label">Practice NPI-2</span>
           <span class="info-list__value">1295412088</span>
         </li>
         <li>
-          <span class="info-list__label"></span>
+          <span class="info-list__label">NJ Medical License</span>
           <span class="info-list__value">25MA87007500</span>
         </li>
       </ul>
