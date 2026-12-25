@@ -210,6 +210,44 @@
   }
 }
 
+.hero__subtitle {
+  margin: -6px 0 1rem;
+  display: grid;
+  gap: 0.25rem;
+}
+
+.hero__subtitle-creds {
+  margin: 0;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--color-4);
+}
+
+.hero__subtitle-spec {
+  margin: 0;
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.45;
+  color: var(--primary);
+}
+
+@media only screen and (min-width: 62.5em) {
+  .hero__subtitle {
+    margin: -4px 0 1.15rem;
+    padding-left: 14px;
+    border-left: 2.5px solid var(--primary);
+  }
+
+  .hero__subtitle-creds {
+    font-size: 0.975rem;
+  }
+
+  .hero__subtitle-spec {
+    font-size: 0.9375rem;
+  }
+}
+
 .hero__text {
   /* A hero lede is conventionally set above body size, and this one was
      inheriting 1.125rem. Dropping it to 1rem sharpens the step down from the
