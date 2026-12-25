@@ -182,14 +182,14 @@
   var dot = bar.querySelector('[data-open-dot]');
 
   var OPEN_DAYS = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri'];
-  // Official hours (live green dot): Mon-Fri 09:00 - 17:30 ET
+  // Official hours (live green dot & Open/Closed status copy): Mon-Fri 09:00 - 17:30 ET
   var OPEN_FROM = 9 * 60;          // 09:00
   var OPEN_UNTIL = 17 * 60 + 30;   // 17:30
-  // Lenient Call-Primary window: Mon-Fri 08:30 - 18:00 ET (keeps Call primary
-  // during early-morning and end-of-day shoulder windows while staying honest
-  // about official office hours).
-  var CALL_FROM = 8 * 60 + 30;     // 08:30
-  var CALL_UNTIL = 18 * 60;        // 18:00
+  // Lenient Call-Primary CTA window: Mon-Fri 08:00 - 19:00 ET (keeps Call
+  // primary during morning/evening shoulder hours while status labels stay
+  // strictly honest about 9:00 AM - 5:30 PM ET office hours).
+  var CALL_FROM = 8 * 60;          // 08:00
+  var CALL_UNTIL = 19 * 60;        // 19:00
 
   function getNewYorkWindow() {
     var parts;
@@ -301,7 +301,7 @@
       else barCallAlt.removeAttribute('hidden');
     }
     if (barHours) {
-      barHours.textContent = barHours.getAttribute(callPrimary ? 'data-open-hours' : 'data-closed-hours');
+      barHours.textContent = barHours.getAttribute(officialOpen ? 'data-open-hours' : 'data-closed-hours');
     }
 
     // 2. Desktop header CTA
@@ -315,7 +315,7 @@
       headerCta.setAttribute('href', hHref);
       headerCta.setAttribute('data-pulse', callPrimary ? 'lead.call' : 'lead.callback_cta');
       if (hTitle) hTitle.textContent = headerCta.getAttribute(callPrimary ? 'data-open-title' : 'data-closed-title');
-      if (hSub) hSub.textContent = headerCta.getAttribute(callPrimary ? 'data-open-sub' : 'data-closed-sub');
+      if (hSub) hSub.textContent = headerCta.getAttribute(officialOpen ? 'data-open-sub' : 'data-closed-sub');
     }
 
     // 3. Dynamic button priority across CTA bands, Contact, and Tool groups
@@ -372,7 +372,7 @@
       statusLine.classList.toggle('is-open', officialOpen);
       var statusText = statusLine.querySelector('[data-contact-status-text]');
       if (statusText) {
-        statusText.textContent = statusLine.getAttribute(callPrimary ? 'data-open-msg' : 'data-closed-msg');
+        statusText.textContent = statusLine.getAttribute(officialOpen ? 'data-open-msg' : 'data-closed-msg');
       }
     }
   }
