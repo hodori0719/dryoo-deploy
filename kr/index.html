@@ -52,7 +52,7 @@
             page    -> per-page composition, via `preloadCSS` front matter
         --><link rel="stylesheet" href="/css/tokens.css?v=395586ef">
         <link rel="stylesheet" href="/css/root.css?v=2094661f">
-        <link rel="stylesheet" href="/css/base.css?v=5860dd19">
+        <link rel="stylesheet" href="/css/base.css?v=e1a18656">
         <link rel="stylesheet" href="/css/components.css?v=305f905e">
         <link rel="preload" as="font" type="font/woff2"
               href="/assets/fonts/pretendard-ko-core.woff2" crossorigin>
@@ -243,6 +243,15 @@
 
 
 
+
+  
+    
+  
+
+  
+    
+  
+
   
   
   
@@ -338,7 +347,7 @@
     </div>
 </div>
 
-<aside class="notice" id="notice-holiday-hours-2026-12" data-notice="holiday-hours-2026-12" aria-label="크리스마스 및 새해 연휴 진료시간 변동 안내">
+<aside class="notice notice--holiday" id="notice-holiday-hours-2026-12" data-notice="holiday-hours-2026-12" aria-label="크리스마스 및 새해 연휴 진료시간 변동 안내">
   <div class="notice__inner container">
     <a class="notice__link" href="/kr/contact/#callback-form">
       <span class="banner__icon" style="--banner-icon: url('/assets/svgs/calendar.svg')" aria-hidden="true"></span>
@@ -346,6 +355,26 @@
     <strong class="banner__lead">연말·신년 휴진 안내:</strong>
     <span class="banner__text">크리스마스·새해 연휴 기간에는 진료시간이 변동될 수 있습니다. 방문 전 전화 또는 문의로 확인해 주세요.</span>
     <span class="banner__cta">문의하기 &rsaquo;</span>
+  </span>
+
+    </a>
+    <button class="notice__close" type="button" data-notice-close aria-label="연휴 안내 닫기">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path fill="currentColor" d="M18.3 5.71 12 12.01l-6.3-6.3-1.41 1.41 6.3 6.3-6.3 6.3 1.41 1.41 6.3-6.3 6.3 6.3 1.41-1.41-6.3-6.3 6.3-6.3z"/>
+      </svg>
+    </button>
+  </div>
+</aside>
+
+
+<aside class="notice" id="notice-auto-accident-2026-08" data-notice="auto-accident-2026-08" aria-label="교통사고 환자분들을 위한 안내">
+  <div class="notice__inner container">
+    <a class="notice__link" href="/kr/car-accident-injury/">
+      <span class="banner__icon" style="--banner-icon: url('/assets/svgs/icon-injury-stroke.svg')" aria-hidden="true"></span>
+  <span class="banner__body">
+    <strong class="banner__lead">교통사고를 당하셨나요?</strong>
+    <span class="banner__text">사고 후 빠른 전문의 진료가 건강과 보험 처리에 도움이 될 수 있습니다.</span>
+    <span class="banner__cta">안내 보기 &rsaquo;</span>
   </span>
 
     </a>
@@ -358,9 +387,12 @@
 </aside>
 <script>
   try {
-    if (localStorage.getItem('notice-dismissed:holiday-hours-2026-12')) {
-      document.getElementById('notice-holiday-hours-2026-12').remove();
-    }
+    ['holiday-hours-2026-12','auto-accident-2026-08'].forEach(function (id) {
+      if (localStorage.getItem('notice-dismissed:' + id)) {
+        var el = document.getElementById('notice-' + id);
+        if (el) el.remove();
+      }
+    });
   } catch (e) {}
 </script>
 </div>
@@ -838,7 +870,7 @@
         </div><script defer src="/assets/js/pulse.js?v=789f2e9c"></script>
         <script defer src="/assets/js/nav.js?v=c5a42078"></script>
         <script defer src="/assets/js/actionbar.js?v=dcddcbfe"></script>
-        <script defer src="/assets/js/notice.js?v=d40556b1"></script>
+        <script defer src="/assets/js/notice.js?v=5d67b458"></script>
         <script defer src="/assets/js/interactive.js?v=5312d8d2"></script>
 
         <!--

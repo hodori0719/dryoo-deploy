@@ -53,45 +53,47 @@
     });
   }
 
-  var notice = document.querySelector('[data-notice]');
-  if (!notice) return;
+  var notices = document.querySelectorAll('[data-notice]');
+  if (!notices.length) return;
 
-  var close = notice.querySelector('[data-notice-close]');
-  if (!close) return;
+  Array.prototype.forEach.call(notices, function (notice) {
+    var close = notice.querySelector('[data-notice-close]');
+    if (!close) return;
 
-  close.addEventListener('click', function () {
-    // Remembered per notice id: changing the message means changing the id in
-    // home.js, which is what lets a new notice reach someone who closed the
-    // last one.
-    try {
-      localStorage.setItem('notice-dismissed:' + notice.dataset.notice, '1');
-    } catch (e) {}
+    close.addEventListener('click', function () {
+      // Remembered per notice id: changing the message means changing the id in
+      // home.js, which is what lets a new notice reach someone who closed the
+      // last one.
+      try {
+        localStorage.setItem('notice-dismissed:' + notice.dataset.notice, '1');
+      } catch (e) {}
 
-    // height: auto does not animate. Pin the measured height first, force the
-    // style to land, and only then let the class take it to zero.
-    notice.style.height = notice.getBoundingClientRect().height + 'px';
-    void notice.offsetHeight;
-    notice.classList.add('is-closing');
+      // height: auto does not animate. Pin the measured height first, force the
+      // style to land, and only then let the class take it to zero.
+      notice.style.height = notice.getBoundingClientRect().height + 'px';
+      void notice.offsetHeight;
+      notice.classList.add('is-closing');
 
-    // transitionend can fail to arrive — a background tab, or reduced motion
-    // cutting the duration to nothing — and leaving a zero-height node behind
-    // is harmless but leaves the aside in the accessibility tree. The timer is
-    // the floor, the event is the fast path.
-    var removed = false;
-    function remove() {
-      if (removed) return;
-      removed = true;
-      notice.remove();
-      // Tells nav.js to re-measure the stack. Announced rather than reached
-      // for, as with nav:toggle. A ResizeObserver has been tracking the
-      // collapse all along and gets nothing new from this; a browser without
-      // one gets its only chance to notice the strip is gone.
-      document.dispatchEvent(new CustomEvent('header:resize'));
-    }
+      // transitionend can fail to arrive — a background tab, or reduced motion
+      // cutting the duration to nothing — and leaving a zero-height node behind
+      // is harmless but leaves the aside in the accessibility tree. The timer is
+      // the floor, the event is the fast path.
+      var removed = false;
+      function remove() {
+        if (removed) return;
+        removed = true;
+        notice.remove();
+        // Tells nav.js to re-measure the stack. Announced rather than reached
+        // for, as with nav:toggle. A ResizeObserver has been tracking the
+        // collapse all along and gets nothing new from this; a browser without
+        // one gets its only chance to notice the strip is gone.
+        document.dispatchEvent(new CustomEvent('header:resize'));
+      }
 
-    notice.addEventListener('transitionend', function (e) {
-      if (e.propertyName === 'height') remove();
+      notice.addEventListener('transitionend', function (e) {
+        if (e.propertyName === 'height') remove();
+      });
+      setTimeout(remove, 500);
     });
-    setTimeout(remove, 500);
   });
 })();

@@ -52,7 +52,7 @@
             page    -> per-page composition, via `preloadCSS` front matter
         --><link rel="stylesheet" href="/css/tokens.css?v=395586ef">
         <link rel="stylesheet" href="/css/root.css?v=2094661f">
-        <link rel="stylesheet" href="/css/base.css?v=5860dd19">
+        <link rel="stylesheet" href="/css/base.css?v=e1a18656">
         <link rel="stylesheet" href="/css/components.css?v=305f905e">
         <link rel="stylesheet" href="/css/pages.css?v=e834c03c">
         <script type="application/ld+json">
@@ -240,6 +240,13 @@
 
 
 
+
+  
+    
+  
+
+  
+
   
   
   
@@ -336,7 +343,7 @@
     </div>
 </div>
 
-<aside class="notice" id="notice-holiday-hours-2026-12" data-notice="holiday-hours-2026-12" aria-label="Notice about Christmas and New Year holiday clinic hours">
+<aside class="notice notice--holiday" id="notice-holiday-hours-2026-12" data-notice="holiday-hours-2026-12" aria-label="Notice about Christmas and New Year holiday clinic hours">
   <div class="notice__inner container">
     <a class="notice__link" href="/contact/#callback-form">
       <span class="banner__icon" style="--banner-icon: url('/assets/svgs/calendar.svg')" aria-hidden="true"></span>
@@ -347,7 +354,7 @@
   </span>
 
     </a>
-    <button class="notice__close" type="button" data-notice-close aria-label="Dismiss this notice">
+    <button class="notice__close" type="button" data-notice-close aria-label="Dismiss holiday hours notice">
       <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
         <path fill="currentColor" d="M18.3 5.71 12 12.01l-6.3-6.3-1.41 1.41 6.3 6.3-6.3 6.3 1.41 1.41 6.3-6.3 6.3 6.3 1.41-1.41-6.3-6.3 6.3-6.3z"/>
       </svg>
@@ -356,9 +363,12 @@
 </aside>
 <script>
   try {
-    if (localStorage.getItem('notice-dismissed:holiday-hours-2026-12')) {
-      document.getElementById('notice-holiday-hours-2026-12').remove();
-    }
+    ['holiday-hours-2026-12'].forEach(function (id) {
+      if (localStorage.getItem('notice-dismissed:' + id)) {
+        var el = document.getElementById('notice-' + id);
+        if (el) el.remove();
+      }
+    });
   } catch (e) {}
 </script>
 </div>
@@ -923,7 +933,7 @@
         </div><script defer src="/assets/js/pulse.js?v=789f2e9c"></script>
         <script defer src="/assets/js/nav.js?v=c5a42078"></script>
         <script defer src="/assets/js/actionbar.js?v=dcddcbfe"></script>
-        <script defer src="/assets/js/notice.js?v=d40556b1"></script>
+        <script defer src="/assets/js/notice.js?v=5d67b458"></script>
         <script defer src="/assets/js/interactive.js?v=5312d8d2"></script>
 
         <!--
