@@ -347,7 +347,7 @@
 
 
 
-<link rel="stylesheet" href="/css/contact-funnel.css?v=10623c33">
+<link rel="stylesheet" href="/css/contact-funnel.css?v=4b83c6c4">
 
 <!-- ============================================================
      Book / ask — dynamic hours-aware primary action + quick jumps.
@@ -358,9 +358,9 @@
       <h1 class="page-title visit__title">Book an appointment</h1>
       <p>Call during clinic hours to check insurance and schedule, or leave a quick callback request anytime and our office will call you back.</p>
 
-      <div class="button-group" data-hours-swap>
+      <div class="button-group" data-hours-swap="light">
         <a class="button" href="tel:201-408-5151" data-role="call" data-pulse="lead.call" data-pulse-place="contact-cta">
-          <img class="button__icon" src="/assets/svgs/call.svg" alt="" width="20" height="20" aria-hidden="true">
+          <span class="button__icon" style="--button-icon: url('/assets/svgs/call.svg')" aria-hidden="true"></span>
           <span>Call (201) 408-5151</span>
         </a>
         <a class="button button--ghost" href="#callback-form" data-role="callback" data-pulse="lead.callback_cta" data-pulse-place="contact-cta">
@@ -421,81 +421,98 @@
 </section>
 
 <!-- ============================================================
-     Easy zero-PHI Callback / Contact Form (1-tap chips + Turnstile)
+     Easy zero-PHI Callback Form — native editorial split panel
      ============================================================ -->
 <section class="section container" id="callback-form" data-pulse-section="callback-form">
-  <div class="funnel-card funnel-card--tinted">
-    <div class="funnel-header">
-      <h2 class="funnel-title">Request a callback</h2>
+  <div class="funnel-panel bleed-mobile">
+    <div class="funnel-aside">
+      <h2 class="page-title funnel-title">Request a callback</h2>
       <p class="funnel-lead">Prefer not to call right now, or visiting after hours? Leave your name and phone number and our front desk will call you during business hours (Mon–Fri, 9:00 AM – 5:30 PM).</p>
+
+      <ul class="info-list funnel-notes">
+        <li>
+          <span class="info-list__label">CLINIC HOURS</span>
+          <span class="info-list__value">Mon–Fri, 9:00 AM – 5:30 PM</span>
+        </li>
+        <li>
+          <span class="info-list__label">RESPONSE</span>
+          <span class="info-list__value">Our bilingual front desk calls back during office hours.</span>
+        </li>
+        <li>
+          <span class="info-list__label">PRIVACY</span>
+          <span class="info-list__value funnel-notes__privacy">For your privacy, please do not enter dates of birth, Social Security numbers, or detailed medical records in this form.</span>
+        </li>
+      </ul>
     </div>
 
-    <form class="funnel-form" data-callback-form data-endpoint="https://dryoo-callback-relay.hodori2003.workers.dev/api/callback" data-fallback-email="info@dryoopain.com" data-turnstile-key="0x4AAAAAAHAsrpyXecotmweQ" data-lang="en" novalidate>
-      <div class="funnel-field">
-        <label for="cb-name">Your name *</label>
-        <input id="cb-name" name="name" type="text" autocomplete="name" maxlength="80" required placeholder="Full name">
-        <p class="funnel-field__err" data-err="name" hidden></p>
-      </div>
-
-      <div class="funnel-field">
-        <label for="cb-phone">Phone number *</label>
-        <input id="cb-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="32" required placeholder="(201) 555-0123">
-        <p class="funnel-field__err" data-err="phone" hidden></p>
-      </div>
-
-      <div class="funnel-field">
-        <span class="funnel-field__label">Preferred language</span>
-        <input type="hidden" name="lang" value="en">
-        <div class="funnel-chips" data-chip-group="lang" role="group" aria-label="Preferred language">
-          <button type="button" class="funnel-chip is-active" data-chip-val="en" aria-pressed="true">English</button>
-          <button type="button" class="funnel-chip" data-chip-val="kr" aria-pressed="false">한국어 (Korean)</button>
+    <div class="funnel-sheet">
+      <form class="funnel-form" data-callback-form data-endpoint="https://dryoo-callback-relay.hodori2003.workers.dev/api/callback" data-fallback-email="info@dryoopain.com" data-turnstile-key="0x4AAAAAAHAsrpyXecotmweQ" data-lang="en" novalidate>
+        <div class="funnel-field">
+          <label for="cb-name">Your name *</label>
+          <input id="cb-name" name="name" type="text" autocomplete="name" maxlength="80" required placeholder="Full name">
+          <p class="funnel-field__err" data-err="name" hidden></p>
         </div>
-      </div>
 
-      <div class="funnel-field">
-        <span class="funnel-field__label">Best time to call</span>
-        <input type="hidden" name="bestTime" value="anytime">
-        <div class="funnel-chips" data-chip-group="bestTime" role="group" aria-label="Best time to call">
-          <button type="button" class="funnel-chip is-active" data-chip-val="anytime" aria-pressed="true">Anytime</button>
-          <button type="button" class="funnel-chip" data-chip-val="morning" aria-pressed="false">Morning (9–12)</button>
-          <button type="button" class="funnel-chip" data-chip-val="afternoon" aria-pressed="false">Afternoon (12–5:30)</button>
+        <div class="funnel-field">
+          <label for="cb-phone">Phone number *</label>
+          <input id="cb-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="32" required placeholder="(201) 555-0123">
+          <p class="funnel-field__err" data-err="phone" hidden></p>
         </div>
-      </div>
 
-      <div class="funnel-field funnel-field--full">
-        <label for="cb-topic">How can we help?</label>
-        <select id="cb-topic" name="topic">
-          <option value="general">New appointment or general question</option>
-          <option value="car-accident">Car accident injury / NJ PIP</option>
-          <option value="spine-nerve">Back, neck, sciatica, or EMG nerve test</option>
-          <option value="joint-sports">Shoulder, knee, joint, or PRP care</option>
-          <option value="partner-referral">Referring office, physician, or attorney inquiry</option>
-        </select>
-      </div>
-
-      <div class="funnel-field funnel-field--full">
-        <label for="cb-note">Brief note (optional)</label>
-        <textarea id="cb-note" name="note" maxlength="400" placeholder="Example: New patient with neck pain after a crash, looking for next week."></textarea>
-      </div>
-
-      <!-- Hidden anti-bot honeypot -->
-      <div class="funnel-hp" aria-hidden="true">
-        <label for="cb-company">Company website</label>
-        <input id="cb-company" name="company_website" type="text" tabindex="-1" autocomplete="off">
-      </div>
-
-      <div class="funnel-field funnel-field--full" data-turnstile-slot></div>
-
-      <div class="funnel-field funnel-field--full">
-        <p class="funnel-privacy">For your privacy, please do not enter dates of birth, Social Security numbers, or detailed medical records in this form.</p>
-        <div class="funnel-actions">
-          <button type="submit" class="funnel-submit" data-pulse="lead.callback_submit" data-pulse-place="contact-form">Send callback request</button>
-          <span class="funnel-shield">Protected against spam · Replied during clinic hours</span>
+        <div class="funnel-field">
+          <span class="funnel-field__label">Preferred language</span>
+          <input type="hidden" name="lang" value="en">
+          <div class="funnel-chips" data-chip-group="lang" role="group" aria-label="Preferred language">
+            <button type="button" class="funnel-chip is-active" data-chip-val="en" aria-pressed="true">English</button>
+            <button type="button" class="funnel-chip" data-chip-val="kr" aria-pressed="false">한국어 (Korean)</button>
+          </div>
         </div>
-      </div>
-    </form>
 
-    <div class="funnel-feedback" data-callback-feedback hidden aria-live="polite"></div>
+        <div class="funnel-field">
+          <span class="funnel-field__label">Best time to call</span>
+          <input type="hidden" name="bestTime" value="anytime">
+          <div class="funnel-chips" data-chip-group="bestTime" role="group" aria-label="Best time to call">
+            <button type="button" class="funnel-chip is-active" data-chip-val="anytime" aria-pressed="true">Anytime</button>
+            <button type="button" class="funnel-chip" data-chip-val="morning" aria-pressed="false">Morning (9–12)</button>
+            <button type="button" class="funnel-chip" data-chip-val="afternoon" aria-pressed="false">Afternoon (12–5:30)</button>
+          </div>
+        </div>
+
+        <div class="funnel-field funnel-field--full">
+          <span class="funnel-field__label">How can we help?</span>
+          <input type="hidden" id="cb-topic" name="topic" value="general">
+          <div class="funnel-chips funnel-chips--wrap" data-chip-group="topic" role="group" aria-label="How can we help?">
+            <button type="button" class="funnel-chip is-active" data-chip-val="general" aria-pressed="true">New appointment or general question</button>
+            <button type="button" class="funnel-chip" data-chip-val="car-accident" aria-pressed="false">Car accident injury / NJ PIP</button>
+            <button type="button" class="funnel-chip" data-chip-val="spine-nerve" aria-pressed="false">Back, neck, sciatica, or EMG nerve test</button>
+            <button type="button" class="funnel-chip" data-chip-val="joint-sports" aria-pressed="false">Shoulder, knee, joint, or PRP care</button>
+            <button type="button" class="funnel-chip" data-chip-val="partner-referral" aria-pressed="false">Referring office, physician, or attorney inquiry</button>
+          </div>
+        </div>
+
+        <div class="funnel-field funnel-field--full">
+          <label for="cb-note">Brief note (optional)</label>
+          <textarea id="cb-note" name="note" maxlength="400" placeholder="Example: New patient with neck pain after a crash, looking for next week."></textarea>
+        </div>
+
+        <!-- Hidden anti-bot honeypot -->
+        <div class="funnel-hp" aria-hidden="true">
+          <label for="cb-company">Company website</label>
+          <input id="cb-company" name="company_website" type="text" tabindex="-1" autocomplete="off">
+        </div>
+
+        <div class="funnel-field funnel-field--full funnel-turnstile" data-turnstile-slot></div>
+
+        <div class="funnel-field funnel-field--full">
+          <div class="funnel-actions">
+            <button type="submit" class="button funnel-submit" data-pulse="lead.callback_submit" data-pulse-place="contact-form">Send callback request</button>
+            <span class="funnel-shield">Protected against spam</span>
+          </div>
+        </div>
+      </form>
+
+      <div class="funnel-feedback" data-callback-feedback hidden aria-live="polite"></div>
+    </div>
   </div>
 </section>
 
@@ -565,60 +582,57 @@
 </section>
 
 <!-- ============================================================
-     For Referring Offices & Partners
+     For Referring Offices & Partners — matches .visit design language
      ============================================================ -->
 <section class="section container" id="partners" data-pulse-section="partners">
-  <div class="funnel-card">
-    <div class="funnel-header">
-      <h2 class="funnel-title">For referring offices &amp; partners</h2>
+  <div class="partners-panel bleed-mobile">
+    <div class="partners-panel__copy">
+      <h2 class="page-title">For referring offices &amp; partners</h2>
       <p class="funnel-lead">We coordinate directly with primary care physicians, orthopedic and neurosurgery practices, physical therapists, chiropractors, and personal injury attorneys across Bergen County and Northern NJ.</p>
+      <ul class="partners-list">
+        <li>Physician-performed EMG &amp; nerve conduction studies (ABEM board-certified — never technician-run)</li>
+        <li>In-office C-arm fluoroscopy spine injections (epidural, nerve block) and ultrasound-guided joint/tendon care</li>
+        <li>Post-collision spine, nerve, and concussion evaluations (ABPMR Brain Injury Medicine board-certified)</li>
+        <li>Full bilingual English and Korean consultations and clear physician reports</li>
+      </ul>
+      <div class="partners-cta-row">
+        <button type="button" class="button" data-prefill-topic="partner-referral" data-pulse="lead.partner_cta" data-pulse-place="contact-partners">Send partner or referral inquiry</button>
+      </div>
     </div>
 
-    <div class="partners-grid">
-      <div>
-        <ul class="partners-list">
-          <li>Physician-performed EMG &amp; nerve conduction studies (ABEM board-certified — never technician-run)</li>
-          <li>In-office C-arm fluoroscopy spine injections (epidural, nerve block) and ultrasound-guided joint/tendon care</li>
-          <li>Post-collision spine, nerve, and concussion evaluations (ABPMR Brain Injury Medicine board-certified)</li>
-          <li>Full bilingual English and Korean consultations and clear physician reports</li>
-        </ul>
-        <div class="partners-cta-row">
-          <button type="button" class="funnel-submit" data-prefill-topic="partner-referral" data-pulse="lead.partner_cta" data-pulse-place="contact-partners">Send partner or referral inquiry</button>
-        </div>
-      </div>
-
-      <dl class="partners-facts">
-        <div class="partners-fact">
-          <dt>Direct phone</dt>
-          <dd><a href="tel:201-408-5151" data-pulse="lead.call" data-pulse-place="partners">(201) 408-5151</a></dd>
-        </div>
-        <div class="partners-fact">
-          <dt>Direct fax</dt>
-          <dd>(201) 408-5353</dd>
-        </div>
-        <div class="partners-fact">
-          <dt>Clinic email</dt>
-          <dd><a href="mailto:info@dryoopain.com" data-pulse="lead.email" data-pulse-place="partners">info@dryoopain.com</a></dd>
-        </div>
-        <div class="partners-fact">
-          <dt>Dr. Jason Yoo NPI-1</dt>
-          <dd>1225348022</dd>
-        </div>
-        <div class="partners-fact">
-          <dt>Practice NPI-2</dt>
-          <dd>1295412088</dd>
-        </div>
-        <div class="partners-fact">
-          <dt>NJ Medical License</dt>
-          <dd>25MA87007500</dd>
-        </div>
-      </dl>
+    <div class="partners-panel__details">
+      <ul class="info-list info-list--panel">
+        <li>
+          <span class="info-list__label">Direct phone</span>
+          <a class="info-list__value" href="tel:201-408-5151" data-pulse="lead.call" data-pulse-place="partners">(201) 408-5151</a>
+        </li>
+        <li>
+          <span class="info-list__label">Direct fax</span>
+          <span class="info-list__value">(201) 408-5353</span>
+        </li>
+        <li>
+          <span class="info-list__label">Clinic email</span>
+          <a class="info-list__value" href="mailto:info@dryoopain.com" data-pulse="lead.email" data-pulse-place="partners">info@dryoopain.com</a>
+        </li>
+        <li>
+          <span class="info-list__label"></span>
+          <span class="info-list__value">1225348022</span>
+        </li>
+        <li>
+          <span class="info-list__label"></span>
+          <span class="info-list__value">1295412088</span>
+        </li>
+        <li>
+          <span class="info-list__label"></span>
+          <span class="info-list__value">25MA87007500</span>
+        </li>
+      </ul>
     </div>
   </div>
 </section>
 
 <script defer src="/assets/js/scenes.js?v=e95866ab"></script>
-<script defer src="/assets/js/contact-funnel.js?v=cf713b52"></script>
+<script defer src="/assets/js/contact-funnel.js?v=22b6118d"></script>
 
 </main>
         <!-- ============================================ -->
@@ -727,7 +741,7 @@
             </div>
         </div><script defer src="/assets/js/pulse.js?v=789f2e9c"></script>
         <script defer src="/assets/js/nav.js?v=c5a42078"></script>
-        <script defer src="/assets/js/actionbar.js?v=d68e90d8"></script>
+        <script defer src="/assets/js/actionbar.js?v=64c0fb88"></script>
         <script defer src="/assets/js/notice.js?v=d40556b1"></script>
         <script defer src="/assets/js/interactive.js?v=5312d8d2"></script>
 

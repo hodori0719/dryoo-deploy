@@ -303,8 +303,9 @@
       if (hSub) hSub.textContent = headerCta.getAttribute(callPrimary ? 'data-open-sub' : 'data-closed-sub');
     }
 
-    // 3. Dynamic button priority across Contact, Detail & Tool CTA groups
+    // 3. Dynamic button priority across CTA bands, Contact, and Tool groups
     document.querySelectorAll('[data-hours-swap]').forEach(function (swapGroup) {
+      var tone = swapGroup.getAttribute('data-hours-swap') || 'light';
       var callBtn = swapGroup.querySelector('[data-role="call"]');
       var cbBtn = swapGroup.querySelector('[data-role="callback"]');
       if (cbBtn) {
@@ -313,19 +314,41 @@
         cbBtn.setAttribute('href', decorateCallbackHref(rawCb));
       }
       if (callBtn && cbBtn) {
+        if (tone === 'dark') {
+          callBtn.classList.toggle('button--on-dark', callPrimary);
+          callBtn.classList.toggle('button--on-dark-quiet', !callPrimary);
+          cbBtn.classList.toggle('button--on-dark', !callPrimary);
+          cbBtn.classList.toggle('button--on-dark-quiet', callPrimary);
+        } else {
+          callBtn.classList.toggle('button--ghost', !callPrimary);
+          cbBtn.classList.toggle('button--ghost', callPrimary);
+        }
         if (callPrimary) {
-          callBtn.classList.remove('button--ghost');
-          cbBtn.classList.add('button--ghost');
           if (swapGroup.firstElementChild !== callBtn) {
             swapGroup.insertBefore(callBtn, cbBtn);
           }
         } else {
-          cbBtn.classList.remove('button--ghost');
-          callBtn.classList.add('button--ghost');
           if (swapGroup.firstElementChild !== cbBtn) {
             swapGroup.insertBefore(cbBtn, callBtn);
           }
         }
+      }
+    });
+
+    // 4. Single-button hero CTAs (Homepage hero, Flagship/Editorial detail heroes)
+    document.querySelectorAll('[data-hours-single]').forEach(function (btn) {
+      var href = callPrimary
+        ? btn.getAttribute('data-open-href')
+        : decorateCallbackHref(btn.getAttribute('data-closed-href'));
+      btn.setAttribute('href', href);
+      btn.setAttribute('data-pulse', callPrimary ? 'lead.call' : 'lead.callback_cta');
+      var lbl = btn.querySelector('[data-hours-label]');
+      if (lbl) {
+        lbl.textContent = btn.getAttribute(callPrimary ? 'data-open-text' : 'data-closed-text');
+      }
+      var ico = btn.querySelector('[data-hours-icon]');
+      if (ico) {
+        ico.hidden = !callPrimary;
       }
     });
 

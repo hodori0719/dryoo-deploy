@@ -1,15 +1,29 @@
 /* ==========================================================================
-   Site-Wide Conversion Funnel UI:
-   - Contact page dynamic hours, quick-jump bar, 1-tap chip form & partners
-   - Sleek hours-aware closing CTA strip for 320+ detail pages (.detail-cta)
-   Uses tokens.css variables exclusively; zero edits to pages.css/components.css.
+   Contact Page Funnel UI — Native dr. yoo visual language
+   Matches .visit--doctor, .contact-panel, .button, and tokens.css exactly:
+   - --radius-panel (40px desktop / 20px mobile) soft mint-blue editorial panels
+   - Elevated frosted --pane-fill form sheet with neutral hairlines
+   - Pill chip selectors using --control-fill / --control-rim / --button-refraction
+   - Anchors .visit__doctor flush to the bottom edge so Dr. Yoo never floats
    ========================================================================== */
+
+/* Fix: anchor Dr. Yoo's walking cutout flush to the bottom of .visit--doctor
+   even when the dual CTA buttons + status + quick links make the card taller */
+@media only screen and (min-width: 43.125em) {
+  .visit--doctor .visit__doctor {
+    top: auto;
+    bottom: 0;
+    max-height: calc(100% - 1rem);
+    width: auto;
+    max-width: 14.25rem;
+  }
+}
 
 .visit__jumps {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 0.45rem 1.15rem;
+  gap: 0.45rem 1.25rem;
   margin-top: 0.9rem;
 }
 
@@ -19,19 +33,21 @@
   gap: 0.3rem;
   font-size: 0.9rem;
   font-weight: 600;
-  color: var(--color-1);
+  color: var(--primary);
   text-decoration: none;
 }
 
 .visit__jump:hover {
   text-decoration: underline;
+  text-underline-offset: 0.2em;
 }
 
 .visit__status {
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-  margin-top: 0.9rem;
+  margin-top: 0.95rem;
+  margin-bottom: 0;
   font-size: 0.9rem;
   line-height: 1.45;
   color: var(--text);
@@ -56,48 +72,97 @@
   font-weight: 500;
 }
 
-/* Callback / Easy Contact Form */
-.funnel-card {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 18px;
-  padding: clamp(1.35rem, 3vw, 2.25rem);
-  box-shadow: 0 1px 2px rgb(16 33 54 / 0.04), 0 12px 28px -20px rgb(16 33 54 / 0.22);
+/* --------------------------------------------------------------------------
+   Callback Form Panel — asymmetric editorial split matching .visit--doctor
+   ----------------------------------------------------------------------- */
+.funnel-panel {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.75rem;
+  padding: clamp(1.75rem, 4vw, 3.25rem) clamp(1.25rem, 4vw, 3.5rem);
+  border-radius: var(--radius-panel);
+  background:
+    radial-gradient(24rem 18rem at 12% 88%, rgb(217 255 224 / 0.55), rgb(217 255 224 / 0) 72%),
+    linear-gradient(180deg, #f7fafd 0%, #edf5fc 100%);
 }
 
-.funnel-card--tinted {
-  background: var(--surface-tint);
+@media only screen and (min-width: 62.5em) {
+  .funnel-panel {
+    grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.28fr);
+    gap: clamp(2rem, 4vw, 3.75rem);
+    align-items: start;
+  }
 }
 
-.funnel-header {
-  max-width: 64ch;
-  margin-bottom: 1.35rem;
+.funnel-aside {
+  min-width: 0;
 }
 
 .funnel-title {
-  font-size: var(--h2);
-  line-height: 1.25;
-  color: var(--color-4);
-  margin: 0 0 0.45rem;
+  margin-bottom: 0.65rem;
 }
 
 .funnel-lead {
-  font-size: 0.97rem;
-  line-height: 1.6;
+  font-size: 0.98rem;
+  line-height: 1.65;
   color: var(--text);
   margin: 0;
+  max-width: 44ch;
+}
+
+.funnel-notes {
+  display: grid;
+  gap: 1.1rem;
+  margin-top: 1.6rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border);
+  list-style: none;
+}
+
+.funnel-notes li {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.funnel-notes .info-list__value {
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  color: var(--color-4);
+}
+
+.funnel-notes__privacy {
+  color: var(--text) !important;
+  font-size: 0.875rem !important;
+}
+
+/* Inner frosted pane matching cards & quotes (--pane-fill / --pane-rim) */
+.funnel-sheet {
+  background: var(--pane-fill);
+  border: 1px solid var(--pane-rim);
+  border-radius: calc(var(--radius-panel) - 14px);
+  box-shadow: var(--pane-shadow);
+  padding: clamp(1.35rem, 2.8vw, 2.25rem);
+  min-width: 0;
+}
+
+@media only screen and (max-width: 62.4375em) {
+  .funnel-sheet {
+    border-radius: 18px;
+  }
 }
 
 .funnel-form {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 1.1rem 1.25rem;
+  gap: 1.15rem 1.25rem;
 }
 
-@media (min-width: 48rem) {
+@media only screen and (min-width: 43.125em) {
   .funnel-form {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+
   .funnel-field--full {
     grid-column: 1 / -1;
   }
@@ -106,35 +171,55 @@
 .funnel-field {
   display: flex;
   flex-direction: column;
-  gap: 0.42rem;
+  gap: 0.45rem;
   min-width: 0;
 }
 
 .funnel-field > label,
 .funnel-field__label {
-  font-size: 0.875rem;
-  font-weight: 600;
-  color: var(--color-4);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text);
   margin: 0;
 }
 
+:lang(ko) .funnel-field > label,
+:lang(ko) .funnel-field__label {
+  font-size: 0.84rem;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--color-4);
+}
+
 .funnel-field input,
-.funnel-field select,
 .funnel-field textarea {
   font: inherit;
-  font-size: 0.95rem;
+  font-size: 0.96rem;
   color: var(--color-4);
   background: var(--surface);
   border: 1px solid var(--control-rim-hover);
-  border-radius: 10px;
-  padding: 0.72rem 0.9rem;
+  border-radius: var(--field-radius);
+  min-height: var(--field-height);
+  padding: 0.72rem 1rem;
   width: 100%;
   box-sizing: border-box;
-  transition: border-color 140ms ease, box-shadow 140ms ease;
+  box-shadow: 0 1px 2px rgb(16 33 54 / 0.03);
+  transition: border-color var(--transition), box-shadow var(--transition), background-color var(--transition);
+}
+
+.funnel-field input::placeholder,
+.funnel-field textarea::placeholder {
+  color: color-mix(in srgb, var(--text) 55%, var(--surface));
+}
+
+.funnel-field input:hover,
+.funnel-field textarea:hover {
+  border-color: rgb(44 102 177 / 0.35);
 }
 
 .funnel-field input:focus,
-.funnel-field select:focus,
 .funnel-field textarea:focus {
   outline: none;
   border-color: var(--primary);
@@ -153,11 +238,12 @@
 }
 
 .funnel-field textarea {
-  min-height: 4.8rem;
+  min-height: 5.25rem;
   resize: vertical;
+  line-height: 1.55;
 }
 
-/* 1-tap segmented chip selectors (faster than native <select> on mobile) */
+/* Frosted glass pill chips — exact sibling to .button / .button--ghost */
 .funnel-chips {
   display: flex;
   flex-wrap: wrap;
@@ -169,25 +255,40 @@
   font: inherit;
   font-size: 0.88rem;
   font-weight: 600;
+  line-height: 1.3;
   color: var(--color-4);
-  background: var(--surface);
-  border: 1px solid var(--control-rim-hover);
-  border-radius: 10px;
-  padding: 0.56rem 0.9rem;
+  background-color: var(--control-fill);
+  border: 1px solid var(--control-rim);
+  border-radius: var(--button-radius);
+  padding: 0.56rem 0.95rem;
   cursor: pointer;
-  transition: background-color 130ms ease, border-color 130ms ease, color 130ms ease;
+  box-shadow: var(--button-shadow-quiet);
+  transition: background-color var(--transition), border-color var(--transition), color var(--transition), box-shadow var(--transition), transform var(--transition);
 }
 
 .funnel-chip:hover {
-  border-color: var(--primary);
-  background: var(--surface-tint);
+  background-color: var(--control-fill-hover);
+  border-color: var(--control-rim-hover);
+  color: var(--primary);
+  box-shadow: var(--button-shadow-quiet-hover);
+}
+
+.funnel-chip:active {
+  transform: scale(0.985);
 }
 
 .funnel-chip.is-active,
 .funnel-chip[aria-pressed="true"] {
-  background: var(--primary);
-  border-color: var(--primary);
+  background-color: var(--primary);
+  background-image: linear-gradient(
+    118deg,
+    rgb(70 180 226 / 0.2) 0%,
+    rgb(44 102 177 / 0) 48%,
+    rgb(52 82 158 / 0.32) 100%
+  );
+  border-color: var(--button-rim);
   color: #ffffff;
+  box-shadow: var(--button-shadow);
 }
 
 .funnel-chip:focus-visible {
@@ -203,37 +304,16 @@
   overflow: hidden !important;
 }
 
-.funnel-privacy {
-  font-size: 0.83rem;
-  line-height: 1.5;
-  color: var(--text);
-  margin: 0;
+.funnel-turnstile:empty {
+  display: none;
 }
 
 .funnel-actions {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 0.75rem 1rem;
-  margin-top: 0.35rem;
-}
-
-.funnel-submit {
-  appearance: none;
-  font: inherit;
-  font-size: 0.96rem;
-  font-weight: 600;
-  color: #ffffff;
-  background: var(--primary);
-  border: 1px solid var(--primary);
-  border-radius: var(--button-radius);
-  padding: 0.78rem 1.5rem;
-  cursor: pointer;
-  transition: background-color 140ms ease, opacity 140ms ease;
-}
-
-.funnel-submit:hover {
-  background: var(--primary-hover);
+  gap: 0.75rem 1.25rem;
+  margin-top: 0.25rem;
 }
 
 .funnel-submit:disabled {
@@ -242,24 +322,23 @@
 }
 
 .funnel-shield {
-  font-size: 0.8125rem;
+  font-size: 0.84rem;
   color: var(--text);
-  opacity: 0.82;
+  opacity: 0.8;
 }
 
 .funnel-feedback {
-  margin-top: 1.1rem;
-  padding: 1.15rem 1.25rem;
-  border-radius: 14px;
-  font-size: 0.94rem;
+  padding: 1.35rem 1.5rem;
+  border-radius: 18px;
+  font-size: 0.95rem;
   line-height: 1.6;
-  border: 1px solid var(--border);
+  border: 1px solid var(--pane-rim);
   background: var(--surface);
   color: var(--color-4);
 }
 
 .funnel-feedback--success {
-  border-color: #b7e4c7;
+  border-color: rgb(18 129 94 / 0.25);
   background: #f2fbf5;
   color: #124d33;
 }
@@ -271,160 +350,58 @@
 }
 
 .funnel-feedback__title {
-  font-size: 1.02rem;
+  font-size: 1.08rem;
   font-weight: 700;
-  margin: 0 0 0.35rem;
+  margin: 0 0 0.4rem;
 }
 
 .funnel-fallback-actions {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.6rem;
-  margin-top: 0.85rem;
+  gap: 0.65rem;
+  margin-top: 1rem;
 }
 
-.funnel-fallback-btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  font: inherit;
-  font-size: 0.875rem;
-  font-weight: 600;
-  padding: 0.55rem 1rem;
-  border-radius: 9px;
-  text-decoration: none;
-  cursor: pointer;
-  border: 1px solid var(--control-rim-hover);
-  background: var(--surface);
-  color: var(--color-4);
-}
-
-.funnel-fallback-btn--primary {
-  background: var(--primary);
-  border-color: var(--primary);
-  color: #ffffff;
-}
-
-/* Partners & Referring Offices Section */
-.partners-grid {
+/* --------------------------------------------------------------------------
+   Partners & Referring Offices Panel — matches .visit--doctor
+   ----------------------------------------------------------------------- */
+.partners-panel {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 1.25rem;
-  margin-top: 1.2rem;
+  gap: 1.75rem;
+  padding: clamp(1.75rem, 4vw, 3.25rem) clamp(1.25rem, 4vw, 3.5rem);
+  border-radius: var(--radius-panel);
+  background-color: var(--surface-tint);
 }
 
-@media (min-width: 56rem) {
-  .partners-grid {
-    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
-    gap: 1.75rem;
+@media only screen and (min-width: 62.5em) {
+  .partners-panel {
+    grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+    gap: clamp(2rem, 4vw, 4rem);
+    align-items: center;
+  }
+
+  .partners-panel__details .info-list--panel {
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 1.4rem 2.25rem;
   }
 }
 
 .partners-list {
-  margin: 0.5rem 0 0;
+  margin: 1rem 0 0;
   padding-left: 1.15rem;
   display: grid;
   gap: 0.5rem;
-  font-size: 0.94rem;
-  line-height: 1.55;
+  font-size: 0.95rem;
+  line-height: 1.6;
   color: var(--text);
-}
-
-.partners-facts {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 14px;
-  padding: 1.15rem 1.25rem;
-  display: grid;
-  gap: 0.72rem;
-  margin: 0;
-}
-
-.partners-fact {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: 0.25rem 0.75rem;
-  padding-bottom: 0.62rem;
-  border-bottom: 1px solid var(--border);
-  font-size: 0.9rem;
-}
-
-.partners-fact:last-child {
-  padding-bottom: 0;
-  border-bottom: 0;
-}
-
-.partners-fact dt {
-  color: var(--text);
-  font-weight: 500;
-}
-
-.partners-fact dd {
-  margin: 0;
-  color: var(--color-4);
-  font-weight: 600;
-}
-
-.partners-fact a {
-  color: var(--color-1);
-  text-decoration: none;
-}
-
-.partners-fact a:hover {
-  text-decoration: underline;
 }
 
 .partners-cta-row {
   display: flex;
   flex-wrap: wrap;
   gap: 0.75rem;
-  margin-top: 1.25rem;
-}
-
-/* Sleek hours-aware closing CTA strip on 320+ detail pages */
-.detail-cta {
-  background: var(--surface-tint);
-  border: 1px solid var(--border);
-  border-radius: 18px;
-  padding: clamp(1.35rem, 3vw, 2rem);
-  display: flex;
-  flex-direction: column;
-  gap: 1.15rem;
-}
-
-@media (min-width: 54rem) {
-  .detail-cta {
-    flex-direction: row;
-    align-items: center;
-    justify-content: space-between;
-    gap: 2rem;
-  }
-}
-
-.detail-cta__copy {
-  max-width: 54ch;
-}
-
-.detail-cta__title {
-  font-size: var(--h3);
-  line-height: 1.28;
-  color: var(--color-4);
-  margin: 0 0 0.4rem;
-}
-
-.detail-cta__text {
-  font-size: 0.95rem;
-  line-height: 1.6;
-  color: var(--text);
-  margin: 0;
-}
-
-.detail-cta__actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.65rem;
-  flex-shrink: 0;
+  margin-top: 1.5rem;
 }
 
 /* Smooth anchor clearance under fixed header */
@@ -434,31 +411,21 @@
   scroll-margin-top: 6rem;
 }
 
-/* Mobile ergonomics: 1-row chips, full-width submit tap target, and
-   tuck the bottom sticky bar away while the user is actively in #callback-form */
-@media (max-width: 40rem) {
+/* Mobile ergonomics: compact 1-row chips, full-width primary submit,
+   and tuck the sticky bottom bar away while user is inside #callback-form */
+@media only screen and (max-width: 40rem) {
   .funnel-chip {
-    padding: 0.52rem 0.72rem;
+    padding: 0.5rem 0.72rem;
     font-size: 0.84rem;
   }
 
   .funnel-submit {
     width: 100%;
-    text-align: center;
   }
 
   .funnel-shield {
     width: 100%;
     text-align: center;
-  }
-
-  .detail-cta__actions {
-    width: 100%;
-  }
-
-  .detail-cta__actions .button {
-    flex: 1 1 auto;
-    justify-content: center;
   }
 }
 
@@ -467,4 +434,3 @@
   opacity: 0;
   pointer-events: none;
 }
-

@@ -21,7 +21,7 @@
   var feedback = document.querySelector('[data-callback-feedback]');
   var nameInput = form.querySelector('[name="name"]');
   var phoneInput = form.querySelector('[name="phone"]');
-  var topicSelect = form.querySelector('[name="topic"]');
+  var topicInput = form.querySelector('[name="topic"]');
   var langInput = form.querySelector('[name="lang"]');
   var timeInput = form.querySelector('[name="bestTime"]');
   var nameErr = form.querySelector('[data-err="name"]');
@@ -29,13 +29,42 @@
 
   var sourcePage = window.location.pathname;
 
-  // 1. Read ?topic= and ?from= query params (or internal referrer) for smart pre-fill & attribution
+  // 1. Wire 1-tap pill chip groups (Language, Best Time, Topic)
+  var chipControllers = {};
+  function initChipGroup(groupAttr, hiddenInput) {
+    var group = form.querySelector('[data-chip-group="' + groupAttr + '"]');
+    if (!group || !hiddenInput) return null;
+    var chips = Array.from(group.querySelectorAll('[data-chip-val]'));
+    function setVal(val) {
+      if (!chips.some(function (c) { return c.getAttribute('data-chip-val') === val; })) return false;
+      hiddenInput.value = val;
+      chips.forEach(function (c) {
+        var on = c.getAttribute('data-chip-val') === val;
+        c.classList.toggle('is-active', on);
+        c.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+      return true;
+    }
+    chips.forEach(function (c) {
+      c.addEventListener('click', function () {
+        setVal(c.getAttribute('data-chip-val'));
+      });
+    });
+    setVal(hiddenInput.value || (chips[0] && chips[0].getAttribute('data-chip-val')) || '');
+    chipControllers[groupAttr] = setVal;
+    return setVal;
+  }
+
+  initChipGroup('lang', langInput);
+  initChipGroup('bestTime', timeInput);
+  initChipGroup('topic', topicInput);
+
+  // 2. Read ?topic= and ?from= query params (or internal referrer) for smart pre-fill & attribution
   try {
     var params = new URLSearchParams(window.location.search);
     var preTopic = params.get('topic');
-    if (preTopic && topicSelect) {
-      var hasOpt = Array.from(topicSelect.options).some(function (o) { return o.value === preTopic; });
-      if (hasOpt) topicSelect.value = preTopic;
+    if (preTopic && chipControllers.topic) {
+      chipControllers.topic(preTopic);
     }
     var fromParam = params.get('from');
     if (fromParam && fromParam.charAt(0) === '/') {
@@ -47,30 +76,6 @@
       }
     }
   } catch (e) {}
-
-  // 2. Wire 1-tap chip groups (Language & Best Time)
-  function initChipGroup(groupAttr, hiddenInput) {
-    var group = form.querySelector('[data-chip-group="' + groupAttr + '"]');
-    if (!group || !hiddenInput) return;
-    var chips = Array.from(group.querySelectorAll('[data-chip-val]'));
-    function setVal(val) {
-      hiddenInput.value = val;
-      chips.forEach(function (c) {
-        var on = c.getAttribute('data-chip-val') === val;
-        c.classList.toggle('is-active', on);
-        c.setAttribute('aria-pressed', on ? 'true' : 'false');
-      });
-    }
-    chips.forEach(function (c) {
-      c.addEventListener('click', function () {
-        setVal(c.getAttribute('data-chip-val'));
-      });
-    });
-    setVal(hiddenInput.value || (chips[0] && chips[0].getAttribute('data-chip-val')) || '');
-  }
-
-  initChipGroup('lang', langInput);
-  initChipGroup('bestTime', timeInput);
 
   // 3. Live US phone formatter: (201) 555-0123
   function formatPhone(raw) {
@@ -102,7 +107,7 @@
   document.querySelectorAll('[data-prefill-topic]').forEach(function (btn) {
     btn.addEventListener('click', function () {
       var val = btn.getAttribute('data-prefill-topic');
-      if (topicSelect && val) topicSelect.value = val;
+      if (val && chipControllers.topic) chipControllers.topic(val);
       var target = document.getElementById('callback-form');
       if (target) {
         target.scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -158,9 +163,7 @@
   }
 
   function buildSummaryText(data) {
-    var topicLabel = topicSelect
-      ? topicSelect.options[topicSelect.selectedIndex].text
-      : data.topic;
+    var topicLabel = getActiveChipLabel('topic') || data.topic;
     var timeLabel = getActiveChipLabel('bestTime') || data.bestTime;
     return [
       'Name: ' + data.name,
@@ -252,19 +255,20 @@
             row.className = 'funnel-fallback-actions';
 
             var dirA = document.createElement('a');
-            dirA.className = 'funnel-fallback-btn funnel-fallback-btn--primary';
+            dirA.className = 'button button--compact';
             dirA.href = '#directions';
             dirA.textContent = isKr ? '오시는 길·주차 보기' : 'View directions & parking';
             row.appendChild(dirA);
 
             var another = document.createElement('button');
             another.type = 'button';
-            another.className = 'funnel-fallback-btn';
+            another.className = 'button button--ghost button--compact';
             another.textContent = isKr ? '다른 문의 남기기' : 'Send another request';
             another.addEventListener('click', function () {
               form.reset();
               initChipGroup('lang', langInput);
               initChipGroup('bestTime', timeInput);
+              initChipGroup('topic', topicInput);
               form.hidden = false;
               feedback.hidden = true;
               if (window.turnstile && typeof window.turnstile.reset === 'function') {
@@ -317,14 +321,14 @@
         row.className = 'funnel-fallback-actions';
 
         var sendA = document.createElement('a');
-        sendA.className = 'funnel-fallback-btn funnel-fallback-btn--primary';
+        sendA.className = 'button button--compact';
         sendA.href = mailtoUrl;
         sendA.textContent = isKr ? '이메일로 바로 보내기' : 'Send via Email';
         row.appendChild(sendA);
 
         var copyBtn = document.createElement('button');
         copyBtn.type = 'button';
-        copyBtn.className = 'funnel-fallback-btn';
+        copyBtn.className = 'button button--ghost button--compact';
         copyBtn.textContent = isKr ? '내용 복사' : 'Copy Details';
         copyBtn.addEventListener('click', function () {
           if (navigator.clipboard && navigator.clipboard.writeText) {

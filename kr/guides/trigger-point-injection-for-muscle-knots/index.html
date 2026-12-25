@@ -357,8 +357,9 @@
       <h1 class="editorial-hero__title" id="trigger-point-guide-title">풀리지 않는 근육 뭉침과 통증유발점 주사</h1>
       <p class="editorial-hero__text">오래 앉아 일하거나 피곤한 주를 보내면 누구나 어깨가 뻐근해집니다. 그런데 어떤 뭉침은 온찜질과 휴식, 스트레칭을 해도 딱딱한 띠처럼 굳어 풀리지 않고, 누르면 뒤통수나 날개뼈 사이로 통증이 뻗치기까지 합니다. 진료실에서 간단히 놓는 통증유발점 주사는 굳어 잠겨 버린 근육 매듭을 풀어 주어 스트레칭과 물리치료가 효과를 낼 수 있게 돕습니다.</p>
       <div class="editorial-hero__actions">
-        <span class="editorial-hero__call-btn">
-<a href="tel:201-408-5151" class="button" data-pulse="lead.call" data-pulse-place="detail-hero"><span class="button__icon" style="--button-icon: url('/assets/svgs/call.svg')" aria-hidden="true"></span>(201) 408-5151로 전화하기
+        <span class="editorial-hero__call-btn"><a href="tel:201-408-5151" class="button" data-pulse="lead.call" data-pulse-place="detail-hero" data-hours-single data-open-href="tel:201-408-5151" data-open-text="(201) 408-5151로 전화하기" data-closed-href="/kr/contact/#callback-form" data-closed-text="전화 요청 남기기">
+  <span class="button__icon" data-hours-icon style="--button-icon: url('/assets/svgs/call.svg')" aria-hidden="true"></span>
+  <span data-hours-label>(201) 408-5151로 전화하기</span>
 </a>
 </span>
 <a href="/kr/treatments/trigger-point-injection/" class="button button--ghost" data-pulse-place="detail-hero-alt">통증유발점 주사 안내
@@ -626,27 +627,6 @@
      bare URL. Both come from the same trail on the entry, so the visible
      link and the structured data cannot disagree.
      ============================================================ -->
-<!-- ============================================================
-     Hours-aware closing conversion strip (all detail/guide/MVA/location pages)
-     ============================================================ -->
-<link rel="stylesheet" href="/css/contact-funnel.css?v=10623c33"><section class="section container" data-pulse-section="detail-cta">
-  <div class="detail-cta">
-    <div class="detail-cta__copy">
-      <h2 class="detail-cta__title">전문의 진료 예약 또는 상담이 필요하신가요?</h2>
-      <p class="detail-cta__text">연세의대·한·미 재활의학과·근전도·뇌손상의학 전문의 유중선 MD가 잉글우드에서 한국어·영어로 직접 진료합니다. 월~금 오전 9시~오후 5시 30분.</p>
-    </div>
-    <div class="detail-cta__actions" data-hours-swap>
-      <a class="button button--compact" href="tel:201-408-5151" data-role="call" data-pulse="lead.call" data-pulse-place="detail-bottom">
-        <img class="button__icon" src="/assets/svgs/call.svg" alt="" width="18" height="18" aria-hidden="true">
-        <span>(201) 408-5151 전화하기</span>
-      </a>
-      <a class="button button--ghost button--compact" href="/kr/contact/#callback-form" data-role="callback" data-pulse="lead.callback_cta" data-pulse-place="detail-bottom">
-        <span>전화 요청 남기기</span>
-      </a>
-    </div>
-  </div>
-</section>
-
 <section class="section section--back container" data-pulse-section="back">
   <a class="back-link" href="/kr/guides/">
     <span class="back-link__arrow" aria-hidden="true">&lsaquo;</span>전체 환자 가이드 보기
@@ -711,12 +691,16 @@
     <div class="cta__body">
       <h2 class="cta__title">예약 및 진료 문의</h2>
       <p class="cta__text">펠팍, 포트리, 잉글우드, 테너플라이, 크레스킬을 비롯해 버겐카운티와 뉴욕 각지에서 환자분들이 찾아주십니다. 보험 적용 여부와 예약 일정은 물론, 어떤 치료가 맞는지도 편하게 문의해 주세요. 자세히 안내해 드리겠습니다.</p>
-      <div class="button-group cta__actions">
-        
-<a href="tel:201-408-5151" class="button button--on-dark" data-pulse="lead.call" data-pulse-place="detail-cta"><span class="button__icon" style="--button-icon: url('/assets/svgs/call.svg')" aria-hidden="true"></span>전화 문의하기
-</a>
+      <div class="button-group cta__actions" data-hours-swap="dark">
+  <a href="tel:201-408-5151" class="button button--on-dark" data-role="call" data-pulse="lead.call" data-pulse-place="detail-cta">
+    <span class="button__icon" style="--button-icon: url('/assets/svgs/call.svg')" aria-hidden="true"></span>
+    <span>전화 문의하기</span>
+  </a>
+  <a href="/kr/contact/#callback-form" class="button button--on-dark-quiet" data-role="callback" data-pulse="lead.callback_cta" data-pulse-place="detail-cta">
+    <span>전화 요청 남기기</span>
+  </a>
+</div>
 
-      </div>
     </div>
   </div>
 </section>
@@ -828,7 +812,7 @@
             </div>
         </div><script defer src="/assets/js/pulse.js?v=789f2e9c"></script>
         <script defer src="/assets/js/nav.js?v=c5a42078"></script>
-        <script defer src="/assets/js/actionbar.js?v=d68e90d8"></script>
+        <script defer src="/assets/js/actionbar.js?v=64c0fb88"></script>
         <script defer src="/assets/js/notice.js?v=d40556b1"></script>
         <script defer src="/assets/js/interactive.js?v=5312d8d2"></script>
 
