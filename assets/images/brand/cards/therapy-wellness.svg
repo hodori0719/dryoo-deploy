@@ -19,5 +19,5 @@
 <path d="M182 292C210 300 270 300 298 292L302 330H178Z" fill="#3b5488"/>
 <ellipse cx="240" cy="104" rx="35" ry="38" fill="#f3c3a0"/><path d="M204 104C202 72 220 60 240 60C262 60 278 74 276 104C270 92 262 84 254 76C244 88 216 88 204 104Z" fill="#4a3340"/>
 <ellipse cx="227" cy="106" rx="3.6" ry="5" fill="#102136"/><ellipse cx="253" cy="106" rx="3.6" ry="5" fill="#102136"/><path d="M220 96q7-4 13 0M247 96q7-4 13 0" stroke="#4a3340" stroke-width="3" stroke-linecap="round" fill="none"/><path d="M229 119q11 11 22 0" stroke="#a3513d" stroke-width="3.6" stroke-linecap="round" fill="none"/><circle cx="217" cy="118" r="7" fill="#ff7a5c" opacity=".28"/><circle cx="263" cy="118" r="7" fill="#ff7a5c" opacity=".28"/>
-<g><circle cx="190" cy="178" r="33" fill="url(#ok)"/><circle cx="290" cy="178" r="33" fill="url(#ok)"/><circle class="p" cx="190" cy="178" r="30" fill="none" stroke="#fff" stroke-width="3"/><circle class="p" cx="290" cy="178" r="30" fill="none" stroke="#fff" stroke-width="3"/><circle cx="190" cy="178" r="8" fill="#fff"/><circle cx="290" cy="178" r="8" fill="#fff"/></g>
+
 </g></svg>
