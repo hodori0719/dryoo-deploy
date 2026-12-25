@@ -1,3 +1,21 @@
+# Block UI chrome, cropped wordmarks, tiny platform logos, and board seals from
+# appearing as standalone tiles in Google Images while keeping full page
+# rendering enabled for Googlebot web crawling.
+User-agent: Googlebot-Image
+Disallow: /assets/images/yblue.png
+Disallow: /assets/images/ywhite.png
+Disallow: /assets/images/SEVWHITE.png
+Disallow: /assets/images/badge-
+Disallow: /assets/images/logo-
+Disallow: /assets/images/author-dryoo.png
+Disallow: /assets/svgs/
+Disallow: /assets/favicons/
+Disallow: /images/abpmr10-
+Disallow: /images/abpmr_brain-
+Disallow: /images/abem-
+Disallow: /images/aapmr-
+Allow: /
+
 User-agent: *
 Allow: /
 
