@@ -482,33 +482,35 @@
 
 /* --------------------------------------------------------------------------
    Meet the doctor — unified rounded card (.home-blend)
-   On mobile: crisp inset rounded card with subtle bottom feathering so the
-   photo stays vibrant and grounded inside the page's card rhythm.
-   On desktop: horizontal smoothstep mask (matching .contact-panel) paired
-   with a light cool-blue atmospheric veil.
+   Borderless surface-tint card matching .hero and .contact-panel.
+   The alpha mask finishes cleanly at 94% (well before the 100% box edge)
+   so Retina / iOS Safari never renders a 1px subpixel seam, and uses a
+   soft neutral-warm atmospheric diffusion instead of a cool blue cast.
    ----------------------------------------------------------------------- */
 .home-blend {
   position: relative;
   display: grid;
   overflow: hidden;
   border-radius: var(--radius-panel);
-  border: 1px solid var(--border);
   background-color: var(--surface-tint);
+  isolation: isolate;
   --blend-fade-v: linear-gradient(
     to bottom,
     rgba(0, 0, 0, 1) 0%,
-    rgba(0, 0, 0, 0.98) 62%,
-    rgba(0, 0, 0, 0.72) 80%,
-    rgba(0, 0, 0, 0.22) 93%,
+    rgba(0, 0, 0, 0.98) 58%,
+    rgba(0, 0, 0, 0.7) 76%,
+    rgba(0, 0, 0, 0.18) 88%,
+    transparent 95%,
     transparent 100%
   );
   --blend-fade-right: linear-gradient(
     to right,
-    rgba(0, 0, 0, 0.96) 0%,
-    rgba(0, 0, 0, 0.92) 42%,
-    rgba(0, 0, 0, 0.68) 62%,
-    rgba(0, 0, 0, 0.3) 80%,
-    rgba(0, 0, 0, 0.06) 92%,
+    rgba(0, 0, 0, 1) 0%,
+    rgba(0, 0, 0, 0.94) 40%,
+    rgba(0, 0, 0, 0.66) 60%,
+    rgba(0, 0, 0, 0.24) 78%,
+    rgba(0, 0, 0, 0.04) 89%,
+    transparent 95%,
     transparent 100%
   );
 }
@@ -520,16 +522,15 @@
   mask-image: var(--blend-fade-v);
 }
 
-/* Subtle cool-blue atmospheric veil — unifies tones with the clinic palette
-   and gently softens fine detail without washing out the scene. */
+/* Soft neutral-warm atmospheric diffusion — keeps Dr. Yoo's skin and the
+   wood cabinetry natural and welcoming while gently softening fine detail. */
 .home-blend__media::after {
   content: "";
   position: absolute;
   inset: 0;
   pointer-events: none;
   background:
-    radial-gradient(circle at 60% 28%, rgba(247, 250, 253, 0.14) 0%, rgba(44, 102, 177, 0.09) 58%, rgba(16, 33, 54, 0.08) 100%),
-    linear-gradient(180deg, rgba(247, 250, 253, 0.06) 0%, rgba(44, 102, 177, 0.06) 65%, rgba(247, 250, 253, 0.25) 100%);
+    radial-gradient(circle at 58% 30%, rgba(255, 253, 250, 0.14) 0%, rgba(252, 249, 245, 0.06) 55%, rgba(247, 250, 253, 0.04) 100%);
 }
 
 .home-blend__picture,
@@ -539,7 +540,7 @@
   height: 100%;
   object-fit: cover;
   object-position: center 18%;
-  filter: saturate(0.9) contrast(0.97) brightness(1.01);
+  filter: saturate(1.0) contrast(0.97) brightness(1.02) sepia(0.03);
 }
 
 .home-blend__picture {
@@ -549,8 +550,8 @@
 .home-blend__body {
   position: relative;
   z-index: 1;
-  padding: 0 22px 28px;
-  margin-top: -0.75rem;
+  padding: 4px 22px 28px;
+  margin-top: -0.5rem;
 }
 
 .home-blend__title {
@@ -565,7 +566,6 @@
   .home-blend {
     min-height: 410px;
     align-items: center;
-    border: none;
   }
 
   .home-blend--media-left {
@@ -576,7 +576,7 @@
     position: absolute;
     top: 0;
     bottom: 0;
-    width: 62%;
+    width: 60%;
     height: 100%;
   }
 
