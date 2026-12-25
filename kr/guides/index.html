@@ -345,7 +345,7 @@
     </div>
 </div>
 
-<aside class="notice notice--holiday" id="notice-holiday-hours-2026-12" data-notice="holiday-hours-2026-12" aria-label="크리스마스 및 새해 연휴 진료시간 변동 안내">
+<aside class="notice notice--holiday" id="notice-holiday-hours-winter" data-notice="holiday-hours-winter" aria-label="크리스마스 및 새해 연휴 진료시간 변동 안내">
   <div class="notice__inner container">
     <a class="notice__link" href="/kr/contact/#callback-form">
       <span class="banner__icon" style="--banner-icon: url('/assets/svgs/calendar.svg')" aria-hidden="true"></span>
@@ -364,14 +364,65 @@
   </div>
 </aside>
 <script>
-  try {
-    ['holiday-hours-2026-12'].forEach(function (id) {
-      if (localStorage.getItem('notice-dismissed:' + id)) {
-        var el = document.getElementById('notice-' + id);
-        if (el) el.remove();
+  (function () {
+    try {
+      var list = [
+        { id: 'holiday-hours-winter', s: {"annualStart":"12-20","annualEnd":"01-02"} }
+      ];
+      var forced = null;
+      try { forced = new URLSearchParams(window.location.search).get('date'); } catch (e) {}
+      var ymd;
+      if (forced && /^\d{4}-\d{2}-\d{2}$/.test(forced)) {
+        ymd = forced;
+      } else {
+        var parts = new Intl.DateTimeFormat('en-CA', {
+          timeZone: 'America/New_York',
+          year: 'numeric',
+          month: '2-digit',
+          day: '2-digit'
+        }).formatToParts(new Date());
+        var getP = function (t) {
+          for (var i = 0; i < parts.length; i++) if (parts[i].type === t) return parts[i].value;
+          return '';
+        };
+        ymd = getP('year') + '-' + getP('month') + '-' + getP('day');
       }
-    });
-  } catch (e) {}
+      var year = parseInt(ymd.slice(0, 4), 10);
+      var mmdd = ymd.slice(5);
+
+      list.forEach(function (item) {
+        var el = document.getElementById('notice-' + item.id);
+        if (!el) return;
+        var active = true;
+        var key = item.id;
+        if (item.s) {
+          if (item.s.annualStart && item.s.annualEnd) {
+            var aS = item.s.annualStart;
+            var aE = item.s.annualEnd;
+            if (aS <= aE) {
+              active = mmdd >= aS && mmdd <= aE;
+              key = item.id + ':' + year;
+            } else {
+              // Wraps across New Year (e.g. 12-20 .. 01-02); Jan dates share Dec's season year
+              active = mmdd >= aS || mmdd <= aE;
+              key = item.id + ':' + (mmdd <= aE ? year - 1 : year);
+            }
+          } else {
+            if (item.s.start && ymd < item.s.start) active = false;
+            if (item.s.end && ymd > item.s.end) active = false;
+          }
+        }
+        el.setAttribute('data-notice-key', key);
+        if (!active || localStorage.getItem('notice-dismissed:' + key)) {
+          el.remove();
+        }
+      });
+
+      if (!document.querySelector('aside[data-notice]')) {
+        document.body.classList.remove('has-notice');
+      }
+    } catch (e) {}
+  })();
 </script>
 </div>
 
@@ -1119,7 +1170,7 @@
         </div><script defer src="/assets/js/pulse.js?v=789f2e9c"></script>
         <script defer src="/assets/js/nav.js?v=c5a42078"></script>
         <script defer src="/assets/js/actionbar.js?v=dcddcbfe"></script>
-        <script defer src="/assets/js/notice.js?v=5d67b458"></script>
+        <script defer src="/assets/js/notice.js?v=1685c88f"></script>
         <script defer src="/assets/js/interactive.js?v=5312d8d2"></script>
 
         <!--

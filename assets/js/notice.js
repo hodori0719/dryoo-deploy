@@ -65,7 +65,8 @@
       // home.js, which is what lets a new notice reach someone who closed the
       // last one.
       try {
-        localStorage.setItem('notice-dismissed:' + notice.dataset.notice, '1');
+        var dismissKey = notice.dataset.noticeKey || notice.dataset.notice;
+        localStorage.setItem('notice-dismissed:' + dismissKey, '1');
       } catch (e) {}
 
       // height: auto does not animate. Pin the measured height first, force the
