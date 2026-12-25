@@ -229,7 +229,7 @@
         <!-- Credential-first SERP title builder: surfaces MD physician authority on EN pages and 연세의대 유중선 MD on KR pages within Google's display window, unless explicitly overridden via seoTitle. -->
         <title>Spinal Stenosis — Bergen County, NJ | Dr. Yoo, MD</title>
     </head>
-    <body>
+    <body class="has-notice">
         <!--Screen reader skip main nav-->
         <a class="skip" href="#main">Skip to main content</a>
 
@@ -335,6 +335,32 @@
         </a>
     </div>
 </div>
+
+<aside class="notice" id="notice-holiday-hours-2026-12" data-notice="holiday-hours-2026-12" aria-label="Notice about Christmas and New Year holiday clinic hours">
+  <div class="notice__inner container">
+    <a class="notice__link" href="/contact/#callback-form">
+      <span class="banner__icon" style="--banner-icon: url('/assets/svgs/calendar.svg')" aria-hidden="true"></span>
+  <span class="banner__body">
+    <strong class="banner__lead">Holiday hours:</strong>
+    <span class="banner__text">Clinic hours may vary for Christmas and New Year’s. Please call or leave a message to confirm before visiting.</span>
+    <span class="banner__cta">Contact us &rsaquo;</span>
+  </span>
+
+    </a>
+    <button class="notice__close" type="button" data-notice-close aria-label="Dismiss this notice">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path fill="currentColor" d="M18.3 5.71 12 12.01l-6.3-6.3-1.41 1.41 6.3 6.3-6.3 6.3 1.41 1.41 6.3-6.3 6.3 6.3 1.41-1.41-6.3-6.3 6.3-6.3z"/>
+      </svg>
+    </button>
+  </div>
+</aside>
+<script>
+  try {
+    if (localStorage.getItem('notice-dismissed:holiday-hours-2026-12')) {
+      document.getElementById('notice-holiday-hours-2026-12').remove();
+    }
+  } catch (e) {}
+</script>
 </div>
 
         <main id="main">

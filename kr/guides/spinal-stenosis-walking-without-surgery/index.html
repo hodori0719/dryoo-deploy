@@ -232,7 +232,7 @@
         <!-- Credential-first SERP title builder: surfaces MD physician authority on EN pages and 연세의대 유중선 MD on KR pages within Google's display window, unless explicitly overridden via seoTitle. -->
         <title>척추관협착증: 수술 없이 걷기 — 뉴저지 | 연세의대 유중선 MD</title>
     </head>
-    <body>
+    <body class="has-notice">
         <!--Screen reader skip main nav-->
         <a class="skip" href="#main">본문 바로가기</a>
 
@@ -337,6 +337,32 @@
         </a>
     </div>
 </div>
+
+<aside class="notice" id="notice-holiday-hours-2026-12" data-notice="holiday-hours-2026-12" aria-label="크리스마스 및 새해 연휴 진료시간 변동 안내">
+  <div class="notice__inner container">
+    <a class="notice__link" href="/kr/contact/#callback-form">
+      <span class="banner__icon" style="--banner-icon: url('/assets/svgs/calendar.svg')" aria-hidden="true"></span>
+  <span class="banner__body">
+    <strong class="banner__lead">연말·신년 휴진 안내:</strong>
+    <span class="banner__text">크리스마스·새해 연휴 기간에는 진료시간이 변동될 수 있습니다. 방문 전 전화 또는 문의로 확인해 주세요.</span>
+    <span class="banner__cta">문의하기 &rsaquo;</span>
+  </span>
+
+    </a>
+    <button class="notice__close" type="button" data-notice-close aria-label="안내 닫기">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path fill="currentColor" d="M18.3 5.71 12 12.01l-6.3-6.3-1.41 1.41 6.3 6.3-6.3 6.3 1.41 1.41 6.3-6.3 6.3 6.3 1.41-1.41-6.3-6.3 6.3-6.3z"/>
+      </svg>
+    </button>
+  </div>
+</aside>
+<script>
+  try {
+    if (localStorage.getItem('notice-dismissed:holiday-hours-2026-12')) {
+      document.getElementById('notice-holiday-hours-2026-12').remove();
+    }
+  } catch (e) {}
+</script>
 </div>
 
         <main id="main">
