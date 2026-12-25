@@ -345,10 +345,11 @@
 
 
 
-<link rel="stylesheet" href="/css/contact-funnel.css?v=61a9ec4f">
+
+<link rel="stylesheet" href="/css/contact-funnel.css?v=10623c33">
 
 <!-- ============================================================
-     Book / ask — dynamic hours-aware primary action + jump to directions.
+     Book / ask — dynamic hours-aware primary action + quick jumps.
      ============================================================ -->
 <section class="section section--lead container" data-pulse-section="lead">
   <div class="visit visit--single visit--doctor bleed-mobile">
@@ -371,9 +372,12 @@
         <span data-contact-status-text>Open Monday to Friday, 9:00 AM – 5:30 PM</span>
       </p>
 
-      <div>
+      <div class="visit__jumps">
         <a class="visit__jump" href="#directions" data-pulse="intent.jump_directions" data-pulse-place="contact-hero">
           <span aria-hidden="true">↓</span> Jump to directions &amp; parking
+        </a>
+        <a class="visit__jump" href="#partners" data-pulse="intent.jump_partners" data-pulse-place="contact-hero">
+          <span aria-hidden="true">↓</span> Referring offices &amp; partners
         </a>
       </div>
     </div>
@@ -416,7 +420,7 @@
 </section>
 
 <!-- ============================================================
-     Easy zero-PHI Callback / Contact Form
+     Easy zero-PHI Callback / Contact Form (1-tap chips + Turnstile)
      ============================================================ -->
 <section class="section container" id="callback-form" data-pulse-section="callback-form">
   <div class="funnel-card funnel-card--tinted">
@@ -429,28 +433,32 @@
       <div class="funnel-field">
         <label for="cb-name">Your name *</label>
         <input id="cb-name" name="name" type="text" autocomplete="name" maxlength="80" required placeholder="Full name">
+        <p class="funnel-field__err" data-err="name" hidden></p>
       </div>
 
       <div class="funnel-field">
         <label for="cb-phone">Phone number *</label>
-        <input id="cb-phone" name="phone" type="tel" autocomplete="tel" maxlength="32" required placeholder="(201) 555-0123">
+        <input id="cb-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="32" required placeholder="(201) 555-0123">
+        <p class="funnel-field__err" data-err="phone" hidden></p>
       </div>
 
       <div class="funnel-field">
-        <label for="cb-lang">Preferred language</label>
-        <select id="cb-lang" name="lang">
-          <option value="en" selected>English</option>
-          <option value="kr">한국어 (Korean)</option>
-        </select>
+        <span class="funnel-field__label">Preferred language</span>
+        <input type="hidden" name="lang" value="en">
+        <div class="funnel-chips" data-chip-group="lang" role="group" aria-label="Preferred language">
+          <button type="button" class="funnel-chip is-active" data-chip-val="en" aria-pressed="true">English</button>
+          <button type="button" class="funnel-chip" data-chip-val="kr" aria-pressed="false">한국어 (Korean)</button>
+        </div>
       </div>
 
       <div class="funnel-field">
-        <label for="cb-time">Best time to call</label>
-        <select id="cb-time" name="bestTime">
-          <option value="anytime">Anytime (9:00 AM – 5:30 PM)</option>
-          <option value="morning">Morning (9:00 AM – 12:00 PM)</option>
-          <option value="afternoon">Afternoon (12:00 PM – 5:30 PM)</option>
-        </select>
+        <span class="funnel-field__label">Best time to call</span>
+        <input type="hidden" name="bestTime" value="anytime">
+        <div class="funnel-chips" data-chip-group="bestTime" role="group" aria-label="Best time to call">
+          <button type="button" class="funnel-chip is-active" data-chip-val="anytime" aria-pressed="true">Anytime</button>
+          <button type="button" class="funnel-chip" data-chip-val="morning" aria-pressed="false">Morning (9–12)</button>
+          <button type="button" class="funnel-chip" data-chip-val="afternoon" aria-pressed="false">Afternoon (12–5:30)</button>
+        </div>
       </div>
 
       <div class="funnel-field funnel-field--full">
@@ -481,6 +489,7 @@
         <p class="funnel-privacy">For your privacy, please do not enter dates of birth, Social Security numbers, or detailed medical records in this form.</p>
         <div class="funnel-actions">
           <button type="submit" class="funnel-submit" data-pulse="lead.callback_submit" data-pulse-place="contact-form">Send callback request</button>
+          <span class="funnel-shield">Protected against spam · Replied during clinic hours</span>
         </div>
       </div>
     </form>
@@ -608,7 +617,7 @@
 </section>
 
 <script defer src="/assets/js/scenes.js?v=e95866ab"></script>
-<script defer src="/assets/js/contact-funnel.js?v=f385b9e7"></script>
+<script defer src="/assets/js/contact-funnel.js?v=cf713b52"></script>
 
 </main>
         <!-- ============================================ -->
@@ -717,7 +726,7 @@
             </div>
         </div><script defer src="/assets/js/pulse.js?v=789f2e9c"></script>
         <script defer src="/assets/js/nav.js?v=c5a42078"></script>
-        <script defer src="/assets/js/actionbar.js?v=6c110a97"></script>
+        <script defer src="/assets/js/actionbar.js?v=d68e90d8"></script>
         <script defer src="/assets/js/notice.js?v=d40556b1"></script>
         <script defer src="/assets/js/interactive.js?v=5312d8d2"></script>
 

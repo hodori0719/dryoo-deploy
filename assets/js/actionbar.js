@@ -138,6 +138,41 @@
   }
 
   /* ---------------------------------------------------------------------
+     Tuck mobile sticky bar away while the user is inside #callback-form
+     Prevents showing a redundant "Request a Callback" sticky bar over
+     the very form the visitor is currently reading or typing into.
+     ------------------------------------------------------------------- */
+  var cbSection = document.getElementById('callback-form');
+  if (cbSection) {
+    var cbVisible = false;
+    var cbFocused = false;
+    var syncObscured = function () {
+      bar.classList.toggle('is-form-obscured', mq.matches && (cbVisible || cbFocused));
+    };
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(
+        function (entries) {
+          entries.forEach(function (e) {
+            cbVisible = e.isIntersecting;
+            syncObscured();
+          });
+        },
+        { threshold: 0.25 }
+      ).observe(cbSection);
+    }
+    cbSection.addEventListener('focusin', function () {
+      cbFocused = true;
+      syncObscured();
+    });
+    cbSection.addEventListener('focusout', function () {
+      setTimeout(function () {
+        cbFocused = cbSection.contains(document.activeElement);
+        syncObscured();
+      }, 60);
+    });
+  }
+
+  /* ---------------------------------------------------------------------
      "Open now" indicator
      Opening hours are Eastern Time, but the visitor's clock may be anywhere.
      Intl with an explicit timeZone reads the current wall-clock time in New
@@ -196,6 +231,33 @@
     return null;
   }
 
+  function inferTopicFromPath(pathname) {
+    var p = (pathname || '').toLowerCase();
+    if (/car-accident|pip|whiplash|concussion|crash|collision|airbag|rear-end/.test(p)) {
+      return 'car-accident';
+    }
+    if (/emg|sciatica|disc|stenosis|radiculopathy|neuropathy|carpal|cubital|epidural|nerve|neck|back|spine|spondylosis/.test(p)) {
+      return 'spine-nerve';
+    }
+    if (/knee|shoulder|rotator|frozen-shoulder|hip|foot|ankle|plantar|achilles|prp|joint|tendon|elbow|wrist|bursitis|meniscus|arthritis/.test(p)) {
+      return 'joint-sports';
+    }
+    return '';
+  }
+
+  function decorateCallbackHref(baseHref) {
+    if (!baseHref || baseHref.indexOf('#callback-form') === -1) return baseHref;
+    var path = window.location.pathname || '/';
+    // If already on /contact/ or /kr/contact/, just jump cleanly in-page
+    if (/^\/(kr\/)?contact\/?$/.test(path)) return '#callback-form';
+    var parts = baseHref.split('#');
+    var topic = inferTopicFromPath(path);
+    var qs = [];
+    if (topic) qs.push('topic=' + encodeURIComponent(topic));
+    qs.push('from=' + encodeURIComponent(path));
+    return parts[0] + '?' + qs.join('&') + '#' + parts[1];
+  }
+
   function refreshOpenState() {
     var state = getForcedHoursState() || getNewYorkWindow();
 
@@ -215,7 +277,10 @@
     var barCtaText = bar.querySelector('[data-bar-cta-text]');
     var barHours = bar.querySelector('[data-bar-hours-text]');
     if (barCta && barCtaText) {
-      barCta.setAttribute('href', barCta.getAttribute(callPrimary ? 'data-open-href' : 'data-closed-href'));
+      var barHref = callPrimary
+        ? barCta.getAttribute('data-open-href')
+        : decorateCallbackHref(barCta.getAttribute('data-closed-href'));
+      barCta.setAttribute('href', barHref);
       barCta.setAttribute('aria-label', barCta.getAttribute(callPrimary ? 'data-open-aria' : 'data-closed-aria'));
       barCta.setAttribute('data-pulse', callPrimary ? 'lead.call' : 'lead.callback_cta');
       barCtaText.textContent = barCta.getAttribute(callPrimary ? 'data-open-text' : 'data-closed-text');
@@ -229,17 +294,24 @@
     if (headerCta) {
       var hTitle = headerCta.querySelector('[data-header-cta-title]');
       var hSub = headerCta.querySelector('[data-header-cta-sub]');
-      headerCta.setAttribute('href', headerCta.getAttribute(callPrimary ? 'data-open-href' : 'data-closed-href'));
+      var hHref = callPrimary
+        ? headerCta.getAttribute('data-open-href')
+        : decorateCallbackHref(headerCta.getAttribute('data-closed-href'));
+      headerCta.setAttribute('href', hHref);
       headerCta.setAttribute('data-pulse', callPrimary ? 'lead.call' : 'lead.callback_cta');
       if (hTitle) hTitle.textContent = headerCta.getAttribute(callPrimary ? 'data-open-title' : 'data-closed-title');
       if (hSub) hSub.textContent = headerCta.getAttribute(callPrimary ? 'data-open-sub' : 'data-closed-sub');
     }
 
-    // 3. Contact page dynamic button priority & live status line
-    var swapGroup = document.querySelector('[data-hours-swap]');
-    if (swapGroup) {
+    // 3. Dynamic button priority across Contact, Detail & Tool CTA groups
+    document.querySelectorAll('[data-hours-swap]').forEach(function (swapGroup) {
       var callBtn = swapGroup.querySelector('[data-role="call"]');
       var cbBtn = swapGroup.querySelector('[data-role="callback"]');
+      if (cbBtn) {
+        var rawCb = cbBtn.getAttribute('data-base-href') || cbBtn.getAttribute('href');
+        if (!cbBtn.getAttribute('data-base-href')) cbBtn.setAttribute('data-base-href', rawCb);
+        cbBtn.setAttribute('href', decorateCallbackHref(rawCb));
+      }
       if (callBtn && cbBtn) {
         if (callPrimary) {
           callBtn.classList.remove('button--ghost');
@@ -255,7 +327,7 @@
           }
         }
       }
-    }
+    });
 
     var statusLine = document.querySelector('[data-contact-status]');
     if (statusLine) {

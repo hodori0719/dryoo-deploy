@@ -1,25 +1,104 @@
 /**
  * Contact Page Conversion Funnel Controller
- *  - Handles zero-PHI callback & partner inquiry form submission
- *  - Submits directly to Cloudflare Workers Free callback relay when configured
- *  - Provides graceful pre-filled email + 1-tap copy fallback before Worker deploy
- *  - Wires "Send partner / referral inquiry" button to jump & pre-select partner topic
+ *  - 1-tap chip selectors for Language & Best Time
+ *  - Live US phone auto-formatting (201) 555-0123 + field-level validation
+ *  - Automatic URL ?topic= & ?from= pre-selection + source-page attribution
+ *  - Submits directly to Cloudflare Workers Free callback relay with Turnstile
+ *  - Rich post-submit confirmation with Directions/Maps shortcut + reset option
+ *  - Graceful Day-0 mailto/copy fallback if endpoint is ever unset
  */
 (function () {
   var form = document.querySelector('[data-callback-form]');
   if (!form) return;
 
   var endpoint = (form.getAttribute('data-endpoint') || '').trim();
-  var fallbackEmail = (form.getAttribute('data-fallback-email') || 'dryoorehab@gmail.com').trim();
+  var fallbackEmail = (form.getAttribute('data-fallback-email') || 'info@dryoopain.com').trim();
   var turnstileKey = (form.getAttribute('data-turnstile-key') || '').trim();
   var lang = form.getAttribute('data-lang') || 'en';
   var isKr = lang === 'kr';
 
   var submitBtn = form.querySelector('[type="submit"]');
   var feedback = document.querySelector('[data-callback-feedback]');
+  var nameInput = form.querySelector('[name="name"]');
+  var phoneInput = form.querySelector('[name="phone"]');
   var topicSelect = form.querySelector('[name="topic"]');
+  var langInput = form.querySelector('[name="lang"]');
+  var timeInput = form.querySelector('[name="bestTime"]');
+  var nameErr = form.querySelector('[data-err="name"]');
+  var phoneErr = form.querySelector('[data-err="phone"]');
 
-  // Wire partner/referrer inquiry shortcut buttons
+  var sourcePage = window.location.pathname;
+
+  // 1. Read ?topic= and ?from= query params (or internal referrer) for smart pre-fill & attribution
+  try {
+    var params = new URLSearchParams(window.location.search);
+    var preTopic = params.get('topic');
+    if (preTopic && topicSelect) {
+      var hasOpt = Array.from(topicSelect.options).some(function (o) { return o.value === preTopic; });
+      if (hasOpt) topicSelect.value = preTopic;
+    }
+    var fromParam = params.get('from');
+    if (fromParam && fromParam.charAt(0) === '/') {
+      sourcePage = fromParam;
+    } else if (document.referrer) {
+      var refUrl = new URL(document.referrer);
+      if (refUrl.hostname === window.location.hostname && refUrl.pathname !== window.location.pathname) {
+        sourcePage = refUrl.pathname;
+      }
+    }
+  } catch (e) {}
+
+  // 2. Wire 1-tap chip groups (Language & Best Time)
+  function initChipGroup(groupAttr, hiddenInput) {
+    var group = form.querySelector('[data-chip-group="' + groupAttr + '"]');
+    if (!group || !hiddenInput) return;
+    var chips = Array.from(group.querySelectorAll('[data-chip-val]'));
+    function setVal(val) {
+      hiddenInput.value = val;
+      chips.forEach(function (c) {
+        var on = c.getAttribute('data-chip-val') === val;
+        c.classList.toggle('is-active', on);
+        c.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+    }
+    chips.forEach(function (c) {
+      c.addEventListener('click', function () {
+        setVal(c.getAttribute('data-chip-val'));
+      });
+    });
+    setVal(hiddenInput.value || (chips[0] && chips[0].getAttribute('data-chip-val')) || '');
+  }
+
+  initChipGroup('lang', langInput);
+  initChipGroup('bestTime', timeInput);
+
+  // 3. Live US phone formatter: (201) 555-0123
+  function formatPhone(raw) {
+    var d = raw.replace(/\D/g, '');
+    if (d.length === 11 && d.charAt(0) === '1') d = d.slice(1);
+    d = d.slice(0, 10);
+    if (d.length <= 3) return d;
+    if (d.length <= 6) return '(' + d.slice(0, 3) + ') ' + d.slice(3);
+    return '(' + d.slice(0, 3) + ') ' + d.slice(3, 6) + '-' + d.slice(6);
+  }
+
+  if (phoneInput) {
+    phoneInput.addEventListener('input', function () {
+      var formatted = formatPhone(phoneInput.value);
+      if (phoneInput.value !== formatted) phoneInput.value = formatted;
+      if (phoneErr) phoneErr.hidden = true;
+      phoneInput.removeAttribute('aria-invalid');
+    });
+  }
+
+  if (nameInput) {
+    nameInput.addEventListener('input', function () {
+      if (nameErr) nameErr.hidden = true;
+      nameInput.removeAttribute('aria-invalid');
+    });
+  }
+
+  // 4. Wire partner/referrer inquiry shortcut buttons
   document.querySelectorAll('[data-prefill-topic]').forEach(function (btn) {
     btn.addEventListener('click', function () {
       var val = btn.getAttribute('data-prefill-topic');
@@ -27,18 +106,18 @@
       var target = document.getElementById('callback-form');
       if (target) {
         target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        var nameInput = form.querySelector('[name="name"]');
         if (nameInput) setTimeout(function () { nameInput.focus(); }, 350);
       }
     });
   });
 
-  // Load Cloudflare Turnstile only when site key is configured
+  // 5. Load Cloudflare Turnstile when site key is configured
   var turnstileContainer = form.querySelector('[data-turnstile-slot]');
   if (turnstileKey && turnstileContainer) {
     var tsDiv = document.createElement('div');
     tsDiv.className = 'cf-turnstile';
     tsDiv.setAttribute('data-sitekey', turnstileKey);
+    tsDiv.setAttribute('data-theme', 'light');
     turnstileContainer.appendChild(tsDiv);
     var s = document.createElement('script');
     s.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js';
@@ -47,65 +126,104 @@
     document.head.appendChild(s);
   }
 
-  function showMessage(kind, text, extraBuilder) {
+  function clearFieldErrors() {
+    if (nameErr) nameErr.hidden = true;
+    if (phoneErr) phoneErr.hidden = true;
+    if (nameInput) nameInput.removeAttribute('aria-invalid');
+    if (phoneInput) phoneInput.removeAttribute('aria-invalid');
+  }
+
+  function showMessage(kind, title, text, extraBuilder) {
     if (!feedback) return;
     feedback.hidden = false;
     feedback.className = 'funnel-feedback' + (kind ? ' funnel-feedback--' + kind : '');
     feedback.textContent = '';
+    if (title) {
+      var h = document.createElement('p');
+      h.className = 'funnel-feedback__title';
+      h.textContent = title;
+      feedback.appendChild(h);
+    }
     var p = document.createElement('p');
     p.style.margin = '0';
     p.textContent = text;
     feedback.appendChild(p);
     if (extraBuilder) extraBuilder(feedback);
+    feedback.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  }
+
+  function getActiveChipLabel(groupAttr) {
+    var active = form.querySelector('[data-chip-group="' + groupAttr + '"] .is-active');
+    return active ? active.textContent.trim() : '';
   }
 
   function buildSummaryText(data) {
     var topicLabel = topicSelect
       ? topicSelect.options[topicSelect.selectedIndex].text
       : data.topic;
-    var timeSel = form.querySelector('[name="bestTime"]');
-    var timeLabel = timeSel ? timeSel.options[timeSel.selectedIndex].text : data.bestTime;
+    var timeLabel = getActiveChipLabel('bestTime') || data.bestTime;
     return [
       'Name: ' + data.name,
       'Phone: ' + data.phone,
       'Language: ' + (data.lang === 'kr' ? 'Korean (한국어)' : 'English'),
       'Topic: ' + topicLabel,
       'Best time to call: ' + timeLabel,
+      'Source Page: ' + data.pageUrl,
       'Note: ' + (data.note || '(None)'),
     ].join('\n');
   }
 
   form.addEventListener('submit', async function (e) {
     e.preventDefault();
+    clearFieldErrors();
 
     var fd = new FormData(form);
     var name = String(fd.get('name') || '').trim();
     var phone = String(fd.get('phone') || '').trim();
     var digits = phone.replace(/\D/g, '');
+    if (digits.length === 11 && digits.charAt(0) === '1') digits = digits.slice(1);
 
-    if (!name || digits.length < 10) {
-      showMessage(
-        'error',
-        isKr
-          ? '성함과 연락받으실 전화번호(10자리)를 입력해 주세요.'
-          : 'Please enter your name and a 10-digit phone number.'
-      );
+    var hasErr = false;
+    if (!name) {
+      hasErr = true;
+      if (nameInput) nameInput.setAttribute('aria-invalid', 'true');
+      if (nameErr) {
+        nameErr.textContent = isKr ? '성함을 입력해 주세요.' : 'Please enter your name.';
+        nameErr.hidden = false;
+      }
+    }
+    if (digits.length !== 10) {
+      hasErr = true;
+      if (phoneInput) phoneInput.setAttribute('aria-invalid', 'true');
+      if (phoneErr) {
+        phoneErr.textContent = isKr
+          ? '미국 전화번호 10자리를 입력해 주세요. (예: 201-555-0123)'
+          : 'Please enter a valid 10-digit US phone number.';
+        phoneErr.hidden = false;
+      }
+    }
+    if (hasErr) {
+      if (!name && nameInput) nameInput.focus();
+      else if (phoneInput) phoneInput.focus();
       return;
     }
 
+    var formattedPhone = formatPhone(phone);
+    var chosenTimeLabel = getActiveChipLabel('bestTime');
+
     var payload = {
       name: name,
-      phone: phone,
+      phone: formattedPhone,
       lang: String(fd.get('lang') || lang),
       bestTime: String(fd.get('bestTime') || 'anytime'),
       topic: String(fd.get('topic') || 'general'),
       note: String(fd.get('note') || '').trim().slice(0, 400),
       company_website: String(fd.get('company_website') || ''),
-      pageUrl: window.location.pathname,
+      pageUrl: sourcePage,
       turnstileToken: String(fd.get('cf-turnstile-response') || ''),
     };
 
-    // Mode 1: Live Cloudflare Worker endpoint configured
+    // Mode 1: Live Cloudflare Worker endpoint
     if (endpoint) {
       var origLabel = submitBtn ? submitBtn.textContent : '';
       if (submitBtn) {
@@ -122,19 +240,51 @@
         if (!res.ok || !body.ok) {
           throw new Error(body.error || 'Request failed');
         }
-        form.reset();
+        form.hidden = true;
         showMessage(
           'success',
+          isKr ? '전화 요청이 정상적으로 접수되었습니다.' : 'Callback request received.',
           isKr
-            ? '요청이 접수되었습니다. 진료시간(월~금 오전 9시~오후 5시 30분) 중 남겨주신 번호로 연락드리겠습니다.'
-            : 'Request received. Our office will call you back at the number you provided during business hours (Mon–Fri, 9:00 AM – 5:30 PM).'
+            ? formattedPhone + ' 번호로 ' + (chosenTimeLabel ? '(' + chosenTimeLabel + ') ' : '') + '진료시간 중 데스크에서 직접 연락드리겠습니다.'
+            : 'Our office will call ' + formattedPhone + (chosenTimeLabel ? ' (' + chosenTimeLabel + ')' : '') + ' during business hours (Mon–Fri, 9:00 AM – 5:30 PM).',
+          function (container) {
+            var row = document.createElement('div');
+            row.className = 'funnel-fallback-actions';
+
+            var dirA = document.createElement('a');
+            dirA.className = 'funnel-fallback-btn funnel-fallback-btn--primary';
+            dirA.href = '#directions';
+            dirA.textContent = isKr ? '오시는 길·주차 보기' : 'View directions & parking';
+            row.appendChild(dirA);
+
+            var another = document.createElement('button');
+            another.type = 'button';
+            another.className = 'funnel-fallback-btn';
+            another.textContent = isKr ? '다른 문의 남기기' : 'Send another request';
+            another.addEventListener('click', function () {
+              form.reset();
+              initChipGroup('lang', langInput);
+              initChipGroup('bestTime', timeInput);
+              form.hidden = false;
+              feedback.hidden = true;
+              if (window.turnstile && typeof window.turnstile.reset === 'function') {
+                window.turnstile.reset();
+              }
+            });
+            row.appendChild(another);
+            container.appendChild(row);
+          }
         );
       } catch (err) {
+        if (window.turnstile && typeof window.turnstile.reset === 'function') {
+          window.turnstile.reset();
+        }
         showMessage(
           'error',
+          isKr ? '전송에 실패했습니다.' : 'Could not send right now.',
           isKr
-            ? '일시적 오류로 전송되지 않았습니다. (201) 408-5151로 전화하시거나 아래 이메일로 바로 보내주세요.'
-            : 'We could not send your request automatically. Please call (201) 408-5151 or send via email below.'
+            ? '잠시 후 다시 시도하시거나 (201) 408-5151로 전화 또는 ' + fallbackEmail + '로 이메일을 보내주세요.'
+            : 'Please try again, call (201) 408-5151, or email ' + fallbackEmail + ' directly.'
         );
       } finally {
         if (submitBtn) {
@@ -145,9 +295,9 @@
       return;
     }
 
-    // Mode 2: Day-0 graceful handoff (before Cloudflare Worker URL is pasted into client.json)
+    // Mode 2: Graceful mailto/copy fallback if endpoint is unset
     var summary = buildSummaryText(payload);
-    var subject = (payload.topic === 'partner-referral' ? '[Partner/Referral] ' : '[Callback Request] ') + name + ' — ' + phone;
+    var subject = (payload.topic === 'partner-referral' ? '[Partner/Referral] ' : '[Callback Request] ') + name + ' — ' + formattedPhone;
     var mailtoUrl =
       'mailto:' +
       encodeURIComponent(fallbackEmail) +
@@ -158,6 +308,7 @@
 
     showMessage(
       'success',
+      isKr ? '이메일로 바로 전송해 주세요.' : 'Ready to send via email.',
       isKr
         ? '아래 버튼을 눌러 이메일 앱에서 바로 보내시거나 내용을 복사해 (201) 408-5151로 문의해 주세요.'
         : 'Tap below to send your pre-filled callback request via email, or copy it and call (201) 408-5151.',
@@ -183,7 +334,6 @@
           }
         });
         row.appendChild(copyBtn);
-
         container.appendChild(row);
       }
     );

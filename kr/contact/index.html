@@ -347,10 +347,11 @@
 
 
 
-<link rel="stylesheet" href="/css/contact-funnel.css?v=61a9ec4f">
+
+<link rel="stylesheet" href="/css/contact-funnel.css?v=10623c33">
 
 <!-- ============================================================
-     Book / ask — dynamic hours-aware primary action + jump to directions.
+     Book / ask — dynamic hours-aware primary action + quick jumps.
      ============================================================ -->
 <section class="section section--lead container" data-pulse-section="lead">
   <div class="visit visit--single visit--doctor bleed-mobile">
@@ -373,9 +374,12 @@
         <span data-contact-status-text>진료시간 월~금 오전 9시~오후 5시 30분</span>
       </p>
 
-      <div>
+      <div class="visit__jumps">
         <a class="visit__jump" href="#directions" data-pulse="intent.jump_directions" data-pulse-place="contact-hero">
           <span aria-hidden="true">↓</span> 오시는 길·주차 바로가기
+        </a>
+        <a class="visit__jump" href="#partners" data-pulse="intent.jump_partners" data-pulse-place="contact-hero">
+          <span aria-hidden="true">↓</span> 협력 병원·의뢰 안내
         </a>
       </div>
     </div>
@@ -418,7 +422,7 @@
 </section>
 
 <!-- ============================================================
-     Easy zero-PHI Callback / Contact Form
+     Easy zero-PHI Callback / Contact Form (1-tap chips + Turnstile)
      ============================================================ -->
 <section class="section container" id="callback-form" data-pulse-section="callback-form">
   <div class="funnel-card funnel-card--tinted">
@@ -431,28 +435,32 @@
       <div class="funnel-field">
         <label for="cb-name">성함 *</label>
         <input id="cb-name" name="name" type="text" autocomplete="name" maxlength="80" required placeholder="홍길동">
+        <p class="funnel-field__err" data-err="name" hidden></p>
       </div>
 
       <div class="funnel-field">
         <label for="cb-phone">전화번호 *</label>
-        <input id="cb-phone" name="phone" type="tel" autocomplete="tel" maxlength="32" required placeholder="(201) 555-0123">
+        <input id="cb-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="32" required placeholder="(201) 555-0123">
+        <p class="funnel-field__err" data-err="phone" hidden></p>
       </div>
 
       <div class="funnel-field">
-        <label for="cb-lang">선호 언어</label>
-        <select id="cb-lang" name="lang">
-          <option value="en">English (영어)</option>
-          <option value="kr" selected>한국어</option>
-        </select>
+        <span class="funnel-field__label">선호 언어</span>
+        <input type="hidden" name="lang" value="kr">
+        <div class="funnel-chips" data-chip-group="lang" role="group" aria-label="선호 언어">
+          <button type="button" class="funnel-chip" data-chip-val="en" aria-pressed="false">English (영어)</button>
+          <button type="button" class="funnel-chip is-active" data-chip-val="kr" aria-pressed="true">한국어</button>
+        </div>
       </div>
 
       <div class="funnel-field">
-        <label for="cb-time">통화 편한 시간</label>
-        <select id="cb-time" name="bestTime">
-          <option value="anytime">언제든 가능 (오전 9시~오후 5시 30분)</option>
-          <option value="morning">오전 (9시~12시)</option>
-          <option value="afternoon">오후 (12시~5시 30분)</option>
-        </select>
+        <span class="funnel-field__label">통화 편한 시간</span>
+        <input type="hidden" name="bestTime" value="anytime">
+        <div class="funnel-chips" data-chip-group="bestTime" role="group" aria-label="통화 편한 시간">
+          <button type="button" class="funnel-chip is-active" data-chip-val="anytime" aria-pressed="true">언제든</button>
+          <button type="button" class="funnel-chip" data-chip-val="morning" aria-pressed="false">오전 9–12시</button>
+          <button type="button" class="funnel-chip" data-chip-val="afternoon" aria-pressed="false">오후 12–5:30</button>
+        </div>
       </div>
 
       <div class="funnel-field funnel-field--full">
@@ -483,6 +491,7 @@
         <p class="funnel-privacy">개인정보 보호를 위해 생년월일, 주민번호(SSN), 상세 의무기록 등 민감한 정보는 입력하지 말아 주세요.</p>
         <div class="funnel-actions">
           <button type="submit" class="funnel-submit" data-pulse="lead.callback_submit" data-pulse-place="contact-form">전화 요청 보내기</button>
+          <span class="funnel-shield">스팸 방지 보안 적용 · 진료시간 내 회신</span>
         </div>
       </div>
     </form>
@@ -610,7 +619,7 @@
 </section>
 
 <script defer src="/assets/js/scenes.js?v=e95866ab"></script>
-<script defer src="/assets/js/contact-funnel.js?v=f385b9e7"></script>
+<script defer src="/assets/js/contact-funnel.js?v=cf713b52"></script>
 
 </main>
         <!-- ============================================ -->
@@ -719,7 +728,7 @@
             </div>
         </div><script defer src="/assets/js/pulse.js?v=789f2e9c"></script>
         <script defer src="/assets/js/nav.js?v=c5a42078"></script>
-        <script defer src="/assets/js/actionbar.js?v=6c110a97"></script>
+        <script defer src="/assets/js/actionbar.js?v=d68e90d8"></script>
         <script defer src="/assets/js/notice.js?v=d40556b1"></script>
         <script defer src="/assets/js/interactive.js?v=5312d8d2"></script>
 
