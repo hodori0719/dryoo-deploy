@@ -147,10 +147,16 @@
   var dot = bar.querySelector('[data-open-dot]');
 
   var OPEN_DAYS = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri'];
+  // Official hours (live green dot): Mon-Fri 09:00 - 17:30 ET
   var OPEN_FROM = 9 * 60;          // 09:00
   var OPEN_UNTIL = 17 * 60 + 30;   // 17:30
+  // Lenient Call-Primary window: Mon-Fri 08:30 - 18:00 ET (keeps Call primary
+  // during early-morning and end-of-day shoulder windows while staying honest
+  // about official office hours).
+  var CALL_FROM = 8 * 60 + 30;     // 08:30
+  var CALL_UNTIL = 18 * 60;        // 18:00
 
-  function isOpenInNewYork() {
+  function getNewYorkWindow() {
     var parts;
     try {
       parts = new Intl.DateTimeFormat('en-US', {
@@ -172,43 +178,50 @@
     };
     var day = find('weekday');
     var minutes = parseInt(find('hour'), 10) * 60 + parseInt(find('minute'), 10);
-    if (OPEN_DAYS.indexOf(day) === -1) return false;
-    return minutes >= OPEN_FROM && minutes < OPEN_UNTIL;
+    if (OPEN_DAYS.indexOf(day) === -1) {
+      return { officialOpen: false, callPrimary: false };
+    }
+    return {
+      officialOpen: minutes >= OPEN_FROM && minutes < OPEN_UNTIL,
+      callPrimary: minutes >= CALL_FROM && minutes < CALL_UNTIL
+    };
   }
 
   function getForcedHoursState() {
     try {
       var q = new URLSearchParams(window.location.search).get('hours');
-      if (q === 'open') return true;
-      if (q === 'closed') return false;
+      if (q === 'open') return { officialOpen: true, callPrimary: true };
+      if (q === 'closed') return { officialOpen: false, callPrimary: false };
     } catch (e) {}
     return null;
   }
 
   function refreshOpenState() {
-    var forced = getForcedHoursState();
-    var open = forced !== null ? forced : isOpenInNewYork();
+    var state = getForcedHoursState() || getNewYorkWindow();
 
-    if (open === null) {
+    if (state === null) {
       if (dot) dot.hidden = true;
       return;
     }
 
-    root.setAttribute('data-clinic-status', open ? 'open' : 'closed');
-    if (dot) dot.hidden = !open;
+    var officialOpen = state.officialOpen;
+    var callPrimary = state.callPrimary;
+
+    root.setAttribute('data-clinic-status', callPrimary ? 'open' : 'closed');
+    if (dot) dot.hidden = !officialOpen;
 
     // 1. Mobile sticky actionbar CTA & hours text
     var barCta = bar.querySelector('[data-bar-cta]');
     var barCtaText = bar.querySelector('[data-bar-cta-text]');
     var barHours = bar.querySelector('[data-bar-hours-text]');
     if (barCta && barCtaText) {
-      barCta.setAttribute('href', barCta.getAttribute(open ? 'data-open-href' : 'data-closed-href'));
-      barCta.setAttribute('aria-label', barCta.getAttribute(open ? 'data-open-aria' : 'data-closed-aria'));
-      barCta.setAttribute('data-pulse', open ? 'lead.call' : 'lead.callback_cta');
-      barCtaText.textContent = barCta.getAttribute(open ? 'data-open-text' : 'data-closed-text');
+      barCta.setAttribute('href', barCta.getAttribute(callPrimary ? 'data-open-href' : 'data-closed-href'));
+      barCta.setAttribute('aria-label', barCta.getAttribute(callPrimary ? 'data-open-aria' : 'data-closed-aria'));
+      barCta.setAttribute('data-pulse', callPrimary ? 'lead.call' : 'lead.callback_cta');
+      barCtaText.textContent = barCta.getAttribute(callPrimary ? 'data-open-text' : 'data-closed-text');
     }
     if (barHours) {
-      barHours.textContent = barHours.getAttribute(open ? 'data-open-hours' : 'data-closed-hours');
+      barHours.textContent = barHours.getAttribute(callPrimary ? 'data-open-hours' : 'data-closed-hours');
     }
 
     // 2. Desktop header CTA
@@ -216,10 +229,10 @@
     if (headerCta) {
       var hTitle = headerCta.querySelector('[data-header-cta-title]');
       var hSub = headerCta.querySelector('[data-header-cta-sub]');
-      headerCta.setAttribute('href', headerCta.getAttribute(open ? 'data-open-href' : 'data-closed-href'));
-      headerCta.setAttribute('data-pulse', open ? 'lead.call' : 'lead.callback_cta');
-      if (hTitle) hTitle.textContent = headerCta.getAttribute(open ? 'data-open-title' : 'data-closed-title');
-      if (hSub) hSub.textContent = headerCta.getAttribute(open ? 'data-open-sub' : 'data-closed-sub');
+      headerCta.setAttribute('href', headerCta.getAttribute(callPrimary ? 'data-open-href' : 'data-closed-href'));
+      headerCta.setAttribute('data-pulse', callPrimary ? 'lead.call' : 'lead.callback_cta');
+      if (hTitle) hTitle.textContent = headerCta.getAttribute(callPrimary ? 'data-open-title' : 'data-closed-title');
+      if (hSub) hSub.textContent = headerCta.getAttribute(callPrimary ? 'data-open-sub' : 'data-closed-sub');
     }
 
     // 3. Contact page dynamic button priority & live status line
@@ -228,7 +241,7 @@
       var callBtn = swapGroup.querySelector('[data-role="call"]');
       var cbBtn = swapGroup.querySelector('[data-role="callback"]');
       if (callBtn && cbBtn) {
-        if (open) {
+        if (callPrimary) {
           callBtn.classList.remove('button--ghost');
           cbBtn.classList.add('button--ghost');
           if (swapGroup.firstElementChild !== callBtn) {
@@ -246,10 +259,10 @@
 
     var statusLine = document.querySelector('[data-contact-status]');
     if (statusLine) {
-      statusLine.classList.toggle('is-open', open);
+      statusLine.classList.toggle('is-open', officialOpen);
       var statusText = statusLine.querySelector('[data-contact-status-text]');
       if (statusText) {
-        statusText.textContent = statusLine.getAttribute(open ? 'data-open-msg' : 'data-closed-msg');
+        statusText.textContent = statusLine.getAttribute(callPrimary ? 'data-open-msg' : 'data-closed-msg');
       }
     }
   }
