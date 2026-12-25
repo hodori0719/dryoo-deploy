@@ -56,7 +56,7 @@
         <link rel="stylesheet" href="/v2/css/components.css?v=74ac71a2">
         <link rel="preload" as="font" type="font/woff2" href="/v2/assets/fonts/pretendard-ko-core.woff2" crossorigin="">
         <link rel="stylesheet" href="/v2/css/korean.css?v=2b51d48b">
-        <link rel="stylesheet" href="/v2/css/home.css?v=a922c608"><script type="application/ld+json">
+        <link rel="stylesheet" href="/v2/css/home.css?v=da935c8d"><script type="application/ld+json">
         {
           "@context": "https://schema.org",
           "@graph": [
@@ -472,42 +472,32 @@
 </section>
 
 <!-- ============================================================
-     Quality / expertise — copy paired with full-width architectural gallery
-     showing the real clinic hallway (16:9) and C-arm suite (3:2) at matched height
+     Quality / expertise — paired with the in-office C-arm suite
      ============================================================ -->
 <section class="section container" data-pulse-section="quality">
-  <div class="quality-intro">
-    <h2 class="feature__title quality-intro__title">빠른 기능 회복으로 되찾는 건강한 일상</h2>
-    <div class="quality-intro__copy">
+  <div class="feature feature--even home-clinic-feature">
+    <div class="feature__body">
+      <h2 class="feature__title">빠른 기능 회복으로 되찾는 건강한 일상</h2>
       <p>저희 닥터유 재활통증병원은 사고로 인한 손상과 장애, 통증으로 보행 등 일상생활 기능이 저하된 환자분들의 회복을 돕고 있습니다. 통증의 <strong>정확한 원인을</strong> 찾아 다양한 치료를 제공하여, 빠르게 통증을 감소시켜 드릴 뿐 아니라 앞으로의 통증도 예방해 드립니다.</p>
       <p>펠팍, 포트리를 비롯한 버겐카운티(잉글우드, 테너플라이, 크레스킬, 올드타판, 데마레스트) 등 뉴저지 한인타운 지역의 환자분들을 진료하고 있습니다. 근골격계 질환으로 인한 통증, 신경계 질환으로 인한 보행 및 일상생활 제한, 만성통증 등을 겪고 계신다면 다시 건강한 신체 기능을 회복하시도록 저희가 도와드리겠습니다.</p>
     </div>
-  </div>
-
-  <div class="clinic-gallery">
-    <figure class="clinic-gallery__item clinic-gallery__item--wide">
-      <picture class="clinic-gallery__media">
-      <source type="image/webp" srcset="/v2/images/clinic-interior-200w.webp 200w, /v2/images/clinic-interior-400w.webp 400w, /v2/images/clinic-interior-850w.webp 850w" sizes="(max-width: 62.5em) 100vw, 56vw">
-  <source type="image/jpeg" srcset="/v2/images/clinic-interior-200w.jpeg 200w, /v2/images/clinic-interior-400w.jpeg 400w, /v2/images/clinic-interior-850w.jpeg 850w" sizes="(max-width: 62.5em) 100vw, 56vw">
-      <img src="/v2/images/clinic-interior-200w.jpeg" width="850" height="478" alt="뉴저지 잉글우드 닥터유 재활통증병원 로비 및 재활 공간" loading="lazy" decoding="async">
-    </picture>
-    </figure>
-    <figure class="clinic-gallery__item clinic-gallery__item--suite">
-      <picture class="clinic-gallery__media">
-      <source type="image/webp" srcset="/v2/images/c-arm-suite-200w.webp 200w, /v2/images/c-arm-suite-400w.webp 400w, /v2/images/c-arm-suite-850w.webp 850w" sizes="(max-width: 62.5em) 100vw, 44vw">
-  <source type="image/jpeg" srcset="/v2/images/c-arm-suite-200w.jpeg 200w, /v2/images/c-arm-suite-400w.jpeg 400w, /v2/images/c-arm-suite-850w.jpeg 850w" sizes="(max-width: 62.5em) 100vw, 44vw">
+    <div class="feature__media home-clinic-photo">
+      <picture class="">
+      <source type="image/webp" srcset="/v2/images/c-arm-suite-200w.webp 200w, /v2/images/c-arm-suite-400w.webp 400w, /v2/images/c-arm-suite-850w.webp 850w" sizes="(max-width: 62.5em) 100vw, 48vw">
+  <source type="image/jpeg" srcset="/v2/images/c-arm-suite-200w.jpeg 200w, /v2/images/c-arm-suite-400w.jpeg 400w, /v2/images/c-arm-suite-850w.jpeg 850w" sizes="(max-width: 62.5em) 100vw, 48vw">
       <img src="/v2/images/c-arm-suite-200w.jpeg" width="850" height="566" alt="실시간 척추 투시 영상을 지원하는 원내 C-arm 시술실" loading="lazy" decoding="async">
     </picture>
-    </figure>
+    </div>
   </div>
 </section>
 
 <!-- ============================================================
-     Meet the doctor — unified brand-tinted panel with smoothstep
-     atmospheric gradient blend over the consultation scene
+     Meet the doctor — unified rounded card with subtle brand blend
+     over the consultation scene (framed card on mobile, horizontal
+     smoothstep blend on desktop)
      ============================================================ -->
 <section class="section container" data-pulse-section="doctor">
-  <div class="home-blend home-blend--media-left bleed-mobile">
+  <div class="home-blend home-blend--media-left">
     <div class="home-blend__media">
       <picture class="home-blend__picture">
       <source type="image/webp" srcset="/v2/images/home-consultation-care-200w.webp 200w, /v2/images/home-consultation-care-400w.webp 400w, /v2/images/home-consultation-care-850w.webp 850w" sizes="(max-width: 62.5em) 100vw, 55vw">
@@ -579,19 +569,13 @@
 </section>
 
 <!-- ============================================================
-     Perks — practical details paired with softly blended care scene
+     Perks — visit logistics paired with the bright, step-free
+     Englewood reception hallway
      ============================================================ -->
 <section class="section container" aria-labelledby="perks-heading" data-pulse-section="perks">
-  <div class="home-blend home-blend--media-right home-perks-feature bleed-mobile">
-    <div class="home-blend__media">
-      <picture class="home-blend__picture">
-      <source type="image/webp" srcset="/v2/images/home-exam-care-200w.webp 200w, /v2/images/home-exam-care-400w.webp 400w, /v2/images/home-exam-care-850w.webp 850w" sizes="(max-width: 62.5em) 100vw, 55vw">
-  <source type="image/jpeg" srcset="/v2/images/home-exam-care-200w.jpeg 200w, /v2/images/home-exam-care-400w.jpeg 400w, /v2/images/home-exam-care-850w.jpeg 850w" sizes="(max-width: 62.5em) 100vw, 55vw">
-      <img src="/v2/images/home-exam-care-200w.jpeg" width="850" height="566" alt="밝은 진료실에서 환자의 목과 어깨 움직임을 세심하게 진찰하는 유중선 원장" loading="lazy" decoding="async">
-    </picture>
-    </div>
-    <div class="home-blend__body">
-      <h2 class="feature__title home-blend__title" id="perks-heading">진료 편의사항</h2>
+  <div class="feature feature--even home-perks-feature">
+    <div class="feature__body">
+      <h2 class="feature__title" id="perks-heading">진료 편의사항</h2>
       
 <ul class="perks">
   <li class="perk">
@@ -644,6 +628,13 @@
   </li>
 </ul>
 
+    </div>
+    <div class="feature__media home-clinic-photo">
+      <picture class="">
+      <source type="image/webp" srcset="/v2/images/clinic-interior-200w.webp 200w, /v2/images/clinic-interior-400w.webp 400w, /v2/images/clinic-interior-850w.webp 850w" sizes="(max-width: 62.5em) 100vw, 48vw">
+  <source type="image/jpeg" srcset="/v2/images/clinic-interior-200w.jpeg 200w, /v2/images/clinic-interior-400w.jpeg 400w, /v2/images/clinic-interior-850w.jpeg 850w" sizes="(max-width: 62.5em) 100vw, 48vw">
+      <img src="/v2/images/clinic-interior-200w.jpeg" width="850" height="478" alt="턱 없이 평탄하고 밝은 뉴저지 잉글우드 닥터유 재활통증병원 접수실과 재활 공간" loading="lazy" decoding="async">
+    </picture>
     </div>
   </div>
 </section>
