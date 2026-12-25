@@ -55,7 +55,7 @@
         <link rel="stylesheet" href="/css/base.css?v=5860dd19">
         <link rel="stylesheet" href="/css/components.css?v=305f905e">
         <link rel="stylesheet" href="/css/pages.css?v=e834c03c">
-        <link rel="stylesheet" href="/css/contact-funnel.css?v=dbeea769"><script type="application/ld+json">
+        <link rel="stylesheet" href="/css/contact-funnel.css?v=d3885025"><script type="application/ld+json">
         {
           "@context": "https://schema.org",
           "@graph": [
@@ -419,22 +419,18 @@
 </section>
 
 <!-- ============================================================
-     Easy zero-PHI Callback Form — native editorial split panel
+     Minimal One-Screen Message Form — zero unnecessary fields
      ============================================================ -->
 <section class="section container" id="callback-form" data-pulse-section="callback-form">
   <div class="funnel-panel bleed-mobile">
     <div class="funnel-aside">
       <h2 class="page-title funnel-title">Leave a message</h2>
-      <p class="funnel-lead">Prefer not to call right now, or visiting after hours? Leave your name and phone number and our front desk will call you during business hours (Mon–Fri, 9:00 AM – 5:30 PM).</p>
+      <p class="funnel-lead">Leave your number and our bilingual front desk will call you back during office hours.</p>
 
       <ul class="info-list funnel-notes">
         <li>
           <span class="info-list__label">CLINIC HOURS</span>
           <span class="info-list__value">Mon–Fri, 9:00 AM – 5:30 PM</span>
-        </li>
-        <li>
-          <span class="info-list__label">RESPONSE</span>
-          <span class="info-list__value">Our bilingual front desk calls back during office hours.</span>
         </li>
         <li>
           <span class="info-list__label">PRIVACY</span>
@@ -444,7 +440,18 @@
     </div>
 
     <div class="funnel-sheet">
+      <div class="funnel-context" data-partner-badge hidden>
+        <span>Referring office / partner inquiry</span>
+        <button type="button" class="funnel-context__clear" data-clear-partner aria-label="Dismiss">&times;</button>
+      </div>
+
       <form class="funnel-form" data-callback-form data-endpoint="https://dryoo-callback-relay.hodori2003.workers.dev/api/callback" data-fallback-email="info@dryoopain.com" data-turnstile-key="0x4AAAAAAHAsrpyXecotmweQ" data-lang="en" novalidate>
+        <!-- Silent attribution fields: language from current page, topic from ?topic= or #partners -->
+        <input type="hidden" name="lang" value="en">
+        <input type="hidden" id="cb-topic" name="topic" value="general">
+        <input type="hidden" name="bestTime" value="anytime">
+        <input type="hidden" name="preferredSlot" value="">
+
         <div class="funnel-field">
           <label for="cb-name">Your name *</label>
           <input id="cb-name" name="name" type="text" autocomplete="name" maxlength="80" required placeholder="Full name">
@@ -457,40 +464,35 @@
           <p class="funnel-field__err" data-err="phone" hidden></p>
         </div>
 
-        <div class="funnel-field">
-          <span class="funnel-field__label">Preferred language</span>
-          <input type="hidden" name="lang" value="en">
-          <div class="funnel-chips" data-chip-group="lang" role="group" aria-label="Preferred language">
-            <button type="button" class="funnel-chip is-active" data-chip-val="en" aria-pressed="true">English</button>
-            <button type="button" class="funnel-chip" data-chip-val="kr" aria-pressed="false">한국어 (Korean)</button>
-          </div>
-        </div>
-
-        <div class="funnel-field">
-          <span class="funnel-field__label">Best time to call</span>
-          <input type="hidden" name="bestTime" value="anytime">
-          <div class="funnel-chips" data-chip-group="bestTime" role="group" aria-label="Best time to call">
+        <div class="funnel-field funnel-field--full">
+          <span class="funnel-field__label">When should we call?</span>
+          <div class="funnel-chips" data-chip-group="bestTime" role="group" aria-label="When should we call?">
             <button type="button" class="funnel-chip is-active" data-chip-val="anytime" aria-pressed="true">Anytime</button>
-            <button type="button" class="funnel-chip" data-chip-val="morning" aria-pressed="false">Morning (9–12)</button>
-            <button type="button" class="funnel-chip" data-chip-val="afternoon" aria-pressed="false">Afternoon (12–5:30)</button>
+            <button type="button" class="funnel-chip" data-chip-val="morning" aria-pressed="false">Morning</button>
+            <button type="button" class="funnel-chip" data-chip-val="afternoon" aria-pressed="false">Afternoon</button>
+            <button type="button" class="funnel-chip" data-chip-val="custom" aria-pressed="false">Pick time</button>
+          </div>
+
+          <div class="funnel-scheduler" data-scheduler hidden>
+            <div class="funnel-scheduler__row">
+              <span class="funnel-scheduler__lbl">Day</span>
+              <div class="funnel-scheduler__days" data-scheduler-days role="group" aria-label="Select day"></div>
+            </div>
+            <div class="funnel-scheduler__row">
+              <span class="funnel-scheduler__lbl">Window</span>
+              <div class="funnel-scheduler__slots" data-scheduler-slots role="group" aria-label="Select time window">
+                <button type="button" class="funnel-mini-chip is-active" data-slot-val="9:00–11:00 AM" data-slot-bucket="morning" aria-pressed="true">9–11 AM</button>
+                <button type="button" class="funnel-mini-chip" data-slot-val="11:00 AM–2:00 PM" data-slot-bucket="anytime" aria-pressed="false">11 AM–2 PM</button>
+                <button type="button" class="funnel-mini-chip" data-slot-val="2:00–5:30 PM" data-slot-bucket="afternoon" aria-pressed="false">2–5:30 PM</button>
+              </div>
+            </div>
+            <input type="text" class="funnel-scheduler__custom" data-scheduler-note maxlength="60" placeholder="Or type a preference (e.g. after 3 PM)">
           </div>
         </div>
 
         <div class="funnel-field funnel-field--full">
-          <span class="funnel-field__label">How can we help?</span>
-          <input type="hidden" id="cb-topic" name="topic" value="general">
-          <div class="funnel-chips funnel-chips--wrap" data-chip-group="topic" role="group" aria-label="How can we help?">
-            <button type="button" class="funnel-chip is-active" data-chip-val="general" aria-pressed="true">New appointment or general question</button>
-            <button type="button" class="funnel-chip" data-chip-val="car-accident" aria-pressed="false">Car accident injury / NJ PIP</button>
-            <button type="button" class="funnel-chip" data-chip-val="spine-nerve" aria-pressed="false">Back, neck, sciatica, or EMG nerve test</button>
-            <button type="button" class="funnel-chip" data-chip-val="joint-sports" aria-pressed="false">Shoulder, knee, joint, or PRP care</button>
-            <button type="button" class="funnel-chip" data-chip-val="partner-referral" aria-pressed="false">Referring office, physician, or attorney inquiry</button>
-          </div>
-        </div>
-
-        <div class="funnel-field funnel-field--full">
-          <label for="cb-note">Brief note (optional)</label>
-          <textarea id="cb-note" name="note" maxlength="400" placeholder="Example: New patient with neck pain after a crash, looking for next week."></textarea>
+          <label for="cb-note">Message (optional)</label>
+          <textarea id="cb-note" name="note" rows="2" maxlength="400" placeholder="Example: New patient with neck pain after a crash, looking for next week."></textarea>
         </div>
 
         <!-- Hidden anti-bot honeypot -->
@@ -502,10 +504,10 @@
         <div class="funnel-field funnel-field--full funnel-turnstile" data-turnstile-slot></div>
 
         <div class="funnel-field funnel-field--full">
-          <p class="funnel-privacy-mobile">For your privacy, please do not enter dates of birth, Social Security numbers, or detailed medical records in this form.</p>
           <div class="funnel-actions">
             <button type="submit" class="button funnel-submit" data-pulse="lead.callback_submit" data-pulse-place="contact-form">Send message</button>
-            <span class="funnel-shield">Protected against spam</span>
+            <span class="funnel-shield funnel-shield--desk">Protected against spam</span>
+            <span class="funnel-shield funnel-shield--mob">Please omit DOB, SSN, or medical records</span>
           </div>
         </div>
       </form>
@@ -631,7 +633,7 @@
 </section>
 
 <script defer src="/assets/js/scenes.js?v=e95866ab"></script>
-<script defer src="/assets/js/contact-funnel.js?v=e0a206c8"></script>
+<script defer src="/assets/js/contact-funnel.js?v=e4b50ace"></script>
 
 </main>
         <!-- ============================================ -->
@@ -744,7 +746,7 @@
             </div>
         </div><script defer src="/assets/js/pulse.js?v=789f2e9c"></script>
         <script defer src="/assets/js/nav.js?v=c5a42078"></script>
-        <script defer src="/assets/js/actionbar.js?v=56059b2a"></script>
+        <script defer src="/assets/js/actionbar.js?v=dcddcbfe"></script>
         <script defer src="/assets/js/notice.js?v=d40556b1"></script>
         <script defer src="/assets/js/interactive.js?v=5312d8d2"></script>
 

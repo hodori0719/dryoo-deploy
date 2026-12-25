@@ -58,7 +58,7 @@
               href="/assets/fonts/pretendard-ko-core.woff2" crossorigin>
         <link rel="stylesheet" href="/css/korean.css?v=a0e2fb6c">
         <link rel="stylesheet" href="/css/pages.css?v=e834c03c">
-        <link rel="stylesheet" href="/css/contact-funnel.css?v=dbeea769"><script type="application/ld+json">
+        <link rel="stylesheet" href="/css/contact-funnel.css?v=d3885025"><script type="application/ld+json">
         {
           "@context": "https://schema.org",
           "@graph": [
@@ -421,22 +421,18 @@
 </section>
 
 <!-- ============================================================
-     Easy zero-PHI Callback Form — native editorial split panel
+     Minimal One-Screen Message Form — zero unnecessary fields
      ============================================================ -->
 <section class="section container" id="callback-form" data-pulse-section="callback-form">
   <div class="funnel-panel bleed-mobile">
     <div class="funnel-aside">
       <h2 class="page-title funnel-title">문의 남기기</h2>
-      <p class="funnel-lead">지금 통화가 어렵거나 진료시간 외에 방문하셨나요? 성함과 전화번호를 남겨주시면 진료시간(월~금 오전 9시~오후 5시 30분) 중 데스크에서 직접 연락드립니다.</p>
+      <p class="funnel-lead">성함과 번호를 남겨주시면 진료시간(월–금 9시–5:30)에 한국어·영어로 연락드립니다.</p>
 
       <ul class="info-list funnel-notes">
         <li>
           <span class="info-list__label">진료시간</span>
           <span class="info-list__value">월–금 오전 9:00 – 오후 5:30</span>
-        </li>
-        <li>
-          <span class="info-list__label">회신 안내</span>
-          <span class="info-list__value">데스크에서 한국어·영어로 직접 전화드립니다.</span>
         </li>
         <li>
           <span class="info-list__label">개인정보 보호</span>
@@ -446,7 +442,18 @@
     </div>
 
     <div class="funnel-sheet">
+      <div class="funnel-context" data-partner-badge hidden>
+        <span>협력 병원 · 의료진 · 변호사 문의</span>
+        <button type="button" class="funnel-context__clear" data-clear-partner aria-label="취소">&times;</button>
+      </div>
+
       <form class="funnel-form" data-callback-form data-endpoint="https://dryoo-callback-relay.hodori2003.workers.dev/api/callback" data-fallback-email="info@dryoopain.com" data-turnstile-key="0x4AAAAAAHAsrpyXecotmweQ" data-lang="kr" novalidate>
+        <!-- Silent attribution fields: language from current page, topic from ?topic= or #partners -->
+        <input type="hidden" name="lang" value="kr">
+        <input type="hidden" id="cb-topic" name="topic" value="general">
+        <input type="hidden" name="bestTime" value="anytime">
+        <input type="hidden" name="preferredSlot" value="">
+
         <div class="funnel-field">
           <label for="cb-name">성함 *</label>
           <input id="cb-name" name="name" type="text" autocomplete="name" maxlength="80" required placeholder="홍길동">
@@ -459,40 +466,35 @@
           <p class="funnel-field__err" data-err="phone" hidden></p>
         </div>
 
-        <div class="funnel-field">
-          <span class="funnel-field__label">선호 언어</span>
-          <input type="hidden" name="lang" value="kr">
-          <div class="funnel-chips" data-chip-group="lang" role="group" aria-label="선호 언어">
-            <button type="button" class="funnel-chip" data-chip-val="en" aria-pressed="false">English (영어)</button>
-            <button type="button" class="funnel-chip is-active" data-chip-val="kr" aria-pressed="true">한국어</button>
-          </div>
-        </div>
-
-        <div class="funnel-field">
+        <div class="funnel-field funnel-field--full">
           <span class="funnel-field__label">통화 편한 시간</span>
-          <input type="hidden" name="bestTime" value="anytime">
           <div class="funnel-chips" data-chip-group="bestTime" role="group" aria-label="통화 편한 시간">
             <button type="button" class="funnel-chip is-active" data-chip-val="anytime" aria-pressed="true">언제든</button>
-            <button type="button" class="funnel-chip" data-chip-val="morning" aria-pressed="false">오전 9–12시</button>
-            <button type="button" class="funnel-chip" data-chip-val="afternoon" aria-pressed="false">오후 12–5:30</button>
+            <button type="button" class="funnel-chip" data-chip-val="morning" aria-pressed="false">오전</button>
+            <button type="button" class="funnel-chip" data-chip-val="afternoon" aria-pressed="false">오후</button>
+            <button type="button" class="funnel-chip" data-chip-val="custom" aria-pressed="false">날짜·시간 선택</button>
+          </div>
+
+          <div class="funnel-scheduler" data-scheduler hidden>
+            <div class="funnel-scheduler__row">
+              <span class="funnel-scheduler__lbl">요일</span>
+              <div class="funnel-scheduler__days" data-scheduler-days role="group" aria-label="요일 선택"></div>
+            </div>
+            <div class="funnel-scheduler__row">
+              <span class="funnel-scheduler__lbl">시간대</span>
+              <div class="funnel-scheduler__slots" data-scheduler-slots role="group" aria-label="시간대 선택">
+                <button type="button" class="funnel-mini-chip is-active" data-slot-val="9:00–11:00 AM" data-slot-bucket="morning" aria-pressed="true">9–11시</button>
+                <button type="button" class="funnel-mini-chip" data-slot-val="11:00 AM–2:00 PM" data-slot-bucket="anytime" aria-pressed="false">11–2시</button>
+                <button type="button" class="funnel-mini-chip" data-slot-val="2:00–5:30 PM" data-slot-bucket="afternoon" aria-pressed="false">2–5:30</button>
+              </div>
+            </div>
+            <input type="text" class="funnel-scheduler__custom" data-scheduler-note maxlength="60" placeholder="또는 직접 입력 (예: 목요일 오후 3시 이후)">
           </div>
         </div>
 
         <div class="funnel-field funnel-field--full">
-          <span class="funnel-field__label">문의 분야</span>
-          <input type="hidden" id="cb-topic" name="topic" value="general">
-          <div class="funnel-chips funnel-chips--wrap" data-chip-group="topic" role="group" aria-label="문의 분야">
-            <button type="button" class="funnel-chip is-active" data-chip-val="general" aria-pressed="true">초진 예약 및 일반 문의</button>
-            <button type="button" class="funnel-chip" data-chip-val="car-accident" aria-pressed="false">교통사고 후유증 · NJ PIP 문의</button>
-            <button type="button" class="funnel-chip" data-chip-val="spine-nerve" aria-pressed="false">허리·목 디스크, 좌골신경통, 근전도(EMG)</button>
-            <button type="button" class="funnel-chip" data-chip-val="joint-sports" aria-pressed="false">어깨·무릎·관절 통증 및 PRP</button>
-            <button type="button" class="funnel-chip" data-chip-val="partner-referral" aria-pressed="false">협력 병원·의료진 의뢰·변호사 사무실 문의</button>
-          </div>
-        </div>
-
-        <div class="funnel-field funnel-field--full">
-          <label for="cb-note">간단한 메모 (선택)</label>
-          <textarea id="cb-note" name="note" maxlength="400" placeholder="예: 교통사고 후 목 통증으로 다음 주 초진 예약 문의드립니다."></textarea>
+          <label for="cb-note">메모 (선택)</label>
+          <textarea id="cb-note" name="note" rows="2" maxlength="400" placeholder="예: 교통사고 후 목 통증으로 다음 주 초진 예약 문의드립니다."></textarea>
         </div>
 
         <!-- Hidden anti-bot honeypot -->
@@ -504,10 +506,10 @@
         <div class="funnel-field funnel-field--full funnel-turnstile" data-turnstile-slot></div>
 
         <div class="funnel-field funnel-field--full">
-          <p class="funnel-privacy-mobile">개인정보 보호를 위해 생년월일, 주민번호(SSN), 상세 의무기록 등 민감한 정보는 입력하지 말아 주세요.</p>
           <div class="funnel-actions">
             <button type="submit" class="button funnel-submit" data-pulse="lead.callback_submit" data-pulse-place="contact-form">문의 보내기</button>
-            <span class="funnel-shield">스팸 방지 보안 적용</span>
+            <span class="funnel-shield funnel-shield--desk">스팸 방지 보안 적용</span>
+            <span class="funnel-shield funnel-shield--mob">생년월일·주민번호 등 민감 정보 제외</span>
           </div>
         </div>
       </form>
@@ -633,7 +635,7 @@
 </section>
 
 <script defer src="/assets/js/scenes.js?v=e95866ab"></script>
-<script defer src="/assets/js/contact-funnel.js?v=e0a206c8"></script>
+<script defer src="/assets/js/contact-funnel.js?v=e4b50ace"></script>
 
 </main>
         <!-- ============================================ -->
@@ -746,7 +748,7 @@
             </div>
         </div><script defer src="/assets/js/pulse.js?v=789f2e9c"></script>
         <script defer src="/assets/js/nav.js?v=c5a42078"></script>
-        <script defer src="/assets/js/actionbar.js?v=56059b2a"></script>
+        <script defer src="/assets/js/actionbar.js?v=dcddcbfe"></script>
         <script defer src="/assets/js/notice.js?v=d40556b1"></script>
         <script defer src="/assets/js/interactive.js?v=5312d8d2"></script>
 

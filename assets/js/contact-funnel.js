@@ -1,11 +1,10 @@
 /**
  * Contact Page Conversion Funnel Controller
- *  - 1-tap chip selectors for Language & Best Time
+ *  - Minimal 4-control form: Name, Phone, Flexible Callback Scheduler, Optional Note
+ *  - Silent page-language & URL ?topic= / ?from= attribution (zero extra fields)
  *  - Live US phone auto-formatting (201) 555-0123 + field-level validation
- *  - Automatic URL ?topic= & ?from= pre-selection + source-page attribution
- *  - Submits directly to Cloudflare Workers Free callback relay with Turnstile
- *  - Rich post-submit confirmation with Directions/Maps shortcut + reset option
- *  - Graceful Day-0 mailto/copy fallback if endpoint is ever unset
+ *  - Lazy-loaded Cloudflare Turnstile (zero eager third-party load cost)
+ *  - Submits directly to Cloudflare Workers Free callback relay
  */
 (function () {
   var form = document.querySelector('[data-callback-form]');
@@ -22,50 +21,127 @@
   var nameInput = form.querySelector('[name="name"]');
   var phoneInput = form.querySelector('[name="phone"]');
   var topicInput = form.querySelector('[name="topic"]');
-  var langInput = form.querySelector('[name="lang"]');
   var timeInput = form.querySelector('[name="bestTime"]');
   var nameErr = form.querySelector('[data-err="name"]');
   var phoneErr = form.querySelector('[data-err="phone"]');
+  var partnerBadge = document.querySelector('[data-partner-badge]');
+  var clearPartnerBtn = document.querySelector('[data-clear-partner]');
+
+  var schedulerEl = form.querySelector('[data-scheduler]');
+  var daysWrap = form.querySelector('[data-scheduler-days]');
+  var slotsWrap = form.querySelector('[data-scheduler-slots]');
+  var schedNoteInput = form.querySelector('[data-scheduler-note]');
 
   var sourcePage = window.location.pathname;
+  var selectedDay = isKr ? '요일 무관' : 'Any day';
+  var selectedSlot = '9:00–11:00 AM';
+  var selectedSlotBucket = 'morning';
+  var timeMode = 'anytime';
 
-  // 1. Wire 1-tap pill chip groups (Language, Best Time, Topic)
-  var chipControllers = {};
-  function initChipGroup(groupAttr, hiddenInput) {
-    var group = form.querySelector('[data-chip-group="' + groupAttr + '"]');
-    if (!group || !hiddenInput) return null;
-    var chips = Array.from(group.querySelectorAll('[data-chip-val]'));
-    function setVal(val) {
-      if (!chips.some(function (c) { return c.getAttribute('data-chip-val') === val; })) return false;
-      hiddenInput.value = val;
-      chips.forEach(function (c) {
+  // 1. Populate next 5 open weekdays (Mon–Fri in America/New_York) inside "Pick a time"
+  function buildWeekdayChips() {
+    if (!daysWrap) return;
+    daysWrap.textContent = '';
+
+    var options = [{ val: isKr ? '요일 무관' : 'Any day', label: isKr ? '요일 무관' : 'Any day' }];
+    var now = new Date();
+    var cursor = new Date(now.getTime());
+    var found = 0;
+    var guard = 0;
+    var wdFmt = new Intl.DateTimeFormat(isKr ? 'ko-KR' : 'en-US', {
+      timeZone: 'America/New_York',
+      weekday: 'short',
+      month: 'numeric',
+      day: 'numeric',
+    });
+    var enWdFmt = new Intl.DateTimeFormat('en-US', {
+      timeZone: 'America/New_York',
+      weekday: 'short',
+    });
+
+    while (found < 5 && guard < 14) {
+      guard++;
+      var wd = enWdFmt.format(cursor);
+      if (wd !== 'Sat' && wd !== 'Sun') {
+        var lbl = wdFmt.format(cursor);
+        options.push({ val: lbl, label: lbl });
+        found++;
+      }
+      cursor.setDate(cursor.getDate() + 1);
+    }
+
+    options.forEach(function (opt, idx) {
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'funnel-mini-chip' + (idx === 0 ? ' is-active' : '');
+      btn.setAttribute('data-day-val', opt.val);
+      btn.setAttribute('aria-pressed', idx === 0 ? 'true' : 'false');
+      btn.textContent = opt.label;
+      btn.addEventListener('click', function () {
+        selectedDay = opt.val;
+        daysWrap.querySelectorAll('.funnel-mini-chip').forEach(function (b) {
+          var on = b === btn;
+          b.classList.toggle('is-active', on);
+          b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+      });
+      daysWrap.appendChild(btn);
+    });
+    selectedDay = options[0].val;
+  }
+
+  buildWeekdayChips();
+
+  if (slotsWrap) {
+    var slotBtns = Array.from(slotsWrap.querySelectorAll('[data-slot-val]'));
+    slotBtns.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        selectedSlot = btn.getAttribute('data-slot-val') || '9:00–11:00 AM';
+        selectedSlotBucket = btn.getAttribute('data-slot-bucket') || 'anytime';
+        if (timeMode === 'custom' && timeInput) timeInput.value = selectedSlotBucket;
+        slotBtns.forEach(function (b) {
+          var on = b === btn;
+          b.classList.toggle('is-active', on);
+          b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+      });
+    });
+  }
+
+  // 2. Wire main 1-row "When should we call?" pill selector
+  var timeGroup = form.querySelector('[data-chip-group="bestTime"]');
+  function setTimeMode(val) {
+    timeMode = val;
+    if (timeGroup) {
+      timeGroup.querySelectorAll('[data-chip-val]').forEach(function (c) {
         var on = c.getAttribute('data-chip-val') === val;
         c.classList.toggle('is-active', on);
         c.setAttribute('aria-pressed', on ? 'true' : 'false');
       });
-      return true;
     }
-    chips.forEach(function (c) {
-      c.addEventListener('click', function () {
-        setVal(c.getAttribute('data-chip-val'));
-      });
-    });
-    setVal(hiddenInput.value || (chips[0] && chips[0].getAttribute('data-chip-val')) || '');
-    chipControllers[groupAttr] = setVal;
-    return setVal;
+    var isCustom = val === 'custom';
+    if (schedulerEl) schedulerEl.hidden = !isCustom;
+    if (timeInput) timeInput.value = isCustom ? selectedSlotBucket : val;
   }
 
-  initChipGroup('lang', langInput);
-  initChipGroup('bestTime', timeInput);
-  initChipGroup('topic', topicInput);
+  if (timeGroup) {
+    timeGroup.querySelectorAll('[data-chip-val]').forEach(function (c) {
+      c.addEventListener('click', function () {
+        setTimeMode(c.getAttribute('data-chip-val'));
+      });
+    });
+  }
 
-  // 2. Read ?topic= and ?from= query params (or internal referrer) for smart pre-fill & attribution
+  // 3. Silent ?topic= & ?from= attribution + optional partner context badge
+  function setTopic(val) {
+    if (topicInput) topicInput.value = val || 'general';
+    if (partnerBadge) partnerBadge.hidden = val !== 'partner-referral';
+  }
+
   try {
     var params = new URLSearchParams(window.location.search);
     var preTopic = params.get('topic');
-    if (preTopic && chipControllers.topic) {
-      chipControllers.topic(preTopic);
-    }
+    if (preTopic) setTopic(preTopic);
     var fromParam = params.get('from');
     if (fromParam && fromParam.charAt(0) === '/') {
       sourcePage = fromParam;
@@ -77,7 +153,25 @@
     }
   } catch (e) {}
 
-  // 3. Live US phone formatter: (201) 555-0123
+  if (clearPartnerBtn) {
+    clearPartnerBtn.addEventListener('click', function () {
+      setTopic('general');
+    });
+  }
+
+  document.querySelectorAll('[data-prefill-topic]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var val = btn.getAttribute('data-prefill-topic');
+      setTopic(val);
+      var target = document.getElementById('callback-form');
+      if (target) {
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        if (nameInput) setTimeout(function () { nameInput.focus(); }, 350);
+      }
+    });
+  });
+
+  // 4. Live US phone formatter: (201) 555-0123
   function formatPhone(raw) {
     var d = raw.replace(/\D/g, '');
     if (d.length === 11 && d.charAt(0) === '1') d = d.slice(1);
@@ -102,19 +196,6 @@
       nameInput.removeAttribute('aria-invalid');
     });
   }
-
-  // 4. Wire partner/referrer inquiry shortcut buttons
-  document.querySelectorAll('[data-prefill-topic]').forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      var val = btn.getAttribute('data-prefill-topic');
-      if (val && chipControllers.topic) chipControllers.topic(val);
-      var target = document.getElementById('callback-form');
-      if (target) {
-        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        if (nameInput) setTimeout(function () { nameInput.focus(); }, 350);
-      }
-    });
-  });
 
   // 5. Lazy-load Cloudflare Turnstile only when #callback-form nears view or user interacts
   var turnstileContainer = form.querySelector('[data-turnstile-slot]');
@@ -179,23 +260,15 @@
     feedback.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
   }
 
-  function getActiveChipLabel(groupAttr) {
-    var active = form.querySelector('[data-chip-group="' + groupAttr + '"] .is-active');
+  function getChosenTimeSummary() {
+    if (timeMode === 'custom') {
+      var customNote = schedNoteInput ? schedNoteInput.value.trim() : '';
+      var parts = [selectedDay, selectedSlot];
+      if (customNote) parts.push(customNote);
+      return parts.join(' · ');
+    }
+    var active = timeGroup ? timeGroup.querySelector('.is-active') : null;
     return active ? active.textContent.trim() : '';
-  }
-
-  function buildSummaryText(data) {
-    var topicLabel = getActiveChipLabel('topic') || data.topic;
-    var timeLabel = getActiveChipLabel('bestTime') || data.bestTime;
-    return [
-      'Name: ' + data.name,
-      'Phone: ' + data.phone,
-      'Language: ' + (data.lang === 'kr' ? 'Korean (한국어)' : 'English'),
-      'Topic: ' + topicLabel,
-      'Best time to call: ' + timeLabel,
-      'Source Page: ' + data.pageUrl,
-      'Note: ' + (data.note || '(None)'),
-    ].join('\n');
   }
 
   form.addEventListener('submit', async function (e) {
@@ -234,7 +307,13 @@
     }
 
     var formattedPhone = formatPhone(phone);
-    var chosenTimeLabel = getActiveChipLabel('bestTime');
+    var chosenTimeLabel = getChosenTimeSummary();
+    var rawNote = String(fd.get('note') || '').trim();
+    var combinedNote = rawNote;
+    if (timeMode === 'custom' && chosenTimeLabel) {
+      var prefix = '[Preferred callback: ' + chosenTimeLabel + ']';
+      combinedNote = rawNote ? prefix + '\n' + rawNote : prefix;
+    }
 
     var payload = {
       name: name,
@@ -242,13 +321,12 @@
       lang: String(fd.get('lang') || lang),
       bestTime: String(fd.get('bestTime') || 'anytime'),
       topic: String(fd.get('topic') || 'general'),
-      note: String(fd.get('note') || '').trim().slice(0, 400),
+      note: combinedNote.slice(0, 400),
       company_website: String(fd.get('company_website') || ''),
       pageUrl: sourcePage,
       turnstileToken: String(fd.get('cf-turnstile-response') || ''),
     };
 
-    // Mode 1: Live Cloudflare Worker endpoint
     if (endpoint) {
       var origLabel = submitBtn ? submitBtn.textContent : '';
       if (submitBtn) {
@@ -266,11 +344,12 @@
           throw new Error(body.error || 'Request failed');
         }
         form.hidden = true;
+        if (partnerBadge) partnerBadge.hidden = true;
         showMessage(
           'success',
-          isKr ? '전화 요청이 정상적으로 접수되었습니다.' : 'Callback request received.',
+          isKr ? '문의가 정상적으로 접수되었습니다.' : 'Message received.',
           isKr
-            ? formattedPhone + ' 번호로 ' + (chosenTimeLabel ? '(' + chosenTimeLabel + ') ' : '') + '진료시간 중 데스크에서 직접 연락드리겠습니다.'
+            ? formattedPhone + ' 번호로 ' + (chosenTimeLabel ? '(' + chosenTimeLabel + ') ' : '') + '진료시간 중 데스크에서 연락드리겠습니다.'
             : 'Our office will call ' + formattedPhone + (chosenTimeLabel ? ' (' + chosenTimeLabel + ')' : '') + ' during business hours (Mon–Fri, 9:00 AM – 5:30 PM).',
           function (container) {
             var row = document.createElement('div');
@@ -285,12 +364,11 @@
             var another = document.createElement('button');
             another.type = 'button';
             another.className = 'button button--ghost button--compact';
-            another.textContent = isKr ? '다른 문의 남기기' : 'Send another request';
+            another.textContent = isKr ? '다른 문의 남기기' : 'Send another message';
             another.addEventListener('click', function () {
               form.reset();
-              initChipGroup('lang', langInput);
-              initChipGroup('bestTime', timeInput);
-              initChipGroup('topic', topicInput);
+              setTimeMode('anytime');
+              setTopic('general');
               form.hidden = false;
               feedback.hidden = true;
               if (window.turnstile && typeof window.turnstile.reset === 'function') {
@@ -321,45 +399,30 @@
       return;
     }
 
-    // Mode 2: Graceful mailto/copy fallback if endpoint is unset
-    var summary = buildSummaryText(payload);
-    var subject = (payload.topic === 'partner-referral' ? '[Partner/Referral] ' : '[Callback Request] ') + name + ' — ' + formattedPhone;
-    var mailtoUrl =
-      'mailto:' +
-      encodeURIComponent(fallbackEmail) +
-      '?subject=' +
-      encodeURIComponent(subject) +
-      '&body=' +
-      encodeURIComponent(summary);
+    // Graceful mailto fallback if endpoint is ever unset
+    var summary = [
+      'Name: ' + payload.name,
+      'Phone: ' + payload.phone,
+      'Language: ' + (payload.lang === 'kr' ? 'Korean (한국어)' : 'English'),
+      'Preferred Time: ' + (chosenTimeLabel || payload.bestTime),
+      'Source Page: ' + payload.pageUrl,
+      'Message: ' + (payload.note || '(None)'),
+    ].join('\n');
+    var subject = (payload.topic === 'partner-referral' ? '[Partner/Referral] ' : '[Message] ') + name + ' — ' + formattedPhone;
+    var mailtoUrl = 'mailto:' + encodeURIComponent(fallbackEmail) + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(summary);
 
     showMessage(
       'success',
       isKr ? '이메일로 바로 전송해 주세요.' : 'Ready to send via email.',
-      isKr
-        ? '아래 버튼을 눌러 이메일 앱에서 바로 보내시거나 내용을 복사해 (201) 408-5151로 문의해 주세요.'
-        : 'Tap below to send your pre-filled callback request via email, or copy it and call (201) 408-5151.',
+      isKr ? '아래 버튼을 눌러 이메일 앱에서 보내주세요.' : 'Tap below to send your message via email.',
       function (container) {
         var row = document.createElement('div');
         row.className = 'funnel-fallback-actions';
-
         var sendA = document.createElement('a');
         sendA.className = 'button button--compact';
         sendA.href = mailtoUrl;
-        sendA.textContent = isKr ? '이메일로 바로 보내기' : 'Send via Email';
+        sendA.textContent = isKr ? '이메일로 보내기' : 'Send via Email';
         row.appendChild(sendA);
-
-        var copyBtn = document.createElement('button');
-        copyBtn.type = 'button';
-        copyBtn.className = 'button button--ghost button--compact';
-        copyBtn.textContent = isKr ? '내용 복사' : 'Copy Details';
-        copyBtn.addEventListener('click', function () {
-          if (navigator.clipboard && navigator.clipboard.writeText) {
-            navigator.clipboard.writeText(summary).then(function () {
-              copyBtn.textContent = isKr ? '복사됨' : 'Copied';
-            });
-          }
-        });
-        row.appendChild(copyBtn);
         container.appendChild(row);
       }
     );

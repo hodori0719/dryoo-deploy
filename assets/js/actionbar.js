@@ -185,11 +185,11 @@
   // Official hours (live green dot & Open/Closed status copy): Mon-Fri 09:00 - 17:30 ET
   var OPEN_FROM = 9 * 60;          // 09:00
   var OPEN_UNTIL = 17 * 60 + 30;   // 17:30
-  // Lenient Call-Primary CTA window: Mon-Fri 08:00 - 19:00 ET (keeps Call
+  // Lenient Call-Primary CTA window: Mon-Fri 08:00 - 18:30 ET (keeps Call
   // primary during morning/evening shoulder hours while status labels stay
   // strictly honest about 9:00 AM - 5:30 PM ET office hours).
   var CALL_FROM = 8 * 60;          // 08:00
-  var CALL_UNTIL = 19 * 60;        // 19:00
+  var CALL_UNTIL = 18 * 60 + 30;   // 18:30
 
   function getNewYorkWindow() {
     var parts;
