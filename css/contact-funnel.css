@@ -422,8 +422,68 @@
   scroll-margin-top: 6rem;
 }
 
-/* Mobile ergonomics: compact 1-row chips, full-width primary submit,
-   and tuck the sticky bottom bar away while user is inside #callback-form */
+.funnel-privacy-mobile {
+  display: none;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: var(--text);
+  margin: 0 0 0.75rem;
+}
+
+/* Mobile ergonomics (< 62.5em):
+   - Full-width equal buttons in Contact hero, Form submit, and Partners
+   - Edge-to-edge bleed panels (border-radius: 0 matching .visit & .cta)
+   - Hide redundant hours/response list above the form so inputs appear
+     immediately on screen when tapping "Book a Visit" / "Leave a message"
+   - Tuck sticky bar away while actively viewing/typing in #callback-form */
+@media only screen and (max-width: 62.4375em) {
+  .visit--doctor .button-group {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.65rem;
+  }
+
+  .visit--doctor .button-group .button {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .visit__jumps {
+    gap: 0.4rem 1.15rem;
+  }
+
+  .funnel-panel.bleed-mobile,
+  .partners-panel.bleed-mobile {
+    border-radius: 0;
+  }
+
+  .funnel-panel {
+    gap: 1.15rem;
+    padding: 1.75rem 1.25rem 2rem;
+  }
+
+  .funnel-notes {
+    display: none;
+  }
+
+  .funnel-privacy-mobile {
+    display: block;
+  }
+
+  .funnel-sheet {
+    padding: 1.25rem 1.1rem;
+  }
+
+  .partners-panel {
+    padding: 1.75rem 1.25rem 2rem;
+  }
+
+  .partners-cta-row .button {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
 @media only screen and (max-width: 40rem) {
   .funnel-chip {
     padding: 0.5rem 0.72rem;

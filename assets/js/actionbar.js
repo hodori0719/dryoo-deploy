@@ -272,10 +272,13 @@
     root.setAttribute('data-clinic-status', callPrimary ? 'open' : 'closed');
     if (dot) dot.hidden = !officialOpen;
 
-    // 1. Mobile sticky actionbar CTA & hours text
+    // 1. Mobile sticky actionbar CTA, icon swap & after-hours compact call button
     var barCta = bar.querySelector('[data-bar-cta]');
     var barCtaText = bar.querySelector('[data-bar-cta-text]');
     var barHours = bar.querySelector('[data-bar-hours-text]');
+    var barIconOpen = bar.querySelector('[data-bar-icon-open]');
+    var barIconClosed = bar.querySelector('[data-bar-icon-closed]');
+    var barCallAlt = bar.querySelector('[data-bar-call-alt]');
     if (barCta && barCtaText) {
       var barHref = callPrimary
         ? barCta.getAttribute('data-open-href')
@@ -284,6 +287,18 @@
       barCta.setAttribute('aria-label', barCta.getAttribute(callPrimary ? 'data-open-aria' : 'data-closed-aria'));
       barCta.setAttribute('data-pulse', callPrimary ? 'lead.call' : 'lead.callback_cta');
       barCtaText.textContent = barCta.getAttribute(callPrimary ? 'data-open-text' : 'data-closed-text');
+    }
+    if (barIconOpen) {
+      if (callPrimary) barIconOpen.removeAttribute('hidden');
+      else barIconOpen.setAttribute('hidden', '');
+    }
+    if (barIconClosed) {
+      if (callPrimary) barIconClosed.setAttribute('hidden', '');
+      else barIconClosed.removeAttribute('hidden');
+    }
+    if (barCallAlt) {
+      if (callPrimary) barCallAlt.setAttribute('hidden', '');
+      else barCallAlt.removeAttribute('hidden');
     }
     if (barHours) {
       barHours.textContent = barHours.getAttribute(callPrimary ? 'data-open-hours' : 'data-closed-hours');

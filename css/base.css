@@ -229,3 +229,38 @@ body.has-notice main {
     scroll-behavior: auto !important;
   }
 }
+
+/* Hours-aware icon & after-hours compact call button overrides */
+[data-bar-call-alt][hidden],
+[data-bar-icon-open][hidden],
+[data-bar-icon-closed][hidden],
+[data-hours-icon][hidden] {
+  display: none !important;
+}
+
+.actionbar__call-alt {
+  flex: 0 0 auto;
+  padding-inline: 0.78rem;
+}
+
+[data-clinic-status="closed"] .actionbar__actions {
+  gap: 0.45rem;
+}
+
+[data-clinic-status="closed"] .actionbar__go {
+  padding-inline: 0.72rem;
+  gap: 0.35rem;
+}
+
+[data-clinic-status="closed"] .actionbar__call-alt {
+  padding-inline: 0.78rem;
+}
+
+[data-clinic-status="closed"] .actionbar__call {
+  flex: 1 1 8rem;
+  padding-inline: 0.75rem;
+  font-size: 0.98rem;
+  gap: 0.4rem;
+}
+
+

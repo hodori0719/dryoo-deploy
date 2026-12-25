@@ -116,9 +116,12 @@
     });
   });
 
-  // 5. Load Cloudflare Turnstile when site key is configured
+  // 5. Lazy-load Cloudflare Turnstile only when #callback-form nears view or user interacts
   var turnstileContainer = form.querySelector('[data-turnstile-slot]');
-  if (turnstileKey && turnstileContainer) {
+  var turnstileLoaded = false;
+  function loadTurnstile() {
+    if (turnstileLoaded || !turnstileKey || !turnstileContainer) return;
+    turnstileLoaded = true;
     var tsDiv = document.createElement('div');
     tsDiv.className = 'cf-turnstile';
     tsDiv.setAttribute('data-sitekey', turnstileKey);
@@ -129,6 +132,25 @@
     s.async = true;
     s.defer = true;
     document.head.appendChild(s);
+  }
+  if (turnstileKey && turnstileContainer) {
+    if ('IntersectionObserver' in window) {
+      var tsObserver = new IntersectionObserver(
+        function (entries) {
+          if (entries.some(function (e) { return e.isIntersecting; })) {
+            loadTurnstile();
+            tsObserver.disconnect();
+          }
+        },
+        { rootMargin: '240px 0px' }
+      );
+      tsObserver.observe(form);
+    } else {
+      loadTurnstile();
+    }
+    form.addEventListener('focusin', loadTurnstile, { once: true });
+    form.addEventListener('pointerdown', loadTurnstile, { once: true });
+    if (window.location.hash === '#callback-form') loadTurnstile();
   }
 
   function clearFieldErrors() {
