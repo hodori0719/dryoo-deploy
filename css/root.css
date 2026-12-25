@@ -104,6 +104,12 @@ html {
     color: var(--bodyTextColor);
     overflow-x: hidden;
   }
+  /* `hidden` on both would make <body> a scroll container of its own, and
+     nothing inside it could be position: sticky. <html> keeps the page from
+     scrolling sideways; clip trims without becoming a container. */
+  body {
+    overflow-x: clip;
+  }
   /* Korean font stack for Korean version. Points at the token so this legacy
      sheet cannot drift from tokens.css — it used to carry its own hard-coded
      copy of the stack, which is how it missed Pretendard. */
@@ -528,7 +534,9 @@ html {
     align-items: center;
     justify-content: center;
     text-decoration: none;
-    border: 2px solid var(--primary);
+    border: 1px solid var(--control-rim);
+    background: var(--control-fill);
+    box-shadow: var(--button-shadow-quiet);
     border-radius: 50px;
     padding: 0.4rem 1.125rem;
     margin-left: 1.5rem;

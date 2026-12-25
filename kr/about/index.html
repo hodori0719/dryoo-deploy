@@ -10,6 +10,7 @@
         <link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/about/">
         <link rel="alternate" hreflang="en" href="https://dryoopain.com/about/">
         <link rel="alternate" hreflang="x-default" href="https://dryoopain.com/about/">
+        <meta name="robots" content="max-image-preview:large">
 
         <meta name="description" content="유중선 원장은 연세대학교 의과대학을 졸업하고, 한국과 미국의 대학병원에서 20여 년간 재활의학과 전문의로 진료해 왔습니다. 미국 재활의학과·뇌손상의학·근전도 전문의.">
         <!--Social Media Display-->
@@ -20,15 +21,15 @@
         <meta property="og:description" content="유중선 원장은 연세대학교 의과대학을 졸업하고, 한국과 미국의 대학병원에서 20여 년간 재활의학과 전문의로 진료해 왔습니다. 미국 재활의학과·뇌손상의학·근전도 전문의."/>
         <meta property="og:type" content="website"/>
         <meta property="og:url" content="https://dryoopain.com/kr/about/"/>
-        <meta property="og:image" content="https://dryoopain.com/assets/images/social-card-kr.png"/>
-        <meta property="og:image:secure_url" content="https://dryoopain.com/assets/images/social-card-kr.png"/>
+        <meta property="og:image" content="https://dryoopain.com/assets/images/share-kr.jpg"/>
+        <meta property="og:image:secure_url" content="https://dryoopain.com/assets/images/share-kr.jpg"/>
         <meta property="og:image:width" content="1200"/>
         <meta property="og:image:height" content="630"/>
         <meta property="og:image:alt" content="닥터유 재활통증병원 — 뉴저지 잉글우드 재활의학·통증·교통사고 전문 클리닉"/>
         <meta name="twitter:card" content="summary_large_image"/>
         <meta name="twitter:title" content="의료진소개"/>
         <meta name="twitter:description" content="유중선 원장은 연세대학교 의과대학을 졸업하고, 한국과 미국의 대학병원에서 20여 년간 재활의학과 전문의로 진료해 왔습니다. 미국 재활의학과·뇌손상의학·근전도 전문의."/>
-        <meta name="twitter:image" content="https://dryoopain.com/assets/images/social-card-kr.png"/>
+        <meta name="twitter:image" content="https://dryoopain.com/assets/images/share-kr.jpg"/>
 
         <!--Favicons-->
         <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicons/apple-touch-icon.png">
@@ -49,14 +50,14 @@
             base    -> reset + typography, intentionally overrides root
             components -> reusable UI blocks
             page    -> per-page composition, via `preloadCSS` front matter
-        --><link rel="stylesheet" href="/css/tokens.css?v=3da6abc9">
-        <link rel="stylesheet" href="/css/root.css?v=fc512214">
-        <link rel="stylesheet" href="/css/base.css?v=98603fb9">
-        <link rel="stylesheet" href="/css/components.css?v=74ac71a2">
+        --><link rel="stylesheet" href="/css/tokens.css?v=395586ef">
+        <link rel="stylesheet" href="/css/root.css?v=2094661f">
+        <link rel="stylesheet" href="/css/base.css?v=0b476fc4">
+        <link rel="stylesheet" href="/css/components.css?v=2af0865d">
         <link rel="preload" as="font" type="font/woff2"
               href="/assets/fonts/pretendard-ko-core.woff2" crossorigin>
         <link rel="stylesheet" href="/css/korean.css?v=2b51d48b">
-        <link rel="stylesheet" href="/css/pages.css?v=2f6b19d0"><script type="application/ld+json">
+        <link rel="stylesheet" href="/css/pages.css?v=ae8eb7d1"><script type="application/ld+json">
         {
           "@context": "https://schema.org",
           "@graph": [
@@ -67,7 +68,11 @@
               "legalName": "Dr. Yoo Rehab Clinic, P.C.",
               "alternateName": "닥터유 재활통증병원",
               "url": "https://dryoopain.com/kr/",
-              "image": "https://dryoopain.com/assets/images/social-card-kr.png",
+              "image": [
+                "https://dryoopain.com/assets/images/clinic-hallway-preview.jpg",
+                "https://dryoopain.com/assets/images/clinic-carm-preview.jpg",
+                "https://dryoopain.com/assets/images/share-kr.jpg"
+              ],
               "telephone": "+1-201-408-5151",
               "faxNumber": "+1-201-408-5353",
               "priceRange": "$$",
@@ -142,6 +147,7 @@
               "@id": "https://dryoopain.com/#physician",
               "name": "Dr. Jason Jung Sun Yoo, MD",
               "alternateName": "유중선 원장",
+              "image": "https://dryoopain.com/images/doctor-portrait-850w.jpeg",
               "url": "https://dryoopain.com/kr/about/",
               "worksFor": { "@id": "https://dryoopain.com/#clinic" },
               "identifier": [
@@ -207,6 +213,16 @@
               "alternateName": "닥터유 재활통증병원",
               "inLanguage": ["en-US", "ko-KR"],
               "publisher": { "@id": "https://dryoopain.com/#clinic" }
+            },{
+              "@type": "WebPage",
+              "@id": "https://dryoopain.com/kr/about/#webpage",
+              "url": "https://dryoopain.com/kr/about/",
+              "isPartOf": { "@id": "https://dryoopain.com/#website" },
+              "about": { "@id": "https://dryoopain.com/#clinic" },
+              "primaryImageOfPage": {
+                "@type": "ImageObject",
+                "url": "https://dryoopain.com/images/doctor-portrait-850w.jpeg"
+              }
             }
           ]
         }
@@ -368,6 +384,26 @@
     </div>
   </div>
 </section>
+<!-- ============================================================
+     Compact three-pillar strip — Yonsei, triple board certification,
+     and specialties in one tight scannable band below the profile.
+     ============================================================ -->
+<section class="section section--about-pillars container" aria-label="학력, 전문의 자격 및 주요 진료 분야" data-pulse-section="pillars">
+  <dl class="about-pillars">
+    <div class="about-pillar">
+      <dt class="about-pillar__label">학력 · 경력</dt>
+      <dd class="about-pillar__value">연세의대·세브란스 · 아인슈타인 의대 · 유펜(UPenn) 임상교수</dd>
+    </div>
+    <div class="about-pillar">
+      <dt class="about-pillar__label">전문의 자격</dt>
+      <dd class="about-pillar__value">한·미 재활의학과 전문의 · 근전도(EMG)·뇌손상 전문의</dd>
+    </div>
+    <div class="about-pillar">
+      <dt class="about-pillar__label">주요 진료</dt>
+      <dd class="about-pillar__value">척추·관절·신경통증 · 교통사고 · 원내 C-arm 주사 · 근전도(EMG)</dd>
+    </div>
+  </dl>
+</section>
 
 <!-- ============================================================
      Training and appointments
@@ -379,17 +415,18 @@
      items were never one kind of thing.
      ============================================================ -->
 <section class="section container" data-pulse-section="credentials">
-  <div class="section-heading">
-    <h2 class="section-heading__title">학력 및 경력</h2>
+  <div class="path">
+  <div class="path__portrait">
+    <img src="/assets/images/brand/dryoo-coat-1000.webp" srcset="/assets/images/brand/dryoo-coat-560.webp 560w, /assets/images/brand/dryoo-coat-1000.webp 1000w" sizes="(max-width: 62.4375em) 60vw, 26rem" alt="흰 가운을 입은 유중선 원장" width="1000" height="1908" loading="lazy" decoding="async">
   </div>
-
-  <div class="credentials">
+  <div class="path__steps">
+    <h2 class="section-heading__title path__title">학력 및 경력</h2>
     <div class="credentials__group">
       <h3 class="credentials__label">학력 및 수련</h3>
       <dl class="credential-list">
         <div class="credential">
           <dt class="credential__org">연세대학교 의과대학 졸업</dt>
-          <dd class="credential__note"></dd>
+          <dd class="credential__note"></dd><dd class="credential__marks" aria-hidden="true"><img src="/assets/images/schools/yonsei.webp" alt="" width="192" height="192" loading="lazy" decoding="async"></dd>
         </div>
         <div class="credential">
           <dt class="credential__org">연세대학교 세브란스병원</dt>
@@ -410,14 +447,15 @@
       <dl class="credential-list">
         <div class="credential">
           <dt class="credential__org">유펜(UPenn) 대학병원 / Children&#39;s Hospital of Philadelphia</dt>
-          <dd class="credential__note">임상교수</dd>
+          <dd class="credential__note">임상교수</dd><dd class="credential__marks" aria-hidden="true"><img src="/assets/images/schools/penn.svg" alt="" width="122" height="40" loading="lazy" decoding="async"><img src="/assets/images/schools/chop.svg" alt="" width="125" height="34" loading="lazy" decoding="async"></dd>
         </div>
         <div class="credential">
           <dt class="credential__org">드렉셀(Drexel) 대학병원 / Tower Health Reading Hospital</dt>
-          <dd class="credential__note">임상교수</dd>
+          <dd class="credential__note">임상교수</dd><dd class="credential__marks" aria-hidden="true"><img src="/assets/images/schools/drexel.svg" alt="" width="126" height="32" loading="lazy" decoding="async"><img src="/assets/images/schools/tower.png" alt="" width="84" height="36" loading="lazy" decoding="async"></dd>
         </div>
       </dl>
     </div>
+  </div>
   </div>
 </section>
 
@@ -425,7 +463,7 @@
      Board certifications — each seal captioned with what it certifies
      ============================================================ -->
 <section class="section container" data-pulse-section="certifications">
-  <div class="section-heading">
+  <div class="section-heading section-heading--start">
     <h2 class="section-heading__title">전문의 자격</h2>
   </div>
 

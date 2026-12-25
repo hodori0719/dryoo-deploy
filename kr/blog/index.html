@@ -10,6 +10,7 @@
         <link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/blog/">
         <link rel="alternate" hreflang="en" href="https://dryoopain.com/blog/">
         <link rel="alternate" hreflang="x-default" href="https://dryoopain.com/blog/">
+        <meta name="robots" content="max-image-preview:large">
 
         <meta name="description" content="뉴저지 잉글우드 닥터유 재활통증병원의 병원 소식과 교통사고 후유증, 척추·관절·신경 통증 관리에 도움이 되는 한국어 건강 정보를 전합니다.">
         <!--Social Media Display-->
@@ -20,15 +21,15 @@
         <meta property="og:description" content="뉴저지 잉글우드 닥터유 재활통증병원의 병원 소식과 교통사고 후유증, 척추·관절·신경 통증 관리에 도움이 되는 한국어 건강 정보를 전합니다."/>
         <meta property="og:type" content="website"/>
         <meta property="og:url" content="https://dryoopain.com/kr/blog/"/>
-        <meta property="og:image" content="https://dryoopain.com/assets/images/social-card-kr.png"/>
-        <meta property="og:image:secure_url" content="https://dryoopain.com/assets/images/social-card-kr.png"/>
+        <meta property="og:image" content="https://dryoopain.com/assets/images/share-kr.jpg"/>
+        <meta property="og:image:secure_url" content="https://dryoopain.com/assets/images/share-kr.jpg"/>
         <meta property="og:image:width" content="1200"/>
         <meta property="og:image:height" content="630"/>
         <meta property="og:image:alt" content="닥터유 재활통증병원 — 뉴저지 잉글우드 재활의학·통증·교통사고 전문 클리닉"/>
         <meta name="twitter:card" content="summary_large_image"/>
         <meta name="twitter:title" content="블로그"/>
         <meta name="twitter:description" content="뉴저지 잉글우드 닥터유 재활통증병원의 병원 소식과 교통사고 후유증, 척추·관절·신경 통증 관리에 도움이 되는 한국어 건강 정보를 전합니다."/>
-        <meta name="twitter:image" content="https://dryoopain.com/assets/images/social-card-kr.png"/>
+        <meta name="twitter:image" content="https://dryoopain.com/assets/images/share-kr.jpg"/>
 
         <!--Favicons-->
         <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicons/apple-touch-icon.png">
@@ -49,14 +50,14 @@
             base    -> reset + typography, intentionally overrides root
             components -> reusable UI blocks
             page    -> per-page composition, via `preloadCSS` front matter
-        --><link rel="stylesheet" href="/css/tokens.css?v=3da6abc9">
-        <link rel="stylesheet" href="/css/root.css?v=fc512214">
-        <link rel="stylesheet" href="/css/base.css?v=98603fb9">
-        <link rel="stylesheet" href="/css/components.css?v=74ac71a2">
+        --><link rel="stylesheet" href="/css/tokens.css?v=395586ef">
+        <link rel="stylesheet" href="/css/root.css?v=2094661f">
+        <link rel="stylesheet" href="/css/base.css?v=0b476fc4">
+        <link rel="stylesheet" href="/css/components.css?v=2af0865d">
         <link rel="preload" as="font" type="font/woff2"
               href="/assets/fonts/pretendard-ko-core.woff2" crossorigin>
         <link rel="stylesheet" href="/css/korean.css?v=2b51d48b">
-        <link rel="stylesheet" href="/css/pages.css?v=2f6b19d0"><script type="application/ld+json">
+        <link rel="stylesheet" href="/css/pages.css?v=ae8eb7d1"><script type="application/ld+json">
         {
           "@context": "https://schema.org",
           "@graph": [
@@ -67,7 +68,11 @@
               "legalName": "Dr. Yoo Rehab Clinic, P.C.",
               "alternateName": "닥터유 재활통증병원",
               "url": "https://dryoopain.com/kr/",
-              "image": "https://dryoopain.com/assets/images/social-card-kr.png",
+              "image": [
+                "https://dryoopain.com/assets/images/clinic-hallway-preview.jpg",
+                "https://dryoopain.com/assets/images/clinic-carm-preview.jpg",
+                "https://dryoopain.com/assets/images/share-kr.jpg"
+              ],
               "telephone": "+1-201-408-5151",
               "faxNumber": "+1-201-408-5353",
               "priceRange": "$$",
@@ -142,6 +147,7 @@
               "@id": "https://dryoopain.com/#physician",
               "name": "Dr. Jason Jung Sun Yoo, MD",
               "alternateName": "유중선 원장",
+              "image": "https://dryoopain.com/images/doctor-portrait-850w.jpeg",
               "url": "https://dryoopain.com/kr/about/",
               "worksFor": { "@id": "https://dryoopain.com/#clinic" },
               "identifier": [
@@ -207,6 +213,16 @@
               "alternateName": "닥터유 재활통증병원",
               "inLanguage": ["en-US", "ko-KR"],
               "publisher": { "@id": "https://dryoopain.com/#clinic" }
+            },{
+              "@type": "WebPage",
+              "@id": "https://dryoopain.com/kr/blog/#webpage",
+              "url": "https://dryoopain.com/kr/blog/",
+              "isPartOf": { "@id": "https://dryoopain.com/#website" },
+              "about": { "@id": "https://dryoopain.com/#clinic" },
+              "primaryImageOfPage": {
+                "@type": "ImageObject",
+                "url": "https://dryoopain.com/assets/images/clinic-hallway-preview.jpg"
+              }
             }
           ]
         }
@@ -331,8 +347,7 @@
 
 <section class="section section--lead container" data-pulse-section="lead">
   <h1 class="visually-hidden">블로그</h1>
-
-  <div class="with-sidebar">
+  <div>
     <div>
       <ul class="post-grid">
         <li class="post-card">
@@ -369,30 +384,6 @@
         </li>
       </ul>
     </div>
-
-    
-<aside class="sidebar">
-  <h2 class="sidebar__heading">추천 게시글</h2>
-  <ul class="sidebar__list">
-    <li>
-      <a class="sidebar__item" href="/kr/blog/englewood-grand-opening/"><img src="/assets/images/blog-clinic.jpg" alt="뉴저지 잉글우드 25 Rockwood Pl에 위치한 병원 건물" width="60" height="60" loading="lazy" decoding="async">
-        <span>
-          <span class="sidebar__item-title">잉글우드 새 병원으로 이전합니다</span>
-          <span class="sidebar__item-date">2024년 6월 3일</span>
-        </span>
-      </a>
-    </li>
-    <li>
-      <a class="sidebar__item" href="/kr/blog/motor-vehicle-accident-treatments/"><img src="/assets/images/blog/car.jpeg" alt="길가에 세워져 있는 차량" width="60" height="60" loading="lazy" decoding="async">
-        <span>
-          <span class="sidebar__item-title">뉴저지에서 교통사고가 났다면, 무엇부터 해야 할까요?</span>
-          <span class="sidebar__item-date">2023년 12월 16일</span>
-        </span>
-      </a>
-    </li>
-  </ul>
-</aside>
-
   </div>
 </section>
 

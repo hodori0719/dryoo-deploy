@@ -10,6 +10,7 @@
         <link rel="alternate" hreflang="en" href="https://dryoopain.com/contact/">
         <link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/contact/">
         <link rel="alternate" hreflang="x-default" href="https://dryoopain.com/contact/">
+        <meta name="robots" content="max-image-preview:large">
 
         <meta name="description" content="You can visit Dr. Yoo Rehab Clinic at 25 Rockwood Pl Suite 220, Englewood, NJ 07631. We serve Palisades Park, Bergen and North NJ areas. Contact us!">
         <!--Social Media Display-->
@@ -20,15 +21,15 @@
         <meta property="og:description" content="You can visit Dr. Yoo Rehab Clinic at 25 Rockwood Pl Suite 220, Englewood, NJ 07631. We serve Palisades Park, Bergen and North NJ areas. Contact us!"/>
         <meta property="og:type" content="website"/>
         <meta property="og:url" content="https://dryoopain.com/contact/"/>
-        <meta property="og:image" content="https://dryoopain.com/assets/images/social-card-en.png"/>
-        <meta property="og:image:secure_url" content="https://dryoopain.com/assets/images/social-card-en.png"/>
+        <meta property="og:image" content="https://dryoopain.com/assets/images/share-en.jpg"/>
+        <meta property="og:image:secure_url" content="https://dryoopain.com/assets/images/share-en.jpg"/>
         <meta property="og:image:width" content="1200"/>
         <meta property="og:image:height" content="630"/>
         <meta property="og:image:alt" content="Dr. Yoo Rehab Clinic — Board-Certified Pain, Spine &amp; Rehab Medicine in Englewood, NJ"/>
         <meta name="twitter:card" content="summary_large_image"/>
         <meta name="twitter:title" content="Contact Us"/>
         <meta name="twitter:description" content="You can visit Dr. Yoo Rehab Clinic at 25 Rockwood Pl Suite 220, Englewood, NJ 07631. We serve Palisades Park, Bergen and North NJ areas. Contact us!"/>
-        <meta name="twitter:image" content="https://dryoopain.com/assets/images/social-card-en.png"/>
+        <meta name="twitter:image" content="https://dryoopain.com/assets/images/share-en.jpg"/>
 
         <!--Favicons-->
         <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicons/apple-touch-icon.png">
@@ -49,11 +50,11 @@
             base    -> reset + typography, intentionally overrides root
             components -> reusable UI blocks
             page    -> per-page composition, via `preloadCSS` front matter
-        --><link rel="stylesheet" href="/css/tokens.css?v=3da6abc9">
-        <link rel="stylesheet" href="/css/root.css?v=fc512214">
-        <link rel="stylesheet" href="/css/base.css?v=98603fb9">
-        <link rel="stylesheet" href="/css/components.css?v=74ac71a2">
-        <link rel="stylesheet" href="/css/pages.css?v=2f6b19d0"><script type="application/ld+json">
+        --><link rel="stylesheet" href="/css/tokens.css?v=395586ef">
+        <link rel="stylesheet" href="/css/root.css?v=2094661f">
+        <link rel="stylesheet" href="/css/base.css?v=0b476fc4">
+        <link rel="stylesheet" href="/css/components.css?v=2af0865d">
+        <link rel="stylesheet" href="/css/pages.css?v=ae8eb7d1"><script type="application/ld+json">
         {
           "@context": "https://schema.org",
           "@graph": [
@@ -64,7 +65,11 @@
               "legalName": "Dr. Yoo Rehab Clinic, P.C.",
               "alternateName": "닥터유 재활통증병원",
               "url": "https://dryoopain.com/",
-              "image": "https://dryoopain.com/assets/images/social-card-en.png",
+              "image": [
+                "https://dryoopain.com/assets/images/clinic-hallway-preview.jpg",
+                "https://dryoopain.com/assets/images/clinic-carm-preview.jpg",
+                "https://dryoopain.com/assets/images/share-en.jpg"
+              ],
               "telephone": "+1-201-408-5151",
               "faxNumber": "+1-201-408-5353",
               "priceRange": "$$",
@@ -139,6 +144,7 @@
               "@id": "https://dryoopain.com/#physician",
               "name": "Dr. Jason Jung Sun Yoo, MD",
               "alternateName": "유중선 원장",
+              "image": "https://dryoopain.com/images/doctor-portrait-850w.jpeg",
               "url": "https://dryoopain.com/about/",
               "worksFor": { "@id": "https://dryoopain.com/#clinic" },
               "identifier": [
@@ -204,6 +210,16 @@
               "alternateName": "닥터유 재활통증병원",
               "inLanguage": ["en-US", "ko-KR"],
               "publisher": { "@id": "https://dryoopain.com/#clinic" }
+            },{
+              "@type": "WebPage",
+              "@id": "https://dryoopain.com/contact/#webpage",
+              "url": "https://dryoopain.com/contact/",
+              "isPartOf": { "@id": "https://dryoopain.com/#website" },
+              "about": { "@id": "https://dryoopain.com/#clinic" },
+              "primaryImageOfPage": {
+                "@type": "ImageObject",
+                "url": "https://dryoopain.com/assets/images/clinic-hallway-preview.jpg"
+              }
             }
           ]
         }
@@ -327,6 +343,7 @@
 
 
 
+
 <!-- ============================================================
      Book / ask — the lead.
 
@@ -348,13 +365,11 @@
      under the button now, which is where it was needed: the button raises
      "is anyone there right now?" and the line answers it.
 
-     Nothing else is in this panel. Email, fax and the address are the block
-     directly below — a reader who came to book should not have to read past
-     a fax number to do it, and a reader who came for the address should not
-     have to read a paragraph about booking to find it.
+     Email, fax and the address stand beside it on a desktop and under it on a
+     phone, so nobody who came to book reads past a fax number to do it.
      ============================================================ -->
 <section class="section section--lead container" data-pulse-section="lead">
-  <div class="visit visit--single bleed-mobile">
+  <div class="visit visit--single visit--doctor bleed-mobile">
     <div class="visit__col">
       <h1 class="page-title visit__title">Book an appointment</h1>
       <p>Call and we will check your insurance, find a time, and answer what a visit would involve. There is no form to fill in first.</p>
@@ -367,37 +382,9 @@
       </div>
 
       <p class="visit__open">Open Monday to Friday, 9:00 AM – 5:30 PM</p>
-    </div>
-  </div>
-</section>
-
-<!-- ============================================================
-     The details, plainly.
-
-     Four facts, labelled, in one row. No sentence around them and nothing
-     between them: this block exists for the reader who already knows what
-     they want and is scanning for it — the address to paste into a phone,
-     the number for their insurer, the fax for a records request.
-
-     Every one of these was on the page already, spread between a paragraph
-     in the panel above and a list beside the photograph below. Collected
-     here they are each stated exactly once, which is the only way a set of
-     contact details stays right.
-
-     Live where they can be: the phone dials, the email opens a mail client,
-     the address opens the map. The fax is deliberately not a link — tel: on
-     a fax number makes a phone dial it as a voice call.
-
-     No prose at all, including the caveat that used to sit under the email
-     address. Four values, four labels. (git has the string if it is ever
-     wanted somewhere it does not break the row.)
-     ============================================================ -->
-<section class="section container" aria-labelledby="details-title" data-pulse-section="details">
-  <div class="section-heading section-heading--start">
-    <h2 class="section-heading__title" id="details-title">Contact details</h2>
-  </div>
-
-  <ul class="info-list info-list--row">
+    </div><div class="visit__details" aria-labelledby="details-title" role="group">
+    <h2 class="visually-hidden" id="details-title">Contact details</h2>
+  <ul class="info-list info-list--panel">
     <li>
       <span class="info-list__label">Phone</span>
       <a class="info-list__value" href="tel:201-408-5151" data-pulse="lead.call" data-pulse-place="contact">(201) 408-5151</a>
@@ -427,6 +414,9 @@
       </span>
     </li>
   </ul>
+    </div>
+    <img class="visit__doctor" src="/assets/images/brand/dryoo-walking-720.webp" srcset="/assets/images/brand/dryoo-walking-400.webp 400w, /assets/images/brand/dryoo-walking-720.webp 720w" sizes="14rem" alt="" width="720" height="1423" decoding="async">
+  </div>
 </section>
 
 <!-- ============================================================
@@ -454,12 +444,12 @@
 <section class="section section--to-map container" data-pulse-section="hours">
   <div class="contact-panel">
     <picture class="contact-panel__media">
-      <source type="image/webp" srcset="/images/englewood-200w.webp 200w, /images/englewood-400w.webp 400w, /images/englewood-850w.webp 850w" sizes="(max-width: 62.5em) 100vw, 55vw">
-  <source type="image/jpeg" srcset="/images/englewood-200w.jpeg 200w, /images/englewood-400w.jpeg 400w, /images/englewood-850w.jpeg 850w" sizes="(max-width: 62.5em) 100vw, 55vw">
+      <source type="image/webp" srcset="/images/building-200w.webp 200w, /images/building-400w.webp 400w, /images/building-850w.webp 850w, /images/building-1920w.webp 1920w" sizes="(max-width: 62.5em) 100vw, 55vw">
+  <source type="image/jpeg" srcset="/images/building-200w.jpeg 200w, /images/building-400w.jpeg 400w, /images/building-850w.jpeg 850w, /images/building-1920w.jpeg 1920w" sizes="(max-width: 62.5em) 100vw, 55vw">
       <img
-        src="/images/englewood-200w.jpeg"
-        width="850"
-        height="492"
+        src="/images/building-200w.jpeg"
+        width="1920"
+        height="1080"
         alt="The office building at 25 Rockwood Pl, Englewood, with its parking lot in front"
         loading="lazy"
         decoding="async">
@@ -470,16 +460,25 @@
 
       <ul class="directions">
         <li class="directions__item">
-          <h3 class="directions__title">Parking</h3>
-          <p class="directions__text">Free garage parking is available in the base of the building.</p>
+          <canvas class="scene directions__scene" data-scene="parking" aria-hidden="true"></canvas>
+          <div>
+            <h3 class="directions__title">Parking</h3>
+            <p class="directions__text">Free garage parking is available in the base of the building.</p>
+          </div>
         </li>
         <li class="directions__item">
-          <h3 class="directions__title">Step-free the whole way</h3>
-          <p class="directions__text">The clinic is accessible via elevator from the garage. Please call in advance if you require assistance exiting your vehicle.</p>
+          <canvas class="scene directions__scene" data-scene="lift" aria-hidden="true"></canvas>
+          <div>
+            <h3 class="directions__title">Step-free the whole way</h3>
+            <p class="directions__text">The clinic is accessible via elevator from the garage. Please call in advance if you require assistance exiting your vehicle.</p>
+          </div>
         </li>
         <li class="directions__item">
-          <h3 class="directions__title">Entrance</h3>
-          <p class="directions__text">Suite 220 is located at the end of the hall. Turn right after exiting the elevators.</p>
+          <canvas class="scene directions__scene" data-scene="suite" aria-hidden="true"></canvas>
+          <div>
+            <h3 class="directions__title">Entrance</h3>
+            <p class="directions__text">Suite 220 is located at the end of the hall. Turn right after exiting the elevators.</p>
+          </div>
         </li>
       </ul>
       <div class="button-group contact-panel__maps">
@@ -504,6 +503,8 @@
       allowfullscreen></iframe>
   </div>
 </section>
+
+<script defer src="/assets/js/scenes.js?v=e95866ab"></script>
 
 </main>
         <!-- ============================================ -->

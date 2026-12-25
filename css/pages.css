@@ -34,6 +34,34 @@
   margin-bottom: 0.875rem;
 }
 
+@media only screen and (min-width: 62.5em) {
+  .page-lead-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+    gap: clamp(2.5rem, 5vw, 5rem);
+    align-items: center;
+  }
+
+  .page-lead-row .page-lead,
+  .page-lead-row .jump-nav {
+    margin: 0;
+  }
+
+  .page-lead-row .jump-nav__list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem;
+  }
+
+  .page-lead-row .jump {
+    padding: 1rem 1.15rem;
+    border-radius: 16px;
+  }
+
+  .page-lead-row .jump__label {
+    font-size: 1rem;
+  }
+}
+
 .page-lead__title {
   font-size: var(--h1);
   color: var(--color-4);
@@ -472,21 +500,6 @@ a.info-list__value:hover {
 
 /* --- Credentials --------------------------------------------------------- */
 
-.credentials {
-  display: grid;
-  gap: 2.5rem;
-  grid-template-columns: 1fr;
-}
-
-@media only screen and (min-width: 62.5em) {
-  .credentials {
-    /* Education runs to four entries and appointments to two, so equal
-       columns would leave the second half empty. Weighted to match. */
-    grid-template-columns: 1.15fr 1fr;
-    gap: 3.5rem;
-  }
-}
-
 .credentials__label {
   font-size: 0.75rem;
   font-weight: 700;
@@ -495,7 +508,7 @@ a.info-list__value:hover {
   color: var(--primary);
   padding-bottom: 0.75rem;
   margin-bottom: 0.25rem;
-  border-bottom: 2px solid var(--border);
+  border-bottom: 1px solid var(--border);
 }
 
 .credential-list {
@@ -582,9 +595,10 @@ a.info-list__value:hover {
   align-items: center;
   gap: 16px;
   padding: 18px 20px;
-  border: 2px solid var(--border);
+  border: 1px solid var(--pane-rim);
   border-radius: var(--radius-panel);
   background-color: var(--surface);
+  box-shadow: var(--pane-shadow);
 }
 
 @media only screen and (min-width: 62.5em) {
@@ -794,9 +808,8 @@ a.info-list__value:hover {
 
 /* Directions: parking, step-free entrance, which suite. A list rather than
    cards — three short facts do not need three boxes, and boxing them would
-   make them compete with the address block directly above. The rule on the
-   left is what separates them instead, which is also how the hours table
-   above sets its rows. */
+   make them compete with the address block directly above. A small drawing
+   beside each is what separates them instead. */
 .directions {
   list-style: none;
   margin: 1.75rem 0 0;
@@ -806,8 +819,16 @@ a.info-list__value:hover {
 }
 
 .directions__item {
-  padding-left: 1rem;
-  border-left: 3px solid var(--primary);
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.directions__scene {
+  flex: 0 0 5.25rem;
+  width: 5.25rem;
+  height: 5.25rem;
+  border-radius: 18px;
 }
 
 .directions__title {
@@ -837,6 +858,24 @@ a.info-list__value:hover {
     gap: 0.75rem 2.5rem;
     max-width: 56rem;
   }
+
+  /* In a panel of its own the list uses the panel: three or four short points
+     go across it in one row instead of filling its left half. */
+  .editorial-signals .tick-list--split {
+    max-width: none;
+  }
+}
+
+@media only screen and (min-width: 62.5em) {
+  .editorial-signals .tick-list--split:has(> :nth-child(3):last-child) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media only screen and (min-width: 75em) {
+  .editorial-signals .tick-list--split:has(> :nth-child(4):last-child) {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
 }
 
 .lead-actions {
@@ -848,6 +887,8 @@ a.info-list__value:hover {
    ----------------------------------------------------------------------- */
 .map-links {
   display: flex;
+  flex-wrap: wrap;
+  white-space: nowrap;
   align-items: center;
   gap: 0.5rem;
   margin-top: 0.45rem;
@@ -870,171 +911,31 @@ a.info-list__value:hover {
   margin-top: 1.5rem;
 }
 
-/* --------------------------------------------------------------------------
-   Referring Providers (/refer/) & Printable Visit Prep Sheets (/prep/*)
-   ----------------------------------------------------------------------- */
-.refer-facts {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-  gap: 1rem;
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-
-.refer-facts__item {
-  background: var(--surface-tint);
-  border: 1px solid var(--border);
-  border-radius: 16px;
-  padding: 1.15rem 1.25rem;
-}
-
-.refer-facts__label {
-  display: block;
-  font-size: 0.8125rem;
-  font-weight: 700;
-  color: var(--primary);
-  margin-bottom: 0.25rem;
-}
-
-.refer-facts__value {
-  display: block;
-  font-size: 1rem;
-  font-weight: 700;
-  color: var(--color-4);
-  line-height: 1.45;
-}
-
-.refer-steps {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-  gap: 1.25rem;
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-
-.refer-steps__item {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 18px;
-  padding: 1.35rem 1.4rem;
-}
-
-.refer-steps__num {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 2rem;
-  height: 2rem;
-  border-radius: 999px;
-  background: var(--surface-tint);
-  color: var(--primary);
-  font-weight: 700;
-  font-size: 0.9375rem;
-  margin-bottom: 0.75rem;
-}
-
-.refer-steps__title {
-  font-size: 1.125rem;
-  color: var(--color-4);
-  margin: 0 0 0.45rem;
-}
-
-.refer-steps__text {
-  margin: 0;
-  font-size: 0.9375rem;
-  line-height: 1.6;
-}
-
-.prep-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 1.25rem;
-}
-
-@media only screen and (min-width: 48em) {
-  .prep-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+@media only screen and (max-width: 43.0625em) {
+  .contact-panel__maps {
+    flex-flow: row nowrap;
+    gap: 0.625rem;
   }
-  .prep-grid--3 {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+  .contact-panel__maps .button {
+    flex: 1;
+    min-width: 0;
+    padding-inline: 0.5rem;
+    white-space: nowrap;
+  }
+
+  .visit__details .info-list--panel .info-list__value {
+    font-size: 0.875rem;
   }
 }
 
-.prep-card {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 18px;
-  padding: 1.35rem 1.5rem;
-}
+@media only screen and (max-width: 23em) {
+  .contact-panel__maps {
+    flex-wrap: wrap;
+  }
 
-.prep-card__heading {
-  font-size: 1.125rem;
-  color: var(--color-4);
-  margin: 0 0 0.75rem;
-  padding-bottom: 0.5rem;
-  border-bottom: 2px solid var(--surface-tint);
-}
-
-.prep-card__list {
-  margin: 0;
-  padding-left: 1.2rem;
-  display: grid;
-  gap: 0.55rem;
-  font-size: 0.95rem;
-  line-height: 1.55;
-}
-
-.prep-print-header {
-  display: none;
-}
-
-@media print {
-  header, #footer, #actionbar, .no-print, .section--back, .button-group {
-    display: none !important;
-  }
-  body {
-    background: #fff !important;
-    color: #000 !important;
-    font-size: 10.5pt !important;
-  }
-  main {
-    padding-top: 0 !important;
-  }
-  .prep-print-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    border-bottom: 1.8pt solid #000;
-    padding-bottom: 7pt;
-    margin-bottom: 12pt;
-    font-size: 9pt;
-    color: #000;
-  }
-  .section {
-    margin-block: 10pt !important;
-  }
-  .visit {
-    background: #fff !important;
-    border: 1pt solid #000 !important;
-    padding: 10pt 12pt !important;
-    border-radius: 6pt !important;
-  }
-  .prep-grid {
-    grid-template-columns: 1fr 1fr !important;
-    gap: 10pt !important;
-  }
-  .prep-card, .refer-facts__item {
-    break-inside: avoid;
-    background: #fff !important;
-    border: 1pt solid #000 !important;
-    padding: 9pt 10pt !important;
-    border-radius: 6pt !important;
-  }
-  .prep-card__heading, .refer-facts__label, .refer-facts__value, .visit__title {
-    color: #000 !important;
-    border-color: #444 !important;
+  .visit__details .info-list--panel {
+    grid-template-columns: 1fr;
   }
 }
 
@@ -1116,14 +1017,20 @@ a.info-list__value:hover {
     align-items: start;
   }
 
+  /* The copy sets the height and the portrait fills it: the Korean biography
+     is half the length of the English one. */
   .about-profile__media {
-    align-self: center;
+    position: relative;
+    align-self: stretch;
+    min-height: 27rem;
   }
 
   .about-profile__media picture,
   .about-profile__media img {
+    position: absolute;
+    inset: 0;
     width: 100%;
-    height: auto;
+    height: 100%;
     border-radius: var(--radius-panel);
   }
 
@@ -1145,4 +1052,236 @@ a.info-list__value:hover {
   }
 }
 
+/* --------------------------------------------------------------------------
+   About — compact three-pillar strip right below the initial doctor card
+   One tight tinted strip (3 columns on desktop, 3 hairline-divided rows on
+   mobile) so vertical space stays tight while surfacing Yonsei, triple
+   board certification, and core specialties at a glance.
+   ----------------------------------------------------------------------- */
+.section--about-pillars {
+  margin-top: calc(18px - var(--section-gap));
+}
 
+.about-pillars {
+  display: grid;
+  grid-template-columns: 1fr;
+  margin: 0;
+  padding: 6px 18px;
+  border-radius: 18px;
+  background: var(--pane-fill);
+  border: 1px solid var(--pane-rim);
+  box-shadow: var(--pane-shadow);
+}
+
+.about-pillar {
+  padding: 11px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.about-pillar:last-child {
+  border-bottom: none;
+}
+
+.about-pillar__label {
+  margin: 0 0 2px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--primary);
+}
+
+.about-pillar__value {
+  margin: 0;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--color-4);
+}
+
+@media only screen and (min-width: 62.5em) {
+  .section--about-pillars {
+    margin-top: calc(24px - var(--section-gap));
+  }
+
+  .about-pillars {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    padding: 18px 8px;
+    border-radius: 22px;
+  }
+
+  .about-pillar {
+    padding: 2px 22px;
+    border-bottom: none;
+    border-right: 1px solid var(--border);
+  }
+
+  .about-pillar:last-child {
+    border-right: none;
+  }
+}
+
+
+
+
+/* --- Contact: Dr. Yoo beside the booking panel ---------------------------- */
+.visit__doctor {
+  display: none;
+}
+
+@media only screen and (min-width: 43.125em) {
+  .visit--doctor {
+    position: relative;
+    overflow: hidden;
+    padding-right: 17rem;
+    background:
+      radial-gradient(22rem 18rem at 86% 70%, rgb(217 255 224 / 0.85), rgb(217 255 224 / 0) 72%),
+      linear-gradient(180deg, #f7fafd 0%, #edf5fc 100%);
+  }
+
+  .visit__doctor {
+    display: block;
+    position: absolute;
+    top: 1.5rem;
+    right: 2.5rem;
+    width: 13rem;
+    height: auto;
+  }
+}
+
+.info-list--panel {
+  /* The number takes its width and the email the rest, so the address the
+     clinic is written to never breaks in the middle of a word. */
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 1.25rem 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border);
+}
+
+.info-list--panel .info-list__value {
+  font-size: 0.9375rem;
+  font-style: normal;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.info-list--panel span.info-list__value {
+  color: var(--color-4);
+}
+
+@media only screen and (min-width: 62.5em) {
+  .visit--doctor {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: clamp(2rem, 4vw, 4rem);
+    align-items: center;
+    padding-right: 16rem;
+    min-height: 23rem;
+  }
+
+  .visit--doctor .visit__title {
+    font-size: var(--h2);
+  }
+
+  .visit__doctor {
+    right: 1.5rem;
+    width: 14rem;
+  }
+
+  .info-list--panel {
+    grid-template-columns: 1fr;
+    padding: 0.25rem 0 0.25rem clamp(2rem, 3vw, 3.5rem);
+    border-top: 0;
+    border-left: 1px solid var(--border);
+    gap: 1rem;
+  }
+}
+
+@media only screen and (min-width: 80em) {
+  .visit--doctor {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+    padding-right: 19rem;
+  }
+
+  .info-list--panel {
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 1.75rem 2.25rem;
+  }
+}
+
+.path__title {
+  margin-bottom: 1.5rem;
+}
+
+/* --- Treatments: hours, address, and the building they are about ---------- */
+.visit__photo {
+  display: none;
+}
+
+@media only screen and (min-width: 62.5em) {
+  .visit--photo {
+    position: relative;
+    overflow: hidden;
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.8fr) minmax(0, 1fr);
+    align-items: center;
+  }
+
+  .visit__photo {
+    display: block;
+    align-self: stretch;
+    margin: -2.25rem -3rem -2.25rem 0;
+    position: relative;
+    -webkit-mask-image: var(--contact-fade-h);
+    mask-image: var(--contact-fade-h);
+  }
+
+  .visit__photo img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
+
+/* --- About: institution marks beside each line ---------------------------- */
+.credential__marks {
+  display: flex;
+  align-items: center;
+  gap: 1.1rem;
+  margin: 0.6rem 0 0;
+}
+
+.credential__marks img {
+  width: auto;
+  height: 1.9rem;
+}
+
+.credential__marks img[src*="yonsei"] {
+  height: 2.75rem;
+}
+
+.credentials__group + .credentials__group {
+  margin-top: 1.75rem;
+}
+
+/* Beside the text where there is room for a column of their own, so a long
+   name wraps before it reaches them; under the text below that. */
+@media only screen and (min-width: 75em) {
+  .path .credential:has(.credential__marks) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    column-gap: 2rem;
+    align-content: center;
+  }
+
+  .path .credential:has(.credential__note:empty) .credential__org {
+    grid-row: 1 / span 2;
+    align-self: center;
+  }
+
+  .path .credential__marks {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    margin: 0;
+  }
+}

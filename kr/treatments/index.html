@@ -10,6 +10,7 @@
         <link rel="alternate" hreflang="ko" href="https://dryoopain.com/kr/treatments/">
         <link rel="alternate" hreflang="en" href="https://dryoopain.com/treatments/">
         <link rel="alternate" hreflang="x-default" href="https://dryoopain.com/treatments/">
+        <meta name="robots" content="max-image-preview:large">
 
         <meta name="description" content="뉴저지 잉글우드 재활의학과 전문의 진료. 교통사고 후유증, 목·허리 디스크, 어깨·무릎 통증, 산재 및 스포츠 손상. 근전도검사, 초음파·투시장비 유도 주사치료, PRP, 재활치료.">
         <!--Social Media Display-->
@@ -20,15 +21,15 @@
         <meta property="og:description" content="뉴저지 잉글우드 재활의학과 전문의 진료. 교통사고 후유증, 목·허리 디스크, 어깨·무릎 통증, 산재 및 스포츠 손상. 근전도검사, 초음파·투시장비 유도 주사치료, PRP, 재활치료."/>
         <meta property="og:type" content="website"/>
         <meta property="og:url" content="https://dryoopain.com/kr/treatments/"/>
-        <meta property="og:image" content="https://dryoopain.com/assets/images/social-card-kr.png"/>
-        <meta property="og:image:secure_url" content="https://dryoopain.com/assets/images/social-card-kr.png"/>
+        <meta property="og:image" content="https://dryoopain.com/assets/images/share-kr.jpg"/>
+        <meta property="og:image:secure_url" content="https://dryoopain.com/assets/images/share-kr.jpg"/>
         <meta property="og:image:width" content="1200"/>
         <meta property="og:image:height" content="630"/>
         <meta property="og:image:alt" content="닥터유 재활통증병원 — 뉴저지 잉글우드 재활의학·통증·교통사고 전문 클리닉"/>
         <meta name="twitter:card" content="summary_large_image"/>
         <meta name="twitter:title" content="진료안내"/>
         <meta name="twitter:description" content="뉴저지 잉글우드 재활의학과 전문의 진료. 교통사고 후유증, 목·허리 디스크, 어깨·무릎 통증, 산재 및 스포츠 손상. 근전도검사, 초음파·투시장비 유도 주사치료, PRP, 재활치료."/>
-        <meta name="twitter:image" content="https://dryoopain.com/assets/images/social-card-kr.png"/>
+        <meta name="twitter:image" content="https://dryoopain.com/assets/images/share-kr.jpg"/>
 
         <!--Favicons-->
         <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicons/apple-touch-icon.png">
@@ -49,14 +50,14 @@
             base    -> reset + typography, intentionally overrides root
             components -> reusable UI blocks
             page    -> per-page composition, via `preloadCSS` front matter
-        --><link rel="stylesheet" href="/css/tokens.css?v=3da6abc9">
-        <link rel="stylesheet" href="/css/root.css?v=fc512214">
-        <link rel="stylesheet" href="/css/base.css?v=98603fb9">
-        <link rel="stylesheet" href="/css/components.css?v=74ac71a2">
+        --><link rel="stylesheet" href="/css/tokens.css?v=395586ef">
+        <link rel="stylesheet" href="/css/root.css?v=2094661f">
+        <link rel="stylesheet" href="/css/base.css?v=0b476fc4">
+        <link rel="stylesheet" href="/css/components.css?v=2af0865d">
         <link rel="preload" as="font" type="font/woff2"
               href="/assets/fonts/pretendard-ko-core.woff2" crossorigin>
         <link rel="stylesheet" href="/css/korean.css?v=2b51d48b">
-        <link rel="stylesheet" href="/css/pages.css?v=2f6b19d0"><script type="application/ld+json">
+        <link rel="stylesheet" href="/css/pages.css?v=ae8eb7d1"><script type="application/ld+json">
         {
           "@context": "https://schema.org",
           "@graph": [
@@ -67,7 +68,11 @@
               "legalName": "Dr. Yoo Rehab Clinic, P.C.",
               "alternateName": "닥터유 재활통증병원",
               "url": "https://dryoopain.com/kr/",
-              "image": "https://dryoopain.com/assets/images/social-card-kr.png",
+              "image": [
+                "https://dryoopain.com/assets/images/clinic-hallway-preview.jpg",
+                "https://dryoopain.com/assets/images/clinic-carm-preview.jpg",
+                "https://dryoopain.com/assets/images/share-kr.jpg"
+              ],
               "telephone": "+1-201-408-5151",
               "faxNumber": "+1-201-408-5353",
               "priceRange": "$$",
@@ -142,6 +147,7 @@
               "@id": "https://dryoopain.com/#physician",
               "name": "Dr. Jason Jung Sun Yoo, MD",
               "alternateName": "유중선 원장",
+              "image": "https://dryoopain.com/images/doctor-portrait-850w.jpeg",
               "url": "https://dryoopain.com/kr/about/",
               "worksFor": { "@id": "https://dryoopain.com/#clinic" },
               "identifier": [
@@ -207,6 +213,16 @@
               "alternateName": "닥터유 재활통증병원",
               "inLanguage": ["en-US", "ko-KR"],
               "publisher": { "@id": "https://dryoopain.com/#clinic" }
+            },{
+              "@type": "WebPage",
+              "@id": "https://dryoopain.com/kr/treatments/#webpage",
+              "url": "https://dryoopain.com/kr/treatments/",
+              "isPartOf": { "@id": "https://dryoopain.com/#website" },
+              "about": { "@id": "https://dryoopain.com/#clinic" },
+              "primaryImageOfPage": {
+                "@type": "ImageObject",
+                "url": "https://dryoopain.com/assets/images/clinic-carm-preview.jpg"
+              }
             }
           ]
         }
@@ -331,6 +347,7 @@
 
 
 
+
 <!-- ============================================================
      Lead
 
@@ -359,14 +376,14 @@
      components.html if the claim ever needs showing rather than telling
      somewhere it is not competing with a nav.
      ============================================================ -->
-<section class="section section--lead section--to-banner container" data-pulse-section="lead">
-  <div class="page-lead">
-    <p class="section-topper">진료안내</p>
-    <h1 class="page-lead__title">진단부터 재활까지, 닥터유 재활통증병원에서</h1>
-    <p class="page-lead__text">검사 결과를 들고 다른 병원을 다시 찾으실 필요 없도록, 진단과 치료는 물론 재활까지 한 병원에서 해결합니다.</p>
-  </div>
+<section class="section section--lead section--to-banner container" data-pulse-section="lead"><div class="page-lead-row">
+    <div class="page-lead">
+      <p class="section-topper">진료안내</p>
+      <h1 class="page-lead__title">진단부터 재활까지, 닥터유 재활통증병원에서</h1>
+      <p class="page-lead__text">검사 결과를 들고 다른 병원을 다시 찾으실 필요 없도록, 진단과 치료는 물론 재활까지 한 병원에서 해결합니다.</p>
+    </div>
 
-  
+    
 <nav class="jump-nav" aria-labelledby="jump-nav-label">
   <p class="jump-nav__label" id="jump-nav-label">바로가기</p>
   <ul class="jump-nav__list">
@@ -393,6 +410,7 @@
   </ul>
 </nav>
 
+  </div>
 </section>
 
 <!-- ============================================================
@@ -429,16 +447,237 @@
      Pain by body area — the four cards that replaced twelve tiles
      ============================================================ -->
 <section class="section container" id="areas" aria-labelledby="areas-title" data-pulse-section="areas">
-  <div class="section-heading section-heading--start">
-    <h2 class="section-heading__title" id="areas-title">통증 부위로 찾기</h2>
-    <p class="section-heading__text">아픈 곳부터 찾아보세요. 같은 부위라도 원인은 다를 수 있어, 첫 진료에서 그 원인부터 확인합니다.</p>
+  
+<div class="bodymap" data-scene-root>
+  <div class="bodymap__head">
+    <h2 class="section-heading__title" id="areas-title">통증 부위로 찾기</h2><p>아픈 곳부터 찾아보세요. 같은 부위라도 원인은 다를 수 있어, 첫 진료에서 그 원인부터 확인합니다.</p>
   </div>
+  <div class="bodymap__figure" role="group" aria-label="아픈 부위 선택">
+    <canvas class="scene " data-scene="body" aria-hidden="true"></canvas>
+    <button class="bodymap__spot" type="button" data-spot="head" title="머리" aria-pressed="false"><span class="visually-hidden">머리</span></button>
+    <button class="bodymap__spot" type="button" data-spot="neck" title="목" aria-pressed="false"><span class="visually-hidden">목</span></button>
+    <button class="bodymap__spot" type="button" data-spot="shoulder" title="어깨" aria-pressed="false"><span class="visually-hidden">어깨</span></button>
+    <button class="bodymap__spot" type="button" data-spot="upperback" title="등" aria-pressed="false"><span class="visually-hidden">등</span></button>
+    <button class="bodymap__spot" type="button" data-spot="elbow" title="팔꿈치" aria-pressed="false"><span class="visually-hidden">팔꿈치</span></button>
+    <button class="bodymap__spot" type="button" data-spot="lowerback" title="허리" aria-pressed="false"><span class="visually-hidden">허리</span></button>
+    <button class="bodymap__spot" type="button" data-spot="hand" title="손목 · 손" aria-pressed="false"><span class="visually-hidden">손목 · 손</span></button>
+    <button class="bodymap__spot" type="button" data-spot="hip" title="고관절" aria-pressed="false"><span class="visually-hidden">고관절</span></button>
+    <button class="bodymap__spot" type="button" data-spot="knee" title="무릎" aria-pressed="false"><span class="visually-hidden">무릎</span></button>
+    <button class="bodymap__spot" type="button" data-spot="foot" title="발목 · 발" aria-pressed="false"><span class="visually-hidden">발목 · 발</span></button>
+  </div>
+  <div class="bodymap__panels" aria-live="polite">
+    <div class="bodymap__panel" data-spot-panel="head">
+      <h3 class="bodymap__name">머리</h3>
+      <ul class="bodymap__list">
+        <li><a class="bodymap__link" href="/kr/conditions/cervicogenic-headache/">
+          <span><span class="bodymap__label">목에서 오는 두통(경추성 두통)</span><span class="bodymap__text">뒷목과 뒤통수 아래에서 시작해 한쪽 관자놀이나 눈 뒤로 퍼지는 두통의 원인과 목 중심 치료.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+        <li><a class="bodymap__link" href="/kr/conditions/concussion/">
+          <span><span class="bodymap__label">뇌진탕 및 후유증</span><span class="bodymap__text">교통사고나 낙상 후 의식을 잃지 않아도 생기는 두통, 어지럼, 집중력 저하, 수면 문제의 진단과 회복.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+        <li><a class="bodymap__link" href="/kr/conditions/occipital-neuralgia/">
+          <span><span class="bodymap__label">후두신경통(뒤통수 찌릿한 통증)</span><span class="bodymap__text">뒷목 위쪽과 뒤통수에서 머리 위로 전기가 통하듯 찌릿하게 쏘는 후두신경통의 특징, 편두통과의 차이와 신경차단술.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+        <li><a class="bodymap__link" href="/kr/conditions/bell-palsy-and-facial-nerve/">
+          <span><span class="bodymap__label">안면신경마비(벨마비) 회복 및 검사</span><span class="bodymap__text">한쪽 얼굴이 갑자기 처지는 안면신경마비(벨마비)에서 가장 먼저 해야 할 뇌졸중 배제, 눈 보호, 신경전도·근전도 예후 검사와 부드러운 안면 재활.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+      </ul>
+    </div>
+    <div class="bodymap__panel" data-spot-panel="neck">
+      <h3 class="bodymap__name">목</h3>
+      <ul class="bodymap__list">
+        <li><a class="bodymap__link" href="/kr/conditions/neck-pain/">
+          <span><span class="bodymap__label">목 통증</span><span class="bodymap__text">목디스크, 목 뒤쪽 관절 통증, 거북목 근육 뭉침, 교통사고 후유증의 원인 구분과 비수술 치료.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+        <li><a class="bodymap__link" href="/kr/conditions/cervical-radiculopathy/">
+          <span><span class="bodymap__label">목디스크 팔 저림(경추 신경근병증)</span><span class="bodymap__text">목에서 나오는 신경이 눌려 날개뼈, 팔, 특정 손가락으로 뻗치는 통증·저림·힘 빠짐의 구분과 비수술 치료.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+        <li><a class="bodymap__link" href="/kr/conditions/whiplash/">
+          <span><span class="bodymap__label">교통사고 목 손상(편타성 손상)</span><span class="bodymap__text">머리가 급격히 젖혀지며 생기는 목의 손상으로, 주로 교통사고 후에 발생합니다.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+        <li><a class="bodymap__link" href="/kr/conditions/text-neck-and-posture-pain/">
+          <span><span class="bodymap__label">거북목·일자목 증후군</span><span class="bodymap__text">스마트폰과 모니터를 오래 내려다보며 고개가 앞으로 빠질 때 목 뒤 근육, 어깨 위쪽, 작은 목 관절에 쌓이는 통증과 긴장성 두통의 원인과 비수술 치료.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+      </ul>
+    </div>
+    <div class="bodymap__panel" data-spot-panel="shoulder">
+      <h3 class="bodymap__name">어깨</h3>
+      <ul class="bodymap__list">
+        <li><a class="bodymap__link" href="/kr/conditions/shoulder-pain/">
+          <span><span class="bodymap__label">어깨 통증</span><span class="bodymap__text">팔을 들거나 옆으로 누울 때의 어깨 통증 — 회전근개, 오십견, 어깨 위 관절염, 목디스크 연관통의 실시간 초음파 구분.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+        <li><a class="bodymap__link" href="/kr/conditions/rotator-cuff-injury/">
+          <span><span class="bodymap__label">회전근개(어깨 힘줄) 손상</span><span class="bodymap__text">어깨 힘줄의 손상으로, 팔을 올리거나 그쪽으로 누울 때 통증이 나타납니다.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+        <li><a class="bodymap__link" href="/kr/conditions/frozen-shoulder/">
+          <span><span class="bodymap__label">오십견</span><span class="bodymap__text">어깨 관절낭이 두꺼워지면서 모든 방향의 운동 범위가 점차 제한됩니다.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+        <li><a class="bodymap__link" href="/kr/conditions/shoulder-impingement/">
+          <span><span class="bodymap__label">어깨충돌증후군</span><span class="bodymap__text">팔을 옆이나 위로 들어 올릴 때 어깨 위쪽 뼈와 힘줄이 부딪치며 찌릿하게 걸리는 어깨충돌증후군의 원인과 비수술 치료.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+      </ul>
+    </div>
+    <div class="bodymap__panel" data-spot-panel="upperback">
+      <h3 class="bodymap__name">등</h3>
+      <ul class="bodymap__list">
+        <li><a class="bodymap__link" href="/kr/conditions/upper-back-pain/">
+          <span><span class="bodymap__label">등·날개뼈 통증</span><span class="bodymap__text">날개뼈 안쪽의 뻐근함, 근육 뭉침, 등·갈비뼈 관절 통증과 목디스크 연관통의 구분과 비수술 치료.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+        <li><a class="bodymap__link" href="/kr/conditions/myofascial-pain/">
+          <span><span class="bodymap__label">근육 뭉침·근막통증</span><span class="bodymap__text">근육과 근막에서 비롯되는 통증으로, 누르면 다른 부위로 통증이 퍼지는 압통점이 특징입니다.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+        <li><a class="bodymap__link" href="/kr/conditions/rib-and-chest-wall-pain/">
+          <span><span class="bodymap__label">늑연골염·갈비뼈 주변 통증</span><span class="bodymap__text">숨 쉬거나 기침할 때, 몸을 돌릴 때 가슴 앞쪽이나 옆구리 갈비뼈 부위가 콕 찌르듯 아픈 늑연골염의 구분과 치료.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+        <li><a class="bodymap__link" href="/kr/conditions/compression-fracture-spine/">
+          <span><span class="bodymap__label">척추 압박골절(골다공증 허리·등 통증)</span><span class="bodymap__text">골다공증 등으로 약해진 척추뼈가 가벼운 엉덩방아나 무거운 물건 들기, 기침만으로도 주저앉으며 생기는 날카로운 등·허리 통증과 회복 관리.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+      </ul>
+    </div>
+    <div class="bodymap__panel" data-spot-panel="elbow">
+      <h3 class="bodymap__name">팔꿈치</h3>
+      <ul class="bodymap__list">
+        <li><a class="bodymap__link" href="/kr/conditions/tennis-and-golfers-elbow/">
+          <span><span class="bodymap__label">테니스엘보 · 골프엘보</span><span class="bodymap__text">팔꿈치 바깥쪽 또는 안쪽 힘줄의 퇴행성 변화로, 쥐거나 들 때 아픕니다.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+        <li><a class="bodymap__link" href="/kr/conditions/cubital-tunnel-syndrome/">
+          <span><span class="bodymap__label">팔꿈치터널증후군(팔꿈치 신경 저림)</span><span class="bodymap__text">팔꿈치 안쪽 좁은 통로에서 신경이 눌려 약지·새끼손가락이 저리고 손 힘이 떨어지는 질환의 근전도 검사와 비수술 치료.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+      </ul>
+    </div>
+    <div class="bodymap__panel" data-spot-panel="lowerback">
+      <h3 class="bodymap__name">허리</h3>
+      <ul class="bodymap__list">
+        <li><a class="bodymap__link" href="/kr/conditions/low-back-pain/">
+          <span><span class="bodymap__label">허리 통증(요통)</span><span class="bodymap__text">허리 부위의 통증으로, 대부분은 원인이 되는 단일 구조물을 특정할 수 없습니다.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+        <li><a class="bodymap__link" href="/kr/conditions/herniated-disc/">
+          <span><span class="bodymap__label">목·허리 디스크(추간판탈출증)</span><span class="bodymap__text">밀려 나온 추간판이 신경뿌리를 자극하여 주로 팔이나 다리에 증상을 일으킵니다.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+        <li><a class="bodymap__link" href="/kr/conditions/sciatica/">
+          <span><span class="bodymap__label">좌골신경통</span><span class="bodymap__text">좌골신경을 따라 허리에서 다리로 내려가는 통증입니다.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+        <li><a class="bodymap__link" href="/kr/conditions/spinal-stenosis/">
+          <span><span class="bodymap__label">척추관협착증</span><span class="bodymap__text">척추관이 좁아져 주로 걷거나 서 있을 때 다리 증상이 나타납니다.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+      </ul>
+    </div>
+    <div class="bodymap__panel" data-spot-panel="hand">
+      <h3 class="bodymap__name">손목 · 손</h3>
+      <ul class="bodymap__list">
+        <li><a class="bodymap__link" href="/kr/conditions/carpal-tunnel-syndrome/">
+          <span><span class="bodymap__label">손목터널증후군</span><span class="bodymap__text">손목에서 정중신경이 눌려 손에 저림과 감각 저하가 나타납니다.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+        <li><a class="bodymap__link" href="/kr/conditions/trigger-finger/">
+          <span><span class="bodymap__label">방아쇠수지</span><span class="bodymap__text">손가락을 굽히고 펼 때 딸깍 걸리거나 아침에 굳어 펴지지 않는 방아쇠수지의 초음파 진단과 비수술 치료.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+        <li><a class="bodymap__link" href="/kr/conditions/thumb-arthritis/">
+          <span><span class="bodymap__label">엄지손가락 관절염(무지중수관절염)</span><span class="bodymap__text">병뚜껑을 따거나 열쇠를 돌릴 때 엄지손가락 뿌리 쪽이 시큰하게 아프고 집는 힘이 약해지는 퇴행성 관절염과 관절 보호 치료.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+        <li><a class="bodymap__link" href="/kr/conditions/wrist-tendonitis/">
+          <span><span class="bodymap__label">손목 건초염(드퀘르뱅병)</span><span class="bodymap__text">엄지 쪽 손목이 찌릿하고 붓는 드퀘르뱅 손목 건초염의 원인, 손목터널증후군·엄지 관절염과의 구분과 치료.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+      </ul>
+    </div>
+    <div class="bodymap__panel" data-spot-panel="hip">
+      <h3 class="bodymap__name">고관절</h3>
+      <ul class="bodymap__list">
+        <li><a class="bodymap__link" href="/kr/conditions/hip-pain/">
+          <span><span class="bodymap__label">고관절 및 엉덩이 통증</span><span class="bodymap__text">사타구니, 골반 옆, 엉치 부위별 통증 구분 — 고관절염, 골반 옆 힘줄 통증, 허리 연관통의 초음파 확인과 비수술 치료.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+        <li><a class="bodymap__link" href="/kr/conditions/hip-bursitis/">
+          <span><span class="bodymap__label">고관절 점액낭염(골반 옆 통증)</span><span class="bodymap__text">골반 바깥쪽 튀어나온 뼈 주변이 쑤시고 옆으로 누우면 잠을 깨는 고관절 점액낭염과 엉덩이 힘줄 통증의 치료.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+        <li><a class="bodymap__link" href="/kr/conditions/hip-labral-tear-and-impingement/">
+          <span><span class="bodymap__label">고관절 충돌증후군·관절와순 손상</span><span class="bodymap__text">의자에 깊게 앉거나 차에서 내릴 때, 양반다리나 스쿼트를 할 때 사타구니 앞쪽이 집히듯 아프고 걸리는 고관절 충돌과 연골 테두리 손상 관리.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+        <li><a class="bodymap__link" href="/kr/conditions/piriformis-syndrome/">
+          <span><span class="bodymap__label">이상근 증후군(엉덩이 깊은 통증)</span><span class="bodymap__text">엉덩이 깊은 곳 이상근 아래에서 좌골신경이 자극되어 생기는 엉덩이 통증과 허벅지 저림의 구분과 초음파 치료.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+      </ul>
+    </div>
+    <div class="bodymap__panel" data-spot-panel="knee">
+      <h3 class="bodymap__name">무릎</h3>
+      <ul class="bodymap__list">
+        <li><a class="bodymap__link" href="/kr/conditions/knee-pain/">
+          <span><span class="bodymap__label">무릎 통증</span><span class="bodymap__text">퇴행성 관절염, 반월상연골 손상, 힘줄염, 교통사고 대시보드 충격에 의한 무릎 통증의 초음파 확인과 비수술 치료.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+        <li><a class="bodymap__link" href="/kr/conditions/osteoarthritis/">
+          <span><span class="bodymap__label">퇴행성 관절염</span><span class="bodymap__text">관절 연골이 점차 닳으면서 뼈와 주변 조직에도 변화가 생기는 질환입니다.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+        <li><a class="bodymap__link" href="/kr/conditions/meniscus-and-ligament-injury/">
+          <span><span class="bodymap__label">무릎 연골판·인대 손상</span><span class="bodymap__text">무릎의 연골판이나 인대의 손상으로, 비틀림이나 충격, 또는 서서히 진행된 퇴행으로 생깁니다.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+        <li><a class="bodymap__link" href="/kr/conditions/patellofemoral-pain-syndrome/">
+          <span><span class="bodymap__label">슬개대퇴통증증후군(무릎뼈 주변 통증)</span><span class="bodymap__text">계단을 오르내리거나 쪼그려 앉을 때, 오래 앉아 있다가 일어날 때 무릎뼈(슬개골) 주변과 뒤쪽이 뻐근하게 아픈 원인과 고관절·허벅지 재활.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+      </ul>
+    </div>
+    <div class="bodymap__panel" data-spot-panel="foot">
+      <h3 class="bodymap__name">발목 · 발</h3>
+      <ul class="bodymap__list">
+        <li><a class="bodymap__link" href="/kr/conditions/plantar-fasciitis/">
+          <span><span class="bodymap__label">족저근막염(발바닥·뒤꿈치 통증)</span><span class="bodymap__text">족저근막의 자극으로 생기는 발뒤꿈치 통증으로, 아침 첫 걸음에 가장 심합니다.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+        <li><a class="bodymap__link" href="/kr/conditions/ankle-sprain-and-pain/">
+          <span><span class="bodymap__label">발목 염좌 및 만성 발목 통증</span><span class="bodymap__text">발목을 삔 뒤 붓고 아프거나 몇 달이 지나도 뻐근하고 자꾸 접질리는 만성 발목 불안정성의 진단과 회복.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+        <li><a class="bodymap__link" href="/kr/conditions/achilles-tendinopathy/">
+          <span><span class="bodymap__label">아킬레스건 통증(아킬레스건염)</span><span class="bodymap__text">발목 뒤쪽 아킬레스건의 아침 뻣뻣함과 걸을 때 통증 — 실시간 초음파 확인, 단계적 근력 재활 및 초음파 유도 PRP 치료.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+        <li><a class="bodymap__link" href="/kr/conditions/morton-neuroma/">
+          <span><span class="bodymap__label">지간신경종(발볼 찌릿한 통증)</span><span class="bodymap__text">신발을 신고 걸을 때 셋째·넷째 발가락 사이 발볼에 돌멩이나 구겨진 양말이 낀 듯 아리고 발가락이 저리는 지간신경종의 원인과 비수술 치료.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+      </ul>
+    </div>
+  </div>
+</div>
+
 <ul class="area-grid">
   <li class="area">
-    <span class="area__media">
-      <picture class="">
-      <source type="image/webp" srcset="/images/mva-cervical-concussion-200w.webp 200w, /images/mva-cervical-concussion-400w.webp 400w, /images/mva-cervical-concussion-850w.webp 850w" sizes="(max-width: 43.0625em) 40vw, (max-width: 62.4375em) 50vw, 25vw">
-  <source type="image/jpeg" srcset="/images/mva-cervical-concussion-200w.jpeg 200w, /images/mva-cervical-concussion-400w.jpeg 400w, /images/mva-cervical-concussion-850w.jpeg 850w" sizes="(max-width: 43.0625em) 40vw, (max-width: 62.4375em) 50vw, 25vw">
+    <details class="area__fold" open>
+      <summary class="area__head">
+        <span class="area__media"><picture class="">
+      <source type="image/webp" srcset="/images/mva-cervical-concussion-200w.webp 200w, /images/mva-cervical-concussion-400w.webp 400w, /images/mva-cervical-concussion-850w.webp 850w" sizes="(max-width: 43.0625em) 7rem, 14rem">
+  <source type="image/jpeg" srcset="/images/mva-cervical-concussion-200w.jpeg 200w, /images/mva-cervical-concussion-400w.jpeg 400w, /images/mva-cervical-concussion-850w.jpeg 850w" sizes="(max-width: 43.0625em) 7rem, 14rem">
       <img
         src="/images/mva-cervical-concussion-200w.jpeg"
         width="850"
@@ -446,10 +685,10 @@
         alt="목뼈, 뒤통수 아래, 팔로 이어지는 신경을 나타낸 그림"
         loading="lazy"
         decoding="async">
-    </picture>
-    </span>
-    <div class="area__body">
-      <h3 class="area__title">목 · 머리</h3>
+    </picture></span>
+        <h3 class="area__title">목 · 머리</h3>
+        <span class="area__marker" aria-hidden="true"></span>
+      </summary>
       <ul class="area__list">
         <li><a class="area__link" href="/kr/conditions/neck-pain/">목 통증</a></li>
         <li><a class="area__link" href="/kr/conditions/text-neck-and-posture-pain/">거북목·일자목 증후군</a></li>
@@ -465,13 +704,14 @@
         <li><a class="area__link" href="/kr/conditions/post-stroke-rehabilitation/">뇌졸중(중풍) 후 재활 및 근육 뻣뻣함</a></li>
         <li><a class="area__link" href="/kr/conditions/myofascial-pain/">근육 뭉침·근막통증</a></li>
       </ul>
-    </div>
+    </details>
   </li>
   <li class="area">
-    <span class="area__media">
-      <picture class="">
-      <source type="image/webp" srcset="/images/lumbar-sciatica-si-200w.webp 200w, /images/lumbar-sciatica-si-400w.webp 400w, /images/lumbar-sciatica-si-850w.webp 850w" sizes="(max-width: 43.0625em) 40vw, (max-width: 62.4375em) 50vw, 25vw">
-  <source type="image/jpeg" srcset="/images/lumbar-sciatica-si-200w.jpeg 200w, /images/lumbar-sciatica-si-400w.jpeg 400w, /images/lumbar-sciatica-si-850w.jpeg 850w" sizes="(max-width: 43.0625em) 40vw, (max-width: 62.4375em) 50vw, 25vw">
+    <details class="area__fold" open>
+      <summary class="area__head">
+        <span class="area__media"><picture class="">
+      <source type="image/webp" srcset="/images/lumbar-sciatica-si-200w.webp 200w, /images/lumbar-sciatica-si-400w.webp 400w, /images/lumbar-sciatica-si-850w.webp 850w" sizes="(max-width: 43.0625em) 7rem, 14rem">
+  <source type="image/jpeg" srcset="/images/lumbar-sciatica-si-200w.jpeg 200w, /images/lumbar-sciatica-si-400w.jpeg 400w, /images/lumbar-sciatica-si-850w.jpeg 850w" sizes="(max-width: 43.0625em) 7rem, 14rem">
       <img
         src="/images/lumbar-sciatica-si-200w.jpeg"
         width="850"
@@ -479,10 +719,10 @@
         alt="허리뼈, 골반 관절(천장관절)과 좌골신경을 나타낸 그림"
         loading="lazy"
         decoding="async">
-    </picture>
-    </span>
-    <div class="area__body">
-      <h3 class="area__title">허리 · 골반</h3>
+    </picture></span>
+        <h3 class="area__title">허리 · 골반</h3>
+        <span class="area__marker" aria-hidden="true"></span>
+      </summary>
       <ul class="area__list">
         <li><a class="area__link" href="/kr/conditions/low-back-pain/">허리 통증(요통)</a></li>
         <li><a class="area__link" href="/kr/conditions/lumbar-strain-and-sprain/">급성 요추 염좌(허리 삐끗함)</a></li>
@@ -499,13 +739,14 @@
         <li><a class="area__link" href="/kr/conditions/piriformis-syndrome/">이상근 증후군(엉덩이 깊은 통증)</a></li>
         <li><a class="area__link" href="/kr/conditions/tailbone-pain/">꼬리뼈 통증</a></li>
       </ul>
-    </div>
+    </details>
   </li>
   <li class="area">
-    <span class="area__media">
-      <picture class="">
-      <source type="image/webp" srcset="/images/shoulder-rotator-cuff-200w.webp 200w, /images/shoulder-rotator-cuff-400w.webp 400w, /images/shoulder-rotator-cuff-850w.webp 850w" sizes="(max-width: 43.0625em) 40vw, (max-width: 62.4375em) 50vw, 25vw">
-  <source type="image/jpeg" srcset="/images/shoulder-rotator-cuff-200w.jpeg 200w, /images/shoulder-rotator-cuff-400w.jpeg 400w, /images/shoulder-rotator-cuff-850w.jpeg 850w" sizes="(max-width: 43.0625em) 40vw, (max-width: 62.4375em) 50vw, 25vw">
+    <details class="area__fold" open>
+      <summary class="area__head">
+        <span class="area__media"><picture class="">
+      <source type="image/webp" srcset="/images/shoulder-rotator-cuff-200w.webp 200w, /images/shoulder-rotator-cuff-400w.webp 400w, /images/shoulder-rotator-cuff-850w.webp 850w" sizes="(max-width: 43.0625em) 7rem, 14rem">
+  <source type="image/jpeg" srcset="/images/shoulder-rotator-cuff-200w.jpeg 200w, /images/shoulder-rotator-cuff-400w.jpeg 400w, /images/shoulder-rotator-cuff-850w.jpeg 850w" sizes="(max-width: 43.0625em) 7rem, 14rem">
       <img
         src="/images/shoulder-rotator-cuff-200w.jpeg"
         width="850"
@@ -513,10 +754,10 @@
         alt="어깨 관절, 회전근개 힘줄과 팔 구조를 나타낸 그림"
         loading="lazy"
         decoding="async">
-    </picture>
-    </span>
-    <div class="area__body">
-      <h3 class="area__title">어깨, 팔꿈치, 손목, 손</h3>
+    </picture></span>
+        <h3 class="area__title">어깨, 팔꿈치, 손목, 손</h3>
+        <span class="area__marker" aria-hidden="true"></span>
+      </summary>
       <ul class="area__list">
         <li><a class="area__link" href="/kr/conditions/shoulder-pain/">어깨 통증</a></li>
         <li><a class="area__link" href="/kr/conditions/rotator-cuff-injury/">회전근개(어깨 힘줄) 손상</a></li>
@@ -538,13 +779,14 @@
         <li><a class="area__link" href="/kr/conditions/complex-regional-pain-syndrome/">복합부위통증증후군(CRPS)</a></li>
         <li><a class="area__link" href="/kr/conditions/peripheral-neuropathy/">말초신경병증(손발 저림)</a></li>
       </ul>
-    </div>
+    </details>
   </li>
   <li class="area">
-    <span class="area__media">
-      <picture class="">
-      <source type="image/webp" srcset="/images/knee-ultrasound-prp-200w.webp 200w, /images/knee-ultrasound-prp-400w.webp 400w, /images/knee-ultrasound-prp-850w.webp 850w" sizes="(max-width: 43.0625em) 40vw, (max-width: 62.4375em) 50vw, 25vw">
-  <source type="image/jpeg" srcset="/images/knee-ultrasound-prp-200w.jpeg 200w, /images/knee-ultrasound-prp-400w.jpeg 400w, /images/knee-ultrasound-prp-850w.jpeg 850w" sizes="(max-width: 43.0625em) 40vw, (max-width: 62.4375em) 50vw, 25vw">
+    <details class="area__fold" open>
+      <summary class="area__head">
+        <span class="area__media"><picture class="">
+      <source type="image/webp" srcset="/images/knee-ultrasound-prp-200w.webp 200w, /images/knee-ultrasound-prp-400w.webp 400w, /images/knee-ultrasound-prp-850w.webp 850w" sizes="(max-width: 43.0625em) 7rem, 14rem">
+  <source type="image/jpeg" srcset="/images/knee-ultrasound-prp-200w.jpeg 200w, /images/knee-ultrasound-prp-400w.jpeg 400w, /images/knee-ultrasound-prp-850w.jpeg 850w" sizes="(max-width: 43.0625em) 7rem, 14rem">
       <img
         src="/images/knee-ultrasound-prp-200w.jpeg"
         width="850"
@@ -552,10 +794,10 @@
         alt="무릎 관절, 반월상연골과 다리 힘줄을 나타낸 그림"
         loading="lazy"
         decoding="async">
-    </picture>
-    </span>
-    <div class="area__body">
-      <h3 class="area__title">고관절, 무릎, 발목, 발</h3>
+    </picture></span>
+        <h3 class="area__title">고관절, 무릎, 발목, 발</h3>
+        <span class="area__marker" aria-hidden="true"></span>
+      </summary>
       <ul class="area__list">
         <li><a class="area__link" href="/kr/conditions/hip-pain/">고관절 및 엉덩이 통증</a></li>
         <li><a class="area__link" href="/kr/conditions/hip-bursitis/">고관절 점액낭염(골반 옆 통증)</a></li>
@@ -576,9 +818,9 @@
         <li><a class="area__link" href="/kr/conditions/achilles-tendinopathy/">아킬레스건 통증(아킬레스건염)</a></li>
         <li><a class="area__link" href="/kr/conditions/plantar-fasciitis/">족저근막염(발바닥·뒤꿈치 통증)</a></li>
       </ul>
-    </div>
+    </details>
   </li>
-</ul>
+</ul><script>(function(){var m=matchMedia('(max-width: 43.0625em)'),set=function(){document.querySelectorAll('.area__fold').forEach(function(d){d.open=!m.matches;d.firstElementChild.tabIndex=m.matches?0:-1})};set();m.addEventListener('change',set)})()</script>
 
 </section>
 
@@ -753,6 +995,56 @@
         <p class="treatment__text">척추 주사치료 시 실시간 X-ray로 위치를 확인하여, 약제가 통증을 일으키는 분절 근처가 아니라 바로 그 자리에 들어가도록 합니다.</p>
       </span>
       <span class="chev" aria-hidden="true">&rsaquo;</span>
+    </a>
+  </li>
+</ul>
+
+  
+<ul class="imaging">
+  <li class="imaging__item">
+    <a class="imaging__link" href="/kr/treatments/fluoroscopy/">
+      <span class="imaging__media photo-lens">
+        <picture class="imaging__photo">
+      <source type="image/webp" srcset="/images/c-arm-suite-200w.webp 200w, /images/c-arm-suite-400w.webp 400w, /images/c-arm-suite-850w.webp 850w" sizes="(max-width: 43.0625em) 90vw, 46vw">
+  <source type="image/jpeg" srcset="/images/c-arm-suite-200w.jpeg 200w, /images/c-arm-suite-400w.jpeg 400w, /images/c-arm-suite-850w.jpeg 850w" sizes="(max-width: 43.0625em) 90vw, 46vw">
+      <img
+        src="/images/c-arm-suite-200w.jpeg"
+        width="850"
+        height="566"
+        alt="닥터유 재활통증병원 C-arm 투시실"
+        loading="lazy"
+        decoding="async">
+    </picture>
+        <canvas class="scene photo-lens__scene" data-scene="lens" aria-hidden="true"></canvas>
+      </span>
+      <span class="imaging__body">
+        <span class="imaging__name">C-arm 투시</span>
+        <span class="imaging__gain">통증을 일으키는 분절까지 정확하게</span>
+        <span class="imaging__use">척추: 경막외 주사, 신경차단술, 후관절 주사</span>
+      </span>
+    </a>
+  </li>
+  <li class="imaging__item">
+    <a class="imaging__link" href="/kr/treatments/musculoskeletal-ultrasound/">
+      <span class="imaging__media photo-lens">
+        <picture class="imaging__photo">
+      <source type="image/webp" srcset="/images/knee-ultrasound-200w.webp 200w, /images/knee-ultrasound-400w.webp 400w, /images/knee-ultrasound-850w.webp 850w, /images/knee-ultrasound-1920w.webp 1920w" sizes="(max-width: 43.0625em) 90vw, 46vw">
+  <source type="image/jpeg" srcset="/images/knee-ultrasound-200w.jpeg 200w, /images/knee-ultrasound-400w.jpeg 400w, /images/knee-ultrasound-850w.jpeg 850w, /images/knee-ultrasound-1920w.jpeg 1920w" sizes="(max-width: 43.0625em) 90vw, 46vw">
+      <img
+        src="/images/knee-ultrasound-200w.jpeg"
+        width="1920"
+        height="1280"
+        alt="무릎을 초음파로 확인하는 유중선 원장"
+        loading="lazy"
+        decoding="async">
+    </picture>
+        <canvas class="scene photo-lens__scene" data-scene="sono" aria-hidden="true"></canvas>
+      </span>
+      <span class="imaging__body">
+        <span class="imaging__name">초음파</span>
+        <span class="imaging__gain">방사선 노출 없이 관절 안까지 정확하게</span>
+        <span class="imaging__use">관절: 관절 주사, PRP</span>
+      </span>
     </a>
   </li>
 </ul>
@@ -998,7 +1290,7 @@
      band, no photograph, and moved down to where practical detail belongs.
      ============================================================ -->
 <section class="section container" data-pulse-section="visit">
-  <div class="visit bleed-mobile">
+  <div class="visit visit--photo bleed-mobile">
     <div class="visit__col">
       <h2 class="visit__title">진료시간</h2>
       <ul class="hours-list">
@@ -1030,6 +1322,18 @@
 
       </div>
     </div>
+
+    <div class="visit__photo"><picture class="">
+      <source type="image/webp" srcset="/images/building-200w.webp 200w, /images/building-400w.webp 400w, /images/building-850w.webp 850w, /images/building-1920w.webp 1920w" sizes="(max-width: 62.4375em) 1px, 34vw">
+  <source type="image/jpeg" srcset="/images/building-200w.jpeg 200w, /images/building-400w.jpeg 400w, /images/building-850w.jpeg 850w, /images/building-1920w.jpeg 1920w" sizes="(max-width: 62.4375em) 1px, 34vw">
+      <img
+        src="/images/building-200w.jpeg"
+        width="1920"
+        height="1080"
+        alt=""
+        loading="lazy"
+        decoding="async">
+    </picture></div>
   </div>
 </section>
 
@@ -1098,6 +1402,8 @@
   ]
 }
 </script>
+
+<script defer src="/assets/js/scenes.js?v=e95866ab"></script>
 
 </main>
         <!-- ============================================ -->

@@ -51,6 +51,8 @@
    enhancement layered on top of it, so a browser that cannot paint gradient
    text still gets the headline as designed. */
 .hero__title mark {
+  /* Never "pain-" at the end of one line and "free" on the next. */
+  white-space: nowrap;
   background: none;
   color: var(--primary);
 }
@@ -210,6 +212,22 @@
   }
 }
 
+.hero__subtitle {
+  margin: -8px 0 0.85rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--primary);
+  text-wrap: balance;
+}
+
+@media only screen and (min-width: 62.5em) {
+  .hero__subtitle {
+    margin: -6px 0 1rem;
+    font-size: 0.9375rem;
+  }
+}
+
 .hero__text {
   /* A hero lede is conventionally set above body size, and this one was
      inheriting 1.125rem. Dropping it to 1rem sharpens the step down from the
@@ -359,7 +377,7 @@
 /* --- Credentials bar ----------------------------------------------------- */
 
 .credentials {
-  background-color: var(--primary);
+  background: var(--primary) var(--brand-fill);
   border-radius: 0 0 var(--radius-panel) var(--radius-panel);
   padding: 20px 10px 30px;
 }
@@ -466,9 +484,369 @@
   }
 }
 
+/* Phones: every line here costs a visitor part of their first screen, so the
+   spacing is considered and the six seals share one row. One centred axis, in
+   the same order and the same few styles as the desktop panel: headline, line of
+   credentials, paragraph, then him, whole. The height comes out of the size of
+   the portrait, never out of the figure or the words. At this size there is open
+   light on both sides of him, and his name floats in it level with his forehead,
+   never his neck. */
+@media only screen and (max-width: 43.0625em) {
+  .masthead .hero {
+    padding-top: 24px;
+  }
+
+  .masthead .hero__title {
+    margin-bottom: 12px;
+  }
+
+  .masthead .hero__subtitle {
+    margin: 0 auto 10px;
+  }
+
+  .masthead .hero__text {
+    margin: 0 auto;
+    line-height: 1.5;
+    text-wrap: balance;
+  }
+
+  .masthead .hero__content {
+    padding-bottom: 20px;
+  }
+
+  .masthead .hero__portrait picture {
+    display: block;
+    width: 62%;
+  }
+
+  .masthead .hero__portrait img {
+    width: 100%;
+  }
+
+  /* The name alone: the line of credentials above already says the rest. It is
+     centred in the light between his head and the margin, so a short name and a
+     long one both sit in the same place. */
+  .masthead .hero__name {
+    top: 9%;
+    right: 0;
+    left: 61%;
+    justify-items: center;
+  }
+
+  .masthead .hero__name span {
+    display: none;
+  }
+
+  .masthead .hero__name strong {
+    margin: 0;
+    font-size: clamp(0.8125rem, 3.85vw, 1.375rem);
+  }
+
+  .masthead .credentials {
+    padding-block: 12px;
+  }
+
+  .masthead .credentials__list {
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .masthead .credentials__item {
+    flex: 0 1 auto;
+    min-width: 0;
+  }
+
+  .masthead .credentials__item img {
+    width: auto;
+    height: clamp(30px, 8.7vw, 52px);
+    max-width: 17vw;
+  }
+}
+
+/* Six facts in two columns, the full width of the copy. As chips they wrapped
+   to three ragged rows beside a photograph twice their height. */
 .home-perks-feature .perks {
-  justify-content: flex-start;
-  margin-top: 1.25rem;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 1.5rem;
+  margin-top: 0.75rem;
+}
+
+.home-perks-feature .perk {
+  padding: 0.8rem 0;
+  border: 0;
+  border-top: 1px solid var(--border);
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  white-space: normal;
+}
+
+@media only screen and (min-width: 62.5em) {
+  .home-perks-feature .perk {
+    padding: 1.15rem 0;
+    font-size: 1.0625rem;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Real clinic photography framing (C-arm suite & Englewood hallway)
+   ----------------------------------------------------------------------- */
+.home-clinic-photo img {
+  display: block;
+  border: 1px solid var(--border);
+  background: var(--surface-tint);
+}
+
+/* --------------------------------------------------------------------------
+   Meet the doctor — unified rounded card (.home-blend)
+   Borderless surface-tint card matching .hero and .contact-panel.
+   The alpha mask finishes cleanly at 94% (well before the 100% box edge)
+   so Retina / iOS Safari never renders a 1px subpixel seam, and uses a
+   soft neutral-warm atmospheric diffusion instead of a cool blue cast.
+   ----------------------------------------------------------------------- */
+.home-blend {
+  position: relative;
+  display: grid;
+  overflow: hidden;
+  border-radius: var(--radius-panel);
+  background-color: var(--surface-tint);
+  isolation: isolate;
+  --blend-fade-v: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.94) 0%,
+    rgba(0, 0, 0, 0.88) 54%,
+    rgba(0, 0, 0, 0.56) 74%,
+    rgba(0, 0, 0, 0.16) 87%,
+    transparent 95%,
+    transparent 100%
+  );
+  --blend-fade-right: linear-gradient(
+    to right,
+    rgba(0, 0, 0, 0.94) 0%,
+    rgba(0, 0, 0, 0.86) 38%,
+    rgba(0, 0, 0, 0.54) 60%,
+    rgba(0, 0, 0, 0.18) 78%,
+    rgba(0, 0, 0, 0.03) 88%,
+    transparent 95%,
+    transparent 100%
+  );
+}
+
+.home-blend__media {
+  position: relative;
+  overflow: hidden;
+  -webkit-mask-image: var(--blend-fade-v);
+  mask-image: var(--blend-fade-v);
+}
+
+/* Progressive depth-of-field blur — keeps the left/MRI side razor-sharp so the
+   photo never reads as low-res on mobile, while softly diffusing the right/fade
+   side in a smooth gradient. */
+.home-blend__media::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  -webkit-backdrop-filter: blur(1.6px);
+  backdrop-filter: blur(1.6px);
+  -webkit-mask-image: linear-gradient(
+    115deg,
+    transparent 0%,
+    transparent 34%,
+    rgba(0, 0, 0, 0.55) 60%,
+    rgba(0, 0, 0, 1) 86%
+  );
+  mask-image: linear-gradient(
+    115deg,
+    transparent 0%,
+    transparent 34%,
+    rgba(0, 0, 0, 0.55) 60%,
+    rgba(0, 0, 0, 1) 86%
+  );
+}
+
+/* Warm-neutral directional veil — lighter on the crisp left side, gently
+   stronger across the doctor/transition side so it feels soft and understated
+   without turning icy blue or hazy. */
+.home-blend__media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  background:
+    linear-gradient(
+      115deg,
+      rgba(252, 250, 247, 0.08) 0%,
+      rgba(252, 250, 247, 0.24) 52%,
+      rgba(247, 250, 253, 0.38) 100%
+    );
+}
+
+.home-blend__picture,
+.home-blend__picture img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 18%;
+}
+
+.home-blend__picture img {
+  filter: saturate(0.96) contrast(0.95) brightness(1.03) sepia(0.03);
+}
+
+.home-blend__picture {
+  aspect-ratio: 16 / 10;
+}
+
+.home-blend__body {
+  position: relative;
+  z-index: 1;
+  padding: 4px 22px 28px;
+  margin-top: -0.5rem;
+}
+
+.home-blend__title {
+  margin-bottom: 1rem;
+}
+
+.home-blend__body p:last-of-type {
+  margin-bottom: 0;
+}
+
+@media only screen and (min-width: 62.5em) {
+  .home-blend {
+    min-height: 410px;
+    align-items: center;
+  }
+
+  .home-blend--media-left {
+    grid-template-columns: 1.04fr 1.06fr;
+  }
+
+  .home-blend__media {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 57%;
+    height: 100%;
+  }
+
+  /* Crop out the far-left wall/diplomas and shift the MRI + Dr. Yoo slightly
+     left so visual weight balances cleanly across both halves of the card. */
+  .home-blend--media-left .home-blend__picture img {
+    transform: scale(1.14);
+    transform-origin: 96% 20%;
+  }
+
+  .home-blend__media::before {
+    -webkit-backdrop-filter: blur(2px);
+    backdrop-filter: blur(2px);
+    -webkit-mask-image: linear-gradient(
+      to right,
+      transparent 0%,
+      transparent 26%,
+      rgba(0, 0, 0, 0.65) 54%,
+      rgba(0, 0, 0, 1) 80%
+    );
+    mask-image: linear-gradient(
+      to right,
+      transparent 0%,
+      transparent 26%,
+      rgba(0, 0, 0, 0.65) 54%,
+      rgba(0, 0, 0, 1) 80%
+    );
+  }
+
+  .home-blend__media::after {
+    background: linear-gradient(
+      to right,
+      rgba(252, 250, 247, 0.08) 0%,
+      rgba(252, 250, 247, 0.26) 52%,
+      rgba(247, 250, 253, 0.42) 100%
+    );
+  }
+
+  .home-blend__picture {
+    aspect-ratio: auto;
+    height: 100%;
+  }
+
+  .home-blend--media-left .home-blend__media {
+    left: 0;
+    -webkit-mask-image: var(--blend-fade-right);
+    mask-image: var(--blend-fade-right);
+  }
+
+  .home-blend--media-left .home-blend__body {
+    grid-column: 2;
+    margin-top: 0;
+    padding: 44px 48px 44px 28px;
+  }
 }
 
 
+
+
+
+/* Small laptops: less panel padding, so the portrait keeps its size beside a
+   headline that now runs to four lines. */
+@media only screen and (min-width: 62.5em) and (max-width: 79.9375em) {
+  .hero {
+    padding-inline: 48px 32px;
+  }
+
+  .hero__inner {
+    grid-template-columns: 1.05fr 1fr;
+    gap: 1.5rem;
+  }
+
+  .hero__content {
+    padding-top: 1.5rem;
+  }
+}
+
+/* At the narrow end the headline drops a step, which brings it from four lines
+   to three, and the portrait overhangs its column by the same amount
+   on each side so it still stands as tall as the copy. */
+@media only screen and (min-width: 62.5em) and (max-width: 74.9375em) {
+  .hero__title {
+    font-size: 2.7rem;
+  }
+
+  .hero__portrait {
+    width: 118%;
+    margin-inline: -9%;
+  }
+
+  /* The picture overhangs its column evenly; the name keeps to the margin. */
+  .hero__portrait .hero__name {
+    right: 5%;
+  }
+}
+
+/* Short screens: a 13-inch laptop shows about 700px of page. The space above
+   the headline is what gives, so the call button and the tops of the board
+   seals are on the first screen. */
+@media only screen and (min-width: 62.5em) and (max-height: 52em) {
+  .masthead {
+    margin-top: 1rem;
+  }
+
+  .hero {
+    padding-top: 1.75rem;
+  }
+
+  .hero__content {
+    padding-top: 1.25rem;
+    padding-bottom: 1.75rem;
+  }
+
+  .masthead .credentials {
+    padding-block: 1.375rem;
+  }
+}
