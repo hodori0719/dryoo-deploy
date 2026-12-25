@@ -12,164 +12,118 @@
  */
 (function () {
   var bar = document.getElementById('actionbar');
-  if (!bar) return;
-
   var root = document.documentElement;
 
-  function publishHeight() {
-    // getBoundingClientRect, not offsetHeight: offsetHeight rounds to a whole
-    // pixel, and the bar's height is fractional and animated. Rounding up by
-    // half a pixel leaves the reserved strip taller than the bar itself.
-    root.style.setProperty(
-      '--actionbar-h',
-      bar.getBoundingClientRect().height + 'px'
-    );
-  }
-
-  if ('ResizeObserver' in window) {
-    new ResizeObserver(publishHeight).observe(bar);
-  } else {
-    window.addEventListener('resize', publishHeight);
-  }
-  publishHeight();
-
-  // Only collapse where the bar actually shows.
-  var mq = window.matchMedia('(max-width: 62.4375em)');
-
-  var lastY = window.scrollY;
-  var ticking = false;
-  // Enough travel to be a deliberate scroll, not a thumb wobble.
-  var THRESHOLD = 8;
-  var ENGAGE_AFTER = 140;
-
-  // Held compact for as long as the burger sheet is out, whatever the scroll
-  // is doing. See the nav:toggle listener below.
-  var navOpen = false;
-
-  function update() {
-    ticking = false;
-    if (navOpen) return;
-    if (!mq.matches) {
-      bar.classList.remove('is-compact');
-      return;
+  if (bar) {
+    function publishHeight() {
+      // getBoundingClientRect, not offsetHeight: offsetHeight rounds to a whole
+      // pixel, and the bar's height is fractional and animated. Rounding up by
+      // half a pixel leaves the reserved strip taller than the bar itself.
+      root.style.setProperty(
+        '--actionbar-h',
+        bar.getBoundingClientRect().height + 'px'
+      );
     }
 
-    var y = window.scrollY;
-    var atTop = y < ENGAGE_AFTER;
-    var atBottom =
-      window.innerHeight + y >= document.documentElement.scrollHeight - 4;
-    var delta = y - lastY;
-
-    // At the very bottom the bar stops being an overlay and becomes the
-    // page's own bottom edge, so its hairline reads as a seam between two
-    // navy blocks rather than as the footer's edge. See components.css.
-    bar.classList.toggle('is-at-bottom', atBottom);
-
-    if (atTop || atBottom) {
-      bar.classList.remove('is-compact');
-    } else if (delta > THRESHOLD) {
-      bar.classList.add('is-compact');
-    } else if (delta < -THRESHOLD) {
-      bar.classList.remove('is-compact');
-    }
-
-    if (Math.abs(delta) > THRESHOLD) lastY = y;
-  }
-
-  window.addEventListener(
-    'scroll',
-    function () {
-      if (!ticking) {
-        ticking = true;
-        window.requestAnimationFrame(update);
-      }
-    },
-    { passive: true }
-  );
-
-  mq.addEventListener
-    ? mq.addEventListener('change', update)
-    : mq.addListener(update);
-
-  /* ---------------------------------------------------------------------
-     Collapse while the burger sheet is open
-     The sheet covers the page but not this bar, and expanded it eats the
-     bottom of the menu — the sheet already reserves --actionbar-h for it, so
-     the taller the bar the fewer rows are reachable. It goes compact the
-     moment the menu opens, from whatever state it was in, and returns to
-     exactly that state on close rather than to whatever the scroll position
-     would imply: the reader did not scroll, they opened a menu, so nothing
-     about the bar should have changed by the time they close it again.
-     ------------------------------------------------------------------- */
-  var wasCompact = false;
-
-  document.addEventListener('nav:toggle', function (e) {
-    var open = e.detail && e.detail.open;
-    if (open) {
-      wasCompact = bar.classList.contains('is-compact');
-      navOpen = true;
-      bar.classList.add('is-compact');
+    if ('ResizeObserver' in window) {
+      new ResizeObserver(publishHeight).observe(bar);
     } else {
-      navOpen = false;
-      bar.classList.toggle('is-compact', wasCompact);
-      // The page may have moved under the sheet. Re-baseline so the next
-      // scroll is measured from here and not read as one huge delta.
-      lastY = window.scrollY;
+      window.addEventListener('resize', publishHeight);
     }
-  });
+    publishHeight();
 
-  /* ---------------------------------------------------------------------
-     Blend into the static footer
-     When the dark footer scrolls into view the bar stops being an overlay on
-     light page content, so it takes the footer's colours and reads as part of
-     it rather than a slab sitting on top.
-     ------------------------------------------------------------------- */
-  var siteFooter = document.getElementById('footer');
-  if (siteFooter && 'IntersectionObserver' in window) {
-    new IntersectionObserver(
-      function (entries) {
-        entries.forEach(function (e) {
-          bar.classList.toggle('is-on-footer', e.isIntersecting);
-        });
+    // Only collapse where the bar actually shows.
+    var mq = window.matchMedia('(max-width: 62.4375em)');
+
+    var lastY = window.scrollY;
+    var ticking = false;
+    // Enough travel to be a deliberate scroll, not a thumb wobble.
+    var THRESHOLD = 8;
+    var ENGAGE_AFTER = 140;
+
+    // Held compact for as long as the burger sheet is out, whatever the scroll
+    // is doing. See the nav:toggle listener below.
+    var navOpen = false;
+
+    function update() {
+      ticking = false;
+      if (navOpen) return;
+      if (!mq.matches) {
+        bar.classList.remove('is-compact');
+        return;
+      }
+
+      var y = window.scrollY;
+      var atTop = y < ENGAGE_AFTER;
+      var atBottom =
+        window.innerHeight + y >= document.documentElement.scrollHeight - 4;
+      var delta = y - lastY;
+
+      // At the very bottom the bar stops being an overlay and becomes the
+      // page's own bottom edge, so its hairline reads as a seam between two
+      // navy blocks rather than as the footer's edge. See components.css.
+      bar.classList.toggle('is-at-bottom', atBottom);
+
+      if (atTop || atBottom) {
+        bar.classList.remove('is-compact');
+      } else if (delta > THRESHOLD) {
+        bar.classList.add('is-compact');
+      } else if (delta < -THRESHOLD) {
+        bar.classList.remove('is-compact');
+      }
+
+      if (Math.abs(delta) > THRESHOLD) lastY = y;
+    }
+
+    window.addEventListener(
+      'scroll',
+      function () {
+        if (!ticking) {
+          ticking = true;
+          window.requestAnimationFrame(update);
+        }
       },
-      // Fire as the footer reaches the bar, not the bottom of the viewport.
-      { rootMargin: '0px 0px -' + Math.round(bar.offsetHeight) + 'px 0px' }
-    ).observe(siteFooter);
-  }
+      { passive: true }
+    );
 
-  /* ---------------------------------------------------------------------
-     Tuck mobile sticky bar away while the user is inside #callback-form
-     Prevents showing a redundant "Request a Callback" sticky bar over
-     the very form the visitor is currently reading or typing into.
-     ------------------------------------------------------------------- */
-  var cbSection = document.getElementById('callback-form');
-  if (cbSection) {
-    var cbVisible = false;
-    var cbFocused = false;
-    var syncObscured = function () {
-      bar.classList.toggle('is-form-obscured', mq.matches && (cbVisible || cbFocused));
-    };
-    if ('IntersectionObserver' in window) {
+    mq.addEventListener
+      ? mq.addEventListener('change', update)
+      : mq.addListener(update);
+
+    /* ---------------------------------------------------------------------
+       Collapse while the burger sheet is open
+       ------------------------------------------------------------------- */
+    var wasCompact = false;
+
+    document.addEventListener('nav:toggle', function (e) {
+      var open = e.detail && e.detail.open;
+      if (open) {
+        wasCompact = bar.classList.contains('is-compact');
+        navOpen = true;
+        bar.classList.add('is-compact');
+      } else {
+        navOpen = false;
+        bar.classList.toggle('is-compact', wasCompact);
+        lastY = window.scrollY;
+      }
+    });
+
+    /* ---------------------------------------------------------------------
+       Blend into the static footer
+       ------------------------------------------------------------------- */
+    var siteFooter = document.getElementById('footer');
+    if (siteFooter && 'IntersectionObserver' in window) {
       new IntersectionObserver(
         function (entries) {
           entries.forEach(function (e) {
-            cbVisible = e.isIntersecting;
-            syncObscured();
+            bar.classList.toggle('is-on-footer', e.isIntersecting);
           });
         },
-        { threshold: 0.25 }
-      ).observe(cbSection);
+        { rootMargin: '0px 0px -' + Math.round(bar.offsetHeight) + 'px 0px' }
+      ).observe(siteFooter);
     }
-    cbSection.addEventListener('focusin', function () {
-      cbFocused = true;
-      syncObscured();
-    });
-    cbSection.addEventListener('focusout', function () {
-      setTimeout(function () {
-        cbFocused = cbSection.contains(document.activeElement);
-        syncObscured();
-      }, 60);
-    });
+  } else {
+    root.style.setProperty('--actionbar-h', '0px');
   }
 
   /* ---------------------------------------------------------------------
@@ -179,7 +133,7 @@
      York regardless of where the device is, and handles DST on its own — so
      this needs no server.
      ------------------------------------------------------------------- */
-  var dot = bar.querySelector('[data-open-dot]');
+  var dot = bar ? bar.querySelector('[data-open-dot]') : null;
 
   var OPEN_DAYS = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri'];
   // Official hours (live green dot & Open/Closed status copy): Mon-Fri 09:00 - 17:30 ET
@@ -273,35 +227,37 @@
     if (dot) dot.hidden = !officialOpen;
 
     // 1. Mobile sticky actionbar CTA, icon swap & after-hours compact call button
-    var barCta = bar.querySelector('[data-bar-cta]');
-    var barCtaText = bar.querySelector('[data-bar-cta-text]');
-    var barHours = bar.querySelector('[data-bar-hours-text]');
-    var barIconOpen = bar.querySelector('[data-bar-icon-open]');
-    var barIconClosed = bar.querySelector('[data-bar-icon-closed]');
-    var barCallAlt = bar.querySelector('[data-bar-call-alt]');
-    if (barCta && barCtaText) {
-      var barHref = callPrimary
-        ? barCta.getAttribute('data-open-href')
-        : decorateCallbackHref(barCta.getAttribute('data-closed-href'));
-      barCta.setAttribute('href', barHref);
-      barCta.setAttribute('aria-label', barCta.getAttribute(callPrimary ? 'data-open-aria' : 'data-closed-aria'));
-      barCta.setAttribute('data-pulse', callPrimary ? 'lead.call' : 'lead.callback_cta');
-      barCtaText.textContent = barCta.getAttribute(callPrimary ? 'data-open-text' : 'data-closed-text');
-    }
-    if (barIconOpen) {
-      if (callPrimary) barIconOpen.removeAttribute('hidden');
-      else barIconOpen.setAttribute('hidden', '');
-    }
-    if (barIconClosed) {
-      if (callPrimary) barIconClosed.setAttribute('hidden', '');
-      else barIconClosed.removeAttribute('hidden');
-    }
-    if (barCallAlt) {
-      if (callPrimary) barCallAlt.setAttribute('hidden', '');
-      else barCallAlt.removeAttribute('hidden');
-    }
-    if (barHours) {
-      barHours.textContent = barHours.getAttribute(officialOpen ? 'data-open-hours' : 'data-closed-hours');
+    if (bar) {
+      var barCta = bar.querySelector('[data-bar-cta]');
+      var barCtaText = bar.querySelector('[data-bar-cta-text]');
+      var barHours = bar.querySelector('[data-bar-hours-text]');
+      var barIconOpen = bar.querySelector('[data-bar-icon-open]');
+      var barIconClosed = bar.querySelector('[data-bar-icon-closed]');
+      var barCallAlt = bar.querySelector('[data-bar-call-alt]');
+      if (barCta && barCtaText) {
+        var barHref = callPrimary
+          ? barCta.getAttribute('data-open-href')
+          : decorateCallbackHref(barCta.getAttribute('data-closed-href'));
+        barCta.setAttribute('href', barHref);
+        barCta.setAttribute('aria-label', barCta.getAttribute(callPrimary ? 'data-open-aria' : 'data-closed-aria'));
+        barCta.setAttribute('data-pulse', callPrimary ? 'lead.call' : 'lead.callback_cta');
+        barCtaText.textContent = barCta.getAttribute(callPrimary ? 'data-open-text' : 'data-closed-text');
+      }
+      if (barIconOpen) {
+        if (callPrimary) barIconOpen.removeAttribute('hidden');
+        else barIconOpen.setAttribute('hidden', '');
+      }
+      if (barIconClosed) {
+        if (callPrimary) barIconClosed.setAttribute('hidden', '');
+        else barIconClosed.removeAttribute('hidden');
+      }
+      if (barCallAlt) {
+        if (callPrimary) barCallAlt.setAttribute('hidden', '');
+        else barCallAlt.removeAttribute('hidden');
+      }
+      if (barHours) {
+        barHours.textContent = barHours.getAttribute(officialOpen ? 'data-open-hours' : 'data-closed-hours');
+      }
     }
 
     // 2. Desktop header CTA
