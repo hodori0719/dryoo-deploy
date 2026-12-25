@@ -57,7 +57,7 @@
         <link rel="preload" as="font" type="font/woff2"
               href="/assets/fonts/pretendard-ko-core.woff2" crossorigin>
         <link rel="stylesheet" href="/css/korean.css?v=a0e2fb6c">
-        <link rel="stylesheet" href="/css/pages.css?v=d08fe430">
+        <link rel="stylesheet" href="/css/pages.css?v=773c6f3a">
         <script type="application/ld+json">
         {
           "@context": "https://schema.org",
@@ -472,26 +472,83 @@
   </div>
 </section>
 
-<!-- ============================================================
-     Intro film
 
-     Hosted here rather than embedded from YouTube, so nothing is sent to a
-     third party from a medical site. Nothing but the poster loads until
-     someone presses play. The large button needs the script; without it the
-     browser's own controls still work.
+<!-- ============================================================
+     Training and appointments
+
+     A definition list, not a bullet list. Each entry is an institution
+     paired with what he did there, which is a term-and-definition
+     relationship — <dl> says that in the markup rather than leaving a
+     reader to infer it from a comma. One column per kind.
+
+     No photograph here. The portrait at the top is the only one on this
+     page; a second one directly under it read as a mistake.
+     ============================================================ -->
+<section class="section container" data-pulse-section="credentials">
+  <div class="section-heading section-heading--start">
+    <h2 class="section-heading__title">학력 및 경력</h2>
+  </div>
+  <div class="training">
+    <div class="credentials__group">
+      <h3 class="credentials__label">학력 및 수련</h3>
+      <dl class="credential-list">
+        <div class="credential">
+          <dt class="credential__org">연세대학교 의과대학 졸업</dt>
+          <dd class="credential__note"></dd><dd class="credential__marks" aria-hidden="true"><img src="/assets/images/schools/yonsei.webp" alt="" width="192" height="192" loading="lazy" decoding="async"></dd>
+        </div>
+        <div class="credential">
+          <dt class="credential__org">연세대학교 세브란스병원</dt>
+          <dd class="credential__note">인턴 · 레지던트 수료</dd>
+        </div>
+        <div class="credential">
+          <dt class="credential__org">강동성심병원</dt>
+          <dd class="credential__note">전임의(펠로우) 수료</dd>
+        </div>
+        <div class="credential">
+          <dt class="credential__org">아인슈타인 의대(Albert Einstein) 몬테피오레 병원</dt>
+          <dd class="credential__note">인턴 · 레지던트 수료</dd>
+        </div>
+      </dl>
+    </div>
+    <div class="credentials__group">
+      <h3 class="credentials__label">교수 경력</h3>
+      <dl class="credential-list">
+        <div class="credential">
+          <dt class="credential__org">유펜(UPenn) 대학병원 / Children&#39;s Hospital of Philadelphia</dt>
+          <dd class="credential__note">임상교수</dd><dd class="credential__marks" aria-hidden="true"><img src="/assets/images/schools/penn.svg" alt="" width="122" height="40" loading="lazy" decoding="async"><img src="/assets/images/schools/chop.svg" alt="" width="125" height="34" loading="lazy" decoding="async"></dd>
+        </div>
+        <div class="credential">
+          <dt class="credential__org">드렉셀(Drexel) 대학병원 / Tower Health Reading Hospital</dt>
+          <dd class="credential__note">임상교수</dd><dd class="credential__marks" aria-hidden="true"><img src="/assets/images/schools/drexel.svg" alt="" width="126" height="32" loading="lazy" decoding="async"><img src="/assets/images/schools/tower.png" alt="" width="84" height="36" loading="lazy" decoding="async"></dd>
+        </div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+
+
+
+<!-- ============================================================
+     Intro film and board certifications
+
+     The film is a tile beside the seals, in the same column as the portrait
+     above, and runs edge to edge on phones. It has no heading: the poster says
+     what it is. Each seal is captioned with what it certifies.
+
+     The film is hosted here rather than embedded from YouTube, so nothing is
+     sent to a third party from a medical site. Nothing but the poster loads
+     until someone presses play. The large button needs the script; without it
+     the browser's own controls still work.
      ============================================================ -->
 
-<section class="section container film" data-pulse-section="film">
-  <div class="section-heading section-heading--start film__heading">
-    <h2 class="section-heading__title">병원 소개 영상</h2>
-    <p class="section-heading__text">1분 22초 · 음악과 자막</p>
-  </div>
-  <div class="film__frame">
+<section class="section container about-certs" data-pulse-section="certifications">
+  <div class="film__frame bleed-mobile">
     <video class="film__video" controls playsinline preload="none" width="1280" height="720" poster="/assets/film/dryoo-intro-kr.jpg" aria-label="병원 소개 영상">
       <source src="/assets/film/dryoo-intro-kr.mp4" type="video/mp4">
     </video>
     <button class="film__play" type="button" aria-label="영상 재생" hidden>
-      <svg viewBox="0 0 24 24" width="34" height="34" aria-hidden="true"><path d="M8 5.2v13.6a.8.8 0 0 0 1.2.7l11-6.8a.8.8 0 0 0 0-1.4l-11-6.8a.8.8 0 0 0-1.2.7z" fill="currentColor"/></svg>
+      <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M8 5.2v13.6a.8.8 0 0 0 1.2.7l11-6.8a.8.8 0 0 0 0-1.4l-11-6.8a.8.8 0 0 0-1.2.7z" fill="currentColor"/></svg>
     </button>
   </div>
   <script>
@@ -517,12 +574,7 @@
     "publisher": { "@id": "https://dryoopain.com/#clinic" }
   }
   </script>
-</section>
-
-<!-- ============================================================
-     Board certifications — each seal captioned with what it certifies
-     ============================================================ -->
-<section class="section container" data-pulse-section="certifications">
+  <div class="about-certs__body">
   <div class="section-heading section-heading--start">
     <h2 class="section-heading__title">전문의 자격</h2>
   </div>
@@ -593,60 +645,11 @@
       </span>
     </li>
   </ul>
-</section>
-
-<!-- ============================================================
-     Training and appointments
-
-     A definition list, not a bullet list. Each entry is an institution
-     paired with what he did there, which is a term-and-definition
-     relationship — <dl> says that in the markup rather than leaving a
-     reader to infer it from a comma. One column per kind.
-
-     No photograph here. The portrait at the top is the only one on this
-     page; a second one directly under it read as a mistake.
-     ============================================================ -->
-<section class="section container" data-pulse-section="credentials">
-  <div class="section-heading section-heading--start">
-    <h2 class="section-heading__title">학력 및 경력</h2>
-  </div>
-  <div class="training">
-    <div class="credentials__group">
-      <h3 class="credentials__label">학력 및 수련</h3>
-      <dl class="credential-list">
-        <div class="credential">
-          <dt class="credential__org">연세대학교 의과대학 졸업</dt>
-          <dd class="credential__note"></dd><dd class="credential__marks" aria-hidden="true"><img src="/assets/images/schools/yonsei.webp" alt="" width="192" height="192" loading="lazy" decoding="async"></dd>
-        </div>
-        <div class="credential">
-          <dt class="credential__org">연세대학교 세브란스병원</dt>
-          <dd class="credential__note">인턴 · 레지던트 수료</dd>
-        </div>
-        <div class="credential">
-          <dt class="credential__org">강동성심병원</dt>
-          <dd class="credential__note">전임의(펠로우) 수료</dd>
-        </div>
-        <div class="credential">
-          <dt class="credential__org">아인슈타인 의대(Albert Einstein) 몬테피오레 병원</dt>
-          <dd class="credential__note">인턴 · 레지던트 수료</dd>
-        </div>
-      </dl>
-    </div>
-    <div class="credentials__group">
-      <h3 class="credentials__label">교수 경력</h3>
-      <dl class="credential-list">
-        <div class="credential">
-          <dt class="credential__org">유펜(UPenn) 대학병원 / Children&#39;s Hospital of Philadelphia</dt>
-          <dd class="credential__note">임상교수</dd><dd class="credential__marks" aria-hidden="true"><img src="/assets/images/schools/penn.svg" alt="" width="122" height="40" loading="lazy" decoding="async"><img src="/assets/images/schools/chop.svg" alt="" width="125" height="34" loading="lazy" decoding="async"></dd>
-        </div>
-        <div class="credential">
-          <dt class="credential__org">드렉셀(Drexel) 대학병원 / Tower Health Reading Hospital</dt>
-          <dd class="credential__note">임상교수</dd><dd class="credential__marks" aria-hidden="true"><img src="/assets/images/schools/drexel.svg" alt="" width="126" height="32" loading="lazy" decoding="async"><img src="/assets/images/schools/tower.png" alt="" width="84" height="36" loading="lazy" decoding="async"></dd>
-        </div>
-      </dl>
-    </div>
   </div>
 </section>
+
+
+
 
 <!-- ============================================================
      Onward link to treatments
