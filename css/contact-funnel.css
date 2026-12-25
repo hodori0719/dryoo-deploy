@@ -7,15 +7,26 @@
    - Anchors .visit__doctor flush to the bottom edge so Dr. Yoo never floats
    ========================================================================== */
 
-/* Fix: anchor Dr. Yoo's walking cutout flush to the bottom of .visit--doctor
-   even when the dual CTA buttons + status + quick links make the card taller */
+/* Fix: keep Dr. Yoo full-scale and anchored flush to the bottom of
+   .visit--doctor (zero shrinking, zero head clipping, zero floating) */
 @media only screen and (min-width: 43.125em) {
   .visit--doctor .visit__doctor {
-    top: auto;
+    top: 1.15rem;
     bottom: 0;
-    max-height: calc(100% - 1rem);
-    width: auto;
-    max-width: 14.25rem;
+    right: 1.5rem;
+    width: 14.5rem;
+    height: calc(100% - 1.15rem);
+    max-width: none;
+    max-height: none;
+    object-fit: cover;
+    object-position: top center;
+  }
+}
+
+@media only screen and (min-width: 80em) {
+  .visit--doctor .visit__doctor {
+    right: 1.75rem;
+    width: 16.5rem;
   }
 }
 
