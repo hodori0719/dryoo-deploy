@@ -466,3 +466,223 @@
   }
 }
 
+.home-perks-feature .perks {
+  justify-content: flex-start;
+  margin-top: 1.25rem;
+}
+
+/* --------------------------------------------------------------------------
+   Quality & Expertise — editorial intro + exact-ratio 2-photo clinic gallery
+   16:9 hallway + 3:2 C-arm suite paired at identical height (1.778fr : 1.5fr)
+   so neither real clinic photograph gets cropped on desktop.
+   ----------------------------------------------------------------------- */
+.quality-intro {
+  display: grid;
+  gap: 1rem;
+  margin-bottom: 1.75rem;
+}
+
+.quality-intro__title {
+  margin-bottom: 0;
+}
+
+.quality-intro__copy p:last-child {
+  margin-bottom: 0;
+}
+
+@media only screen and (min-width: 62.5em) {
+  .quality-intro {
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.35fr);
+    gap: 3rem;
+    align-items: start;
+    margin-bottom: 2.25rem;
+  }
+}
+
+.clinic-gallery {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+.clinic-gallery__item {
+  margin: 0;
+  overflow: hidden;
+  border-radius: var(--radius-panel);
+  border: 1px solid var(--border);
+  background: var(--surface-tint);
+}
+
+.clinic-gallery__media,
+.clinic-gallery__media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.clinic-gallery__item--wide .clinic-gallery__media {
+  aspect-ratio: 16 / 9;
+}
+
+.clinic-gallery__item--suite .clinic-gallery__media {
+  aspect-ratio: 3 / 2;
+}
+
+@media only screen and (min-width: 52em) {
+  .clinic-gallery {
+    grid-template-columns: 1.778fr 1.5fr;
+    gap: 1.25rem;
+    align-items: stretch;
+  }
+
+  .clinic-gallery__item--wide .clinic-gallery__media,
+  .clinic-gallery__item--suite .clinic-gallery__media {
+    aspect-ratio: auto;
+    height: 100%;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Branded atmospheric blend panels (.home-blend)
+   Same signature smoothstep mask trick as .contact-panel, paired with a
+   translucent cool-blue brand veil + soft atmospheric lighting so AI-assisted
+   doctor-patient scenes feel cohesive, calm, and softly diffused rather than
+   hyper-sharp stock cutouts.
+   ----------------------------------------------------------------------- */
+.home-blend {
+  position: relative;
+  display: grid;
+  overflow: hidden;
+  border-radius: var(--radius-panel);
+  background-color: var(--surface-tint);
+  --blend-fade-v: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.92) 0%,
+    rgba(0, 0, 0, 0.88) 38%,
+    rgba(0, 0, 0, 0.65) 62%,
+    rgba(0, 0, 0, 0.25) 82%,
+    transparent 100%
+  );
+  --blend-fade-right: linear-gradient(
+    to right,
+    rgba(0, 0, 0, 0.92) 0%,
+    rgba(0, 0, 0, 0.86) 34%,
+    rgba(0, 0, 0, 0.62) 56%,
+    rgba(0, 0, 0, 0.28) 76%,
+    rgba(0, 0, 0, 0.06) 90%,
+    transparent 100%
+  );
+  --blend-fade-left: linear-gradient(
+    to left,
+    rgba(0, 0, 0, 0.92) 0%,
+    rgba(0, 0, 0, 0.86) 34%,
+    rgba(0, 0, 0, 0.62) 56%,
+    rgba(0, 0, 0, 0.28) 76%,
+    rgba(0, 0, 0, 0.06) 90%,
+    transparent 100%
+  );
+}
+
+.home-blend__media {
+  position: relative;
+  overflow: hidden;
+  -webkit-mask-image: var(--blend-fade-v);
+  mask-image: var(--blend-fade-v);
+}
+
+/* Brand atmospheric gradient veil — unifies scene tones into the clinic's
+   cool clinical blue/white palette and gently softens facial fine detail. */
+.home-blend__media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 60% 28%, rgba(247, 250, 253, 0.26) 0%, rgba(44, 102, 177, 0.14) 55%, rgba(16, 33, 54, 0.12) 100%),
+    linear-gradient(180deg, rgba(247, 250, 253, 0.14) 0%, rgba(44, 102, 177, 0.1) 60%, rgba(247, 250, 253, 0.45) 100%);
+}
+
+.home-blend__picture,
+.home-blend__picture img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 22%;
+  filter: saturate(0.86) contrast(0.95) brightness(1.03);
+}
+
+.home-blend__picture {
+  aspect-ratio: 16 / 10;
+}
+
+.home-blend__body {
+  position: relative;
+  z-index: 1;
+  padding: 0 25px 32px;
+  margin-top: -1.75rem;
+}
+
+.home-blend__title {
+  margin-bottom: 1rem;
+}
+
+.home-blend__body p:last-of-type {
+  margin-bottom: 0;
+}
+
+@media only screen and (min-width: 62.5em) {
+  .home-blend {
+    min-height: 410px;
+    align-items: center;
+  }
+
+  .home-blend--media-left {
+    grid-template-columns: 1.15fr 1fr;
+  }
+
+  .home-blend--media-right {
+    grid-template-columns: 1fr 1.15fr;
+  }
+
+  .home-blend__media {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 62%;
+    height: 100%;
+  }
+
+  .home-blend__picture {
+    aspect-ratio: auto;
+    height: 100%;
+  }
+
+  .home-blend--media-left .home-blend__media {
+    left: 0;
+    -webkit-mask-image: var(--blend-fade-right);
+    mask-image: var(--blend-fade-right);
+  }
+
+  .home-blend--media-left .home-blend__body {
+    grid-column: 2;
+    margin-top: 0;
+    padding: 44px 48px 44px 16px;
+  }
+
+  .home-blend--media-right .home-blend__media {
+    right: 0;
+    -webkit-mask-image: var(--blend-fade-left);
+    mask-image: var(--blend-fade-left);
+  }
+
+  .home-blend--media-right .home-blend__body {
+    grid-column: 1;
+    margin-top: 0;
+    padding: 44px 16px 44px 48px;
+  }
+}
+
+
+
