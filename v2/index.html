@@ -21,15 +21,15 @@
         <meta property="og:description" content="Jason Yoo, M.D. — diagnosis, injection and rehabilitation in one place. Spine and joint injections, nerve testing, physical therapy and more in Englewood, NJ.">
         <meta property="og:type" content="website">
         <meta property="og:url" content="https://dryoopain.com/">
-        <meta property="og:image" content="https://dryoopain.com/assets/images/social-card-en.png">
-        <meta property="og:image:secure_url" content="https://dryoopain.com/assets/images/social-card-en.png">
+        <meta property="og:image" content="https://dryoopain.com/assets/images/share-en.jpg">
+        <meta property="og:image:secure_url" content="https://dryoopain.com/assets/images/share-en.jpg">
         <meta property="og:image:width" content="1200">
         <meta property="og:image:height" content="630">
         <meta property="og:image:alt" content="Dr. Yoo Rehab Clinic — Board-Certified Pain, Spine &amp; Rehab Medicine in Englewood, NJ">
         <meta name="twitter:card" content="summary_large_image">
         <meta name="twitter:title" content="Dr Yoo Rehab Clinic | Pain Management | Englewood, NJ">
         <meta name="twitter:description" content="Jason Yoo, M.D. — diagnosis, injection and rehabilitation in one place. Spine and joint injections, nerve testing, physical therapy and more in Englewood, NJ.">
-        <meta name="twitter:image" content="https://dryoopain.com/assets/images/social-card-en.png">
+        <meta name="twitter:image" content="https://dryoopain.com/assets/images/share-en.jpg">
 
         <!--Favicons-->
         <link rel="apple-touch-icon" sizes="180x180" href="/v2/assets/favicons/apple-touch-icon.png">
@@ -50,11 +50,11 @@
             base    -> reset + typography, intentionally overrides root
             components -> reusable UI blocks
             page    -> per-page composition, via `preloadCSS` front matter
-        --><link rel="stylesheet" href="/v2/css/tokens.css?v=3da6abc9">
-        <link rel="stylesheet" href="/v2/css/root.css?v=fc512214">
-        <link rel="stylesheet" href="/v2/css/base.css?v=98603fb9">
-        <link rel="stylesheet" href="/v2/css/components.css?v=74ac71a2">
-        <link rel="stylesheet" href="/v2/css/home.css?v=ba3df0f9"><script type="application/ld+json">
+        --><link rel="stylesheet" href="/v2/css/tokens.css?v=395586ef">
+        <link rel="stylesheet" href="/v2/css/root.css?v=2094661f">
+        <link rel="stylesheet" href="/v2/css/base.css?v=0b476fc4">
+        <link rel="stylesheet" href="/v2/css/components.css?v=2af0865d">
+        <link rel="stylesheet" href="/v2/css/home.css?v=0efa7b0e"><script type="application/ld+json">
         {
           "@context": "https://schema.org",
           "@graph": [
@@ -68,7 +68,7 @@
               "image": [
                 "https://dryoopain.com/assets/images/clinic-hallway-preview.jpg",
                 "https://dryoopain.com/assets/images/clinic-carm-preview.jpg",
-                "https://dryoopain.com/assets/images/social-card-en.png"
+                "https://dryoopain.com/assets/images/share-en.jpg"
               ],
               "telephone": "+1-201-408-5151",
               "faxNumber": "+1-201-408-5353",
@@ -357,11 +357,12 @@
 
 
 
+
 <!-- ============================================================
      Masthead: hero panel + credentials bar form one rounded card
      ============================================================ -->
 <div class="masthead container bleed-mobile">
-  <section class="hero" data-pulse-section="hero">
+  <section class="hero hero--cutout" data-pulse-section="hero">
     <div class="hero__inner">
       <div class="hero__content">
         <h1 class="hero__title">Rediscover <mark>pain-free life</mark> with a new level of care</h1>
@@ -389,11 +390,19 @@
 
       <div class="hero__media">
         
-        <picture class="">
-      <source type="image/webp" srcset="/v2/images/hero-portrait-en-200w.webp 200w, /v2/images/hero-portrait-en-400w.webp 400w, /v2/images/hero-portrait-en-850w.webp 850w" sizes="(max-width: 64em) 100vw, 45vw">
-  <source type="image/jpeg" srcset="/v2/images/hero-portrait-en-200w.jpeg 200w, /v2/images/hero-portrait-en-400w.jpeg 400w, /v2/images/hero-portrait-en-850w.jpeg 850w" sizes="(max-width: 64em) 100vw, 45vw">
-      <img src="/v2/images/hero-portrait-en-200w.jpeg" width="850" height="851" alt="Dr. Jason J. Yoo, MD, physiatrist at Dr. Yoo Rehab Clinic" loading="eager" decoding="async">
-    </picture>
+        <figure class="hero__portrait">
+          <picture>
+            <source type="image/webp" srcset="/v2/assets/images/brand/dryoo-standing-640.webp 640w, /v2/assets/images/brand/dryoo-standing-1200.webp 1200w" sizes="(max-width: 62.4375em) min(88vw, 56vh), 40vw">
+            <img src="/v2/images/hero-portrait-en-850w.jpeg" alt="Dr. Jason J. Yoo, MD, physiatrist at Dr. Yoo Rehab Clinic" width="1200" height="1200" loading="eager" decoding="async">
+          </picture>
+          <figcaption class="hero__name"><strong>Jason J. Yoo, MD</strong> <span>Physical Medicine</span> <span>&amp; Rehabilitation</span></figcaption>
+        </figure>
+        
+        <template><picture class="">
+      <source type="image/webp" srcset="/v2/images/hero-portrait-en-200w.webp 200w, /v2/images/hero-portrait-en-400w.webp 400w, /v2/images/hero-portrait-en-850w.webp 850w" sizes="(max-width: 600px) 400px, 850px">
+  <source type="image/jpeg" srcset="/v2/images/hero-portrait-en-200w.jpeg 200w, /v2/images/hero-portrait-en-400w.jpeg 400w, /v2/images/hero-portrait-en-850w.jpeg 850w" sizes="(max-width: 600px) 400px, 850px">
+      <img src="/v2/images/hero-portrait-en-200w.jpeg" width="850" height="851" alt="" loading="lazy" decoding="async">
+    </picture></template>
       </div>
     </div>
   </section>
@@ -432,13 +441,11 @@
     <h2 class="section-heading__title">Explore our treatment options</h2>
   </div>
 
-  <ul class="card-grid card-grid--3 bleed-mobile">
+  <ul class="card-grid card-grid--3 card-grid--art bleed-mobile">
     
 <li>
-  <a class="card" href="/v2/treatments/#areas" aria-label="Chronic Pain — Learn more">
-    <span class="card__icon">
-      <img src="/v2/assets/svgs/icon-chronic-pain.svg" alt="" aria-hidden="true" width="50" height="50" loading="lazy">
-    </span>
+  <a class="card card--art" href="/v2/treatments/#areas" aria-label="Chronic Pain — Learn more">
+    <span class="card__art"><img src="/v2/assets/images/brand/cards/chronic-pain.svg" alt="" width="480" height="320" loading="lazy" decoding="async"></span>
     <span class="card__body">
       <span class="card__title">Chronic Pain</span>
       <span class="card__text">Pain in a specific part of the body, or due to a disability such as spasticity or traumatic injury.</span>
@@ -449,10 +456,8 @@
 
     
 <li>
-  <a class="card" href="/v2/treatments/#injury" aria-label="Injury or Stroke — Learn more">
-    <span class="card__icon">
-      <img src="/v2/assets/svgs/icon-injury-stroke.svg" alt="" aria-hidden="true" width="50" height="50" loading="lazy">
-    </span>
+  <a class="card card--art" href="/v2/treatments/#injury" aria-label="Injury or Stroke — Learn more">
+    <span class="card__art"><img src="/v2/assets/images/brand/cards/injury-or-stroke.svg" alt="" width="480" height="320" loading="lazy" decoding="async"></span>
     <span class="card__body">
       <span class="card__title">Injury or Stroke</span>
       <span class="card__text">Injuries or long-term complications due to motor vehicle, work, or sports accidents, or stroke.</span>
@@ -463,10 +468,8 @@
 
     
 <li>
-  <a class="card" href="/v2/treatments/#rehab" aria-label="Therapy &amp; Wellness — Learn more">
-    <span class="card__icon">
-      <img src="/v2/assets/svgs/icon-wellness.svg" alt="" aria-hidden="true" width="50" height="50" loading="lazy">
-    </span>
+  <a class="card card--art" href="/v2/treatments/#rehab" aria-label="Therapy &amp; Wellness — Learn more">
+    <span class="card__art"><img src="/v2/assets/images/brand/cards/therapy-wellness.svg" alt="" width="480" height="320" loading="lazy" decoding="async"></span>
     <span class="card__body">
       <span class="card__title">Therapy &amp; Wellness</span>
       <span class="card__text">Full-body and preventative treatments: physical and exercise therapy, PRP, IV therapy, Botox, and more.</span>
@@ -496,12 +499,14 @@
       <p>We use the <strong>latest medical technology</strong>, including C-arm fluoroscopy, to ensure accurate diagnosis and treatment. We work with every patient to find a plan that meets their unique pain management situation.</p>
       <p>Back and neck pain, shoulder, hip and knee problems, nerve pain and nerve injury, recovery after a crash, a work injury or a stroke — we treat the <strong>full range of musculoskeletal and nerve conditions</strong> a hospital rehabilitation department manages, in an outpatient office.</p>
     </div>
-    <div class="feature__media home-clinic-photo">
+    
+    <div class="feature__media home-clinic-photo photo-lens">
       <picture class="">
       <source type="image/webp" srcset="/v2/images/c-arm-suite-200w.webp 200w, /v2/images/c-arm-suite-400w.webp 400w, /v2/images/c-arm-suite-850w.webp 850w" sizes="(max-width: 62.5em) 100vw, 48vw">
   <source type="image/jpeg" srcset="/v2/images/c-arm-suite-200w.jpeg 200w, /v2/images/c-arm-suite-400w.jpeg 400w, /v2/images/c-arm-suite-850w.jpeg 850w" sizes="(max-width: 62.5em) 100vw, 48vw">
       <img src="/v2/images/c-arm-suite-200w.jpeg" width="850" height="566" alt="In-office Fujifilm Persona CS C-arm fluoroscopy procedure suite with live spine imaging" loading="lazy" decoding="async">
     </picture>
+      <canvas class="scene photo-lens__scene" data-scene="lens" aria-hidden="true"></canvas>
     </div>
   </div>
 </section>
@@ -658,7 +663,8 @@
      Closing call to action
      ============================================================ -->
 <section class="section section--to-footer container" data-pulse-section="cta">
-  <div class="cta bleed-mobile">
+  <div class="cta cta--doctor bleed-mobile">
+    <canvas class="scene cta__scene" data-scene="skyline" aria-hidden="true"></canvas>
     <div class="cta__body">
       <h2 class="cta__title">Schedule an appointment</h2>
       <p class="cta__text">Dr. Yoo Rehab Clinic welcomes new patients from across Northern New Jersey and New York City, including Englewood, Teaneck, Fort Lee, Palisades Park and Ridgefield. Call today to learn more about insurance, scheduling, and how we can help.</p>
@@ -669,8 +675,11 @@
 
       </div>
     </div>
+    <img class="cta__doctor" src="/v2/assets/images/brand/dryoo-welcome-1000.webp" srcset="/v2/assets/images/brand/dryoo-welcome-560.webp 560w, /v2/assets/images/brand/dryoo-welcome-1000.webp 1000w" sizes="(max-width: 62.4375em) 70vw, 24rem" alt="" width="1000" height="1253" loading="lazy" decoding="async">
   </div>
 </section>
+
+<script defer="" src="/v2/assets/js/scenes.js?v=e95866ab"></script>
 
 </main>
         <!-- ============================================ -->

@@ -20,7 +20,7 @@ body {
   color: var(--text);
   background-color: var(--surface);
   -webkit-font-smoothing: antialiased;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 /* The Korean font stack, tracking and leading moved to korean.css, which is

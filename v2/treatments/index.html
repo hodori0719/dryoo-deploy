@@ -21,15 +21,15 @@
         <meta property="og:description" content="Non-surgical care for neck, back, nerve, joint, and car accident pain in Englewood, NJ: EMG nerve testing, guided injections, PRP, and physical therapy.">
         <meta property="og:type" content="website">
         <meta property="og:url" content="https://dryoopain.com/treatments/">
-        <meta property="og:image" content="https://dryoopain.com/assets/images/social-card-en.png">
-        <meta property="og:image:secure_url" content="https://dryoopain.com/assets/images/social-card-en.png">
+        <meta property="og:image" content="https://dryoopain.com/assets/images/share-en.jpg">
+        <meta property="og:image:secure_url" content="https://dryoopain.com/assets/images/share-en.jpg">
         <meta property="og:image:width" content="1200">
         <meta property="og:image:height" content="630">
         <meta property="og:image:alt" content="Dr. Yoo Rehab Clinic — Board-Certified Pain, Spine &amp; Rehab Medicine in Englewood, NJ">
         <meta name="twitter:card" content="summary_large_image">
         <meta name="twitter:title" content="Treatments &amp; Conditions">
         <meta name="twitter:description" content="Non-surgical care for neck, back, nerve, joint, and car accident pain in Englewood, NJ: EMG nerve testing, guided injections, PRP, and physical therapy.">
-        <meta name="twitter:image" content="https://dryoopain.com/assets/images/social-card-en.png">
+        <meta name="twitter:image" content="https://dryoopain.com/assets/images/share-en.jpg">
 
         <!--Favicons-->
         <link rel="apple-touch-icon" sizes="180x180" href="/v2/assets/favicons/apple-touch-icon.png">
@@ -50,11 +50,11 @@
             base    -> reset + typography, intentionally overrides root
             components -> reusable UI blocks
             page    -> per-page composition, via `preloadCSS` front matter
-        --><link rel="stylesheet" href="/v2/css/tokens.css?v=3da6abc9">
-        <link rel="stylesheet" href="/v2/css/root.css?v=fc512214">
-        <link rel="stylesheet" href="/v2/css/base.css?v=98603fb9">
-        <link rel="stylesheet" href="/v2/css/components.css?v=74ac71a2">
-        <link rel="stylesheet" href="/v2/css/pages.css?v=726a56f5"><script type="application/ld+json">
+        --><link rel="stylesheet" href="/v2/css/tokens.css?v=395586ef">
+        <link rel="stylesheet" href="/v2/css/root.css?v=2094661f">
+        <link rel="stylesheet" href="/v2/css/base.css?v=0b476fc4">
+        <link rel="stylesheet" href="/v2/css/components.css?v=2af0865d">
+        <link rel="stylesheet" href="/v2/css/pages.css?v=c339b589"><script type="application/ld+json">
         {
           "@context": "https://schema.org",
           "@graph": [
@@ -68,7 +68,7 @@
               "image": [
                 "https://dryoopain.com/assets/images/clinic-hallway-preview.jpg",
                 "https://dryoopain.com/assets/images/clinic-carm-preview.jpg",
-                "https://dryoopain.com/assets/images/social-card-en.png"
+                "https://dryoopain.com/assets/images/share-en.jpg"
               ],
               "telephone": "+1-201-408-5151",
               "faxNumber": "+1-201-408-5353",
@@ -335,6 +335,7 @@
 
 
 
+
 <!-- ============================================================
      Lead
 
@@ -363,14 +364,14 @@
      components.html if the claim ever needs showing rather than telling
      somewhere it is not competing with a nav.
      ============================================================ -->
-<section class="section section--lead section--to-banner container" data-pulse-section="lead">
-  <div class="page-lead">
-    <p class="section-topper">Treatments</p>
-    <h1 class="page-lead__title">From diagnosis to recovery, in one office</h1>
-    <p class="page-lead__text">Pain care is usually split across three practices — one to diagnose, one to inject, one to rehabilitate — with nobody holding the thread. Here it is one physician and one building, start to finish.</p>
-  </div>
+<section class="section section--lead section--to-banner container" data-pulse-section="lead"><div class="page-lead-row">
+    <div class="page-lead">
+      <p class="section-topper">Treatments</p>
+      <h1 class="page-lead__title">From diagnosis to recovery, in one office</h1>
+      <p class="page-lead__text">Pain care is usually split across three practices — one to diagnose, one to inject, one to rehabilitate — with nobody holding the thread. Here it is one physician and one building, start to finish.</p>
+    </div>
 
-  
+    
 <nav class="jump-nav" aria-labelledby="jump-nav-label">
   <p class="jump-nav__label" id="jump-nav-label">Jump to</p>
   <ul class="jump-nav__list">
@@ -397,6 +398,7 @@
   </ul>
 </nav>
 
+  </div>
 </section>
 
 <!-- ============================================================
@@ -433,21 +435,242 @@
      Pain by body area — the four cards that replaced twelve tiles
      ============================================================ -->
 <section class="section container" id="areas" aria-labelledby="areas-title" data-pulse-section="areas">
-  <div class="section-heading section-heading--start">
-    <h2 class="section-heading__title" id="areas-title">Find your pain</h2>
-    <p class="section-heading__text">Start where it hurts. The same area can have very different causes, and finding yours is what the first appointment is for.</p>
+  
+<div class="bodymap" data-scene-root="">
+  <div class="bodymap__head">
+    <h2 class="section-heading__title" id="areas-title">Find your pain</h2><p>Start where it hurts. The same area can have very different causes, and finding yours is what the first appointment is for.</p>
   </div>
+  <div class="bodymap__figure" role="group" aria-label="Choose where it hurts">
+    <canvas class="scene " data-scene="body" aria-hidden="true"></canvas>
+    <button class="bodymap__spot" type="button" data-spot="head" title="Head" aria-pressed="false"><span class="visually-hidden">Head</span></button>
+    <button class="bodymap__spot" type="button" data-spot="neck" title="Neck" aria-pressed="false"><span class="visually-hidden">Neck</span></button>
+    <button class="bodymap__spot" type="button" data-spot="shoulder" title="Shoulder" aria-pressed="false"><span class="visually-hidden">Shoulder</span></button>
+    <button class="bodymap__spot" type="button" data-spot="upperback" title="Upper back" aria-pressed="false"><span class="visually-hidden">Upper back</span></button>
+    <button class="bodymap__spot" type="button" data-spot="elbow" title="Elbow" aria-pressed="false"><span class="visually-hidden">Elbow</span></button>
+    <button class="bodymap__spot" type="button" data-spot="lowerback" title="Lower back" aria-pressed="false"><span class="visually-hidden">Lower back</span></button>
+    <button class="bodymap__spot" type="button" data-spot="hand" title="Wrist &amp; hand" aria-pressed="false"><span class="visually-hidden">Wrist &amp; hand</span></button>
+    <button class="bodymap__spot" type="button" data-spot="hip" title="Hip" aria-pressed="false"><span class="visually-hidden">Hip</span></button>
+    <button class="bodymap__spot" type="button" data-spot="knee" title="Knee" aria-pressed="false"><span class="visually-hidden">Knee</span></button>
+    <button class="bodymap__spot" type="button" data-spot="foot" title="Ankle &amp; foot" aria-pressed="false"><span class="visually-hidden">Ankle &amp; foot</span></button>
+  </div>
+  <div class="bodymap__panels" aria-live="polite">
+    <div class="bodymap__panel" data-spot-panel="head">
+      <h3 class="bodymap__name">Head</h3>
+      <ul class="bodymap__list">
+        <li><a class="bodymap__link" href="/v2/conditions/cervicogenic-headache/">
+          <span><span class="bodymap__label">Cervicogenic headache (neck-related headache)</span><span class="bodymap__text">A one-sided headache starting at the base of the skull and wrapping behind the eye — driven by irritated upper neck joints or nerves.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+        <li><a class="bodymap__link" href="/v2/conditions/concussion/">
+          <span><span class="bodymap__label">Concussion &amp; post-concussion symptoms</span><span class="bodymap__text">A mild brain injury after a crash or fall that can cause delayed headaches, dizziness, light sensitivity, and trouble focusing.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+        <li><a class="bodymap__link" href="/v2/conditions/occipital-neuralgia/">
+          <span><span class="bodymap__label">Occipital neuralgia (back-of-head nerve pain)</span><span class="bodymap__text">Sharp, electric, or throbbing pain zapping from the base of the skull up the back of the scalp, often making even brushing hair or resting on a pillow painful.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+        <li><a class="bodymap__link" href="/v2/conditions/bell-palsy-and-facial-nerve/">
+          <span><span class="bodymap__label">Bell’s palsy &amp; facial nerve recovery</span><span class="bodymap__text">Sudden one-sided facial droop caused by inflammation of the facial nerve — and how early medical care, eye protection, nerve testing, and gentle facial retraining guide recovery.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+      </ul>
+    </div>
+    <div class="bodymap__panel" data-spot-panel="neck">
+      <h3 class="bodymap__name">Neck</h3>
+      <ul class="bodymap__list">
+        <li><a class="bodymap__link" href="/v2/conditions/neck-pain/">
+          <span><span class="bodymap__label">Neck pain</span><span class="bodymap__text">Neck stiffness, aching, or arm tingling caused by a bulging disc, worn neck joints, tight muscles, posture strain, or a car crash.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+        <li><a class="bodymap__link" href="/v2/conditions/cervical-radiculopathy/">
+          <span><span class="bodymap__label">Cervical radiculopathy (pinched nerve in the neck)</span><span class="bodymap__text">A pinched nerve leaving the neck that sends sharp pain, tingling, or weakness down the shoulder blade, arm, or fingers.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+        <li><a class="bodymap__link" href="/v2/conditions/whiplash/">
+          <span><span class="bodymap__label">Whiplash after a car accident</span><span class="bodymap__text">A neck injury caused by rapid back-and-forth movement, most often after a vehicle collision.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+        <li><a class="bodymap__link" href="/v2/conditions/text-neck-and-posture-pain/">
+          <span><span class="bodymap__label">Text neck &amp; forward-head neck pain</span><span class="bodymap__text">Chronic neck stiffness, base-of-skull headaches, and upper-shoulder aching caused by hours of looking down at screens or leaning toward a monitor.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+      </ul>
+    </div>
+    <div class="bodymap__panel" data-spot-panel="shoulder">
+      <h3 class="bodymap__name">Shoulder</h3>
+      <ul class="bodymap__list">
+        <li><a class="bodymap__link" href="/v2/conditions/shoulder-pain/">
+          <span><span class="bodymap__label">Shoulder pain</span><span class="bodymap__text">Pain reaching overhead, fastening a seatbelt, or sleeping on one side — sorting out rotator cuff, frozen shoulder, top-of-shoulder joint, and neck causes.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+        <li><a class="bodymap__link" href="/v2/conditions/rotator-cuff-injury/">
+          <span><span class="bodymap__label">Rotator cuff injury</span><span class="bodymap__text">Tendon injury in the shoulder causing pain reaching overhead and when lying on the affected side.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+        <li><a class="bodymap__link" href="/v2/conditions/frozen-shoulder/">
+          <span><span class="bodymap__label">Frozen shoulder</span><span class="bodymap__text">Progressive stiffness and pain from thickening of the shoulder capsule, limiting movement in all directions.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+        <li><a class="bodymap__link" href="/v2/conditions/shoulder-impingement/">
+          <span><span class="bodymap__label">Shoulder impingement</span><span class="bodymap__text">Pinching pain across the outer shoulder when reaching overhead, putting on a coat, or sleeping on your side as the rotator cuff and cushion sac rub under the shoulder bone.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+      </ul>
+    </div>
+    <div class="bodymap__panel" data-spot-panel="upperback">
+      <h3 class="bodymap__name">Upper back</h3>
+      <ul class="bodymap__list">
+        <li><a class="bodymap__link" href="/v2/conditions/upper-back-pain/">
+          <span><span class="bodymap__label">Upper back &amp; shoulder blade pain</span><span class="bodymap__text">Aching, tightness, or sharp catching between the shoulder blades caused by muscle knots, rib-joint stiffness, or a pinched lower-neck nerve.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+        <li><a class="bodymap__link" href="/v2/conditions/myofascial-pain/">
+          <span><span class="bodymap__label">Muscle knots &amp; myofascial pain</span><span class="bodymap__text">Pain arising from muscle and its surrounding fascia, often with tender trigger points that refer pain elsewhere.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+        <li><a class="bodymap__link" href="/v2/conditions/rib-and-chest-wall-pain/">
+          <span><span class="bodymap__label">Rib joint &amp; chest wall pain (costochondritis)</span><span class="bodymap__text">Sharp, tender soreness where the ribs meet the breastbone or spine — often triggered by coughing, lifting, or posture — once heart and lung emergencies are ruled out.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+        <li><a class="bodymap__link" href="/v2/conditions/compression-fracture-spine/">
+          <span><span class="bodymap__label">Spine compression fracture &amp; osteoporosis back pain</span><span class="bodymap__text">Sudden, sharp mid-back or lower-back pain when a weakened vertebra settles or cracks after a minor slip, lift, or cough — and safe recovery steps.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+      </ul>
+    </div>
+    <div class="bodymap__panel" data-spot-panel="elbow">
+      <h3 class="bodymap__name">Elbow</h3>
+      <ul class="bodymap__list">
+        <li><a class="bodymap__link" href="/v2/conditions/tennis-and-golfers-elbow/">
+          <span><span class="bodymap__label">Tennis and golfer’s elbow</span><span class="bodymap__text">Degenerative tendon change at the outer or inner elbow, causing pain with gripping and lifting.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+        <li><a class="bodymap__link" href="/v2/conditions/cubital-tunnel-syndrome/">
+          <span><span class="bodymap__label">Cubital tunnel syndrome (elbow nerve numbness)</span><span class="bodymap__text">Pressure on the “funny bone” nerve in the small tunnel at the inner elbow, causing ring- and pinky-finger numbness and weaker hand grip.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+      </ul>
+    </div>
+    <div class="bodymap__panel" data-spot-panel="lowerback">
+      <h3 class="bodymap__name">Lower back</h3>
+      <ul class="bodymap__list">
+        <li><a class="bodymap__link" href="/v2/conditions/low-back-pain/">
+          <span><span class="bodymap__label">Low back pain</span><span class="bodymap__text">Pain in the lumbar region, most often without a single identifiable structural cause.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+        <li><a class="bodymap__link" href="/v2/conditions/herniated-disc/">
+          <span><span class="bodymap__label">Herniated or bulging disc</span><span class="bodymap__text">Disc material displaced toward a nerve root, most often causing pain in an arm or a leg.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+        <li><a class="bodymap__link" href="/v2/conditions/sciatica/">
+          <span><span class="bodymap__label">Sciatica</span><span class="bodymap__text">Pain running from the low back into the leg along the path of the sciatic nerve.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+        <li><a class="bodymap__link" href="/v2/conditions/spinal-stenosis/">
+          <span><span class="bodymap__label">Spinal stenosis (narrowed spinal canal)</span><span class="bodymap__text">Narrowing of the spinal canal, typically causing leg symptoms brought on by walking or standing.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+      </ul>
+    </div>
+    <div class="bodymap__panel" data-spot-panel="hand">
+      <h3 class="bodymap__name">Wrist &amp; hand</h3>
+      <ul class="bodymap__list">
+        <li><a class="bodymap__link" href="/v2/conditions/carpal-tunnel-syndrome/">
+          <span><span class="bodymap__label">Carpal tunnel syndrome</span><span class="bodymap__text">Compression of the median nerve at the wrist, causing numbness and tingling in the hand.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+        <li><a class="bodymap__link" href="/v2/conditions/trigger-finger/">
+          <span><span class="bodymap__label">Trigger finger</span><span class="bodymap__text">A finger or thumb that clicks, catches, or locks bent into the palm when a tendon swells inside its narrow tunnel at the base of the finger.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+        <li><a class="bodymap__link" href="/v2/conditions/thumb-arthritis/">
+          <span><span class="bodymap__label">Base-of-thumb arthritis</span><span class="bodymap__text">Deep aching and weakness right at the fleshy base of the thumb when opening jars, turning keys, or pinching — and practical non-surgical ways to protect grip.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+        <li><a class="bodymap__link" href="/v2/conditions/wrist-tendonitis/">
+          <span><span class="bodymap__label">Wrist &amp; thumb tendonitis</span><span class="bodymap__text">Sharp aching along the thumb side of the wrist (including de Quervain tenosynovitis) when lifting, pouring, texting, or carrying a baby.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+      </ul>
+    </div>
+    <div class="bodymap__panel" data-spot-panel="hip">
+      <h3 class="bodymap__name">Hip</h3>
+      <ul class="bodymap__list">
+        <li><a class="bodymap__link" href="/v2/conditions/hip-pain/">
+          <span><span class="bodymap__label">Hip &amp; buttock pain</span><span class="bodymap__text">Groin, outer-hip, or deep buttock pain — telling apart hip arthritis, outer-hip tendon irritation, and pain coming from the lower back.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+        <li><a class="bodymap__link" href="/v2/conditions/hip-bursitis/">
+          <span><span class="bodymap__label">Outer hip bursitis &amp; tendon pain</span><span class="bodymap__text">Deep aching over the bony point on the outside of the hip that wakes you when lying on your side and flares on stairs or long walks.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+        <li><a class="bodymap__link" href="/v2/conditions/hip-labral-tear-and-impingement/">
+          <span><span class="bodymap__label">Hip impingement &amp; labral tear</span><span class="bodymap__text">Deep groin pinching, clicking, or stiffness when sitting low, squatting, or getting out of a car — caused by ball-and-socket bone contact wearing the hip’s cartilage rim.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+        <li><a class="bodymap__link" href="/v2/conditions/piriformis-syndrome/">
+          <span><span class="bodymap__label">Piriformis syndrome (deep buttock nerve pain)</span><span class="bodymap__text">Deep buttock pain and tingling down the back of the thigh caused by a tight deep hip muscle irritating the sciatic nerve.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+      </ul>
+    </div>
+    <div class="bodymap__panel" data-spot-panel="knee">
+      <h3 class="bodymap__name">Knee</h3>
+      <ul class="bodymap__list">
+        <li><a class="bodymap__link" href="/v2/conditions/knee-pain/">
+          <span><span class="bodymap__label">Knee pain</span><span class="bodymap__text">Knee aching, swelling, or catching from arthritis, a torn meniscus, or irritated tendons — checked with live ultrasound and treated without surgery.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+        <li><a class="bodymap__link" href="/v2/conditions/osteoarthritis/">
+          <span><span class="bodymap__label">Osteoarthritis (wear-and-tear joint arthritis)</span><span class="bodymap__text">Progressive loss of joint cartilage with associated bone and soft-tissue change, most often in the knee and hip.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+        <li><a class="bodymap__link" href="/v2/conditions/meniscus-and-ligament-injury/">
+          <span><span class="bodymap__label">Meniscus and ligament injury</span><span class="bodymap__text">Injury to the cartilage pads or the stabilising ligaments of the knee, from a twist, an impact or gradual wear.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+        <li><a class="bodymap__link" href="/v2/conditions/patellofemoral-pain-syndrome/">
+          <span><span class="bodymap__label">Runner’s knee (pain around the kneecap)</span><span class="bodymap__text">Dull aching behind or around the kneecap when climbing stairs, squatting, running, or sitting with bent knees — and how hip-and-quad rehab restores smooth tracking.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+      </ul>
+    </div>
+    <div class="bodymap__panel" data-spot-panel="foot">
+      <h3 class="bodymap__name">Ankle &amp; foot</h3>
+      <ul class="bodymap__list">
+        <li><a class="bodymap__link" href="/v2/conditions/plantar-fasciitis/">
+          <span><span class="bodymap__label">Plantar fasciitis (heel &amp; arch pain)</span><span class="bodymap__text">Heel pain from irritation of the plantar fascia, characteristically worst on the first steps of the day.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+        <li><a class="bodymap__link" href="/v2/conditions/ankle-sprain-and-pain/">
+          <span><span class="bodymap__label">Ankle sprain &amp; lingering ankle pain</span><span class="bodymap__text">Rolled-ankle ligament injuries and stubborn pain or “giving way” months after an ankle sprain was supposed to have healed.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+        <li><a class="bodymap__link" href="/v2/conditions/achilles-tendinopathy/">
+          <span><span class="bodymap__label">Achilles tendon pain</span><span class="bodymap__text">Stiff, sore Achilles tendon behind the heel or ankle — treated with live ultrasound, gradual strengthening, or ultrasound-guided PRP.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+        <li><a class="bodymap__link" href="/v2/conditions/morton-neuroma/">
+          <span><span class="bodymap__label">Morton’s neuroma (ball-of-foot nerve pain)</span><span class="bodymap__text">Burning pain, tingling, or the odd sensation of stepping on a pebble between the third and fourth toes when wearing snug shoes or walking on hard floors.</span></span>
+          <span class="chev" aria-hidden="true">&rsaquo;</span>
+        </a></li>
+      </ul>
+    </div>
+  </div>
+</div>
+
 <ul class="area-grid">
   <li class="area">
-    <span class="area__media">
-      <picture class="">
-      <source type="image/webp" srcset="/v2/images/mva-cervical-concussion-200w.webp 200w, /v2/images/mva-cervical-concussion-400w.webp 400w, /v2/images/mva-cervical-concussion-850w.webp 850w" sizes="(max-width: 43.0625em) 40vw, (max-width: 62.4375em) 50vw, 25vw">
-  <source type="image/jpeg" srcset="/v2/images/mva-cervical-concussion-200w.jpeg 200w, /v2/images/mva-cervical-concussion-400w.jpeg 400w, /v2/images/mva-cervical-concussion-850w.jpeg 850w" sizes="(max-width: 43.0625em) 40vw, (max-width: 62.4375em) 50vw, 25vw">
+    <details class="area__fold" open="">
+      <summary class="area__head">
+        <span class="area__media"><picture class="">
+      <source type="image/webp" srcset="/v2/images/mva-cervical-concussion-200w.webp 200w, /v2/images/mva-cervical-concussion-400w.webp 400w, /v2/images/mva-cervical-concussion-850w.webp 850w" sizes="(max-width: 43.0625em) 7rem, 14rem">
+  <source type="image/jpeg" srcset="/v2/images/mva-cervical-concussion-200w.jpeg 200w, /v2/images/mva-cervical-concussion-400w.jpeg 400w, /v2/images/mva-cervical-concussion-850w.jpeg 850w" sizes="(max-width: 43.0625em) 7rem, 14rem">
       <img src="/v2/images/mva-cervical-concussion-200w.jpeg" width="850" height="478" alt="Diagram of the neck bones, base of the skull, and upper nerve pathways" loading="lazy" decoding="async">
-    </picture>
-    </span>
-    <div class="area__body">
-      <h3 class="area__title">Neck &amp; head</h3>
+    </picture></span>
+        <h3 class="area__title">Neck &amp; head</h3>
+        <span class="area__marker" aria-hidden="true"></span>
+      </summary>
       <ul class="area__list">
         <li><a class="area__link" href="/v2/conditions/neck-pain/">Neck pain</a></li>
         <li><a class="area__link" href="/v2/conditions/text-neck-and-posture-pain/">Text neck &amp; forward-head neck pain</a></li>
@@ -463,18 +686,19 @@
         <li><a class="area__link" href="/v2/conditions/post-stroke-rehabilitation/">Post-stroke recovery &amp; muscle stiffness</a></li>
         <li><a class="area__link" href="/v2/conditions/myofascial-pain/">Muscle knots &amp; myofascial pain</a></li>
       </ul>
-    </div>
+    </details>
   </li>
   <li class="area">
-    <span class="area__media">
-      <picture class="">
-      <source type="image/webp" srcset="/v2/images/lumbar-sciatica-si-200w.webp 200w, /v2/images/lumbar-sciatica-si-400w.webp 400w, /v2/images/lumbar-sciatica-si-850w.webp 850w" sizes="(max-width: 43.0625em) 40vw, (max-width: 62.4375em) 50vw, 25vw">
-  <source type="image/jpeg" srcset="/v2/images/lumbar-sciatica-si-200w.jpeg 200w, /v2/images/lumbar-sciatica-si-400w.jpeg 400w, /v2/images/lumbar-sciatica-si-850w.jpeg 850w" sizes="(max-width: 43.0625em) 40vw, (max-width: 62.4375em) 50vw, 25vw">
+    <details class="area__fold" open="">
+      <summary class="area__head">
+        <span class="area__media"><picture class="">
+      <source type="image/webp" srcset="/v2/images/lumbar-sciatica-si-200w.webp 200w, /v2/images/lumbar-sciatica-si-400w.webp 400w, /v2/images/lumbar-sciatica-si-850w.webp 850w" sizes="(max-width: 43.0625em) 7rem, 14rem">
+  <source type="image/jpeg" srcset="/v2/images/lumbar-sciatica-si-200w.jpeg 200w, /v2/images/lumbar-sciatica-si-400w.jpeg 400w, /v2/images/lumbar-sciatica-si-850w.jpeg 850w" sizes="(max-width: 43.0625em) 7rem, 14rem">
       <img src="/v2/images/lumbar-sciatica-si-200w.jpeg" width="850" height="478" alt="Diagram of the lower back, pelvic joint, and sciatic nerve running down the leg" loading="lazy" decoding="async">
-    </picture>
-    </span>
-    <div class="area__body">
-      <h3 class="area__title">Back &amp; pelvis</h3>
+    </picture></span>
+        <h3 class="area__title">Back &amp; pelvis</h3>
+        <span class="area__marker" aria-hidden="true"></span>
+      </summary>
       <ul class="area__list">
         <li><a class="area__link" href="/v2/conditions/low-back-pain/">Low back pain</a></li>
         <li><a class="area__link" href="/v2/conditions/lumbar-strain-and-sprain/">Pulled lower back muscle &amp; strain</a></li>
@@ -491,18 +715,19 @@
         <li><a class="area__link" href="/v2/conditions/piriformis-syndrome/">Piriformis syndrome (deep buttock nerve pain)</a></li>
         <li><a class="area__link" href="/v2/conditions/tailbone-pain/">Tailbone pain (coccydynia)</a></li>
       </ul>
-    </div>
+    </details>
   </li>
   <li class="area">
-    <span class="area__media">
-      <picture class="">
-      <source type="image/webp" srcset="/v2/images/shoulder-rotator-cuff-200w.webp 200w, /v2/images/shoulder-rotator-cuff-400w.webp 400w, /v2/images/shoulder-rotator-cuff-850w.webp 850w" sizes="(max-width: 43.0625em) 40vw, (max-width: 62.4375em) 50vw, 25vw">
-  <source type="image/jpeg" srcset="/v2/images/shoulder-rotator-cuff-200w.jpeg 200w, /v2/images/shoulder-rotator-cuff-400w.jpeg 400w, /v2/images/shoulder-rotator-cuff-850w.jpeg 850w" sizes="(max-width: 43.0625em) 40vw, (max-width: 62.4375em) 50vw, 25vw">
+    <details class="area__fold" open="">
+      <summary class="area__head">
+        <span class="area__media"><picture class="">
+      <source type="image/webp" srcset="/v2/images/shoulder-rotator-cuff-200w.webp 200w, /v2/images/shoulder-rotator-cuff-400w.webp 400w, /v2/images/shoulder-rotator-cuff-850w.webp 850w" sizes="(max-width: 43.0625em) 7rem, 14rem">
+  <source type="image/jpeg" srcset="/v2/images/shoulder-rotator-cuff-200w.jpeg 200w, /v2/images/shoulder-rotator-cuff-400w.jpeg 400w, /v2/images/shoulder-rotator-cuff-850w.jpeg 850w" sizes="(max-width: 43.0625em) 7rem, 14rem">
       <img src="/v2/images/shoulder-rotator-cuff-200w.jpeg" width="850" height="478" alt="Diagram of the shoulder joint, rotator cuff tendons, and arm structures" loading="lazy" decoding="async">
-    </picture>
-    </span>
-    <div class="area__body">
-      <h3 class="area__title">Shoulder, elbow, wrist &amp; hand</h3>
+    </picture></span>
+        <h3 class="area__title">Shoulder, elbow, wrist &amp; hand</h3>
+        <span class="area__marker" aria-hidden="true"></span>
+      </summary>
       <ul class="area__list">
         <li><a class="area__link" href="/v2/conditions/shoulder-pain/">Shoulder pain</a></li>
         <li><a class="area__link" href="/v2/conditions/rotator-cuff-injury/">Rotator cuff injury</a></li>
@@ -524,18 +749,19 @@
         <li><a class="area__link" href="/v2/conditions/complex-regional-pain-syndrome/">Complex regional pain syndrome (CRPS)</a></li>
         <li><a class="area__link" href="/v2/conditions/peripheral-neuropathy/">Peripheral neuropathy (nerve tingling in hands &amp; feet)</a></li>
       </ul>
-    </div>
+    </details>
   </li>
   <li class="area">
-    <span class="area__media">
-      <picture class="">
-      <source type="image/webp" srcset="/v2/images/knee-ultrasound-prp-200w.webp 200w, /v2/images/knee-ultrasound-prp-400w.webp 400w, /v2/images/knee-ultrasound-prp-850w.webp 850w" sizes="(max-width: 43.0625em) 40vw, (max-width: 62.4375em) 50vw, 25vw">
-  <source type="image/jpeg" srcset="/v2/images/knee-ultrasound-prp-200w.jpeg 200w, /v2/images/knee-ultrasound-prp-400w.jpeg 400w, /v2/images/knee-ultrasound-prp-850w.jpeg 850w" sizes="(max-width: 43.0625em) 40vw, (max-width: 62.4375em) 50vw, 25vw">
+    <details class="area__fold" open="">
+      <summary class="area__head">
+        <span class="area__media"><picture class="">
+      <source type="image/webp" srcset="/v2/images/knee-ultrasound-prp-200w.webp 200w, /v2/images/knee-ultrasound-prp-400w.webp 400w, /v2/images/knee-ultrasound-prp-850w.webp 850w" sizes="(max-width: 43.0625em) 7rem, 14rem">
+  <source type="image/jpeg" srcset="/v2/images/knee-ultrasound-prp-200w.jpeg 200w, /v2/images/knee-ultrasound-prp-400w.jpeg 400w, /v2/images/knee-ultrasound-prp-850w.jpeg 850w" sizes="(max-width: 43.0625em) 7rem, 14rem">
       <img src="/v2/images/knee-ultrasound-prp-200w.jpeg" width="850" height="478" alt="Diagram of the knee joint, meniscus cushion, and lower leg tendons" loading="lazy" decoding="async">
-    </picture>
-    </span>
-    <div class="area__body">
-      <h3 class="area__title">Hip, knee, ankle &amp; foot</h3>
+    </picture></span>
+        <h3 class="area__title">Hip, knee, ankle &amp; foot</h3>
+        <span class="area__marker" aria-hidden="true"></span>
+      </summary>
       <ul class="area__list">
         <li><a class="area__link" href="/v2/conditions/hip-pain/">Hip &amp; buttock pain</a></li>
         <li><a class="area__link" href="/v2/conditions/hip-bursitis/">Outer hip bursitis &amp; tendon pain</a></li>
@@ -556,9 +782,9 @@
         <li><a class="area__link" href="/v2/conditions/achilles-tendinopathy/">Achilles tendon pain</a></li>
         <li><a class="area__link" href="/v2/conditions/plantar-fasciitis/">Plantar fasciitis (heel &amp; arch pain)</a></li>
       </ul>
-    </div>
+    </details>
   </li>
-</ul>
+</ul><script>(function(){var m=matchMedia('(max-width: 43.0625em)'),set=function(){document.querySelectorAll('.area__fold').forEach(function(d){d.open=!m.matches;d.firstElementChild.tabIndex=m.matches?0:-1})};set();m.addEventListener('change',set)})()</script>
 
 </section>
 
@@ -723,6 +949,44 @@
         <p class="treatment__text">Real-time X-ray guidance for spinal injections, so the medication lands at the exact level causing the pain instead of near it.</p>
       </span>
       <span class="chev" aria-hidden="true">&rsaquo;</span>
+    </a>
+  </li>
+</ul>
+
+  
+<ul class="imaging">
+  <li class="imaging__item">
+    <a class="imaging__link" href="/v2/treatments/fluoroscopy/">
+      <span class="imaging__media photo-lens">
+        <picture class="imaging__photo">
+      <source type="image/webp" srcset="/v2/images/c-arm-suite-200w.webp 200w, /v2/images/c-arm-suite-400w.webp 400w, /v2/images/c-arm-suite-850w.webp 850w" sizes="(max-width: 43.0625em) 90vw, 46vw">
+  <source type="image/jpeg" srcset="/v2/images/c-arm-suite-200w.jpeg 200w, /v2/images/c-arm-suite-400w.jpeg 400w, /v2/images/c-arm-suite-850w.jpeg 850w" sizes="(max-width: 43.0625em) 90vw, 46vw">
+      <img src="/v2/images/c-arm-suite-200w.jpeg" width="850" height="566" alt="The C-arm X-ray room at Dr. Yoo Rehab Clinic" loading="lazy" decoding="async">
+    </picture>
+        <canvas class="scene photo-lens__scene" data-scene="lens" aria-hidden="true"></canvas>
+      </span>
+      <span class="imaging__body">
+        <span class="imaging__name">C-arm X-ray</span>
+        <span class="imaging__gain">Guides the needle to the exact level</span>
+        <span class="imaging__use">Spine: epidurals, nerve and facet blocks</span>
+      </span>
+    </a>
+  </li>
+  <li class="imaging__item">
+    <a class="imaging__link" href="/v2/treatments/musculoskeletal-ultrasound/">
+      <span class="imaging__media photo-lens">
+        <picture class="imaging__photo">
+      <source type="image/webp" srcset="/v2/images/knee-ultrasound-200w.webp 200w, /v2/images/knee-ultrasound-400w.webp 400w, /v2/images/knee-ultrasound-850w.webp 850w, /v2/images/knee-ultrasound-1920w.webp 1920w" sizes="(max-width: 43.0625em) 90vw, 46vw">
+  <source type="image/jpeg" srcset="/v2/images/knee-ultrasound-200w.jpeg 200w, /v2/images/knee-ultrasound-400w.jpeg 400w, /v2/images/knee-ultrasound-850w.jpeg 850w, /v2/images/knee-ultrasound-1920w.jpeg 1920w" sizes="(max-width: 43.0625em) 90vw, 46vw">
+      <img src="/v2/images/knee-ultrasound-200w.jpeg" width="1920" height="1280" alt="Dr. Yoo checking a knee with ultrasound" loading="lazy" decoding="async">
+    </picture>
+        <canvas class="scene photo-lens__scene" data-scene="sono" aria-hidden="true"></canvas>
+      </span>
+      <span class="imaging__body">
+        <span class="imaging__name">Ultrasound</span>
+        <span class="imaging__gain">Shows the joint live, with no radiation</span>
+        <span class="imaging__use">Joints: joint injections and PRP</span>
+      </span>
     </a>
   </li>
 </ul>
@@ -959,7 +1223,7 @@
      band, no photograph, and moved down to where practical detail belongs.
      ============================================================ -->
 <section class="section container" data-pulse-section="visit">
-  <div class="visit bleed-mobile">
+  <div class="visit visit--photo bleed-mobile">
     <div class="visit__col">
       <h2 class="visit__title">Opening hours</h2>
       <ul class="hours-list">
@@ -991,6 +1255,12 @@
 
       </div>
     </div>
+
+    <div class="visit__photo"><picture class="">
+      <source type="image/webp" srcset="/v2/images/building-200w.webp 200w, /v2/images/building-400w.webp 400w, /v2/images/building-850w.webp 850w, /v2/images/building-1920w.webp 1920w" sizes="(max-width: 62.4375em) 1px, 34vw">
+  <source type="image/jpeg" srcset="/v2/images/building-200w.jpeg 200w, /v2/images/building-400w.jpeg 400w, /v2/images/building-850w.jpeg 850w, /v2/images/building-1920w.jpeg 1920w" sizes="(max-width: 62.4375em) 1px, 34vw">
+      <img src="/v2/images/building-200w.jpeg" width="1920" height="1080" alt="" loading="lazy" decoding="async">
+    </picture></div>
   </div>
 </section>
 
@@ -1059,6 +1329,8 @@
   ]
 }
 </script>
+
+<script defer="" src="/v2/assets/js/scenes.js?v=e95866ab"></script>
 
 </main>
         <!-- ============================================ -->

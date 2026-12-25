@@ -124,10 +124,25 @@
   /* The frosted material used by the translucent variants. */
   --glass-blur: blur(16px) saturate(1.6);
 
+  /* The panel surface, shared by every card, quote, certificate and note.
+     Same reasoning as the controls above: a neutral hairline and one wide soft
+     shadow. It replaces a mix of 2px tinted borders and 3px coloured bars down
+     the left edge, which read as drawn boxes. */
+  --pane-fill: linear-gradient(180deg, #ffffff 0%, #fafcfe 100%);
+  --pane-rim: rgb(16 33 54 / 0.08);
+  --pane-rim-hover: rgb(44 102 177 / 0.28);
+  --pane-shadow: 0 1px 2px rgb(16 33 54 / 0.03),
+    0 18px 36px -28px rgb(16 33 54 / 0.32);
+  --pane-shadow-hover: 0 1px 2px rgb(16 33 54 / 0.04),
+    0 26px 44px -26px rgb(16 33 54 / 0.42);
+  /* The brand blue as a lit surface, for the credentials bar and the closing
+     panel. Starts and ends close enough to --primary to still be it. */
+  --brand-fill: linear-gradient(120deg, #3273c4 0%, var(--color-2) 45%, #24518f 100%);
+
   /* --- Forms ---------------------------------------------------------- */
   --field-height: 50px;
   --field-radius: 12px;
-  --field-border-width: 2px;
+  --field-border-width: 1px;
 
   /* --- Layout --------------------------------------------------------- */
   --container-max: 1290px;

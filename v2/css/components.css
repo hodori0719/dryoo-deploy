@@ -431,20 +431,21 @@
   align-items: center;
   gap: 16px;
   padding: 18px 16px;
-  border: 2px solid var(--surface-tint);
+  border: 1px solid var(--pane-rim);
   border-radius: var(--radius-panel);
-  background-color: var(--surface-tint);
+  background: var(--pane-fill);
+  box-shadow: var(--pane-shadow);
   text-align: left;
   text-decoration: none;
   color: inherit;
-  transition: background-color var(--transition), border-color var(--transition),
+  transition: box-shadow var(--transition), border-color var(--transition),
     transform var(--transition);
 }
 
 .card:hover,
 .card:focus-visible {
-  background-color: var(--surface);
-  border-color: var(--primary);
+  border-color: var(--pane-rim-hover);
+  box-shadow: var(--pane-shadow-hover);
   color: inherit;
 }
 
@@ -660,13 +661,19 @@
     gap: 3.5rem;
   }
 
-  /* Side by side, the image sets the row's height, so a portrait source
-     leaves the copy stranded in the middle of a very tall column — the gym
-     photo came in at 685px against 364px of copy. This holds every feature
-     image to a band and crops rather than letterboxes, so the shape of the
-     source stops deciding the layout. Landscape sources never reach it. */
+  /* Side by side, the copy sets the row's height and the picture fills it.
+     The other way round, a picture shorter than the copy leaves a hole above
+     and below itself, and a taller one strands the copy in the middle. */
+  .feature__media {
+    position: relative;
+    align-self: stretch;
+    min-height: 21rem;
+  }
+
   .feature__media img {
-    max-height: 30rem;
+    position: absolute;
+    inset: 0;
+    height: 100%;
     object-fit: cover;
   }
 
@@ -806,9 +813,10 @@
   flex-direction: column;
   gap: 0.875rem;
   padding: 1.5rem;
-  border: 2px solid var(--surface-tint);
+  border: 1px solid var(--pane-rim);
   border-radius: var(--radius-panel);
-  background-color: var(--surface-tint);
+  background: var(--pane-fill);
+  box-shadow: var(--pane-shadow);
 }
 
 .review__quote {
@@ -874,7 +882,7 @@
   grid-template-columns: 1fr;
   padding: 40px 25px;
   border-radius: var(--radius-panel);
-  background-color: var(--primary);
+  background: var(--primary) var(--brand-fill);
   color: #fff;
   text-align: center;
 }
@@ -1280,8 +1288,8 @@
 .prose blockquote {
   margin: 0;
   padding: 18px 25px;
-  border-left: 4px solid var(--primary);
-  border-radius: 0 var(--field-radius) var(--field-radius) 0;
+  border: 1px solid var(--pane-rim);
+  border-radius: var(--field-radius);
   background-color: var(--surface-tint);
   font-style: italic;
 }
@@ -1308,7 +1316,7 @@
   font-size: var(--h4);
   padding-bottom: 12px;
   margin-bottom: 20px;
-  border-bottom: 2px solid var(--border);
+  border-bottom: 1px solid var(--border);
 }
 
 .sidebar__list {
@@ -1398,7 +1406,8 @@
   .card-grid.bleed-mobile .review {
     border-radius: 0;
     border: 0;
-    background-color: var(--surface);
+    box-shadow: none;
+    background: var(--surface);
     padding-inline: 5vw;
   }
 
@@ -2985,11 +2994,13 @@ main [id] {
 /* The money sentence. A bar rather than a paragraph, because a reader
    skimming for "what does this cost me" has to be able to find it without
    reading the copy above it — and because it must not be mistaken for more
-   body text. The left rule is the whole device; it is the same idiom as a
-   pull quote and it costs three declarations. */
+   body text. A faint wash of the panel's own text colour, so it works on the
+   navy panel and the pale ones alike. */
 .spotlight__note {
-  padding: 0.75rem 0 0.75rem 0.875rem;
-  border-inline-start: 3px solid;
+  padding: 0.75rem 1rem;
+  border: 1px solid color-mix(in srgb, currentColor 14%, transparent);
+  border-radius: 12px;
+  background: color-mix(in srgb, currentColor 5%, transparent);
   margin-bottom: 1.25rem;
   font-size: 0.9375rem;
   line-height: 1.5;
@@ -3092,7 +3103,8 @@ main [id] {
    on the panel tint and not on white: 4.7:1 there, still AA, against 7.5:1
    for the body copy beside it. */
 .spotlight--offer .spotlight__note {
-  border-color: var(--accent-warm);
+  border-color: color-mix(in srgb, var(--accent-warm) 28%, transparent);
+  background: color-mix(in srgb, var(--accent-warm) 7%, #fff);
   padding-inline-end: 1rem;
   color: color-mix(in srgb, var(--color-3) 82%, transparent);
 }
@@ -3296,98 +3308,142 @@ main [id] {
   }
 }
 
-/* --------------------------------------------------------------------------
-   Area card — photograph, heading, and the conditions it covers
+@media only screen and (min-width: 43.125em) {
+  .steps__list:has(> :nth-child(3):last-child) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
 
-   Horizontal on a phone, where a stack of four full-width images would be
-   most of a screen each, and upright from tablet up. The 16:9 crop is
-   deliberate: the old tiles ran 4:3, and across four cards that difference
-   is most of a phone screen.
+/* --------------------------------------------------------------------------
+   Area card — the drawing, the heading, and the conditions it covers
+
+   A header band with the list under it in two columns. Four narrow columns
+   side by side ran to four different lengths and left the short ones hanging;
+   in two columns each card is half as tall, and the pairs that share a row
+   (14 and 15 entries, 20 and 19) come out level.
+
+   On a phone the four fold to their headers: the body map directly above has
+   already offered the common ones, and open they ran to four screens. The
+   script beside the markup does the folding, so without it they stay open.
    ----------------------------------------------------------------------- */
 
 .area-grid {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 1.25rem;
+  gap: 0.75rem;
   list-style: none;
 }
 
 .area {
-  display: grid;
-  grid-template-columns: 7.5rem minmax(0, 1fr);
-  gap: 1rem;
-  align-items: start;
   overflow: hidden;
-  /* Not stretch, which is what `normal` resolves to and what a grid does by
-     default. Each card is stretched to the tallest card in the row, and a
-     stretching grid hands that slack to its own auto-sized rows — so a card
-     with a shorter condition list pushed its picture row 10px taller than
-     its neighbours' and every heading in the row landed on a different line.
-     Packing the rows to the top keeps the four pictures and the four
-     headings on two shared baselines; the slack collects under the last
-     list item, where nobody can see it. */
-  align-content: start;
+  border-radius: 20px;
+  border: 1px solid var(--pane-rim);
+  background: var(--pane-fill);
+  box-shadow: var(--pane-shadow);
+}
+
+.area__head {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.5rem 1.1rem 0.5rem 0.6rem;
+  list-style: none;
+  cursor: pointer;
+}
+
+.area__head::-webkit-details-marker {
+  display: none;
 }
 
 .area__media {
-  display: block;
-  aspect-ratio: 1;
-  overflow: hidden;
-  border-radius: 14px;
+  flex: 0 0 6.5rem;
+  height: 4.5rem;
 }
 
+/* The drawings sit on near-white paper; lifted to white and multiplied, the
+   paper disappears into the card and only the drawing is left. */
 .area__media img,
 .area__media picture {
+  display: block;
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+
+.area__media img {
+  filter: brightness(1.07);
 }
 
 .area__title {
+  flex: 1;
   font-size: 1.0625rem;
+  line-height: 1.3;
   color: var(--color-4);
-  margin-bottom: 0.375rem;
 }
 
-/* Not bullets. A dot before each line implies an unordered set of equivalent
-   things and adds an indent this card cannot spare; a hairline between them
-   says "these are separate entries" using space that is already there. */
+.area__marker {
+  flex: none;
+  width: 0.6rem;
+  height: 0.6rem;
+  border: solid var(--primary);
+  border-width: 0 2px 2px 0;
+  transform: translateY(-2px) rotate(45deg);
+  transition: transform var(--transition);
+}
+
+.area__fold[open] .area__marker {
+  transform: translateY(2px) rotate(225deg);
+}
+
 .area__list {
   list-style: none;
-  font-size: 0.875rem;
+  padding: 0 1.1rem 0.9rem;
+  font-size: 0.9375rem;
   line-height: 1.4;
 }
 
 .area__list li {
-  padding: 0.3125rem 0;
   border-top: 1px solid var(--border);
-}
-
-.area__list li:first-child {
-  border-top: 0;
-  padding-top: 0;
+  break-inside: avoid;
 }
 
 @media only screen and (min-width: 43.125em) {
   .area-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 1.75rem;
+    gap: 1.25rem;
   }
 
-  .area {
-    grid-template-columns: 1fr;
-    gap: 0.875rem;
+  /* Nothing to fold here, so the header is a header and not a control. */
+  .area__head {
+    padding: 0.75rem 1.75rem;
+    pointer-events: none;
   }
 
   .area__media {
-    aspect-ratio: 16 / 9;
-    border-radius: 18px;
+    order: 2;
+    flex-basis: 14rem;
+    height: 8rem;
+  }
+
+  .area__title {
+    font-size: 1.375rem;
+  }
+
+  .area__marker {
+    display: none;
+  }
+
+  .area__list {
+    columns: 2;
+    column-gap: 2rem;
+    padding: 0 1.75rem 1.25rem;
+    font-size: 0.875rem;
   }
 }
 
 @media only screen and (min-width: 62.5em) {
   .area-grid {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 1.5rem;
   }
 }
@@ -3550,8 +3606,24 @@ main [id] {
   /* Two columns of rows. A single column of fifteen rows at this width runs
      a very long way down for content that is mostly two lines an entry. */
   .treatment-list {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    column-gap: 3rem;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    column-gap: 2.25rem;
+  }
+
+  .treatment {
+    grid-column: span 3;
+  }
+
+  /* An odd number starts with a row of three, so the last row is always full:
+     three is one row, five is three and two. */
+  .treatment:first-child:nth-last-child(odd),
+  .treatment:nth-child(2):nth-last-child(even),
+  .treatment:nth-child(3):nth-last-child(odd) {
+    grid-column: span 2;
+  }
+
+  .treatment:only-child {
+    grid-column: 1 / -1;
   }
 
   /* Both first-row borders have to survive the split, and the last-child
@@ -3573,12 +3645,12 @@ main [id] {
 
    The thing that is true of a whole group rather than of any entry in it: the
    money sentence under the self-pay list, the partnership under the therapy
-   list. Shaped after .spotlight__note — a rule down the leading edge rather
-   than a box — because both are the same kind of object: a sentence that has
-   to be visibly not body copy.
+   list. Shaped after .spotlight__note — a tinted hairline pane — because both
+   are the same kind of object: a sentence that has to be visibly not body
+   copy.
 
    The tone colour is the only difference between the two variants, and it is
-   set once as a custom property so the icon and the rule cannot drift apart.
+   set once as a custom property so the icon and the pane cannot drift apart.
    ----------------------------------------------------------------------- */
 
 .callout {
@@ -3588,10 +3660,13 @@ main [id] {
   gap: 0.75rem;
   margin-top: 1.5rem;
   padding: 0.9375rem 1.0625rem;
-  border: 1px solid var(--border);
-  border-inline-start: 3px solid var(--callout-accent);
-  border-radius: 12px;
-  background-color: var(--surface-tint);
+  border: 1px solid color-mix(in srgb, var(--callout-accent) 20%, transparent);
+  border-radius: 14px;
+  background: linear-gradient(
+    100deg,
+    color-mix(in srgb, var(--callout-accent) 8%, #fff) 0%,
+    #fff 100%
+  );
 }
 
 /* Amber, the same amber as .treatment__tag — a row wearing the pill and a
@@ -3733,6 +3808,27 @@ main [id] {
   font-size: 0.9375rem;
   line-height: 1.55;
   margin-bottom: 0;
+}
+
+/* On a desktop the heading stands beside the questions rather than centred over
+   a column with a third of the page empty on either side of it. */
+@media only screen and (min-width: 62.5em) {
+  .section:has(> .section-heading + .faq) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+    gap: 1.5rem clamp(2.5rem, 5vw, 5rem);
+    align-items: start;
+  }
+
+  .section > .section-heading:has(+ .faq) {
+    margin: 0.75rem 0 0;
+    text-align: left;
+  }
+
+  .section > .section-heading + .faq {
+    max-width: none;
+    margin: 0;
+  }
 }
 
 /* --------------------------------------------------------------------------
@@ -3884,12 +3980,35 @@ main [id] {
   .link-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+
+  .link-card:nth-child(odd):last-child {
+    grid-column: 1 / -1;
+  }
 }
 
+/* Three across, and whatever does not divide by three finishes in halves, so
+   no row ends in an empty cell: 4 is two and two, 5 three and two, 7 three,
+   two and two. */
 @media only screen and (min-width: 62.5em) {
   .link-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(6, minmax(0, 1fr));
     gap: 1rem;
+  }
+
+  .link-card,
+  .link-card:nth-child(odd):last-child {
+    grid-column: span 2;
+  }
+
+  .link-card:nth-child(3n + 1):nth-last-child(2),
+  .link-card:nth-child(3n + 2):last-child,
+  .link-card:nth-child(3n + 1):nth-last-child(4),
+  .link-card:nth-child(3n + 1):nth-last-child(4) ~ .link-card {
+    grid-column: span 3;
+  }
+
+  .link-card:only-child {
+    grid-column: 1 / -1;
   }
 }
 
@@ -3898,6 +4017,8 @@ main [id] {
    0.875rem where two or three are links and the rest are not, and colour
    alone at that size is a difference a reader has to hunt for. */
 .area__link {
+  display: block;
+  padding: 0.4375rem 0;
   color: var(--color-1);
   text-decoration: underline;
   text-decoration-color: var(--border);
@@ -4140,6 +4261,26 @@ main [id] {
   .flagship-hero__grid {
     grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.98fr);
   }
+
+  /* The photograph runs the height of the copy, with the doctor's line
+     closing the column under it. */
+  .flagship-hero__grid .flagship-hero__visual {
+    align-self: stretch;
+    grid-template-rows: minmax(0, 1fr) auto;
+  }
+
+  .flagship-hero__visual .flagship-hero__stage {
+    position: relative;
+  }
+
+  .flagship-hero__stage picture,
+  .flagship-hero__stage img.flagship-hero__art,
+  .flagship-hero__stage .flagship-hero__art img {
+    position: absolute;
+    inset: 0;
+    height: 100%;
+    object-fit: cover;
+  }
 }
 
 .flagship-crumb {
@@ -4266,9 +4407,11 @@ main [id] {
 }
 
 .flagship-hero__note {
-  margin: 1rem 0 0;
-  padding-inline-start: 0.85rem;
-  border-inline-start: 2px solid #70f0c2;
+  margin: 1.1rem 0 0;
+  padding: 0.7rem 0.95rem;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.07);
   font-size: 0.84rem;
   line-height: 1.55;
   color: rgba(255, 255, 255, 0.8);
@@ -4311,7 +4454,7 @@ main [id] {
   height: 2.75rem;
   border-radius: 50%;
   object-fit: cover;
-  border: 2px solid rgba(112, 240, 194, 0.65);
+  border: 1px solid rgba(255, 255, 255, 0.5);
   flex-shrink: 0;
   background: #eef6ff;
 }
@@ -4340,7 +4483,7 @@ main [id] {
 .flagship-masthead .credentials {
   margin: 0;
   border-radius: 0;
-  background-color: var(--primary);
+  background: var(--primary) var(--brand-fill);
   padding: 18px 16px 20px;
 }
 
@@ -4516,8 +4659,6 @@ main [id] {
 
 .editorial-hero__caption {
   margin-top: 0.6rem;
-  padding-inline-start: 0.7rem;
-  border-inline-start: 2px solid var(--accent-mint-deep);
   font-size: 0.84rem;
   line-height: 1.48;
   color: color-mix(in srgb, var(--color-3) 80%, transparent);
@@ -4640,9 +4781,32 @@ main [id] {
 
 .figure-block--diagram .figure-block__caption {
   margin-top: 0.85rem;
-  padding-inline-start: 0.8rem;
-  border-inline-start: 3px solid var(--accent-mint-deep);
   max-width: 72ch;
+}
+
+/* The drawings are square-ish and the panel is wide, so on a desktop the
+   caption stands beside the picture instead of under a band of empty tint. */
+@media only screen and (min-width: 62.5em) {
+  .figure-block--diagram:has(.figure-block__caption) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 3rem;
+    align-items: center;
+    padding-inline-end: 3rem;
+  }
+
+  .figure-block--diagram:has(.figure-block__caption) img {
+    max-height: none;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+  }
+
+  .figure-block--diagram .figure-block__caption {
+    margin: 0;
+    font-size: clamp(1.125rem, 1.6vw, 1.375rem);
+    line-height: 1.5;
+    color: var(--color-4);
+  }
 }
 
 /* --- Bento Cards Grid ---------------------------------------------------- */
@@ -4653,12 +4817,22 @@ main [id] {
 }
 
 @media only screen and (min-width: 43.125em) {
+  /* Flex rather than a grid: the last row stretches to fill itself, and keeps
+     doing so when the guide search hides cards from the middle of the list. */
   .bento-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    display: flex;
+    flex-wrap: wrap;
     gap: 1.1rem;
   }
-  .bento-grid--3 {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+  .bento-grid > * {
+    flex: 1 1 calc(50% - 1.1rem);
+  }
+}
+
+@media only screen and (min-width: 62.5em) {
+  .bento-grid--3 > * {
+    flex-basis: calc(33.333% - 1.1rem);
   }
 }
 
@@ -4873,7 +5047,6 @@ main [id] {
 
   .cmp-table tbody td.is-highlight {
     background: color-mix(in srgb, var(--accent-mint-deep) 8%, var(--surface));
-    border-inline-start: 3px solid var(--accent-mint-deep);
   }
 
   .cmp-table tbody td.is-highlight::before {
@@ -4928,9 +5101,10 @@ main [id] {
 
 .v-timeline__card {
   padding: 1rem 1.15rem;
-  border-radius: 14px;
-  background: var(--surface);
-  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--pane-fill);
+  border: 1px solid var(--pane-rim);
+  box-shadow: var(--pane-shadow);
 }
 
 .v-timeline__phase {
@@ -5053,6 +5227,56 @@ main [id] {
   margin: 0;
 }
 
+@media only screen and (min-width: 43.125em) and (max-width: 62.4375em) {
+  .ix-widget__tabs {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .ix-widget__tab:nth-child(odd):last-child {
+    grid-column: 1 / -1;
+  }
+}
+
+/* On a desktop the question and its choices stand beside the answer. Stacked,
+   three short lines were spread across a panel 1290px wide. */
+@media only screen and (min-width: 62.5em) {
+  .ix-widget {
+    display: grid;
+    grid-template-columns: minmax(18rem, 5fr) minmax(0, 8fr);
+    grid-template-rows: auto 1fr;
+    column-gap: clamp(2rem, 3.5vw, 3.5rem);
+  }
+
+  .ix-widget__tabs {
+    flex-direction: column;
+    flex-wrap: nowrap;
+    margin-bottom: 0;
+  }
+
+  .ix-widget__panels {
+    display: grid;
+    grid-column: 2;
+    grid-row: 1 / span 2;
+  }
+
+  .ix-widget__panel:not([hidden]) {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 2rem 2.25rem;
+  }
+
+  .ix-widget__panel-title {
+    font-size: 1.375rem;
+  }
+
+  .ix-widget__panel-text,
+  .ix-widget__fact dd {
+    font-size: 1rem;
+  }
+}
+
 /* Flat hairline-separated facts — avoids nested card-inside-card clutter */
 .ix-widget__facts {
   display: grid;
@@ -5071,8 +5295,7 @@ main [id] {
 }
 
 .ix-widget__fact {
-  padding-inline-start: 0.75rem;
-  border-inline-start: 2px solid color-mix(in srgb, var(--accent-mint-deep) 55%, transparent);
+  min-width: 0;
 }
 
 .ix-widget__fact dt {
@@ -5239,3 +5462,534 @@ main [id] {
 
 
 
+
+/* ==========================================================================
+   Photographs, cut-outs and drawn scenes
+
+   The rule across the site: photographs lead, and a drawing appears beside one
+   only where it explains something the photograph cannot. Canvases are drawn by
+   src/assets/js/scenes.js and get their box here.
+   ========================================================================== */
+.scene {
+  display: block;
+  width: 100%;
+}
+
+/* --- Home: the portrait --------------------------------------------------- */
+.hero--cutout {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  background:
+    radial-gradient(38rem 30rem at 73% 62%, rgb(217 255 224 / 0.85), rgb(217 255 224 / 0) 70%),
+    radial-gradient(46rem 34rem at 96% 0%, rgb(143 196 245 / 0.3), rgb(143 196 245 / 0) 72%),
+    linear-gradient(180deg, #f7fafd 0%, #eef5fc 100%);
+}
+
+.hero__portrait {
+  position: relative;
+  container-type: inline-size;
+  width: 100%;
+  margin: 0;
+}
+
+.hero__portrait img {
+  height: auto;
+  margin-inline: auto;
+}
+
+.hero__portrait picture {
+  margin-inline: auto;
+}
+
+/* The name floats high in the open corner, straight on the light behind him.
+   Two things keep it calm. It is level with his hair, where the outline of the
+   head curves away, and never with the face or neck: a line of type at throat
+   height points at the throat. And it is set flush to the outer margin, the
+   same distance from the edge of the panel as the headline is on the other
+   side, so it belongs to the frame and its ragged side faces him. He
+   stays dead centre: the name is kept small enough to fit the corner, sized
+   from the picture (cqi), and never moves him to make room. */
+.hero__name {
+  position: absolute;
+  top: 3.5%;
+  right: 0;
+  text-align: right;
+  display: grid;
+  gap: 0.15em;
+  font-size: clamp(0.6875rem, 2.5cqi, 0.875rem);
+  font-weight: 500;
+  line-height: 1.35;
+  white-space: nowrap;
+  color: var(--color-3);
+}
+
+.hero__name strong {
+  margin-bottom: 0.1em;
+  font-size: clamp(0.8125rem, 3.4cqi, 1.1875rem);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  color: var(--primary);
+}
+
+/* Phones set the name and the copy beside him instead: see home.css. */
+
+@media only screen and (max-width: 62.4375em) {
+  .hero--cutout {
+    background:
+      radial-gradient(20rem 18rem at 50% 78%, rgb(217 255 224 / 0.9), rgb(217 255 224 / 0) 72%),
+      linear-gradient(180deg, #f7fafd 0%, #eaf3fc 100%);
+  }
+}
+
+/* --- Home: the drawings on the three cards --------------------------------- */
+.card__art {
+  flex: 0 0 7rem;
+  width: 7rem;
+  height: 7rem;
+  overflow: hidden;
+  border-radius: 16px;
+}
+
+.card__art img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.card__art img {
+  object-fit: cover;
+  transition: transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.card--art:hover .card__art img {
+  transform: scale(1.035);
+}
+
+@media only screen and (min-width: 43.125em) {
+  .card.card--art {
+    flex-direction: column;
+    height: 100%;
+    overflow: hidden;
+    align-items: stretch;
+    gap: 0;
+    padding: 0 0 1.75rem;
+    text-align: left;
+  }
+
+  .card--art .card__art {
+    flex: none;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 2;
+    border-radius: 0;
+    margin-bottom: 1.4rem;
+  }
+
+  .card--art .card__body {
+    padding: 0 1.75rem;
+  }
+}
+
+/* Three across from a tablet up: two across left the third on a row alone. */
+@media only screen and (min-width: 43.125em) and (max-width: 62.4375em) {
+  .card-grid--art {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .card-grid--art .chev {
+    display: none;
+  }
+
+  .card--art .card__body {
+    padding: 0 1.1rem;
+  }
+}
+
+/* --- A photograph with what the screen shows ------------------------------ */
+.photo-lens {
+  position: relative;
+}
+
+.photo-lens__scene {
+  position: absolute;
+  left: 4%;
+  bottom: 5%;
+  width: 34%;
+  height: auto;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  filter: drop-shadow(0 12px 22px rgb(16 33 54 / 0.3));
+}
+
+/* --- Closing panel, with Dr. Yoo ------------------------------------------ */
+.cta.cta--doctor {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding-bottom: 0;
+}
+
+.cta__scene {
+  position: absolute;
+  z-index: -1;
+  inset: auto 0 0;
+  height: 11rem;
+  border-radius: inherit;
+}
+
+.cta__doctor {
+  display: block;
+  width: min(68%, 17rem);
+  height: auto;
+  margin: 1.75rem auto 0;
+}
+
+@media only screen and (min-width: 62.5em) {
+  /* He stands a little taller than the panel. The section above gives up that
+     much of its gap so nothing is crowded. */
+  .cta.cta--doctor {
+    overflow: visible;
+    min-height: 21rem;
+    margin-top: 5.5rem;
+    padding: 3rem 26rem 3.25rem 5rem;
+    text-align: left;
+  }
+
+  .cta--doctor .cta__text {
+    margin-inline: 0;
+    max-width: 50ch;
+  }
+
+  .cta--doctor .cta__actions {
+    justify-content: flex-start;
+  }
+
+  .cta__doctor {
+    position: absolute;
+    right: 3.5rem;
+    bottom: 0;
+    width: 20.5rem;
+    margin: 0;
+  }
+}
+
+/* --- Treatments: body map ------------------------------------------------ */
+.bodymap {
+  display: grid;
+  overflow: hidden;
+  margin-bottom: 2.5rem;
+  border-radius: var(--radius-panel);
+  background: linear-gradient(150deg, #e3effb 0%, var(--surface-tint) 60%, #e9f9f0 100%);
+}
+
+.bodymap__figure {
+  position: relative;
+  width: min(100%, 21rem);
+  aspect-ratio: 460 / 720;
+  margin: 1rem auto 0;
+}
+
+.bodymap__figure .scene {
+  height: 100%;
+}
+
+/* The dot is drawn on the canvas; this is only the target, and is as large as
+   its neighbours allow. */
+.bodymap__spot {
+  position: absolute;
+  width: 2.75rem;
+  height: 2.75rem;
+  margin: -1.375rem 0 0 -1.375rem;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  cursor: pointer;
+}
+
+.bodymap__spot:focus-visible {
+  outline: 3px solid var(--primary);
+  outline-offset: 2px;
+}
+
+.bodymap__head {
+  padding: 1.5rem 1.25rem 0;
+}
+
+.bodymap__panels {
+  padding: 1rem 1.25rem 1.5rem;
+}
+
+.bodymap__name {
+  margin-bottom: 0.5rem;
+  font-size: var(--h3);
+  color: var(--color-4);
+}
+
+.bodymap__list {
+  list-style: none;
+}
+
+.bodymap__list li + li {
+  border-top: 1px solid rgb(16 33 54 / 0.1);
+}
+
+.bodymap__link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.8rem 0;
+  color: var(--text);
+}
+
+.bodymap__label,
+.bodymap__text {
+  display: block;
+}
+
+.bodymap__label {
+  font-weight: 700;
+  color: var(--color-4);
+}
+
+.bodymap__text {
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.bodymap__link:hover .bodymap__label {
+  color: var(--primary);
+}
+
+@media only screen and (min-width: 62.5em) {
+  .bodymap {
+    grid-template-columns: 26rem minmax(0, 1fr);
+    grid-template-rows: 1fr auto auto 1fr;
+  }
+
+  .bodymap__head {
+    grid-area: 2 / 2;
+    padding: 0 3rem 0 1rem;
+  }
+
+  .bodymap__figure {
+    grid-area: 1 / 1 / -1;
+    align-self: center;
+    width: 23rem;
+    margin: 1.25rem auto;
+  }
+
+  /* Tall enough for the longest list, so moving between spots does not resize
+     the panel under the pointer. */
+  .bodymap__panels {
+    grid-area: 3 / 2;
+    min-height: 23.5rem;
+    padding: 1.5rem 3rem 0 1rem;
+  }
+}
+
+/* --- Treatments: the two kinds of live imaging ---------------------------- */
+.imaging {
+  display: grid;
+  gap: 1.25rem;
+  margin-top: 2rem;
+  list-style: none;
+}
+
+.imaging__item {
+  display: grid;
+}
+
+.imaging__link {
+  display: block;
+  overflow: hidden;
+  border: 1px solid var(--pane-rim);
+  border-radius: var(--radius-panel);
+  background: var(--pane-fill);
+  box-shadow: var(--pane-shadow);
+  color: var(--text);
+  transition: border-color var(--transition), box-shadow var(--transition);
+}
+
+.imaging__link:hover {
+  border-color: var(--pane-rim-hover);
+  box-shadow: var(--pane-shadow-hover);
+  color: var(--text);
+}
+
+.imaging__media {
+  display: block;
+}
+
+.imaging__photo,
+.imaging__photo img {
+  display: block;
+  width: 100%;
+}
+
+.imaging__photo img {
+  aspect-ratio: 16 / 10;
+  height: auto;
+  object-fit: cover;
+}
+
+.imaging__body {
+  display: block;
+  padding: 1.25rem 1.5rem 1.5rem;
+}
+
+.imaging__name,
+.imaging__gain,
+.imaging__use {
+  display: block;
+  line-height: 1.45;
+}
+
+.imaging__name {
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.imaging__gain {
+  font-size: var(--h4);
+  font-weight: 700;
+  color: var(--color-4);
+}
+
+.imaging__use {
+  margin-top: 0.25rem;
+}
+
+@media only screen and (min-width: 43.125em) {
+  .imaging {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* --- About: training, with the portrait ----------------------------------- */
+.path {
+  display: grid;
+  gap: 1.75rem;
+}
+
+.path__portrait {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  overflow: hidden;
+  height: 20rem;
+  border-radius: var(--radius-panel);
+  background:
+    radial-gradient(24rem 20rem at 50% 45%, rgb(217 255 224 / 0.75), rgb(217 255 224 / 0) 72%),
+    linear-gradient(170deg, #cfe1f5 0%, #9dc0ea 100%);
+}
+
+.path__portrait img {
+  align-self: flex-start;
+  width: min(66%, 18rem);
+  height: auto;
+  margin-top: 1.75rem;
+}
+
+@media only screen and (min-width: 62.5em) {
+  .path {
+    grid-template-columns: 25rem minmax(0, 1fr);
+    gap: 4rem;
+    align-items: stretch;
+  }
+
+  /* As tall as the list beside it: the picture is taken out of the flow so it
+     cannot set the height itself. */
+  .path__portrait {
+    position: relative;
+    container-type: size;
+    height: auto;
+    min-height: 30rem;
+  }
+
+  .path__portrait img {
+    position: absolute;
+    top: 2.5rem;
+    left: 50%;
+    /* Never shorter than the panel, or the foot of the cut-out would show. */
+    width: max(20rem, calc((100cqh - 2.5rem) / 1.9));
+    max-width: none;
+    margin: 0;
+    transform: translateX(-50%);
+  }
+}
+
+/* --- Car accidents: the steps as a storyboard ----------------------------- */
+.v-timeline--board {
+  gap: 1.75rem;
+}
+
+.v-timeline--board::before {
+  display: none;
+}
+
+.v-timeline--board .v-timeline__item {
+  display: block;
+}
+
+.v-timeline__scene {
+  height: 12.5rem;
+  border-radius: 20px;
+}
+
+.v-timeline--board .v-timeline__marker {
+  margin: -1rem 0 0.75rem 1.1rem;
+}
+
+.v-timeline--board .v-timeline__card {
+  padding: 0 0.25rem;
+  border: 0;
+  background: none;
+  box-shadow: none;
+}
+
+@media only screen and (min-width: 43.125em) {
+  .v-timeline--board {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2.25rem 1.25rem;
+  }
+}
+
+@media only screen and (min-width: 62.5em) {
+  .v-timeline--board {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+/* --- Entrance ------------------------------------------------------------- */
+/* Panels settle into place as they scroll in. Browser-native, so nothing is
+   hidden where it is unsupported, and nothing moves for a reader who has asked
+   for less motion. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .card,
+    .review,
+    .cert,
+    .imaging__item,
+    .bodymap,
+    .path__portrait,
+    .feature__media,
+    .home-blend,
+    .contact-panel,
+    .v-timeline--board .v-timeline__item {
+      animation: settle linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 45%;
+    }
+
+    @keyframes settle {
+      from {
+        opacity: 0.35;
+        transform: translateY(18px);
+      }
+    }
+  }
+}

@@ -51,6 +51,8 @@
    enhancement layered on top of it, so a browser that cannot paint gradient
    text still gets the headline as designed. */
 .hero__title mark {
+  /* Never "pain-" at the end of one line and "free" on the next. */
+  white-space: nowrap;
   background: none;
   color: var(--primary);
 }
@@ -375,7 +377,7 @@
 /* --- Credentials bar ----------------------------------------------------- */
 
 .credentials {
-  background-color: var(--primary);
+  background: var(--primary) var(--brand-fill);
   border-radius: 0 0 var(--radius-panel) var(--radius-panel);
   padding: 20px 10px 30px;
 }
@@ -482,9 +484,110 @@
   }
 }
 
+/* Phones: every line here costs a visitor part of their first screen, so the
+   spacing is considered and the six seals share one row. One centred axis, in
+   the same order and the same few styles as the desktop panel: headline, line of
+   credentials, paragraph, then him, whole. The height comes out of the size of
+   the portrait, never out of the figure or the words. At this size there is open
+   light on both sides of him, and his name floats in it level with his forehead,
+   never his neck. */
+@media only screen and (max-width: 43.0625em) {
+  .masthead .hero {
+    padding-top: 24px;
+  }
+
+  .masthead .hero__title {
+    margin-bottom: 12px;
+  }
+
+  .masthead .hero__subtitle {
+    margin: 0 auto 10px;
+  }
+
+  .masthead .hero__text {
+    margin: 0 auto;
+    line-height: 1.5;
+    text-wrap: balance;
+  }
+
+  .masthead .hero__content {
+    padding-bottom: 20px;
+  }
+
+  .masthead .hero__portrait picture {
+    display: block;
+    width: 62%;
+  }
+
+  .masthead .hero__portrait img {
+    width: 100%;
+  }
+
+  /* The name alone: the line of credentials above already says the rest. It is
+     centred in the light between his head and the margin, so a short name and a
+     long one both sit in the same place. */
+  .masthead .hero__name {
+    top: 9%;
+    right: 0;
+    left: 61%;
+    justify-items: center;
+  }
+
+  .masthead .hero__name span {
+    display: none;
+  }
+
+  .masthead .hero__name strong {
+    margin: 0;
+    font-size: clamp(0.8125rem, 3.85vw, 1.375rem);
+  }
+
+  .masthead .credentials {
+    padding-block: 12px;
+  }
+
+  .masthead .credentials__list {
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .masthead .credentials__item {
+    flex: 0 1 auto;
+    min-width: 0;
+  }
+
+  .masthead .credentials__item img {
+    width: auto;
+    height: clamp(30px, 8.7vw, 52px);
+    max-width: 17vw;
+  }
+}
+
+/* Six facts in two columns, the full width of the copy. As chips they wrapped
+   to three ragged rows beside a photograph twice their height. */
 .home-perks-feature .perks {
-  justify-content: flex-start;
-  margin-top: 1.25rem;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 1.5rem;
+  margin-top: 0.75rem;
+}
+
+.home-perks-feature .perk {
+  padding: 0.8rem 0;
+  border: 0;
+  border-top: 1px solid var(--border);
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  white-space: normal;
+}
+
+@media only screen and (min-width: 62.5em) {
+  .home-perks-feature .perk {
+    padding: 1.15rem 0;
+    font-size: 1.0625rem;
+  }
 }
 
 /* --------------------------------------------------------------------------
@@ -689,3 +792,61 @@
 
 
 
+
+/* Small laptops: less panel padding, so the portrait keeps its size beside a
+   headline that now runs to four lines. */
+@media only screen and (min-width: 62.5em) and (max-width: 79.9375em) {
+  .hero {
+    padding-inline: 48px 32px;
+  }
+
+  .hero__inner {
+    grid-template-columns: 1.05fr 1fr;
+    gap: 1.5rem;
+  }
+
+  .hero__content {
+    padding-top: 1.5rem;
+  }
+}
+
+/* At the narrow end the headline drops a step, which brings it from four lines
+   to three, and the portrait overhangs its column by the same amount
+   on each side so it still stands as tall as the copy. */
+@media only screen and (min-width: 62.5em) and (max-width: 74.9375em) {
+  .hero__title {
+    font-size: 2.7rem;
+  }
+
+  .hero__portrait {
+    width: 118%;
+    margin-inline: -9%;
+  }
+
+  /* The picture overhangs its column evenly; the name keeps to the margin. */
+  .hero__portrait .hero__name {
+    right: 5%;
+  }
+}
+
+/* Short screens: a 13-inch laptop shows about 700px of page. The space above
+   the headline is what gives, so the call button and the tops of the board
+   seals are on the first screen. */
+@media only screen and (min-width: 62.5em) and (max-height: 52em) {
+  .masthead {
+    margin-top: 1rem;
+  }
+
+  .hero {
+    padding-top: 1.75rem;
+  }
+
+  .hero__content {
+    padding-top: 1.25rem;
+    padding-bottom: 1.75rem;
+  }
+
+  .masthead .credentials {
+    padding-block: 1.375rem;
+  }
+}
