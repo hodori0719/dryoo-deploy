@@ -57,7 +57,7 @@
         <link rel="preload" as="font" type="font/woff2"
               href="/assets/fonts/pretendard-ko-core.woff2" crossorigin>
         <link rel="stylesheet" href="/css/korean.css?v=a0e2fb6c">
-        <link rel="stylesheet" href="/css/pages.css?v=e834c03c">
+        <link rel="stylesheet" href="/css/pages.css?v=d08fe430">
         <script type="application/ld+json">
         {
           "@context": "https://schema.org",
@@ -470,6 +470,53 @@
       <p>그 보람을 이제 고향과 같은 한인사회에서 찾아보려 합니다. 대학병원에서 해 오던 진료를 여기 뉴저지 한인타운에서 환자분 한 분 한 분께 그대로 해 드리겠습니다.</p>
     </div>
   </div>
+</section>
+
+<!-- ============================================================
+     Intro film
+
+     Hosted here rather than embedded from YouTube, so nothing is sent to a
+     third party from a medical site. Nothing but the poster loads until
+     someone presses play. The large button needs the script; without it the
+     browser's own controls still work.
+     ============================================================ -->
+
+<section class="section container film" data-pulse-section="film">
+  <div class="section-heading section-heading--start film__heading">
+    <h2 class="section-heading__title">병원 소개 영상</h2>
+    <p class="section-heading__text">1분 22초 · 음악과 자막</p>
+  </div>
+  <div class="film__frame">
+    <video class="film__video" controls playsinline preload="none" width="1280" height="720" poster="/assets/film/dryoo-intro-kr.jpg" aria-label="병원 소개 영상">
+      <source src="/assets/film/dryoo-intro-kr.mp4" type="video/mp4">
+    </video>
+    <button class="film__play" type="button" aria-label="영상 재생" hidden>
+      <svg viewBox="0 0 24 24" width="34" height="34" aria-hidden="true"><path d="M8 5.2v13.6a.8.8 0 0 0 1.2.7l11-6.8a.8.8 0 0 0 0-1.4l-11-6.8a.8.8 0 0 0-1.2.7z" fill="currentColor"/></svg>
+    </button>
+  </div>
+  <script>
+    (function () {
+      var video = document.querySelector('.film__video'), play = document.querySelector('.film__play');
+      video.controls = false;
+      play.hidden = false;
+      play.addEventListener('click', function () { video.play(); video.focus(); });
+      video.addEventListener('play', function () { play.hidden = true; video.controls = true; });
+    })();
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    "name": "닥터유 재활통증병원 | 뉴저지 버겐카운티 통증치료 · 재활치료",
+    "description": "뉴저지 잉글우드 닥터유 재활통증병원 소개 영상. 진찰과 검사, 영상 유도 주사치료, 물리치료까지의 진료 과정과 유중선 원장의 약력을 담았습니다.",
+    "thumbnailUrl": "https://dryoopain.com/assets/film/dryoo-intro-kr.jpg",
+    "contentUrl": "https://dryoopain.com/assets/film/dryoo-intro-kr.mp4",
+    "uploadDate": "2026-12-25T00:00:00-05:00",
+    "duration": "PT1M22S",
+    "inLanguage": "ko",
+    "publisher": { "@id": "https://dryoopain.com/#clinic" }
+  }
+  </script>
 </section>
 
 <!-- ============================================================
