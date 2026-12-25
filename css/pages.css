@@ -944,7 +944,7 @@ a.info-list__value:hover {
    ----------------------------------------------------------------------- */
 .about-profile {
   display: grid;
-  grid-template-columns: 108px minmax(0, 1fr);
+  grid-template-columns: 116px minmax(0, 1fr);
   grid-template-areas:
     "media head"
     "bio bio";
@@ -959,8 +959,8 @@ a.info-list__value:hover {
 .about-profile__media picture,
 .about-profile__media img {
   display: block;
-  width: 108px;
-  height: 122px;
+  width: 116px;
+  height: 116px;
   object-fit: cover;
   object-position: center top;
   border-radius: 18px;
@@ -1008,8 +1008,8 @@ a.info-list__value:hover {
 
 @media only screen and (min-width: 62.5em) {
   .about-profile {
-    grid-template-columns: 1fr 1fr;
-    grid-template-rows: auto 1fr;
+    grid-template-columns: clamp(25rem, 38%, 30rem) minmax(0, 1fr);
+    grid-template-rows: auto auto;
     grid-template-areas:
       "media head"
       "media bio";
@@ -1017,25 +1017,22 @@ a.info-list__value:hover {
     align-items: start;
   }
 
-  /* The copy sets the height and the portrait fills it: the Korean biography
-     is half the length of the English one. */
+  /* The photograph is square and is shown whole, head to folded hands. Shorter
+     copy centres against it; longer copy starts level with its top edge. */
   .about-profile__media {
-    position: relative;
-    align-self: stretch;
-    min-height: 27rem;
+    align-self: start;
   }
 
   .about-profile__media picture,
   .about-profile__media img {
-    position: absolute;
-    inset: 0;
     width: 100%;
-    height: 100%;
+    height: auto;
+    aspect-ratio: 1;
     border-radius: var(--radius-panel);
   }
 
   .about-profile__head {
-    padding-top: 0.5rem;
+    align-self: end;
   }
 
   .about-profile__head .section-topper {
@@ -1047,82 +1044,12 @@ a.info-list__value:hover {
     margin-bottom: 0.5rem;
   }
 
-  .about-profile__rating {
-    margin-bottom: 1.5rem;
+  /* On the biography, not the rating: a margin on the last line of the head
+     is zeroed by the base rule for closing paragraphs. */
+  .about-profile__bio {
+    padding-top: 1.25rem;
   }
 }
-
-/* --------------------------------------------------------------------------
-   About — compact three-pillar strip right below the initial doctor card
-   One tight tinted strip (3 columns on desktop, 3 hairline-divided rows on
-   mobile) so vertical space stays tight while surfacing Yonsei, triple
-   board certification, and core specialties at a glance.
-   ----------------------------------------------------------------------- */
-.section--about-pillars {
-  margin-top: calc(18px - var(--section-gap));
-}
-
-.about-pillars {
-  display: grid;
-  grid-template-columns: 1fr;
-  margin: 0;
-  padding: 6px 18px;
-  border-radius: 18px;
-  background: var(--pane-fill);
-  border: 1px solid var(--pane-rim);
-  box-shadow: var(--pane-shadow);
-}
-
-.about-pillar {
-  padding: 11px 0;
-  border-bottom: 1px solid var(--border);
-}
-
-.about-pillar:last-child {
-  border-bottom: none;
-}
-
-.about-pillar__label {
-  margin: 0 0 2px;
-  font-size: 0.75rem;
-  font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: var(--primary);
-}
-
-.about-pillar__value {
-  margin: 0;
-  font-size: 0.9375rem;
-  font-weight: 600;
-  line-height: 1.4;
-  color: var(--color-4);
-}
-
-@media only screen and (min-width: 62.5em) {
-  .section--about-pillars {
-    margin-top: calc(24px - var(--section-gap));
-  }
-
-  .about-pillars {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    padding: 18px 8px;
-    border-radius: 22px;
-  }
-
-  .about-pillar {
-    padding: 2px 22px;
-    border-bottom: none;
-    border-right: 1px solid var(--border);
-  }
-
-  .about-pillar:last-child {
-    border-right: none;
-  }
-}
-
-
-
 
 /* --- Contact: Dr. Yoo beside the booking panel ---------------------------- */
 .visit__doctor {
@@ -1208,10 +1135,6 @@ a.info-list__value:hover {
   }
 }
 
-.path__title {
-  margin-bottom: 1.5rem;
-}
-
 /* --- Treatments: hours, address, and the building they are about ---------- */
 .visit__photo {
   display: none;
@@ -1260,28 +1183,42 @@ a.info-list__value:hover {
   height: 2.75rem;
 }
 
-.credentials__group + .credentials__group {
-  margin-top: 1.75rem;
+.training {
+  display: grid;
+  gap: 1.75rem;
 }
 
-/* Beside the text where there is room for a column of their own, so a long
-   name wraps before it reaches them; under the text below that. */
-@media only screen and (min-width: 75em) {
-  .path .credential:has(.credential__marks) {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
-    column-gap: 2rem;
-    align-content: center;
+/* Two columns. The list with four entries and the list with two finish level
+   because the two carry their marks on a line of their own. */
+@media only screen and (min-width: 62.5em) {
+  .training {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 clamp(2.5rem, 5vw, 5rem);
   }
 
-  .path .credential:has(.credential__note:empty) .credential__org {
-    grid-row: 1 / span 2;
-    align-self: center;
+  .training .credentials__group {
+    display: flex;
+    flex-direction: column;
   }
 
-  .path .credential__marks {
-    grid-column: 2;
-    grid-row: 1 / span 2;
+  .training .credential-list {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .training .credential {
+    flex: 1 0 auto;
+  }
+
+  /* A row with no second line keeps its mark beside the name. */
+  .training .credential:has(.credential__note:empty) {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .training .credential:has(.credential__note:empty) .credential__marks {
     margin: 0;
   }
 }

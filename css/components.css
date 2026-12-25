@@ -5875,59 +5875,6 @@ main [id] {
   }
 }
 
-/* --- About: training, with the portrait ----------------------------------- */
-.path {
-  display: grid;
-  gap: 1.75rem;
-}
-
-.path__portrait {
-  display: flex;
-  justify-content: center;
-  align-items: flex-end;
-  overflow: hidden;
-  height: 20rem;
-  border-radius: var(--radius-panel);
-  background:
-    radial-gradient(24rem 20rem at 50% 45%, rgb(217 255 224 / 0.75), rgb(217 255 224 / 0) 72%),
-    linear-gradient(170deg, #cfe1f5 0%, #9dc0ea 100%);
-}
-
-.path__portrait img {
-  align-self: flex-start;
-  width: min(66%, 18rem);
-  height: auto;
-  margin-top: 1.75rem;
-}
-
-@media only screen and (min-width: 62.5em) {
-  .path {
-    grid-template-columns: 25rem minmax(0, 1fr);
-    gap: 4rem;
-    align-items: stretch;
-  }
-
-  /* As tall as the list beside it: the picture is taken out of the flow so it
-     cannot set the height itself. */
-  .path__portrait {
-    position: relative;
-    container-type: size;
-    height: auto;
-    min-height: 30rem;
-  }
-
-  .path__portrait img {
-    position: absolute;
-    top: 2.5rem;
-    left: 50%;
-    /* Never shorter than the panel, or the foot of the cut-out would show. */
-    width: max(20rem, calc((100cqh - 2.5rem) / 1.9));
-    max-width: none;
-    margin: 0;
-    transform: translateX(-50%);
-  }
-}
-
 /* --- Car accidents: the steps as a storyboard ----------------------------- */
 .v-timeline--board {
   gap: 1.75rem;
@@ -5981,7 +5928,6 @@ main [id] {
     .cert,
     .imaging__item,
     .bodymap,
-    .path__portrait,
     .feature__media,
     .home-blend,
     .contact-panel,
