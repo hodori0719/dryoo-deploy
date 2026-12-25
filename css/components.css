@@ -5517,7 +5517,7 @@ main [id] {
   text-align: right;
   display: grid;
   gap: 0.15em;
-  font-size: clamp(0.6875rem, 2.5cqi, 0.875rem);
+  font-size: clamp(0.6875rem, 2.25cqi, 0.8125rem);
   font-weight: 500;
   line-height: 1.35;
   white-space: nowrap;
@@ -5526,7 +5526,7 @@ main [id] {
 
 .hero__name strong {
   margin-bottom: 0.1em;
-  font-size: clamp(0.8125rem, 3.4cqi, 1.1875rem);
+  font-size: clamp(0.8125rem, 2.9cqi, 1rem);
   font-weight: 700;
   line-height: 1.2;
   letter-spacing: -0.01em;
@@ -5624,26 +5624,26 @@ main [id] {
 }
 
 /* --- Closing panel, with Dr. Yoo ------------------------------------------ */
+/* Dr. Yoo stands in this panel on desktop only. Below that the panel is the
+   words, the button and the skyline, which gets a strip of its own under the
+   button. */
 .cta.cta--doctor {
   position: relative;
   isolation: isolate;
   overflow: hidden;
-  padding-bottom: 0;
+  padding-bottom: 6.5rem;
 }
 
 .cta__scene {
   position: absolute;
   z-index: -1;
   inset: auto 0 0;
-  height: 11rem;
+  height: 6rem;
   border-radius: inherit;
 }
 
 .cta__doctor {
-  display: block;
-  width: min(68%, 17rem);
-  height: auto;
-  margin: 1.75rem auto 0;
+  display: none;
 }
 
 @media only screen and (min-width: 62.5em) {
@@ -5666,7 +5666,13 @@ main [id] {
     justify-content: flex-start;
   }
 
+  .cta__scene {
+    height: 11rem;
+  }
+
   .cta__doctor {
+    display: block;
+    height: auto;
     position: absolute;
     right: 3.5rem;
     bottom: 0;

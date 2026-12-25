@@ -539,7 +539,8 @@
 
   .masthead .hero__name strong {
     margin: 0;
-    font-size: clamp(0.8125rem, 3.85vw, 1.375rem);
+    font-size: clamp(0.75rem, 3.2vw, 1.0625rem);
+    font-weight: 600;
   }
 
   .masthead .credentials {
