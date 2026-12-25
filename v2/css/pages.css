@@ -1146,97 +1146,70 @@ a.info-list__value:hover {
 }
 
 /* --------------------------------------------------------------------------
-   About — three-pillar authority band below the initial doctor card
-   Surfaces Yonsei & U.S. university training, the three board certifications,
-   and core clinical specialties at a single glance without pill badges.
+   About — compact three-pillar strip right below the initial doctor card
+   One tight tinted strip (3 columns on desktop, 3 hairline-divided rows on
+   mobile) so vertical space stays tight while surfacing Yonsei, triple
+   board certification, and core specialties at a glance.
    ----------------------------------------------------------------------- */
 .section--about-pillars {
-  margin-top: calc(24px - var(--section-gap));
+  margin-top: calc(18px - var(--section-gap));
 }
 
 .about-pillars {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 14px;
-  list-style: none;
   margin: 0;
-  padding: 0;
-}
-
-.about-pillar {
-  display: flex;
-  flex-direction: column;
-  padding: 20px 22px;
-  border-radius: 22px;
+  padding: 6px 18px;
+  border-radius: 18px;
   background-color: var(--surface-tint);
   border: 1px solid var(--border);
 }
 
-.about-pillar::before {
-  content: "";
-  display: block;
-  width: 28px;
-  height: 3px;
-  border-radius: 2px;
-  background-color: var(--primary);
-  margin-bottom: 0.75rem;
+.about-pillar {
+  padding: 11px 0;
+  border-bottom: 1px solid var(--border);
 }
 
-.about-pillar__title {
-  margin: 0 0 0.5rem;
-  font-size: 1.0625rem;
-  font-weight: 800;
-  line-height: 1.3;
-  color: var(--color-4);
+.about-pillar:last-child {
+  border-bottom: none;
 }
 
-.about-pillar__text {
+.about-pillar__label {
+  margin: 0 0 2px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--primary);
+}
+
+.about-pillar__value {
   margin: 0;
   font-size: 0.9375rem;
-  line-height: 1.58;
-  color: var(--text);
-}
-
-.about-pillar__links {
-  margin: 0.75rem 0 0;
-  padding-top: 0.65rem;
-  border-top: 1px solid var(--border);
-  font-size: 0.875rem;
-  font-weight: 700;
-  line-height: 1.6;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.25rem 0.45rem;
-}
-
-.about-pillar__links a {
-  color: var(--primary);
-  text-decoration: none;
-}
-
-.about-pillar__links a:hover {
-  color: var(--primary-hover);
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-
-.about-pillar__sep {
-  color: var(--border-strong, #cbd5e1);
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--color-4);
 }
 
 @media only screen and (min-width: 62.5em) {
   .section--about-pillars {
-    margin-top: calc(32px - var(--section-gap));
+    margin-top: calc(24px - var(--section-gap));
   }
 
   .about-pillars {
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 20px;
+    padding: 18px 8px;
+    border-radius: 22px;
   }
 
   .about-pillar {
-    padding: 24px 26px;
+    padding: 2px 22px;
+    border-bottom: none;
+    border-right: 1px solid var(--border);
+  }
+
+  .about-pillar:last-child {
+    border-right: none;
   }
 }
 
