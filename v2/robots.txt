@@ -9,7 +9,6 @@ Disallow: /assets/images/badge-
 Disallow: /assets/images/logo-
 Disallow: /assets/images/author-dryoo.png
 Disallow: /assets/svgs/
-Disallow: /assets/favicons/
 Disallow: /images/abpmr10-
 Disallow: /images/abpmr_brain-
 Disallow: /images/abem-
