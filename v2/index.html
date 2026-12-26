@@ -451,7 +451,7 @@
   <section class="hero hero--cutout" data-pulse-section="hero">
     <div class="hero__inner">
       <div class="hero__content">
-        <h1 class="hero__title">Non-surgical <mark>pain management</mark> &amp; spine care</h1>
+        <h1 class="hero__title">A higher standard of <mark>pain management</mark> in New Jersey</h1>
         <p class="hero__subtitle">Englewood, NJ · Yonsei MD · Triple Board-Certified PM&amp;R</p>
         
         <p class="hero__text">
@@ -769,6 +769,64 @@
 </section>
 
 <script defer="" src="/v2/assets/js/scenes.js?v=e95866ab"></script>
+<aside id="v2-h1-switcher" aria-label="Beta headline preview switcher" style="position:fixed;left:12px;bottom:84px;z-index:9999;background:rgba(15,23,42,.94);color:#f8fafc;border:1px solid rgba(148,163,184,.35);border-radius:12px;padding:8px 10px;font:12px/1.35 system-ui,-apple-system,sans-serif;box-shadow:0 8px 24px rgba(0,0,0,.28);max-width:calc(100vw - 24px);">
+  <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px;">
+    <strong style="font-size:11px;letter-spacing:.04em;text-transform:uppercase;color:#93c5fd;">v2 H1 Preview <span id="v2-h1-lines" style="color:#cbd5e1;font-weight:500;"></span></strong>
+    <button type="button" id="v2-h1-hide" aria-label="Hide switcher" style="background:none;border:0;color:#94a3b8;cursor:pointer;font-size:14px;line-height:1;padding:0 2px;">&times;</button>
+  </div>
+  <div id="v2-h1-btns" style="display:flex;flex-wrap:wrap;gap:5px;"></div>
+</aside>
+<button type="button" id="v2-h1-show" style="display:none;position:fixed;left:12px;bottom:84px;z-index:9999;background:rgba(15,23,42,.92);color:#f8fafc;border:1px solid rgba(148,163,184,.4);border-radius:999px;padding:6px 11px;font:600 12px/1 system-ui,-apple-system,sans-serif;cursor:pointer;box-shadow:0 6px 16px rgba(0,0,0,.25);">H1</button>
+<script>
+(function(){
+  var h1 = document.querySelector('.hero__title');
+  var wrap = document.getElementById('v2-h1-btns');
+  var linesEl = document.getElementById('v2-h1-lines');
+  var box = document.getElementById('v2-h1-switcher');
+  var showBtn = document.getElementById('v2-h1-show');
+  if (!h1 || !wrap) return;
+  var opts = [
+    { id: 'b1', label: 'B1', html: 'A higher standard of <mark>pain management</mark> in New Jersey' },
+    { id: 'b5', label: 'B5', html: 'Leading <mark>pain management</mark> &amp; spine care in New Jersey' },
+    { id: 'b2', label: 'B2', html: 'A new standard in <mark>pain management</mark> &amp; spine care' },
+    { id: 'b4', label: 'B4', html: 'Hospital-level <mark>pain management</mark> &amp; spine care in NJ' },
+    { id: 'b7', label: 'B7', html: 'Top-rated <mark>pain management</mark> &amp; spine care in New Jersey' },
+    { id: 'orig', label: 'Orig', html: 'Rediscover <mark>pain-free life</mark> with a new level of care' }
+  ];
+  function measure() {
+    var lh = parseFloat(getComputedStyle(h1).lineHeight) || 40;
+    var n = Math.max(1, Math.round(h1.getBoundingClientRect().height / lh));
+    if (linesEl) linesEl.textContent = '· ' + n + (n === 1 ? ' line' : ' lines');
+  }
+  function select(id) {
+    var o = opts.find(function(x){ return x.id === id; }) || opts[0];
+    h1.innerHTML = o.html;
+    wrap.querySelectorAll('button').forEach(function(b){
+      var on = b.dataset.id === o.id;
+      b.style.background = on ? '#2563eb' : 'rgba(30,41,59,.9)';
+      b.style.borderColor = on ? '#60a5fa' : 'rgba(148,163,184,.35)';
+      b.style.color = on ? '#ffffff' : '#e2e8f0';
+    });
+    requestAnimationFrame(measure);
+    try { history.replaceState(null, '', '?h=' + o.id); } catch(e) {}
+  }
+  opts.forEach(function(o){
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.dataset.id = o.id;
+    b.textContent = o.label;
+    b.style.cssText = 'padding:4px 9px;border-radius:7px;border:1px solid rgba(148,163,184,.35);cursor:pointer;font:600 12px/1.2 system-ui,-apple-system,sans-serif;';
+    b.addEventListener('click', function(){ select(o.id); });
+    wrap.appendChild(b);
+  });
+  document.getElementById('v2-h1-hide').addEventListener('click', function(){ box.style.display='none'; showBtn.style.display='block'; });
+  showBtn.addEventListener('click', function(){ box.style.display='block'; showBtn.style.display='none'; measure(); });
+  window.addEventListener('resize', measure);
+  var q = new URLSearchParams(location.search).get('h');
+  select(q || 'b1');
+})();
+</script>
+
 
 </main>
         <!-- ============================================ -->
